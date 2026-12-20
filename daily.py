@@ -27,6 +27,7 @@ def main():
     ap.add_argument("--no-upload", action="store_true")
     ap.add_argument("--script")
     ap.add_argument("--tts", default="edge")
+    ap.add_argument("--slot", type=int, default=0, help="0, 1 or 2: which of today's publish times")
     a = ap.parse_args()
     cfg = load("config.json", {})
     hist = load("history.json", {"videos": []})
@@ -35,7 +36,7 @@ def main():
         sc = json.load(open(a.script, encoding="utf-8"))
     else:
         sc = write_script(cfg, [v["title"] for v in hist["videos"]])
-    out_dir = os.path.join(ROOT, "output", today)
+    out_dir = os.path.join(ROOT, "output", f"{today}_{a.slot}")
     os.makedirs(out_dir, exist_ok=True)
     json.dump(sc, open(os.path.join(out_dir, "script.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
     r = cfg.get("render", {})
@@ -45,7 +46,7 @@ def main():
         from agent.youtube import upload
         tags = list(dict.fromkeys(sc.get("tags", []) + ["AI", "automation", "AI tools", "shorts"]))
         desc = f"{sc.get('description', '')}\n\n#AI #automation #shorts"
-        vid, privacy = upload(video, f"{sc['title']} #shorts", desc, tags, cfg, "en")
+        vid, privacy = upload(video, f"{sc['title']} #shorts", desc, tags, cfg, "en", a.slot)
         entry.update(youtube_id=vid, privacy=privacy)
         telegram(f"New AI and Automation Short ({privacy}): {sc['title']}\nhttps://youtube.com/shorts/{vid}")
     else:

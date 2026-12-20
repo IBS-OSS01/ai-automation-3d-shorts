@@ -2,7 +2,11 @@ name: Daily 3D AI Short
 
 on:
   schedule:
-    - cron: "0 21 * * *"    # starts 2:30 AM India time (21:00 UTC); the Short goes public at 6:00 AM IST
+    # 3 Shorts a day for US viewers. Each run starts about 3 hours early and YouTube publishes the
+    # Short at 8 AM, 1 PM and 5 PM New York time (daylight saving handled in agent/youtube.py).
+    - cron: "0 9 * * *"     # slot 1, goes public 8:00 AM ET
+    - cron: "0 14 * * *"    # slot 2, goes public 1:00 PM ET
+    - cron: "0 18 * * *"    # slot 3, goes public 5:00 PM ET
   workflow_dispatch:
     inputs:
       upload:
@@ -13,8 +17,12 @@ on:
         description: "Optional ready-made script, e.g. samples/ai_automations.json"
         required: false
         default: ""
+      slot:
+        description: "Which publish time: 1 (8 AM ET), 2 (1 PM ET) or 3 (5 PM ET)"
+        required: false
+        default: "1"
       privacy:
-        description: "Optional: private, public or scheduled (blank = config, 6 AM IST)"
+        description: "Optional: private, public or scheduled (blank = scheduled at the slot time)"
         required: false
         default: ""
 
@@ -53,7 +61,13 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          ARGS=""
+          case "${{ github.event.schedule }}" in
+            "0 9 * * *")  SLOT=0 ;;
+            "0 14 * * *") SLOT=1 ;;
+            "0 18 * * *") SLOT=2 ;;
+            *) SLOT=$(( ${{ inputs.slot || '1' }} - 1 )) ;;
+          esac
+          ARGS="--slot $SLOT"
           if [ -n "${{ inputs.script }}" ]; then ARGS="$ARGS --script ${{ inputs.script }}"; fi
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.upload }}" = "false" ]; then
             ARGS="$ARGS --no-upload"

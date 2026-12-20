@@ -1,6 +1,6 @@
 # AI and Automation: daily 3D Shorts with Nexo the robot
 
-Makes one real-3D YouTube Short a day for the AI and Automation channel and uploads it.
+Makes three real-3D YouTube Shorts a day for the AI and Automation channel and uploads it.
 Same idea as Little Trunk Tales, but rendered in **Blender** (free) instead of 2D drawings.
 
 | Step | Tool |
@@ -10,7 +10,7 @@ Same idea as Little Trunk Tales, but rendered in **Blender** (free) instead of 2
 | 3D scene | Blender 5 as a Python package (`bpy`), Cycles renderer on the CPU |
 | Captions, music, mix | pycairo + FFmpeg, music is generated in code (no copyright issues) |
 | Upload | YouTube Data API, not made for kids, marked as AI-generated |
-| Schedule | GitHub Actions starts at 2:30 AM IST; YouTube publishes the Short at 6:00 AM IST |
+| Schedule | 3 Shorts a day, public at 8 AM, 1 PM and 5 PM US Eastern (each run starts about 3 hours early) |
 
 What is in each video: Nexo (a glossy 3D robot) flies in, waves, reads a hook, then explains 3 points
 while 3D glass cards flip in above him, his LED mouth moves with the voice, and the camera slowly

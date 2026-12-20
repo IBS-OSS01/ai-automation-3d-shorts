@@ -6,7 +6,8 @@
   "render": {"res": 720, "samples": 14},
   "upload": {
     "privacy": "scheduled",
-    "publish_time_ist": "06:00",
+    "publish_tz": "America/New_York",
+    "publish_times": ["08:00", "13:00", "17:00"],
     "category_id": "28",
     "made_for_kids": false,
     "contains_synthetic_media": true

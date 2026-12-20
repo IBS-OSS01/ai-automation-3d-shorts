@@ -23,14 +23,16 @@ def _creds():
     )
 
 
-def upload(video_path, title, description, tags, cfg, lang):
+def upload(video_path, title, description, tags, cfg, lang, slot=0):
     up = cfg["upload"]
     privacy = os.environ.get("YT_PRIVACY") or up["privacy"]
     publish_at = None
-    if privacy == "scheduled":  # upload private now, YouTube makes it public at the set India time
-        ist = dt.timezone(dt.timedelta(hours=5, minutes=30))
-        hh, mm = (int(x) for x in up.get("publish_time_ist", "06:00").split(":"))
-        now = dt.datetime.now(ist)
+    if privacy == "scheduled":  # upload private now, YouTube makes it public at the slot's local time
+        from zoneinfo import ZoneInfo
+        tz = ZoneInfo(up.get("publish_tz", "America/New_York"))
+        times = up.get("publish_times", ["08:00"])
+        hh, mm = (int(x) for x in times[slot % len(times)].split(":"))
+        now = dt.datetime.now(tz)
         when = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
         if when < now + dt.timedelta(minutes=20):
             when += dt.timedelta(days=1)
