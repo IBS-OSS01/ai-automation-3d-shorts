@@ -19,6 +19,14 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           python -c "
+          import os, requests
+          t = os.environ['TELEGRAM_BOT_TOKEN'].strip()
+          me = requests.get(f'https://api.telegram.org/bot{t}/getMe', timeout=30).json()
+          print('Token belongs to bot: @' + me.get('result', {}).get('username', '?'), '| ok:', me.get('ok'))
+          c = os.environ['TELEGRAM_CHAT_ID'].strip()
+          print('Chat ID looks like:', ('number, ' + str(len(c)) + ' digits') if c.lstrip('-').isdigit() else 'NOT a plain number')
+          "
+          python -c "
           import sys; sys.path.insert(0, '.')
           from agent.notify import telegram
           telegram('Nexo here! Telegram alerts for the AI and Automation channel are working. Test Short: https://youtube.com/shorts/d-PrD2fkOEI')
