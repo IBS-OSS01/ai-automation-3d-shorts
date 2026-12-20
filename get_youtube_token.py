@@ -11,7 +11,8 @@ import os
 
 from google_auth_oauthlib.flow import InstalledAppFlow
 
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
+          "https://www.googleapis.com/auth/youtube.force-ssl"]  # force-ssl: first comments and playlists
 here = os.path.dirname(os.path.abspath(__file__))
 secret_file = os.path.join(here, "client_secret.json")
 

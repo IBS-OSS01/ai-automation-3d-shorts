@@ -1,0 +1,23 @@
+{
+  "channel_handle": "@AInAutomate",
+  "channel_url": "https://www.youtube.com/@AInAutomate",
+  "hashtags": ["#AI", "#AItools", "#automation"],
+  "base_tags": ["AI", "AI tools", "automation", "artificial intelligence", "AI explained"],
+  "disclosure": "Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.",
+  "post_first_comment": true,
+  "add_to_playlist": true,
+  "series": [
+    {"match": "Free AI tool", "playlist": "Free AI Tools You Should Know"},
+    {"match": "Stop doing it by hand", "playlist": "Automate the Boring Stuff"},
+    {"match": "How to automate it", "playlist": "Automate the Boring Stuff"},
+    {"match": "Prompt upgrade", "playlist": "Better Prompts in 30 Seconds"},
+    {"match": "3 quick tips", "playlist": "Quick AI Tips"},
+    {"match": "Will AI take", "playlist": "AI and Your Job"},
+    {"match": "AI and your job", "playlist": "AI and Your Job"},
+    {"match": "Myth vs fact", "playlist": "AI Myth vs Fact"},
+    {"match": "Explained simply", "playlist": "AI Explained in 30 Seconds"},
+    {"match": "Robot reality check", "playlist": "Robots: Real vs Hype"},
+    {"match": "AI vs human", "playlist": "AI vs Human"}
+  ],
+  "default_playlist": "Quick AI Tips"
+}

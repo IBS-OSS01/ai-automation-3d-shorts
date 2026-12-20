@@ -18,10 +18,27 @@ RULES = """Rules:
 - The title is max 45 characters, catchy, no clickbait lies, no emojis.
 """
 
+# Growth rules: what makes a Short get watched to the end, shared and searched. Never at the cost of accuracy.
+HOOK_RULES = """Hook and retention rules:
+- The hook is the first thing heard. It must make the viewer stay in under 2 seconds: a surprising true
+  fact, a clear promise of what they get, a "stop doing X" line, or a direct question about their life.
+  Never start with "Hi", "Hey guys", "In this video", "Today we" or the channel name.
+- The hook must be honest: the points must fully deliver what the hook and title promise.
+- Every point gives one concrete, usable thing (a tool, a step, a phrase to type). No filler or vague advice.
+- Order the points so the most surprising or useful one comes last, so people watch to the end.
+- The cta is one short line that loops back to the hook's idea so the video replays smoothly, and asks to
+  follow. Never invent a "part 2" unless it exists.
+- The title is what a person would type in YouTube search, or a clear curiosity line that the video answers.
+  Put the main keyword (tool name, job or task) in the first 3 words.
+- "comment_question" is one short, easy question viewers can answer in a few words in the comments
+  (for example "Which task would you automate first?"). No asking for likes or subscribes in it.
+- "tags": 8 search phrases people really type, most specific first.
+"""
+
 
 def _prompt(fmt, topic, past):
     avoid = "; ".join(past[-40:]) or "none"
-    return f"""You write scripts for a 25 to 40 second YouTube Short on the channel "AI and Automation".
+    return f"""You write scripts for a 20 to 35 second YouTube Short on the channel "AI and Automation".
 A friendly 3D robot host named Nexo speaks every line.
 
 Format: {fmt}
@@ -29,10 +46,11 @@ Topic: {topic}
 Do not repeat these earlier titles: {avoid}
 
 {RULES}
+{HOOK_RULES}
 Return ONLY JSON in this shape:
 {{"title": "...", "hook": "...", "points": [{{"tag": "1", "headline": "...", "say": "..."}}],
-  "cta": "Follow for a new AI trick every day!", "description": "2 sentence YouTube description",
-  "tags": ["8 short search tags"]}}
+  "cta": "Follow for daily AI tricks!", "description": "2 sentence YouTube description with the main keyword",
+  "comment_question": "...", "tags": ["8 short search tags"]}}
 Use exactly 3 points."""
 
 

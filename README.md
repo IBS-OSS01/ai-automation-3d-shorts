@@ -31,6 +31,17 @@ Run locally (Python 3.13 + FFmpeg):
 Render time: GitHub splits the Blender frames over 8 machines at once (see .github/workflows/daily.yml),
 so a Short takes about 20 to 30 minutes from start to upload.
 
+## Growth settings (growth.json)
+
+- Titles, descriptions and tags come from `agent/growth.py`: keyword-first title, the 3 points as a list,
+  a comment question, a subscribe link, the AI disclosure line and 3 hashtags.
+- Each Short goes into a series playlist (by format, see `series` in growth.json). Playlists are created on first use.
+- First comment: scheduled Shorts are private until they go public, so each run posts the first comment on
+  earlier Shorts that are public by now. Pinning it is manual (YouTube's API can't pin).
+- Comments and playlists need the `youtube.force-ssl` scope. Run `python get_youtube_token.py` again once and
+  replace the `YT_REFRESH_TOKEN` secret. Until then uploads keep working and these two steps are skipped.
+- Turn either off with `"post_first_comment": false` or `"add_to_playlist": false`.
+
 ## Weekly 5 minute video
 Every Sunday `.github/workflows/weekly.yml` makes a 16:9 video of about 5 minutes: Gemini writes
 5 chapters, Nexo stands on the left and 3D chapter cards flip in on the right, the description gets

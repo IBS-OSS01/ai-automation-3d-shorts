@@ -65,11 +65,17 @@ def main():
         entry = {"date": today, "slot": a.slot + 1, "title": sc["title"], "topic": sc.get("topic"),
                  "format": sc.get("format"), "look": sc.get("look")}
         if not a.no_upload:
+            from agent import growth
             from agent.youtube import upload
-            tags = list(dict.fromkeys(sc.get("tags", []) + ["AI", "automation", "AI tools", "shorts"]))
-            desc = f"{sc.get('description', '')}\n\n#AI #automation #shorts"
-            vid, privacy = upload(video, f"{sc['title']} #shorts", desc, tags, cfg, "en", a.slot)
-            entry.update(youtube_id=vid, privacy=privacy)
+            g = growth.load()
+            title, desc, tags = growth.metadata(sc, g)
+            vid, privacy = upload(video, title, desc, tags, cfg, "en", a.slot)
+            entry.update(youtube_id=vid, privacy=privacy, comment_question=sc.get("comment_question"),
+                         series=growth.series(sc, g))
+            if privacy.startswith("public at "):
+                entry["publish_at"] = privacy.split()[2]
+            growth.after_upload(vid, sc, g)
+            growth.post_pending_comments(hist["videos"], g)  # earlier Shorts that are public by now
             msg = f"New AI and Automation Short ({privacy}): {sc['title']}\nhttps://youtube.com/shorts/{vid}"
             telegram(msg)
             telegram_video(video, msg)
