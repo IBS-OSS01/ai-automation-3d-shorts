@@ -88,7 +88,11 @@ def composite(frames_dir, tl, words, audio, out_path):
         E.W, E.H = 1920, 1080
     else:
         E.W, E.H = 1080, 1920
-    cap_y = E.H - 175 if E.H > E.W else E.H - 90
+    # Shorts: YouTube covers the bottom ~25% (title, channel) and the right edge (like/comment buttons),
+    # so captions sit at 72% height and stay left of the buttons.
+    portrait = E.H > E.W
+    cap_y = int(E.H * 0.72) if portrait else E.H - 90
+    cap_w, cap_x = (E.W - 330, E.W / 2 - 60) if portrait else (E.W - 200, E.W / 2)
     n = int(tl["total"] * FPS)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, E.W, E.H)
     c = cairo.Context(surf)
@@ -107,14 +111,16 @@ def composite(frames_dir, tl, words, audio, out_path):
         c.paint()
         c.restore()
         # soft dark band under captions for readability
-        band = 420 if E.H > E.W else 260
-        g = cairo.LinearGradient(0, E.H - band, 0, E.H)
+        band = 300 if portrait else 260
+        top = cap_y - band * 0.6 if portrait else E.H - band
+        g = cairo.LinearGradient(0, top, 0, top + band)
         g.add_color_stop_rgba(0, 0, 0, 0, 0)
-        g.add_color_stop_rgba(1, 0, 0, 0, 0.55)
+        g.add_color_stop_rgba(0.5, 0, 0, 0, 0.45)
+        g.add_color_stop_rgba(1, 0, 0, 0, 0)
         c.set_source(g)
-        c.rectangle(0, E.H - band, E.W, band)
+        c.rectangle(0, top, E.W, band)
         c.fill()
-        E.captions(c, words, t, cap_y)
+        E.captions(c, words, t, cap_y, cap_w, cap_x)
         c.set_source_rgba(1, 1, 1, 0.15)
         E.rrect(c, 60, 60, E.W - 120, 12, 6)
         c.fill()

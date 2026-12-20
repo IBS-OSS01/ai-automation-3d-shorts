@@ -476,8 +476,10 @@ def card(c, cx, cy, w, h, t_in, t, tag, headline, icon_name, out=0.0):
 
 
 # ---------------------------------------------------------------- captions
-def captions(c, words, t, y):
+def captions(c, words, t, y, max_w=None, cx=None):
     """Show the current 3-5 word chunk, highlight the spoken word."""
+    max_w = max_w or W - 100
+    cx = W / 2 if cx is None else cx
     if not words:
         return
     cur = [i for i, w in enumerate(words) if w[1] <= t < w[2] + 0.25]
@@ -491,11 +493,11 @@ def captions(c, words, t, y):
     gap = 22
     widths = [text_w(c, g[0].upper(), size) for g in group]
     total = sum(widths) + gap * (len(group) - 1)
-    while total > W - 100 and size > 44:
+    while total > max_w and size > 40:
         size -= 4
         widths = [text_w(c, g[0].upper(), size) for g in group]
         total = sum(widths) + gap * (len(group) - 1)
-    x = W / 2 - total / 2
+    x = cx - total / 2
     for k, (g, wd) in enumerate(zip(group, widths)):
         active = s + k == i
         pop = 1 + 0.12 * (1 - ease((t - g[1]) / 0.15)) if active else 1

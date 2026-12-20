@@ -298,7 +298,13 @@ class World3D:
         sc.view_settings.look = "AgX - Punchy"
         self.font = bpy.data.fonts.load(FONT_PATH) if os.path.exists(FONT_PATH) else None
         self.world()
-        self.studio()
+        env = self.look.get("env", "studio")
+        if env == "studio":
+            self.studio()
+        else:
+            import envs
+            self.floor_mat = None
+            envs.build(self, env, CYAN, PINK)
         self.robot()
         self.cards()
         self.camera()
@@ -640,7 +646,11 @@ class World3D:
         rh.location = (0.85 + wv * 0.12 + point * 0.15 + wave * 0.15, -0.05 - point * 0.3 - wave * 0.35,
                        0.6 + wave * 0.75 + point * 0.75 + math.sin(t * 2.5 + 1) * 0.05)
         # world motion
-        self.floor_mat.node_tree.nodes["scroll"].outputs[0].default_value = -t * 1.2
+        if self.floor_mat is not None:
+            self.floor_mat.node_tree.nodes["scroll"].outputs[0].default_value = -t * 1.2
+        else:
+            import envs
+            envs.animate(self, t)
         for o, how, i in self.movers:
             if how == "pulse":
                 o.scale = (1, 1, 0.85 + 0.15 * math.sin(t * 1.5 + i))
