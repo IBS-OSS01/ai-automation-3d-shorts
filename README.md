@@ -41,3 +41,14 @@ so a Short takes about 20 to 30 minutes from start to upload.
 - Comments and playlists need the `youtube.force-ssl` scope. Run `python get_youtube_token.py` again once and
   replace the `YT_REFRESH_TOKEN` secret. Until then uploads keep working and these two steps are skipped.
 - Turn either off with `"post_first_comment": false` or `"add_to_playlist": false`.
+
+## Weekly 5 minute video
+Every Sunday `.github/workflows/weekly.yml` makes a 16:9 video of about 5 minutes: Gemini writes
+5 chapters, Nexo stands on the left and 3D chapter cards flip in on the right, the description gets
+YouTube chapter timestamps, and it goes public at 11:00 AM New York time. Frames are split over 20
+machines. Run it by hand from the Actions tab ("Weekly 5 minute 3D video").
+
+## Every video looks different
+`agent/looks.py` picks a new look for each video: one of 7 colour themes, 5 studio sets, 5 robot
+outfits, 4 floor patterns, 5 camera moves, 4 particle shapes and 5 music chord sets, avoiding the
+themes and sets used most recently. Topics used in the last 20 videos are skipped.
