@@ -251,6 +251,8 @@ class World3D:
         sc.cycles.glossy_bounces = 2
         sc.cycles.transmission_bounces = 2
         sc.cycles.use_adaptive_sampling = True
+        sc.cycles.adaptive_threshold = 0.05
+        sc.cycles.denoising_prefilter = "FAST"
         sc.render.use_persistent_data = True
         sc.render.resolution_x = res
         sc.render.resolution_y = int(res * 16 / 9)
@@ -550,7 +552,7 @@ class World3D:
         frames = only if only else range(n)
         for f in frames:
             path = os.path.join(outdir, f"f{f:05d}.png")
-            if os.path.exists(path) and not only:
+            if os.path.exists(path):
                 continue  # resume support
             self.pose(f / fps)
             self.sc.render.filepath = path
@@ -565,5 +567,8 @@ if __name__ == "__main__":
     res = int(args[args.index("--res") + 1]) if "--res" in args else 720
     samples = int(args[args.index("--samples") + 1]) if "--samples" in args else 16
     only = [int(x) for x in args[args.index("--only") + 1].split(",")] if "--only" in args else None
+    if "--part" in args:  # k/N: render every N-th frame starting at k (for parallel GitHub jobs)
+        k, n_parts = (int(x) for x in args[args.index("--part") + 1].split("/"))
+        only = list(range(k, int(tl["total"] * tl["fps"]), n_parts))
     W3 = World3D(tl, res, samples)
     W3.render(out, only)

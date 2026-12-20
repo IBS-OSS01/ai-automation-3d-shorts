@@ -119,16 +119,37 @@ def composite(frames_dir, tl, words, audio, out_path):
     p.wait()
 
 
-def make(script, out_path, mode="edge", res=720, samples=16, bpy_python=None):
-    work = os.path.splitext(out_path)[0] + "_work"
+def prep(script, work, mode="edge"):
+    """Stage 1: voice + timeline + audio mix. Writes words.json so stage 3 can run elsewhere."""
     os.makedirs(work, exist_ok=True)
     tl, audio, words = voice_and_timeline(script, work, mode)
-    frames = os.path.join(work, "frames")
-    subprocess.run([bpy_python or sys.executable, os.path.join(ROOT, "agent", "scene3d.py"),
-                    os.path.join(work, "timeline.json"), frames, "--res", str(res), "--samples", str(samples)],
-                   check=True)
-    composite(frames, tl, words, audio, out_path)
+    with open(os.path.join(work, "words.json"), "w", encoding="utf-8") as f:
+        json.dump(words, f)
+    return tl
+
+
+def render_frames(work, res=540, samples=10, part=None, bpy_python=None):
+    """Stage 2: Blender frames. part="k/N" renders a slice so several machines can share the work."""
+    cmd = [bpy_python or sys.executable, os.path.join(ROOT, "agent", "scene3d.py"), os.path.join(work, "timeline.json"),
+           os.path.join(work, "frames"), "--res", str(res), "--samples", str(samples)]
+    if part:
+        cmd += ["--part", part]
+    subprocess.run(cmd, check=True)
+
+
+def finish(work, out_path):
+    """Stage 3: captions + progress bar on the frames, add the audio, write the MP4."""
+    tl = json.load(open(os.path.join(work, "timeline.json"), encoding="utf-8"))
+    words = [tuple(w) for w in json.load(open(os.path.join(work, "words.json"), encoding="utf-8"))]
+    composite(os.path.join(work, "frames"), tl, words, os.path.join(work, "mix.wav"), out_path)
     return out_path
+
+
+def make(script, out_path, mode="edge", res=540, samples=10, bpy_python=None):
+    work = os.path.splitext(out_path)[0] + "_work"
+    prep(script, work, mode)
+    render_frames(work, res, samples, None, bpy_python)
+    return finish(work, out_path)
 
 
 if __name__ == "__main__":

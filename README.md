@@ -28,5 +28,5 @@ Run locally (Python 3.13 + FFmpeg):
     pip install -r requirements.txt
     python make_short.py samples/ai_automations.json output/test.mp4
 
-Render time: about 3 to 6 seconds per frame on a 4 core CPU at 720 px, so a 30 second Short takes
-roughly 35 to 70 minutes. Lower `render.res` or `render.samples` in config.json to go faster.
+Render time: GitHub splits the Blender frames over 8 machines at once (see .github/workflows/daily.yml),
+so a Short takes about 20 to 30 minutes from start to upload.

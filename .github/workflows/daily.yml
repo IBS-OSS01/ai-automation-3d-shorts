@@ -4,9 +4,10 @@ on:
   schedule:
     # 3 Shorts a day for US viewers. Each run starts about 3 hours early and YouTube publishes the
     # Short at 8 AM, 1 PM and 5 PM New York time (daylight saving handled in agent/youtube.py).
-    - cron: "0 9 * * *"     # slot 1, goes public 8:00 AM ET
-    - cron: "0 14 * * *"    # slot 2, goes public 1:00 PM ET
-    - cron: "0 18 * * *"    # slot 3, goes public 5:00 PM ET
+    # Odd minutes on purpose: GitHub often delays or skips runs at the top of the hour.
+    - cron: "17 9 * * *"    # slot 1, goes public 8:00 AM ET
+    - cron: "17 14 * * *"   # slot 2, goes public 1:00 PM ET
+    - cron: "17 18 * * *"   # slot 3, goes public 5:00 PM ET
   workflow_dispatch:
     inputs:
       upload:
@@ -29,31 +30,100 @@ on:
 permissions:
   contents: write
 
-concurrency: daily-3d-short
+concurrency:
+  group: short-${{ github.event.schedule || github.run_id }}
+
+env:
+  PYTHON_VERSION: "3.13"   # the bpy (Blender) package needs Python 3.13
 
 jobs:
-  make-video:
+  # 1) write the script, make the voice and the timeline
+  prep:
     runs-on: ubuntu-latest
-    timeout-minutes: 180     # Blender renders on the CPU; about 30 to 70 minutes per Short
+    timeout-minutes: 15
+    outputs:
+      slot: ${{ steps.slot.outputs.slot }}
     steps:
       - uses: actions/checkout@v4
-
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.13"   # the bpy (Blender) package needs Python 3.13
-          cache: pip
-
-      - name: Install system packages
+          python-version: ${{ env.PYTHON_VERSION }}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config
+      - run: pip install pycairo numpy requests edge-tts
+      - id: slot
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 libxkbcommon0
-
-      - name: Install Python packages (includes Blender as bpy)
-        run: pip install -r requirements.txt
-
-      - name: Make (and upload) today's 3D Short
+          case "${{ github.event.schedule }}" in
+            "17 9 * * *")  SLOT=0 ;;
+            "17 14 * * *") SLOT=1 ;;
+            "17 18 * * *") SLOT=2 ;;
+            *) SLOT=$(( ${{ inputs.slot || '1' }} - 1 )) ;;
+          esac
+          echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
+      - name: Script, voice and timeline
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          ARGS="--stage prep --slot ${{ steps.slot.outputs.slot }}"
+          if [ -n "${{ inputs.script }}" ]; then ARGS="$ARGS --script ${{ inputs.script }}"; fi
+          python daily.py $ARGS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: job-${{ github.run_id }}
+          path: output/job
+          retention-days: 2
+
+  # 2) Blender renders the 3D frames, split over 8 machines at once
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: true
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 libxkbcommon0
+      - run: pip install bpy numpy
+      - uses: actions/download-artifact@v4
+        with:
+          name: job-${{ github.run_id }}
+          path: output/job
+      - name: Render my share of the frames
+        run: python agent/scene3d.py output/job/timeline.json output/job/frames --res 540 --samples 10 --part ${{ matrix.part }}/8
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ github.run_id }}-${{ matrix.part }}
+          path: output/job/frames
+          retention-days: 1
+
+  # 3) captions, audio, final MP4, upload
+  finish:
+    needs: [prep, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config
+      - run: pip install pycairo numpy requests google-api-python-client google-auth google-auth-oauthlib
+      - uses: actions/download-artifact@v4
+        with:
+          name: job-${{ github.run_id }}
+          path: output/job
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-${{ github.run_id }}-*
+          path: output/job/frames
+          merge-multiple: true
+      - name: Make the video and upload it
+        env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -61,33 +131,23 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          case "${{ github.event.schedule }}" in
-            "0 9 * * *")  SLOT=0 ;;
-            "0 14 * * *") SLOT=1 ;;
-            "0 18 * * *") SLOT=2 ;;
-            *) SLOT=$(( ${{ inputs.slot || '1' }} - 1 )) ;;
-          esac
-          ARGS="--slot $SLOT"
-          if [ -n "${{ inputs.script }}" ]; then ARGS="$ARGS --script ${{ inputs.script }}"; fi
+          ARGS="--stage finish --slot ${{ needs.prep.outputs.slot }}"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.upload }}" = "false" ]; then
             ARGS="$ARGS --no-upload"
           fi
           python daily.py $ARGS
-
-      - name: Keep a copy of the video (7 days)
+      - uses: actions/upload-artifact@v4
         if: always()
-        uses: actions/upload-artifact@v4
         with:
           name: short-${{ github.run_number }}
           path: |
-            output/**/nexo_short.mp4
-            output/**/script.json
+            output/nexo_short.mp4
+            output/job/script.json
           retention-days: 7
-
       - name: Remember what was made (avoids repeats)
         run: |
           git config user.name "nexo-bot"
           git config user.email "nexo-bot@users.noreply.github.com"
           git add history.json
           git commit -m "Add Short for $(date -u +%F)" || echo "nothing to save"
-          git push
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
