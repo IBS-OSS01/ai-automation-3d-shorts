@@ -64,7 +64,9 @@ def main():
             desc = f"{sc.get('description', '')}\n\n#AI #automation #shorts"
             vid, privacy = upload(video, f"{sc['title']} #shorts", desc, tags, cfg, "en", a.slot)
             entry.update(youtube_id=vid, privacy=privacy)
-            telegram(f"New AI and Automation Short ({privacy}): {sc['title']}\nhttps://youtube.com/shorts/{vid}")
+            msg = f"New AI and Automation Short ({privacy}): {sc['title']}\nhttps://youtube.com/shorts/{vid}"
+            telegram(msg)
+            telegram_video(video, msg)
         else:
             telegram_video(video, f"Test render: {sc['title']}")
         hist["videos"].append(entry)
