@@ -1,4 +1,5 @@
 """Step 5: upload the finished video to YouTube (AI and Automation channel)."""
+import datetime as dt
 import os
 
 from google.oauth2.credentials import Credentials
@@ -25,6 +26,16 @@ def _creds():
 def upload(video_path, title, description, tags, cfg, lang):
     up = cfg["upload"]
     privacy = os.environ.get("YT_PRIVACY") or up["privacy"]
+    publish_at = None
+    if privacy == "scheduled":  # upload private now, YouTube makes it public at the set India time
+        ist = dt.timezone(dt.timedelta(hours=5, minutes=30))
+        hh, mm = (int(x) for x in up.get("publish_time_ist", "06:00").split(":"))
+        now = dt.datetime.now(ist)
+        when = now.replace(hour=hh, minute=mm, second=0, microsecond=0)
+        if when < now + dt.timedelta(minutes=20):
+            when += dt.timedelta(days=1)
+        publish_at = when.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        privacy = "private"
     yt = build("youtube", "v3", credentials=_creds(), cache_discovery=False)
     body = {
         "snippet": {
@@ -41,6 +52,9 @@ def upload(video_path, title, description, tags, cfg, lang):
             "containsSyntheticMedia": up["contains_synthetic_media"],
         },
     }
+    if publish_at:
+        body["status"]["publishAt"] = publish_at
+        print(f"  will go public at {publish_at} (UTC)")
     media = MediaFileUpload(video_path, mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
     req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
     resp = None
@@ -49,5 +63,6 @@ def upload(video_path, title, description, tags, cfg, lang):
         if status:
             print(f"  uploaded {int(status.progress() * 100)}%")
     vid = resp["id"]
-    print(f"  done: https://youtube.com/shorts/{vid} (privacy: {privacy})")
-    return vid, privacy
+    shown = f"public at {publish_at} UTC" if publish_at else privacy
+    print(f"  done: https://youtube.com/shorts/{vid} ({shown})")
+    return vid, shown

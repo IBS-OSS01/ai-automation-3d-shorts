@@ -2,7 +2,7 @@ name: Daily 3D AI Short
 
 on:
   schedule:
-    - cron: "30 12 * * *"   # 6:00 PM India time (12:30 UTC)
+    - cron: "0 21 * * *"    # starts 2:30 AM India time (21:00 UTC); the Short goes public at 6:00 AM IST
   workflow_dispatch:
     inputs:
       upload:

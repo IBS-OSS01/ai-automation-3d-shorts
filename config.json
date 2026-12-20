@@ -5,7 +5,8 @@
   "gemini_models": ["gemini-flash-latest", "gemini-flash-lite-latest"],
   "render": {"res": 720, "samples": 14},
   "upload": {
-    "privacy": "private",
+    "privacy": "scheduled",
+    "publish_time_ist": "06:00",
     "category_id": "28",
     "made_for_kids": false,
     "contains_synthetic_media": true

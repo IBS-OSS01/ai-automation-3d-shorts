@@ -10,7 +10,7 @@ Same idea as Little Trunk Tales, but rendered in **Blender** (free) instead of 2
 | 3D scene | Blender 5 as a Python package (`bpy`), Cycles renderer on the CPU |
 | Captions, music, mix | pycairo + FFmpeg, music is generated in code (no copyright issues) |
 | Upload | YouTube Data API, not made for kids, marked as AI-generated |
-| Schedule | GitHub Actions, 6:00 PM India time daily |
+| Schedule | GitHub Actions starts at 2:30 AM IST; YouTube publishes the Short at 6:00 AM IST |
 
 What is in each video: Nexo (a glossy 3D robot) flies in, waves, reads a hook, then explains 3 points
 while 3D glass cards flip in above him, his LED mouth moves with the voice, and the camera slowly

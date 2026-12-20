@@ -7,8 +7,9 @@
    (not Little Trunk Tales). Add the three printed values as secrets `YT_CLIENT_ID`,
    `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`.
 3. Optional: `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` for alerts (same bot works).
-4. Videos upload as **private** first. When you are happy, add a repository variable
-   `YT_PRIVACY` = `public`.
+4. Each Short uploads as private and YouTube makes it public at 6:00 AM India time
+   (`publish_time_ist` in config.json). To keep them private instead, add a repository variable
+   `YT_PRIVACY` = `private`.
 5. Test: Actions tab, "Daily 3D AI Short", Run workflow, untick Upload, and download the video
    from the run's artifacts.
 
