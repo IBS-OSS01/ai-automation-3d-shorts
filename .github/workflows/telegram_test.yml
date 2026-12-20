@@ -24,6 +24,10 @@ jobs:
           me = requests.get(f'https://api.telegram.org/bot{t}/getMe', timeout=30).json()
           print('Token belongs to bot: @' + me.get('result', {}).get('username', '?'), '| ok:', me.get('ok'))
           c = os.environ['TELEGRAM_CHAT_ID'].strip()
+          print('Chat ID is the bot itself:', c == t.split(':')[0])
+          ups = requests.get(f'https://api.telegram.org/bot{t}/getUpdates', timeout=30).json().get('result', [])
+          ids = {str((u.get('message') or u.get('my_chat_member') or {}).get('chat', {}).get('id')) for u in ups}
+          print('Messages waiting for the bot:', len(ups), '| saved chat ID seen among them:', c in ids)
           print('Chat ID looks like:', ('number, ' + str(len(c)) + ' digits') if c.lstrip('-').isdigit() else 'NOT a plain number')
           "
           python -c "
