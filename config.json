@@ -8,6 +8,7 @@
     "privacy": "scheduled",
     "publish_tz": "America/New_York",
     "publish_times": ["08:00", "13:00", "17:00"],
+    "long_publish_time": "11:00",
     "category_id": "28",
     "made_for_kids": false,
     "contains_synthetic_media": true

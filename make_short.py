@@ -45,7 +45,7 @@ def voice_and_timeline(script, work, mode, look=None):
         i0 = int(s["t0"] * 30)
         e = s["env"][: len(env) - i0]
         env[i0:i0 + len(e)] = np.maximum(env[i0:i0 + len(e)], e)
-    tl = {"look": look, "fps": FPS, "total": total, "title": script["title"], "cta": script.get("cta_card", ["FOLLOW FOR", "DAILY AI TIPS"]),
+    tl = {"look": look, "aspect": script.get("aspect", "portrait"), "fps": FPS, "total": total, "title": script["title"], "cta": script.get("cta_card", ["FOLLOW FOR", "DAILY AI TIPS"]),
           "segs": [{k: v for k, v in s.items() if k in ("kind", "t0", "t1", "t_next", "point")} for s in segs],
           "env": [round(float(x), 3) for x in env]}
     with open(os.path.join(work, "timeline.json"), "w", encoding="utf-8") as f:
@@ -84,6 +84,11 @@ def composite(frames_dir, tl, words, audio, out_path):
         from agent.looks import THEMES
         th = THEMES[tl["look"]["theme"]]
         E.CYAN, E.PINK = th["a1"], th["a2"]
+    if tl.get("aspect") == "landscape":
+        E.W, E.H = 1920, 1080
+    else:
+        E.W, E.H = 1080, 1920
+    cap_y = E.H - 175 if E.H > E.W else E.H - 90
     n = int(tl["total"] * FPS)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, E.W, E.H)
     c = cairo.Context(surf)
@@ -102,13 +107,14 @@ def composite(frames_dir, tl, words, audio, out_path):
         c.paint()
         c.restore()
         # soft dark band under captions for readability
-        g = cairo.LinearGradient(0, E.H - 420, 0, E.H)
+        band = 420 if E.H > E.W else 260
+        g = cairo.LinearGradient(0, E.H - band, 0, E.H)
         g.add_color_stop_rgba(0, 0, 0, 0, 0)
         g.add_color_stop_rgba(1, 0, 0, 0, 0.55)
         c.set_source(g)
-        c.rectangle(0, E.H - 420, E.W, 420)
+        c.rectangle(0, E.H - band, E.W, band)
         c.fill()
-        E.captions(c, words, t, 1745)
+        E.captions(c, words, t, cap_y)
         c.set_source_rgba(1, 1, 1, 0.15)
         E.rrect(c, 60, 60, E.W - 120, 12, 6)
         c.fill()

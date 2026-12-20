@@ -1,0 +1,133 @@
+name: Weekly 5 minute 3D video
+
+on:
+  schedule:
+    - cron: "17 8 * * 0"    # Sundays 8:17 UTC; YouTube publishes it at 11:00 AM New York time
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: "Upload to YouTube?"
+        type: boolean
+        default: true
+      script:
+        description: "Optional ready-made long script (chapters format)"
+        required: false
+        default: ""
+      privacy:
+        description: "Optional: private, public or scheduled (blank = scheduled for 11 AM ET)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly-long
+
+env:
+  PYTHON_VERSION: "3.13"   # the bpy (Blender) package needs Python 3.13
+
+jobs:
+  # 1) write the script, make the voice and the timeline
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config
+      - run: pip install pycairo numpy requests edge-tts
+      - name: Script, voice and timeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          ARGS="--stage prep"
+          if [ -n "${{ inputs.script }}" ]; then ARGS="$ARGS --script ${{ inputs.script }}"; fi
+          python weekly.py $ARGS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: job-${{ github.run_id }}
+          path: output/long
+          retention-days: 2
+
+  # 2) Blender renders the 3D frames, split over 20 machines at once
+  render:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: true
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 libxkbcommon0
+      - run: pip install bpy numpy
+      - uses: actions/download-artifact@v4
+        with:
+          name: job-${{ github.run_id }}
+          path: output/long
+      - name: Render my share of the frames
+        run: python agent/scene3d.py output/long/timeline.json output/long/frames --res 540 --samples 10 --part ${{ matrix.part }}/20
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ github.run_id }}-${{ matrix.part }}
+          path: output/long/frames
+          retention-days: 1
+
+  # 3) captions, audio, final MP4, upload
+  finish:
+    needs: [prep, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config
+      - run: pip install pycairo numpy requests google-api-python-client google-auth google-auth-oauthlib
+      - uses: actions/download-artifact@v4
+        with:
+          name: job-${{ github.run_id }}
+          path: output/long
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-${{ github.run_id }}-*
+          path: output/long/frames
+          merge-multiple: true
+      - name: Make the video and upload it
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ inputs.privacy || vars.YT_PRIVACY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          ARGS="--stage finish"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.upload }}" = "false" ]; then
+            ARGS="$ARGS --no-upload"
+          fi
+          python weekly.py $ARGS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: long-${{ github.run_number }}
+          path: |
+            output/nexo_long.mp4
+            output/long/script.json
+          retention-days: 7
+      - name: Remember what was made (avoids repeats)
+        run: |
+          git config user.name "nexo-bot"
+          git config user.email "nexo-bot@users.noreply.github.com"
+          git add history.json
+          git commit -m "Add weekly video for $(date -u +%F)" || echo "nothing to save"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

@@ -270,6 +270,10 @@ class World3D:
         CYAN, PINK, VIOLET = (*th["a1"], 1), (*th["a2"], 1), (*th["a3"], 1)
         WHITE = (*self.look["body"], 1)
         self.rx = self.look.get("robot_x", 0.0)
+        self.wide = tl.get("aspect") == "landscape"  # weekly long video: 16:9, robot left, cards right
+        self.card_xz = (2.55, 3.35) if self.wide else (0.0, 5.45)
+        if self.wide:
+            self.rx = -3.0
         bpy.ops.wm.read_factory_settings(use_empty=True)
         sc = self.sc = bpy.context.scene
         sc.render.engine = "CYCLES"
@@ -284,8 +288,10 @@ class World3D:
         sc.cycles.adaptive_threshold = 0.05
         sc.cycles.denoising_prefilter = "FAST"
         sc.render.use_persistent_data = True
-        sc.render.resolution_x = res
-        sc.render.resolution_y = int(res * 16 / 9)
+        if tl.get("aspect") == "landscape":
+            sc.render.resolution_x, sc.render.resolution_y = int(res * 16 / 9), res
+        else:
+            sc.render.resolution_x, sc.render.resolution_y = res, int(res * 16 / 9)
         sc.render.image_settings.file_format = "PNG"
         sc.render.image_settings.color_mode = "RGB"
         sc.view_settings.view_transform = "AgX"
@@ -461,7 +467,7 @@ class World3D:
         self.rig = empty("rig", (self.rx, 0, 0.9))
         self.rig.scale = (1.3, 1.3, 1.3)
         # hover glow disc + light
-        bpy.ops.mesh.primitive_circle_add(radius=0.75, fill_type="NGON", location=(0, 0, 0.01))
+        bpy.ops.mesh.primitive_circle_add(radius=0.75, fill_type="NGON", location=(self.rx, 0, 0.01))
         self.glow = obj_active()
         gm = bpy.data.materials.new("glowdisc")
         gm.use_nodes = True
@@ -570,9 +576,9 @@ class World3D:
             self.card_objs.append((seg, root))
 
     def camera(self):
-        tgt = empty("target", (0, 0, 3.15))
+        tgt = empty("target", (0, 0, 3.0 if self.wide else 3.15))
         cd = bpy.data.cameras.new("cam")
-        cd.lens = 35
+        cd.lens = 50 if self.wide else 35
         cd.sensor_fit = "VERTICAL"
         cd.sensor_height = 36
         cd.dof.use_dof = False
@@ -670,7 +676,7 @@ class World3D:
             root.rotation_euler = (math.sin(t * 1.2) * 0.04, 0, (1 - p) * 1.6 - out * 1.6 + math.sin(t * 0.9) * 0.05)
             sc = max(0.001, (0.6 + 0.4 * p) * (1 - 0.4 * out))
             root.scale = (sc, sc, sc)
-            root.location = (0, 0, 5.45 + math.sin(t * 1.6) * 0.06)
+            root.location = (self.card_xz[0], 0, self.card_xz[1] + math.sin(t * 1.6) * 0.06)
         # camera drift + push-in on each point
         push = 0.0
         if kind == "point":
@@ -684,7 +690,7 @@ class World3D:
             z = 1.6 + math.sin(t * 0.5) * 0.1
         elif cam == "crane":
             z = 6.0 - 2.4 * ease(t / tl["total"])
-        self.cam.location = (x + self.rx * 0.5, y, z)
+        self.cam.location = (x + (0 if self.wide else self.rx * 0.5), y, z)
 
     def render(self, outdir, only=None):
         os.makedirs(outdir, exist_ok=True)
