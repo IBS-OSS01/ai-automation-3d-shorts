@@ -2,36 +2,55 @@ name: Telegram test
 
 on:
   workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Optional: a Daily 3D AI Short run number (the long id in its URL) whose video to send"
+        required: false
+        default: ""
+      link:
+        description: "Optional: YouTube link to put in the message"
+        required: false
+        default: ""
+
+permissions:
+  actions: read
+  contents: read
 
 jobs:
   ping:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
       - run: pip install requests
-      - name: Send a test message
+      - name: Get that run's video
+        if: ${{ inputs.run_id != '' }}
+        uses: actions/download-artifact@v4
+        with:
+          pattern: short-*
+          path: sent
+          merge-multiple: true
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: Send to Telegram
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          LINK: ${{ inputs.link }}
         run: |
           python -c "
-          import os, requests
-          t = os.environ['TELEGRAM_BOT_TOKEN'].strip()
-          me = requests.get(f'https://api.telegram.org/bot{t}/getMe', timeout=30).json()
-          print('Token belongs to bot: @' + me.get('result', {}).get('username', '?'), '| ok:', me.get('ok'))
-          c = os.environ['TELEGRAM_CHAT_ID'].strip()
-          print('Chat ID is the bot itself:', c == t.split(':')[0])
-          ups = requests.get(f'https://api.telegram.org/bot{t}/getUpdates', timeout=30).json().get('result', [])
-          ids = {str((u.get('message') or u.get('my_chat_member') or {}).get('chat', {}).get('id')) for u in ups}
-          print('Messages waiting for the bot:', len(ups), '| saved chat ID seen among them:', c in ids)
-          print('Chat ID looks like:', ('number, ' + str(len(c)) + ' digits') if c.lstrip('-').isdigit() else 'NOT a plain number')
-          "
-          python -c "
-          import sys; sys.path.insert(0, '.')
-          from agent.notify import telegram
-          telegram('Nexo here! Telegram alerts for the AI and Automation channel are working. Test Short: https://youtube.com/shorts/d-PrD2fkOEI')
+          import glob, os, sys
+          sys.path.insert(0, '.')
+          from agent.notify import telegram, telegram_video
+          link = os.environ.get('LINK') or ''
+          vids = glob.glob('sent/**/*.mp4', recursive=True)
+          msg = 'Nexo here! Telegram alerts for the AI and Automation channel are working.' + ((chr(10) + link) if link else '')
+          if vids:
+              telegram_video(vids[0], msg, strict=True)
+              print('sent video', vids[0])
+          else:
+              telegram(msg)
           "
