@@ -1,0 +1,53 @@
+"""Step 5: upload the finished video to YouTube (AI and Automation channel)."""
+import os
+
+from google.oauth2.credentials import Credentials
+from googleapiclient.discovery import build
+from googleapiclient.http import MediaFileUpload
+
+SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
+
+
+def _creds():
+    missing = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN") if not os.environ.get(k)]
+    if missing:
+        raise RuntimeError("Missing secrets: " + ", ".join(missing))
+    return Credentials(
+        token=None,
+        refresh_token=os.environ["YT_REFRESH_TOKEN"],
+        client_id=os.environ["YT_CLIENT_ID"],
+        client_secret=os.environ["YT_CLIENT_SECRET"],
+        token_uri="https://oauth2.googleapis.com/token",
+        scopes=SCOPES,
+    )
+
+
+def upload(video_path, title, description, tags, cfg, lang):
+    up = cfg["upload"]
+    privacy = os.environ.get("YT_PRIVACY") or up["privacy"]
+    yt = build("youtube", "v3", credentials=_creds(), cache_discovery=False)
+    body = {
+        "snippet": {
+            "title": title[:100],
+            "description": description[:4900],
+            "tags": tags[:15],
+            "categoryId": up["category_id"],
+            "defaultLanguage": lang,
+            "defaultAudioLanguage": lang,
+        },
+        "status": {
+            "privacyStatus": privacy,
+            "selfDeclaredMadeForKids": up["made_for_kids"],
+            "containsSyntheticMedia": up["contains_synthetic_media"],
+        },
+    }
+    media = MediaFileUpload(video_path, mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
+    req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
+    resp = None
+    while resp is None:
+        status, resp = req.next_chunk()
+        if status:
+            print(f"  uploaded {int(status.progress() * 100)}%")
+    vid = resp["id"]
+    print(f"  done: https://youtube.com/shorts/{vid} (privacy: {privacy})")
+    return vid, privacy

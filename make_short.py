@@ -1,0 +1,138 @@
+"""Make one 3D AI and Automation Short.
+
+    python make_short.py script.json output/short.mp4 [--tts edge|piper] [--res 720] [--samples 16]
+        [--blender-python /path/to/python-with-bpy]
+
+Steps: voice lines -> timeline.json -> Blender renders 3D frames -> captions + progress bar
+drawn on top -> music, voice and whooshes mixed -> final 1080x1920 MP4.
+"""
+import json
+import os
+import subprocess
+import sys
+import wave
+
+import cairo
+import numpy as np
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, ROOT)
+from agent import engine as E  # noqa: E402
+from make_sample import GAP, SR, music, read, tts, whoosh  # noqa: E402
+
+FPS = 24
+
+
+def arg(name, default):
+    return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
+
+
+def voice_and_timeline(script, work, mode):
+    lines = [("hook", script["hook"], None)] + [("point", p["say"], p) for p in script["points"]] + \
+            [("cta", script["cta"], None)]
+    t, segs, clips = 1.0, [], []  # 1 s for the robot to fly in
+    for i, (kind, line, p) in enumerate(lines):
+        wp = tts(line, os.path.join(work, f"v{i}.wav"), mode)
+        env, dur = E.wav_env(wp, fps=30)
+        segs.append(dict(kind=kind, t0=t, t1=t + dur, env=env, words=E.word_times(line, t, dur), point=p))
+        clips.append((t, read(wp)))
+        t += dur + GAP
+    total = t + 1.6
+    for a, b in zip(segs, segs[1:]):
+        a["t_next"] = b["t0"]
+    env = np.zeros(int(total * 30) + 2)
+    for s in segs:
+        i0 = int(s["t0"] * 30)
+        e = s["env"][: len(env) - i0]
+        env[i0:i0 + len(e)] = np.maximum(env[i0:i0 + len(e)], e)
+    tl = {"fps": FPS, "total": total, "title": script["title"], "cta": script.get("cta_card", ["FOLLOW FOR", "DAILY AI TIPS"]),
+          "segs": [{k: v for k, v in s.items() if k in ("kind", "t0", "t1", "t_next", "point")} for s in segs],
+          "env": [round(float(x), 3) for x in env]}
+    with open(os.path.join(work, "timeline.json"), "w", encoding="utf-8") as f:
+        json.dump(tl, f)
+    # audio mix
+    voice = np.zeros(int(total * SR))
+    for t0, x in clips:
+        i0 = int(t0 * SR)
+        voice[i0:i0 + len(x)] += x[: len(voice) - i0]
+    duck = np.ones_like(voice)
+    for s in segs:
+        duck[int(s["t0"] * SR):int(s["t1"] * SR)] = 0.4
+    duck = np.convolve(duck, np.ones(2400) / 2400, mode="same")
+    mus = music(total) * duck
+    for s in segs:
+        if s["kind"] != "hook":
+            i0 = max(0, int((s["t0"] - 0.4) * SR))
+            w = whoosh(int(0.5 * SR))
+            mus[i0:i0 + len(w)] += w[: len(mus) - i0]
+    final = voice + mus
+    final = final / max(1.0, np.abs(final).max() * 1.05)
+    ap = os.path.join(work, "mix.wav")
+    with wave.open(ap, "w") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes((final * 32767).astype(np.int16).tobytes())
+    words = [w for s in segs for w in s["words"]]
+    return tl, ap, words
+
+
+def composite(frames_dir, tl, words, audio, out_path):
+    """Scale the Blender frames to 1080x1920 and draw captions and the progress bar."""
+    n = int(tl["total"] * FPS)
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, E.W, E.H)
+    c = cairo.Context(surf)
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{E.W}x{E.H}", "-r",
+           str(FPS), "-i", "-", "-i", audio, "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out_path]
+    p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    for f in range(n):
+        t = f / FPS
+        img = cairo.ImageSurface.create_from_png(os.path.join(frames_dir, f"f{f:05d}.png"))
+        c.save()
+        sc = E.W / img.get_width()
+        c.scale(sc, sc)
+        c.set_source_surface(img, 0, 0)
+        c.get_source().set_filter(cairo.FILTER_BEST)
+        c.paint()
+        c.restore()
+        # soft dark band under captions for readability
+        g = cairo.LinearGradient(0, E.H - 420, 0, E.H)
+        g.add_color_stop_rgba(0, 0, 0, 0, 0)
+        g.add_color_stop_rgba(1, 0, 0, 0, 0.55)
+        c.set_source(g)
+        c.rectangle(0, E.H - 420, E.W, 420)
+        c.fill()
+        E.captions(c, words, t, 1745)
+        c.set_source_rgba(1, 1, 1, 0.15)
+        E.rrect(c, 60, 60, E.W - 120, 12, 6)
+        c.fill()
+        g = cairo.LinearGradient(60, 0, E.W - 60, 0)
+        g.add_color_stop_rgb(0, *E.CYAN)
+        g.add_color_stop_rgb(1, *E.PINK)
+        c.set_source(g)
+        E.rrect(c, 60, 60, max(12, (E.W - 120) * t / tl["total"]), 12, 6)
+        c.fill()
+        surf.flush()
+        p.stdin.write(bytes(surf.get_data()))
+    p.stdin.close()
+    p.wait()
+
+
+def make(script, out_path, mode="edge", res=720, samples=16, bpy_python=None):
+    work = os.path.splitext(out_path)[0] + "_work"
+    os.makedirs(work, exist_ok=True)
+    tl, audio, words = voice_and_timeline(script, work, mode)
+    frames = os.path.join(work, "frames")
+    subprocess.run([bpy_python or sys.executable, os.path.join(ROOT, "agent", "scene3d.py"),
+                    os.path.join(work, "timeline.json"), frames, "--res", str(res), "--samples", str(samples)],
+                   check=True)
+    composite(frames, tl, words, audio, out_path)
+    return out_path
+
+
+if __name__ == "__main__":
+    with open(sys.argv[1], encoding="utf-8") as fh:
+        sc = json.load(fh)
+    print(make(sc, sys.argv[2], arg("--tts", "edge"), int(arg("--res", 720)), int(arg("--samples", 16)),
+               arg("--blender-python", None)))

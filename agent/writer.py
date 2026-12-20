@@ -1,0 +1,96 @@
+"""Write today's Short script with Gemini (free key), falling back to Pollinations text."""
+import json
+import os
+import random
+import re
+
+import requests
+
+RULES = """Rules:
+- Audience: busy adults and small business owners, no tech background. Plain, punchy English.
+- Accuracy first: only state things that are well known and true today. No made up numbers, dates,
+  prices, product launches or quotes. Name real tools only when they are widely known (for example
+  ChatGPT, Gemini, Claude, Copilot, Zapier, Make, Canva, Notion) and only for what they really do.
+- No promises of money or guaranteed results, no medical, legal or financial advice, no politics.
+- Spoken lines are short: hook max 18 words, each point "say" max 28 words, cta max 10 words.
+- "headline" is 2 to 4 words for the 3D card. "tag" is the point number as text ("1", "2", "3"),
+  or "" when the format is not a list.
+- The title is max 45 characters, catchy, no clickbait lies, no emojis.
+"""
+
+
+def _prompt(fmt, topic, past):
+    avoid = "; ".join(past[-40:]) or "none"
+    return f"""You write scripts for a 25 to 40 second YouTube Short on the channel "AI and Automation".
+A friendly 3D robot host named Nexo speaks every line.
+
+Format: {fmt}
+Topic: {topic}
+Do not repeat these earlier titles: {avoid}
+
+{RULES}
+Return ONLY JSON in this shape:
+{{"title": "...", "hook": "...", "points": [{{"tag": "1", "headline": "...", "say": "..."}}],
+  "cta": "Follow for a new AI trick every day!", "description": "2 sentence YouTube description",
+  "tags": ["8 short search tags"]}}
+Use exactly 3 points."""
+
+
+def _json(text):
+    m = re.search(r"\{.*\}", text.strip(), re.S)
+    if not m:
+        raise ValueError("no JSON")
+    d = json.loads(m.group(0))
+    pts = [p for p in d.get("points", []) if p.get("say") and p.get("headline")]
+    if len(pts) < 2 or not d.get("title") or not d.get("hook"):
+        raise ValueError("incomplete script")
+    d["points"] = pts[:4]
+    d.setdefault("cta", "Follow for a new AI trick every day!")
+    d.setdefault("description", d["title"])
+    d.setdefault("tags", [])
+    return d
+
+
+def _gemini(cfg, prompt):
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not key:
+        raise RuntimeError("GEMINI_API_KEY not set")
+    last = None
+    for model in cfg.get("gemini_models", ["gemini-flash-latest"]):
+        try:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                              headers={"x-goog-api-key": key},
+                              json={"contents": [{"parts": [{"text": prompt}]}],
+                                    "generationConfig": {"temperature": 0.9, "responseMimeType": "application/json"}},
+                              timeout=150)
+            r.raise_for_status()
+            parts = r.json()["candidates"][0]["content"]["parts"]
+            return _json("".join(p.get("text", "") for p in parts)), f"gemini:{model}"
+        except Exception as e:
+            last = e
+            print(f"  Gemini {model} failed: {e}")
+    raise RuntimeError(f"Gemini failed: {last}")
+
+
+def _pollinations(cfg, prompt):
+    r = requests.post("https://text.pollinations.ai/openai",
+                      json={"model": "openai", "messages": [{"role": "user", "content": prompt}]}, timeout=180)
+    r.raise_for_status()
+    return _json(r.json()["choices"][0]["message"]["content"]), "pollinations"
+
+
+def write_script(cfg, past_titles, rng=random):
+    fmt = rng.choice(cfg["formats"])
+    topic = rng.choice(cfg["topics"])
+    prompt = _prompt(fmt, topic, past_titles)
+    for fn in (_gemini, _pollinations):
+        try:
+            sc, src = fn(cfg, prompt)
+            if sc["title"].strip().lower() in {t.lower() for t in past_titles}:
+                raise ValueError("repeated title")
+            sc.update(source=src, format=fmt, topic=topic)
+            print(f"  script from {src}: {sc['title']}")
+            return sc
+        except Exception as e:
+            print(f"  writer failed: {e}")
+    raise RuntimeError("no script writer worked today")

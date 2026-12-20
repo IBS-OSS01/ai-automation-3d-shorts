@@ -1,0 +1,30 @@
+{
+  "channel_name": "AI and Automation",
+  "host": "Nexo, a friendly hovering robot",
+  "voice": {"name": "en-US-AndrewNeural", "rate": "+6%"},
+  "gemini_models": ["gemini-flash-latest", "gemini-flash-lite-latest"],
+  "render": {"res": 720, "samples": 14},
+  "upload": {
+    "privacy": "private",
+    "category_id": "28",
+    "made_for_kids": false,
+    "contains_synthetic_media": true
+  },
+  "formats": [
+    "3 quick tips: three practical ways to use a free or popular AI tool for a everyday task",
+    "How to automate it: one boring business or office task and the simple steps to automate it",
+    "Explained simply: one AI or robotics idea explained so anyone gets it",
+    "AI and your job: how AI is changing one specific job, and one skill to learn now",
+    "Myth vs fact: one common belief about AI and what is actually true"
+  ],
+  "topics": [
+    "writing emails faster with AI", "summarising long documents", "meeting notes and action items",
+    "automating invoices", "social media scheduling", "customer support chatbots", "spreadsheet formulas with AI",
+    "turning a form into a spreadsheet row automatically", "AI for job interviews practice", "what a large language model is",
+    "what an AI agent is", "prompt writing basics", "AI image generators", "robots in warehouses",
+    "AI in healthcare", "AI and accountants", "AI and graphic designers", "AI and teachers", "AI and software developers",
+    "AI for small shop owners", "no code automation tools", "AI voice assistants", "spotting AI fake images",
+    "keeping your data private with AI tools", "AI for learning a new language", "AI for planning a trip",
+    "self driving cars", "AI for content creators", "automating a weekly report", "AI and customer reviews"
+  ]
+}

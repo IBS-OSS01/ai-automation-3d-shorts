@@ -1,0 +1,13 @@
+{
+  "title": "3 AI automations that save you hours",
+  "hook": "Stop doing these three boring tasks by hand. AI can do them for you, for free.",
+  "points": [
+    {"tag": "1", "headline": "Inbox on autopilot", "icon": "mail",
+     "say": "Number one. Let AI sort your inbox, flag what matters, and draft your replies, so you only press send."},
+    {"tag": "2", "headline": "Meeting notes", "icon": "doc",
+     "say": "Number two. Record your meeting and let AI write the summary and the to do list in seconds."},
+    {"tag": "3", "headline": "Connect your apps", "icon": "gear",
+     "say": "Number three. Use a tool like Zapier or Make to send every new form entry straight into your spreadsheet."}
+  ],
+  "cta": "Follow for one new AI trick every day!"
+}

@@ -1,0 +1,75 @@
+name: Daily 3D AI Short
+
+on:
+  schedule:
+    - cron: "30 12 * * *"   # 6:00 PM India time (12:30 UTC)
+  workflow_dispatch:
+    inputs:
+      upload:
+        description: "Upload to YouTube?"
+        type: boolean
+        default: true
+      script:
+        description: "Optional ready-made script, e.g. samples/ai_automations.json"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency: daily-3d-short
+
+jobs:
+  make-video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180     # Blender renders on the CPU; about 30 to 70 minutes per Short
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"   # the bpy (Blender) package needs Python 3.13
+          cache: pip
+
+      - name: Install system packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 libxkbcommon0
+
+      - name: Install Python packages (includes Blender as bpy)
+        run: pip install -r requirements.txt
+
+      - name: Make (and upload) today's 3D Short
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.script }}" ]; then ARGS="$ARGS --script ${{ inputs.script }}"; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.upload }}" = "false" ]; then
+            ARGS="$ARGS --no-upload"
+          fi
+          python daily.py $ARGS
+
+      - name: Keep a copy of the video (7 days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ github.run_number }}
+          path: |
+            output/**/nexo_short.mp4
+            output/**/script.json
+          retention-days: 7
+
+      - name: Remember what was made (avoids repeats)
+        run: |
+          git config user.name "nexo-bot"
+          git config user.email "nexo-bot@users.noreply.github.com"
+          git add history.json
+          git commit -m "Add Short for $(date -u +%F)" || echo "nothing to save"
+          git push
