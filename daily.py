@@ -39,6 +39,13 @@ def main():
     r = cfg.get("render", {})
     res, samples = int(r.get("res", 540)), int(r.get("samples", 10))
     os.makedirs(JOB, exist_ok=True)
+    if a.stage == "prep" and not a.script:
+        today = dt.date.today().isoformat()
+        if any(v.get("date") == today and v.get("slot") == a.slot + 1 and v.get("youtube_id") for v in hist["videos"]):
+            print(f"slot {a.slot + 1} already uploaded today, skipping")
+            if os.environ.get("GITHUB_OUTPUT"):
+                open(os.environ["GITHUB_OUTPUT"], "a").write("skip=true\n")
+            return
     if a.stage in ("all", "prep"):
         if a.script:
             sc = json.load(open(a.script, encoding="utf-8"))
