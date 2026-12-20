@@ -55,20 +55,24 @@ def _gemini(cfg, prompt):
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
         raise RuntimeError("GEMINI_API_KEY not set")
+    import time
     last = None
-    for model in cfg.get("gemini_models", ["gemini-flash-latest"]):
-        try:
-            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                              headers={"x-goog-api-key": key},
-                              json={"contents": [{"parts": [{"text": prompt}]}],
-                                    "generationConfig": {"temperature": 0.9, "responseMimeType": "application/json"}},
-                              timeout=150)
-            r.raise_for_status()
-            parts = r.json()["candidates"][0]["content"]["parts"]
-            return _json("".join(p.get("text", "") for p in parts)), f"gemini:{model}"
-        except Exception as e:
-            last = e
-            print(f"  Gemini {model} failed: {e}")
+    for attempt in range(3):  # Gemini is often busy (503/429) for a minute or two
+        for model in cfg.get("gemini_models", ["gemini-flash-latest"]):
+            try:
+                r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                  headers={"x-goog-api-key": key},
+                                  json={"contents": [{"parts": [{"text": prompt}]}],
+                                        "generationConfig": {"temperature": 0.9,
+                                                             "responseMimeType": "application/json"}},
+                                  timeout=150)
+                r.raise_for_status()
+                parts = r.json()["candidates"][0]["content"]["parts"]
+                return _json("".join(p.get("text", "") for p in parts)), f"gemini:{model}"
+            except Exception as e:
+                last = e
+                print(f"  Gemini {model} failed: {e}")
+        time.sleep(30 * (attempt + 1))
     raise RuntimeError(f"Gemini failed: {last}")
 
 
