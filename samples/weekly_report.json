@@ -1,0 +1,29 @@
+{
+  "title": "Automate your weekly report",
+  "hook": "Still building the same report every Friday? Let automation do it for you.",
+  "points": [
+    {
+      "tag": "1",
+      "headline": "Collect the data",
+      "say": "Keep your numbers in one spreadsheet, filled automatically from your forms or tools."
+    },
+    {
+      "tag": "2",
+      "headline": "Let AI summarise",
+      "say": "Ask an AI assistant to turn the sheet into a short summary with the main changes."
+    },
+    {
+      "tag": "3",
+      "headline": "Send on a schedule",
+      "say": "Use a tool like Zapier or Make to email that summary to your team every Friday morning."
+    }
+  ],
+  "cta": "Follow for a new AI trick every day!",
+  "description": "Automate a weekly report: collect data in one sheet, let AI summarise it, and send it on a schedule.",
+  "tags": [
+    "automation",
+    "weekly report",
+    "Zapier",
+    "AI productivity"
+  ]
+}

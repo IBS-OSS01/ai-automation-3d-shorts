@@ -93,4 +93,13 @@ def write_script(cfg, past_titles, rng=random):
             return sc
         except Exception as e:
             print(f"  writer failed: {e}")
-    raise RuntimeError("no script writer worked today")
+    # last resort: a ready-made script that has not been used yet, so the day is never skipped
+    import glob
+    used = {t.lower() for t in past_titles}
+    for path in sorted(glob.glob(os.path.join(os.path.dirname(__file__), "..", "samples", "*.json"))):
+        sc = json.load(open(path, encoding="utf-8"))
+        if sc["title"].lower() not in used:
+            sc.update(source="builtin", format="builtin", topic=os.path.basename(path))
+            print(f"  using ready-made script: {sc['title']}")
+            return sc
+    raise RuntimeError("no script writer worked today and all ready-made scripts are used")

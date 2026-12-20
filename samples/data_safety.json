@@ -1,0 +1,29 @@
+{
+  "title": "Keep your data safe with AI tools",
+  "hook": "Using AI at work? Do these three things so you never leak private data.",
+  "points": [
+    {
+      "tag": "1",
+      "headline": "No passwords",
+      "say": "Never paste passwords, bank details or customer personal data into a public AI chat."
+    },
+    {
+      "tag": "2",
+      "headline": "Check the settings",
+      "say": "Look in the settings for options about chat history and training, and choose what you are comfortable with."
+    },
+    {
+      "tag": "3",
+      "headline": "Use work accounts",
+      "say": "For company data, use the business version your company approved, not a personal account."
+    }
+  ],
+  "cta": "Follow for a new AI trick every day!",
+  "description": "Three simple habits to keep private data safe when you use AI tools at work.",
+  "tags": [
+    "AI privacy",
+    "data security",
+    "AI at work",
+    "AI tools"
+  ]
+}

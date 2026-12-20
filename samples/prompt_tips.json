@@ -1,0 +1,29 @@
+{
+  "title": "3 prompt tips for better AI answers",
+  "hook": "Getting boring answers from AI? Fix it with these three simple prompt tricks.",
+  "points": [
+    {
+      "tag": "1",
+      "headline": "Give it a role",
+      "say": "Start with a role, like: act as a friendly marketing expert. The answer instantly gets sharper."
+    },
+    {
+      "tag": "2",
+      "headline": "Add context",
+      "say": "Tell it who the answer is for, why you need it, and what you have already tried."
+    },
+    {
+      "tag": "3",
+      "headline": "Ask for a format",
+      "say": "Ask for a table, five bullet points, or a short email, so you get something ready to use."
+    }
+  ],
+  "cta": "Follow for a new AI trick every day!",
+  "description": "Three easy prompt tips: give the AI a role, add context, and ask for a clear format.",
+  "tags": [
+    "prompt tips",
+    "ChatGPT tips",
+    "prompt engineering",
+    "AI tools"
+  ]
+}

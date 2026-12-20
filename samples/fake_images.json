@@ -1,0 +1,29 @@
+{
+  "title": "Spot an AI fake image in 3 steps",
+  "hook": "That viral photo might be fake. Here is how to check an image in three quick steps.",
+  "points": [
+    {
+      "tag": "1",
+      "headline": "Check hands and text",
+      "say": "Zoom in on hands, ears, jewellery and signs. AI often gets fingers and lettering slightly wrong."
+    },
+    {
+      "tag": "2",
+      "headline": "Reverse image search",
+      "say": "Use a reverse image search to see where the picture first appeared and who posted it."
+    },
+    {
+      "tag": "3",
+      "headline": "Trust real sources",
+      "say": "If no trusted news source shows the same event, be careful before you share it."
+    }
+  ],
+  "cta": "Follow for a new AI trick every day!",
+  "description": "How to spot AI-generated fake images: check details, run a reverse image search, and look for trusted sources.",
+  "tags": [
+    "AI fake images",
+    "deepfake",
+    "fact check",
+    "AI safety"
+  ]
+}

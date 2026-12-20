@@ -1,0 +1,29 @@
+{
+  "title": "What is an AI agent? Explained in 30s",
+  "hook": "Everyone is talking about AI agents. Here is what they actually are, in thirty seconds.",
+  "points": [
+    {
+      "tag": "1",
+      "headline": "It plans steps",
+      "say": "A chatbot answers one question. An agent takes a goal and breaks it into steps on its own."
+    },
+    {
+      "tag": "2",
+      "headline": "It uses tools",
+      "say": "Then it uses tools, like a browser, your calendar or a spreadsheet, to actually do each step."
+    },
+    {
+      "tag": "3",
+      "headline": "You stay in charge",
+      "say": "Good agents check with you before anything important, like sending an email or spending money."
+    }
+  ],
+  "cta": "Follow for a new AI trick every day!",
+  "description": "AI agents explained simply: they plan steps, use tools, and should always check with you before important actions.",
+  "tags": [
+    "AI agents",
+    "what is an AI agent",
+    "AI explained",
+    "automation"
+  ]
+}
