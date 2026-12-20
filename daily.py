@@ -43,9 +43,15 @@ def main():
         if a.script:
             sc = json.load(open(a.script, encoding="utf-8"))
         else:
-            sc = write_script(cfg, [v["title"] for v in hist["videos"]])
+            sc = write_script(cfg, [v["title"] for v in hist["videos"]], recent=hist["videos"])
         json.dump(sc, open(os.path.join(JOB, "script.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
-        prep(sc, JOB, a.tts)
+        from agent.looks import pick_look
+        seed = abs(hash((dt.date.today().isoformat(), a.slot, sc["title"]))) % 10**8
+        look = pick_look(seed, [v.get("look", {}) for v in hist["videos"]])
+        sc["look"] = look
+        json.dump(sc, open(os.path.join(JOB, "script.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+        print("look:", look)
+        prep(sc, JOB, a.tts, look)
         print("prepared:", sc["title"])
     if a.stage == "render":
         render_frames(JOB, res, samples, a.part)
@@ -57,7 +63,7 @@ def main():
         video = finish(JOB, os.path.join(ROOT, "output", "nexo_short.mp4"))
         today = dt.date.today().isoformat()
         entry = {"date": today, "slot": a.slot + 1, "title": sc["title"], "topic": sc.get("topic"),
-                 "format": sc.get("format")}
+                 "format": sc.get("format"), "look": sc.get("look")}
         if not a.no_upload:
             from agent.youtube import upload
             tags = list(dict.fromkeys(sc.get("tags", []) + ["AI", "automation", "AI tools", "shorts"]))

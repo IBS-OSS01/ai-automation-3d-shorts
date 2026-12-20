@@ -27,7 +27,7 @@ def arg(name, default):
     return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
 
 
-def voice_and_timeline(script, work, mode):
+def voice_and_timeline(script, work, mode, look=None):
     lines = [("hook", script["hook"], None)] + [("point", p["say"], p) for p in script["points"]] + \
             [("cta", script["cta"], None)]
     t, segs, clips = 1.0, [], []  # 1 s for the robot to fly in
@@ -45,7 +45,7 @@ def voice_and_timeline(script, work, mode):
         i0 = int(s["t0"] * 30)
         e = s["env"][: len(env) - i0]
         env[i0:i0 + len(e)] = np.maximum(env[i0:i0 + len(e)], e)
-    tl = {"fps": FPS, "total": total, "title": script["title"], "cta": script.get("cta_card", ["FOLLOW FOR", "DAILY AI TIPS"]),
+    tl = {"look": look, "fps": FPS, "total": total, "title": script["title"], "cta": script.get("cta_card", ["FOLLOW FOR", "DAILY AI TIPS"]),
           "segs": [{k: v for k, v in s.items() if k in ("kind", "t0", "t1", "t_next", "point")} for s in segs],
           "env": [round(float(x), 3) for x in env]}
     with open(os.path.join(work, "timeline.json"), "w", encoding="utf-8") as f:
@@ -59,7 +59,8 @@ def voice_and_timeline(script, work, mode):
     for s in segs:
         duck[int(s["t0"] * SR):int(s["t1"] * SR)] = 0.4
     duck = np.convolve(duck, np.ones(2400) / 2400, mode="same")
-    mus = music(total) * duck
+    from agent.looks import CHORDS
+    mus = (music(total, chords=CHORDS[look["chords"]], beat=look["beat"]) if look else music(total)) * duck
     for s in segs:
         if s["kind"] != "hook":
             i0 = max(0, int((s["t0"] - 0.4) * SR))
@@ -79,6 +80,10 @@ def voice_and_timeline(script, work, mode):
 
 def composite(frames_dir, tl, words, audio, out_path):
     """Scale the Blender frames to 1080x1920 and draw captions and the progress bar."""
+    if tl.get("look"):
+        from agent.looks import THEMES
+        th = THEMES[tl["look"]["theme"]]
+        E.CYAN, E.PINK = th["a1"], th["a2"]
     n = int(tl["total"] * FPS)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, E.W, E.H)
     c = cairo.Context(surf)
@@ -119,10 +124,10 @@ def composite(frames_dir, tl, words, audio, out_path):
     p.wait()
 
 
-def prep(script, work, mode="edge"):
+def prep(script, work, mode="edge", look=None):
     """Stage 1: voice + timeline + audio mix. Writes words.json so stage 3 can run elsewhere."""
     os.makedirs(work, exist_ok=True)
-    tl, audio, words = voice_and_timeline(script, work, mode)
+    tl, audio, words = voice_and_timeline(script, work, mode, look)
     with open(os.path.join(work, "words.json"), "w", encoding="utf-8") as f:
         json.dump(words, f)
     return tl

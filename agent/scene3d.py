@@ -18,6 +18,9 @@ import sys
 import bpy
 from mathutils import Vector
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from looks import THEMES, pick_look  # noqa: E402
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT_PATH = os.path.join(HERE, "..", "assets", "fonts", "NotoSans-Bold.ttf")
 CYAN = (0.15, 0.85, 1.0, 1)
@@ -75,7 +78,7 @@ def mat_glass_dark(name):
     return m
 
 
-def mat_card(name):
+def mat_card(name, c0=(0.16, 0.05, 0.55), c1=(0.01, 0.18, 0.5)):
     """Glossy panel with a violet to blue gradient that glows a little."""
     m = bpy.data.materials.new(name)
     m.use_nodes = True
@@ -84,8 +87,8 @@ def mat_card(name):
     tc = nt.nodes.new("ShaderNodeTexCoord")
     sep = nt.nodes.new("ShaderNodeSeparateXYZ")
     ramp = nt.nodes.new("ShaderNodeValToRGB")
-    ramp.color_ramp.elements[0].color = (0.16, 0.05, 0.55, 1)
-    ramp.color_ramp.elements[1].color = (0.01, 0.18, 0.5, 1)
+    ramp.color_ramp.elements[0].color = (*c0, 1)
+    ramp.color_ramp.elements[1].color = (*c1, 1)
     nt.links.new(tc.outputs["Generated"], sep.inputs[0])
     nt.links.new(sep.outputs["X"], ramp.inputs[0])
     nt.links.new(ramp.outputs[0], b.inputs["Base Color"])
@@ -97,7 +100,7 @@ def mat_card(name):
     return m
 
 
-def mat_floor():
+def mat_floor(kind="grid"):
     m = bpy.data.materials.new("floor")
     m.use_nodes = True
     nt = m.node_tree
@@ -121,7 +124,7 @@ def mat_floor():
     nt.links.new(sep.outputs["Y"], addy.inputs[0])
     nt.links.new(off.outputs[0], addy.inputs[1])
 
-    def line(sock):
+    def line(sock, width=0.022):
         sc = nt.nodes.new("ShaderNodeMath")
         sc.operation = "MULTIPLY"
         sc.inputs[1].default_value = 0.8
@@ -131,13 +134,33 @@ def mat_floor():
         nt.links.new(sc.outputs[0], fr.inputs[0])
         lt = nt.nodes.new("ShaderNodeMath")
         lt.operation = "LESS_THAN"
-        lt.inputs[1].default_value = 0.022
+        lt.inputs[1].default_value = width
         nt.links.new(fr.outputs[0], lt.inputs[0])
         return lt.outputs[0]
     mx = nt.nodes.new("ShaderNodeMath")
-    mx.operation = "MAXIMUM"
-    nt.links.new(line(sep.outputs["X"]), mx.inputs[0])
-    nt.links.new(line(addy.outputs[0]), mx.inputs[1])
+    if kind == "rings":  # concentric circles that ripple outwards
+        cl = nt.nodes.new("ShaderNodeVectorMath")
+        cl.operation = "LENGTH"
+        nt.links.new(tc.outputs["Object"], cl.inputs[0])
+        ad = nt.nodes.new("ShaderNodeMath")
+        ad.operation = "ADD"
+        nt.links.new(cl.outputs["Value"], ad.inputs[0])
+        nt.links.new(off.outputs[0], ad.inputs[1])
+        mx.operation = "MAXIMUM"
+        nt.links.new(line(ad.outputs[0]), mx.inputs[0])
+        mx.inputs[1].default_value = 0
+    elif kind == "lines":  # only lines running towards the camera
+        mx.operation = "MAXIMUM"
+        nt.links.new(line(sep.outputs["X"]), mx.inputs[0])
+        mx.inputs[1].default_value = 0
+    elif kind == "dots":  # glowing dots where grid lines would cross
+        mx.operation = "MINIMUM"
+        nt.links.new(line(sep.outputs["X"], 0.09), mx.inputs[0])
+        nt.links.new(line(addy.outputs[0], 0.09), mx.inputs[1])
+    else:
+        mx.operation = "MAXIMUM"
+        nt.links.new(line(sep.outputs["X"]), mx.inputs[0])
+        nt.links.new(line(addy.outputs[0]), mx.inputs[1])
     # fade lines with distance from the centre so the far floor melts into the haze
     ln = nt.nodes.new("ShaderNodeVectorMath")
     ln.operation = "LENGTH"
@@ -240,6 +263,13 @@ def wrap(text, max_chars):
 class World3D:
     def __init__(self, tl, res=720, samples=16):
         self.tl = tl
+        global CYAN, PINK, VIOLET, WHITE
+        self.look = tl.get("look") or pick_look(1)
+        th = THEMES[self.look["theme"]]
+        self.th = th
+        CYAN, PINK, VIOLET = (*th["a1"], 1), (*th["a2"], 1), (*th["a3"], 1)
+        WHITE = (*self.look["body"], 1)
+        self.rx = self.look.get("robot_x", 0.0)
         bpy.ops.wm.read_factory_settings(use_empty=True)
         sc = self.sc = bpy.context.scene
         sc.render.engine = "CYCLES"
@@ -272,13 +302,13 @@ class World3D:
         self.sc.world = w
         w.use_nodes = True
         bg = w.node_tree.nodes["Background"]
-        bg.inputs["Color"].default_value = (0.03, 0.01, 0.07, 1)
+        bg.inputs["Color"].default_value = (*self.th["world"], 1)
         bg.inputs["Strength"].default_value = 1.0
 
     def studio(self):
         bpy.ops.mesh.primitive_plane_add(size=60, location=(0, 6, 0))
         self.floor = obj_active()
-        self.floor_mat = mat_floor()
+        self.floor_mat = mat_floor(self.look["floor"])
         self.floor.data.materials.append(self.floor_mat)
         # glowing backdrop: big emissive gradient wall far behind
         bpy.ops.mesh.primitive_plane_add(size=1, location=(0, 22, 8), rotation=(math.radians(90), 0, 0))
@@ -294,31 +324,24 @@ class World3D:
         sep = nt.nodes.new("ShaderNodeSeparateXYZ")
         ramp = nt.nodes.new("ShaderNodeValToRGB")
         ramp.color_ramp.elements[0].position = 0.35
-        ramp.color_ramp.elements[0].color = (0.35, 0.05, 0.45, 1)
+        ramp.color_ramp.elements[0].color = (*self.th["wall"][0], 1)
         ramp.color_ramp.elements[1].position = 0.75
-        ramp.color_ramp.elements[1].color = (0.01, 0.005, 0.04, 1)
+        ramp.color_ramp.elements[1].color = (*self.th["wall"][1], 1)
         nt.links.new(tc.outputs["Generated"], sep.inputs[0])
         nt.links.new(sep.outputs["Y"], ramp.inputs[0])
         nt.links.new(ramp.outputs[0], em.inputs["Color"])
         em.inputs["Strength"].default_value = 1.2
         nt.links.new(em.outputs[0], out.inputs[0])
         wall.data.materials.append(m)
-        # neon rings behind the host
-        self.rings = []
-        for i, (r, col) in enumerate([(3.2, CYAN), (4.1, PINK), (5.0, VIOLET)]):
-            bpy.ops.mesh.primitive_torus_add(major_radius=r, minor_radius=0.035, location=(0, 7 + i * 1.5, 3.4),
-                                             rotation=(math.radians(90), 0, 0), major_segments=128)
-            o = obj_active()
-            o.data.materials.append(mat_emit(f"ring{i}", col, 6))
-            self.rings.append(o)
+        self.set_pieces()
         # floating data cubes
-        random.seed(4)
+        random.seed(self.look["seed"])
         self.bits = []
         for i in range(26):
             col = random.choice([CYAN, PINK, VIOLET])
             loc = Vector((random.uniform(-7, 7), random.uniform(3, 14), random.uniform(0.5, 9)))
             s = random.uniform(0.06, 0.18)
-            o = rounded_box(f"bit{i}", (s, s, s), s * 0.2, mat_emit(f"bitm{i}", col, 5), segs=2, loc=loc)
+            o = self.bit(f"bit{i}", s, mat_emit(f"bitm{i}", col, 5), loc)
             self.bits.append((o, loc.copy(), random.uniform(0, 6.28), random.uniform(0.3, 1.0)))
         # lights
         bpy.ops.object.light_add(type="AREA", location=(-3.5, -5, 6))
@@ -327,7 +350,7 @@ class World3D:
         key.data.size = 4
         key.data.color = (1, 0.95, 0.95)
         key.rotation_euler = (math.radians(50), 0, math.radians(-30))
-        for loc, col in (((4, 3, 4), (0.2, 0.8, 1)), ((-4, 3, 3), (1, 0.25, 0.65))):
+        for loc, col in (((4, 3, 4), CYAN[:3]), ((-4, 3, 3), PINK[:3])):
             bpy.ops.object.light_add(type="AREA", location=loc)
             o = obj_active()
             o.data.energy = 500
@@ -336,13 +359,106 @@ class World3D:
             d = Vector((0, 0, 2.2)) - Vector(loc)
             o.rotation_euler = d.to_track_quat("-Z", "Y").to_euler()
 
+    def bit(self, name, s, mat, loc):
+        kind = self.look["bits"]
+        if kind == "sphere":
+            return sphere(name, s * 0.6, mat, loc=loc, segs=16)
+        if kind == "ico":
+            bpy.ops.mesh.primitive_ico_sphere_add(radius=s * 0.7, subdivisions=1, location=loc)
+        elif kind == "torus":
+            bpy.ops.mesh.primitive_torus_add(major_radius=s * 0.6, minor_radius=s * 0.18, location=loc,
+                                             major_segments=24, minor_segments=8)
+        else:
+            return rounded_box(name, (s, s, s), s * 0.2, mat, segs=2, loc=loc)
+        o = obj_active()
+        o.name = name
+        o.data.materials.append(mat)
+        return o
+
+    def set_pieces(self):
+        """The big glowing shapes behind Nexo: one of five different sets per video."""
+        kind = self.look["set"]
+        self.rings, self.movers = [], []
+        cols = [CYAN, PINK, VIOLET]
+        if kind == "rings":
+            for i, r in enumerate((3.2, 4.1, 5.0)):
+                bpy.ops.mesh.primitive_torus_add(major_radius=r, minor_radius=0.035, location=(0, 7 + i * 1.5, 3.4),
+                                                 rotation=(math.radians(90), 0, 0), major_segments=128)
+                o = obj_active()
+                o.data.materials.append(mat_emit(f"ring{i}", cols[i], 6))
+                self.rings.append(o)
+        elif kind == "pillars":
+            for i in range(8):
+                a = math.radians(-70 + i * 20)
+                x, y = math.sin(a) * 7, 8 + math.cos(a) * 3
+                bpy.ops.mesh.primitive_cylinder_add(radius=0.12, depth=9, location=(x, y, 4.5))
+                o = obj_active()
+                o.data.materials.append(mat_emit(f"pil{i}", cols[i % 3], 5))
+                self.movers.append((o, "pulse", i))
+        elif kind == "arches":
+            for i in range(6):
+                bpy.ops.mesh.primitive_torus_add(major_radius=5.5, minor_radius=0.05, location=(0, 4 + i * 3, 0),
+                                                 rotation=(math.radians(90), 0, 0), major_segments=96)
+                o = obj_active()
+                o.data.materials.append(mat_emit(f"arch{i}", cols[i % 3], 5))
+                self.movers.append((o, "tunnel", i))
+        elif kind == "orbits":
+            for i, r in enumerate((2.6, 3.3)):
+                bpy.ops.mesh.primitive_torus_add(major_radius=r, minor_radius=0.015, location=(self.rx, 0.5, 2.0),
+                                                 rotation=(math.radians(75), math.radians(10 - i * 25), 0),
+                                                 major_segments=128)
+                ring = obj_active()
+                ring.data.materials.append(mat_emit(f"orb_r{i}", cols[i], 4))
+                o = sphere(f"orb{i}", 0.16, mat_emit(f"orb{i}m", cols[i + 1], 8), segs=24)
+                self.movers.append((o, ("orbit", r, ring.rotation_euler.copy()), i))
+        else:  # screens: floating glowing frames like holograms
+            for i in range(7):
+                x = random.Random(i).uniform(-6, 6)
+                bpy.ops.mesh.primitive_plane_add(size=1, location=(x, 9 + i * 1.3, 2 + (i % 3) * 2.2),
+                                                 rotation=(math.radians(90), 0, math.radians(random.Random(i).uniform(-30, 30))))
+                o = obj_active()
+                o.scale = (2.2, 1.3, 1)
+                md = o.modifiers.new("w", "WIREFRAME")
+                md.thickness = 0.04
+                o.data.materials.append(mat_emit(f"scr{i}", cols[i % 3], 5))
+                self.movers.append((o, "float", i))
+
+    def outfit(self, white):
+        kind = self.look["outfit"]
+        acc = mat_plastic("outfit", PINK, rough=0.25, coat=0.8)
+        if kind == "headphones":
+            bpy.ops.mesh.primitive_torus_add(major_radius=0.82, minor_radius=0.05, location=(0, 0, 0.45),
+                                             rotation=(math.radians(90), 0, 0))
+            band = obj_active()
+            band.data.materials.append(acc)
+            band.parent = self.head
+            for side in (-1, 1):
+                sphere(f"cup{side}", 0.24, acc, loc=(side * 0.82, 0, 0.42), scale=(0.55, 1, 1), parent=self.head)
+        elif kind == "bowtie":
+            for side in (-1, 1):
+                bpy.ops.mesh.primitive_cone_add(radius1=0.12, depth=0.22, location=(side * 0.11, -0.5, 1.08),
+                                                rotation=(0, math.radians(90 * -side), 0))
+                o = obj_active()
+                o.data.materials.append(acc)
+                o.parent = self.rig
+            sphere("knot", 0.06, acc, loc=(0, -0.53, 1.08), parent=self.rig)
+        elif kind == "cap":
+            sphere("cap", 0.62, acc, loc=(0, 0.05, 0.86), scale=(1.15, 0.95, 0.5), parent=self.head)
+            rounded_box("brim", (0.8, 0.55, 0.05), 0.02, acc, segs=2, parent=self.head, loc=(0, -0.6, 0.9))
+        elif kind == "scarf":
+            bpy.ops.mesh.primitive_torus_add(major_radius=0.3, minor_radius=0.1, location=(0, 0, 1.12))
+            o = obj_active()
+            o.data.materials.append(acc)
+            o.parent = self.rig
+            rounded_box("tail", (0.16, 0.06, 0.45), 0.05, acc, segs=2, parent=self.rig, loc=(0.18, -0.38, 0.85))
+
     def robot(self):
         white = mat_plastic("white", WHITE, rough=0.22, coat=0.8)
         grey = mat_plastic("grey", (0.25, 0.27, 0.38, 1), rough=0.35, metal=0.6)
-        purple = mat_plastic("purple", (0.35, 0.2, 0.95, 1), rough=0.2, metal=0.3)
+        purple = mat_plastic("purple", VIOLET, rough=0.2, metal=0.3)
         cyan = mat_emit("cyan", CYAN, 9)
         pink = mat_emit("pink", PINK, 10)
-        self.rig = empty("rig", (0, 0, 0.9))
+        self.rig = empty("rig", (self.rx, 0, 0.9))
         self.rig.scale = (1.3, 1.3, 1.3)
         # hover glow disc + light
         bpy.ops.mesh.primitive_circle_add(radius=0.75, fill_type="NGON", location=(0, 0, 0.01))
@@ -415,16 +531,17 @@ class World3D:
         for h in self.hands:
             ring = sphere(h.name + "c", 0.08, purple, loc=(0, 0, 0), parent=h, segs=24)
             ring.location = (0, 0, 0.12)
+        self.outfit(white)
 
     def cards(self):
         self.card_objs = []
-        cardm = mat_card("card")
+        cardm = mat_card("card", *self.th["card"])
         rim = mat_emit("rim", CYAN, 5)
         txt = mat_emit("txt", (1, 1, 1, 1), 4.0)
         txt_cyan = mat_emit("txtc", CYAN, 4)
-        badge = mat_plastic("badge", (0.12, 0.03, 0.35, 1), rough=0.15, coat=1.0)
+        badge = mat_plastic("badge", (*self.th["badge"], 1), rough=0.15, coat=1.0)
         red = mat_plastic("red", (0.85, 0.03, 0.08, 1), rough=0.2, coat=1.0)
-        pinkm = mat_plastic("pinkpanel", (0.55, 0.04, 0.32, 1), rough=0.2, coat=1.0)
+        pinkm = mat_plastic("pinkpanel", (*self.th["hook"], 1), rough=0.2, coat=1.0)
         for seg in self.tl["segs"]:
             root = empty("card_" + seg["kind"], (0, 0, 5.15))
             if seg["kind"] == "point":
@@ -486,7 +603,7 @@ class World3D:
         # robot flies in at the start
         enter = back_out(t / 1.0)
         bob = math.sin(t * 2.2) * 0.08
-        self.rig.location = (0, 0, 0.65 + bob - (1 - enter) * 4.5)
+        self.rig.location = (self.rx, 0, 0.65 + bob - (1 - enter) * 4.5)
         self.rig.rotation_euler = (0, math.sin(t * 1.3) * 0.04, math.sin(t * 0.9) * 0.12)
         self.glow.scale = [0.8 - bob * 1.5] * 3
         self.flame.scale = (1, 1, 0.8 + 0.25 * math.sin(t * 40))
@@ -518,6 +635,21 @@ class World3D:
                        0.6 + wave * 0.75 + point * 0.75 + math.sin(t * 2.5 + 1) * 0.05)
         # world motion
         self.floor_mat.node_tree.nodes["scroll"].outputs[0].default_value = -t * 1.2
+        for o, how, i in self.movers:
+            if how == "pulse":
+                o.scale = (1, 1, 0.85 + 0.15 * math.sin(t * 1.5 + i))
+            elif how == "tunnel":  # arches slide towards the camera and loop
+                y = 4 + ((i * 3 - t * 1.2) % 18)
+                o.location = (0, y, 0)
+            elif how == "float":
+                o.location.z += math.sin(t * 0.8 + i) * 0.004
+                o.rotation_euler.z += 0.002 * (1 if i % 2 else -1)
+            else:  # orbit
+                _, r, rot = how
+                a = t * (0.9 + 0.3 * i) + i * 2
+                v = Vector((math.cos(a) * r, math.sin(a) * r, 0))
+                v.rotate(rot)
+                o.location = Vector((self.rx, 0.5, 2.0)) + v
         for i, r in enumerate(self.rings):
             r.rotation_euler = (math.radians(90) + math.sin(t * 0.5 + i) * 0.15, math.sin(t * 0.4 + i) * 0.2, 0)
             r.scale = [1 + 0.03 * math.sin(t * 2 + i)] * 3
@@ -543,7 +675,16 @@ class World3D:
         push = 0.0
         if kind == "point":
             push = ease(lt / 0.8) * 0.9
-        self.cam.location = (math.sin(t * 0.35) * 0.8, -10.5 + push, 3.6 + math.sin(t * 0.5) * 0.15)
+        cam = self.look.get("camera", "drift")
+        x, y, z = math.sin(t * 0.35) * 0.8, -10.5 + push, 3.6 + math.sin(t * 0.5) * 0.15
+        if cam in ("orbit_left", "orbit_right"):
+            a = (1 if cam == "orbit_left" else -1) * (-0.25 + 0.5 * t / tl["total"])
+            x, y = math.sin(a) * (10.5 - push), -math.cos(a) * (10.5 - push)
+        elif cam == "low":
+            z = 1.6 + math.sin(t * 0.5) * 0.1
+        elif cam == "crane":
+            z = 6.0 - 2.4 * ease(t / tl["total"])
+        self.cam.location = (x + self.rx * 0.5, y, z)
 
     def render(self, outdir, only=None):
         os.makedirs(outdir, exist_ok=True)

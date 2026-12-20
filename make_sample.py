@@ -39,10 +39,10 @@ def read(path):
         return np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
 
 
-def music(total, seed=3):
+def music(total, seed=3, chords=None, beat=0.5):
     """Soft synth pad + light beat, generated so there are no licensing worries."""
     t = np.arange(int(total * SR)) / SR
-    chords = [(220.0, 277.18, 329.63), (196.0, 246.94, 293.66), (174.61, 220.0, 261.63), (196.0, 246.94, 329.63)]
+    chords = chords or [(220.0, 277.18, 329.63), (196.0, 246.94, 293.66), (174.61, 220.0, 261.63), (196.0, 246.94, 329.63)]
     out = np.zeros_like(t)
     bar = 2.0
     for k, ch in enumerate(chords * int(total / (bar * 4) + 2)):
@@ -54,7 +54,6 @@ def music(total, seed=3):
         envl = np.minimum(1, tt / 0.3) * np.exp(-tt * 0.4)
         for f in ch:
             out[m] += 0.05 * envl * (np.sin(2 * np.pi * f * tt) + 0.3 * np.sin(2 * np.pi * f * 2 * tt))
-    beat = 0.5
     for b in np.arange(0, total, beat):
         m = (t >= b) & (t < b + 0.12)
         tt = t[m] - b

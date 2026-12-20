@@ -83,9 +83,12 @@ def _pollinations(cfg, prompt):
     return _json(r.json()["choices"][0]["message"]["content"]), "pollinations"
 
 
-def write_script(cfg, past_titles, rng=random):
-    fmt = rng.choice(cfg["formats"])
-    topic = rng.choice(cfg["topics"])
+def write_script(cfg, past_titles, rng=random, recent=()):
+    """recent: history entries; topics used in the last 20 videos and the last format are skipped."""
+    used_topics = {v.get("topic") for v in list(recent)[-20:]}
+    last_fmt = recent[-1].get("format") if recent else None
+    fmt = rng.choice([f for f in cfg["formats"] if f != last_fmt] or cfg["formats"])
+    topic = rng.choice([t for t in cfg["topics"] if t not in used_topics] or cfg["topics"])
     prompt = _prompt(fmt, topic, past_titles)
     for fn in (_gemini, _pollinations):
         try:
