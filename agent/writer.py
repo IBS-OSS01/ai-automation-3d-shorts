@@ -188,7 +188,7 @@ def write_long_script(cfg, past_titles, rng=random, recent=()):
     import time
     last = None
     for attempt in range(4):
-        for model in cfg.get("gemini_models", ["gemini-flash-latest"]):
+        for model in reversed(cfg.get("gemini_models", ["gemini-flash-latest"])):  # lite first: long prompts time out
             try:
                 r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                                   headers={"x-goog-api-key": key},
