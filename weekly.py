@@ -71,7 +71,9 @@ def main():
         tags = list(dict.fromkeys(sc.get("tags", []) + ["AI", "automation", "AI tools", "AI explained"]))
         vid, privacy = upload(video, sc["title"], desc, tags, ucfg, "en", 0)
         entry.update(youtube_id=vid, privacy=privacy)
-        telegram(f"New weekly AI and Automation video ({privacy}): {sc['title']}\nhttps://youtu.be/{vid}")
+        telegram(f"New weekly AI and Automation video ({privacy}): {sc['title']}\n"
+                 f"Edit / publish in Studio: https://studio.youtube.com/video/{vid}/edit\n"
+                 f"Watch: https://youtu.be/{vid}")
     else:
         telegram_video(video, f"Weekly test render: {sc['title']}")
     hist["videos"].append(entry)

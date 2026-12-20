@@ -76,7 +76,9 @@ def main():
                 entry["publish_at"] = privacy.split()[2]
             growth.after_upload(vid, sc, g)
             growth.post_pending_comments(hist["videos"], g)  # earlier Shorts that are public by now
-            msg = f"New AI and Automation Short ({privacy}): {sc['title']}\nhttps://youtube.com/shorts/{vid}"
+            msg = (f"New AI and Automation Short ({privacy}): {sc['title']}\n"
+                   f"Edit / publish in Studio: https://studio.youtube.com/video/{vid}/edit\n"
+                   f"Watch: https://youtube.com/shorts/{vid}")
             telegram(msg)
             telegram_video(video, msg)
         else:
