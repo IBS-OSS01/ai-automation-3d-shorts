@@ -14,7 +14,14 @@ def telegram(text):
                       json={"chat_id": chat.strip(), "text": text[:4000], "disable_web_page_preview": True},
                       timeout=30).raise_for_status()
     except Exception as e:
-        print(f"  Telegram alert failed: {e.__class__.__name__}")
+        r = getattr(e, "response", None)
+        why = ""
+        if r is not None:
+            try:
+                why = f" {r.status_code}: {r.json().get('description', '')}"
+            except Exception:
+                why = f" {r.status_code}"
+        print(f"  Telegram alert failed: {e.__class__.__name__}{why}")
 
 
 def telegram_video(path, caption="", strict=False):
