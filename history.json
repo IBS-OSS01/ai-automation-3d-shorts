@@ -6,6 +6,15 @@
       "title": "3 AI automations that save you hours",
       "topic": null,
       "format": null
+    },
+    {
+      "date": "2026-12-20",
+      "slot": 1,
+      "title": "What is an AI agent? Explained in 30s",
+      "topic": "ai_agents.json",
+      "format": "builtin",
+      "youtube_id": "d-PrD2fkOEI",
+      "privacy": "private"
     }
   ]
 }
