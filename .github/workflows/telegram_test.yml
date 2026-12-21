@@ -35,11 +35,33 @@ jobs:
           merge-multiple: true
           run-id: ${{ inputs.run_id }}
           github-token: ${{ github.token }}
+      - name: Check Facebook Page connection (uploads a 5 s test Reel as an unpublished draft)
+        id: fb
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          if [ -z "$FB_PAGE_ID" ]; then echo "result=Facebook: not set up" >> "$GITHUB_OUTPUT"; exit 0; fi
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          ffmpeg -y -loglevel error -f lavfi -i testsrc2=size=1080x1920:rate=30 -f lavfi -i sine=frequency=440:sample_rate=48000 \
+            -t 5 -c:v libx264 -pix_fmt yuv420p -g 60 -c:a aac -ac 2 fb_test.mp4
+          python -c "
+          import sys; sys.path.insert(0, '.')
+          from agent import facebook as fb
+          ok, info = fb.check()
+          msg = 'Facebook: ' + info
+          if ok:
+              vid, state = fb.post_reel('fb_test.mp4', 'Connection test', 'Test Reel, not public', draft=True)
+              msg += chr(10) + ('Test Reel upload OK, saved as ' + state + ', id ' + vid if vid else 'Test Reel ' + state)
+          print(msg)
+          open(__import__('os').environ['GITHUB_OUTPUT'], 'a').write('result<<EOF' + chr(10) + msg + chr(10) + 'EOF' + chr(10))
+          "
       - name: Send to Telegram
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           LINK: ${{ inputs.link }}
+          FB_RESULT: ${{ steps.fb.outputs.result }}
         run: |
           python -c "
           import glob, os, sys
@@ -47,7 +69,7 @@ jobs:
           from agent.notify import telegram, telegram_video
           link = os.environ.get('LINK') or ''
           vids = glob.glob('sent/**/*.mp4', recursive=True)
-          msg = 'Nexo here! Telegram alerts for the AI and Automation channel are working.' + ((chr(10) + link) if link else '')
+          msg = 'Nexo here! Telegram alerts for the AI and Automation channel are working.' + ((chr(10) + link) if link else '') + chr(10) + os.environ.get('FB_RESULT', '')
           if vids:
               telegram_video(vids[0], msg, strict=True)
               print('sent video', vids[0])
