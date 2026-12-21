@@ -60,13 +60,16 @@ def first_comment(sc, g=None):
     return f"{q} Tell me below, the best answers may become a future Short."
 
 
-def _client():
+def _creds():
     from google.oauth2.credentials import Credentials
+    return Credentials(token=None, refresh_token=os.environ["YT_REFRESH_TOKEN"],
+                       client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
+                       token_uri="https://oauth2.googleapis.com/token")  # no scopes: use whatever the token has
+
+
+def _client():
     from googleapiclient.discovery import build
-    creds = Credentials(token=None, refresh_token=os.environ["YT_REFRESH_TOKEN"],
-                        client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"],
-                        token_uri="https://oauth2.googleapis.com/token")  # no scopes: use whatever the token has
-    return build("youtube", "v3", credentials=creds, cache_discovery=False)
+    return build("youtube", "v3", credentials=_creds(), cache_discovery=False)
 
 
 def _playlist_id(yt, title):

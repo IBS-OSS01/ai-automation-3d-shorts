@@ -52,3 +52,14 @@ machines. Run it by hand from the Actions tab ("Weekly 5 minute 3D video").
 `agent/looks.py` picks a new look for each video: one of 7 colour themes, 5 studio sets, 5 robot
 outfits, 4 floor patterns, 5 camera moves, 4 particle shapes and 5 music chord sets, avoiding the
 themes and sets used most recently. Topics used in the last 20 videos are skipped.
+
+## Gets better every day (agent/learn.py, agent/trends.py)
+
+- After each upload, `learn.py` pulls views, likes and comments for every past Short (plus average % viewed
+  when the token has `yt-analytics.readonly`), scores them once they are about a day old, and writes `insights.json`.
+- The next script uses it: formats that score better are picked more (30% of picks still explore), hooks from the
+  best Shorts are shown to Gemini as style examples, hooks from the worst as styles to avoid, and about 1 in 5
+  Shorts takes a new angle on a topic that did well.
+- `trends.py` reads today's AI headlines (Google News RSS and Hacker News, no keys). About 1 in 4 Shorts is an
+  "AI news, explained" Short built only from what a headline says; other Shorts may use them for a timely angle.
+- A daily "What's working" summary goes to Telegram with the 8 AM slot. Tune it in `config.json` under `learning`.
