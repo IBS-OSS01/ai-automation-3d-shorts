@@ -111,12 +111,13 @@ def check():
     if not enabled():
         return False, "FB_PAGE_ID / FB_PAGE_TOKEN secrets are missing"
     page, token = os.environ["FB_PAGE_ID"].strip(), os.environ["FB_PAGE_TOKEN"].strip()
-    r = requests.get(f"{GRAPH}/{page}", params={"fields": "id,name,link,about,description,category,website,cover{source},picture{url,width}",
+    r = requests.get(f"{GRAPH}/{page}", params={"fields": "id,name,username,link,about,description,category,website,cover{source},picture{url,width}",
                                                "access_token": token}, timeout=60)
     if not r.ok:
         return False, "token check failed: " + _err(r)
     j = r.json()
     lines = [f"Page '{j.get('name')}' (id {j.get('id')}) {j.get('link', '')}".strip(),
+             f"username: {j.get('username', '-')}",
              f"category: {j.get('category', '-')}",
              f"bio: {j.get('about', '-')}",
              f"description: {(j.get('description') or '-')[:150]}",
