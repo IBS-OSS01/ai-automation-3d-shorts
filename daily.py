@@ -81,11 +81,19 @@ def main():
                          series=growth.series(sc, g))
             if privacy.startswith("public at "):
                 entry["publish_at"] = privacy.split()[2]
+            from agent import facebook
+            fb_id, fb_state = facebook.post_reel(video, title, facebook.caption(title, desc, g.get("fb_hashtags")),
+                                                 entry.get("publish_at"))
+            if fb_id:
+                entry.update(facebook_id=fb_id, facebook_state=fb_state)
             growth.after_upload(vid, sc, g)
             growth.post_pending_comments(hist["videos"], g)  # earlier Shorts that are public by now
             msg = (f"New AI and Automation Short ({privacy}): {sc['title']}\n"
                    f"Edit / publish in Studio: https://studio.youtube.com/video/{vid}/edit\n"
                    f"Watch: https://youtube.com/shorts/{vid}")
+            if facebook.enabled():
+                msg += (f"\nFacebook Reel ({fb_state}): {facebook.reel_url(fb_id)}" if fb_id
+                        else f"\nFacebook Reel {fb_state}")
             telegram(msg)
             telegram_video(video, msg)
         else:
