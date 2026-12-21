@@ -36,7 +36,33 @@ HOOK_RULES = """Hook and retention rules:
 """
 
 
-def _prompt(fmt, topic, past):
+NEWS_FORMAT = ("AI news, explained: take ONE headline from today's list and explain in plain words what it means "
+               "for normal people or small businesses, plus one thing they can do about it")
+
+
+def _learned(insights, headlines, fmt):
+    """Extra prompt text from our own results and today's headlines."""
+    out = []
+    if insights.get("good_hooks"):
+        out.append("Hooks that kept viewers watching on this channel (copy the style, never the words):\n"
+                   + "\n".join(f"- {h}" for h in insights["good_hooks"]))
+    if insights.get("weak_hooks"):
+        out.append("Hooks that made viewers swipe away (avoid this style):\n"
+                   + "\n".join(f"- {h}" for h in insights["weak_hooks"]))
+    if headlines and fmt == NEWS_FORMAT:
+        out.append("Today's AI headlines:\n" + "\n".join(f"- {h['title']} ({h['source']})" for h in headlines)
+                   + "\nNews rules: pick the headline most useful to a normal person. Only state what the headline "
+                     "itself says, credited like \"reports say\" or \"according to <source>\". Never add numbers, "
+                     "dates, prices, quotes or details that are not in the headline. Then give practical, general "
+                     "context that is true regardless of the details. Skip anything about money advice, health, "
+                     "crime or politics.")
+    elif headlines:
+        out.append("For a timely angle only (optional, never state these as facts): people are talking about\n"
+                   + "\n".join(f"- {h['title']}" for h in headlines[:6]))
+    return "\n\n".join(out)
+
+
+def _prompt(fmt, topic, past, extra=""):
     avoid = "; ".join(past[-40:]) or "none"
     return f"""You write scripts for a 20 to 35 second YouTube Short on the channel "AI and Automation".
 A friendly 3D robot host named Nexo speaks every line.
@@ -47,6 +73,8 @@ Do not repeat these earlier titles: {avoid}
 
 {RULES}
 {HOOK_RULES}
+{extra}
+
 Return ONLY JSON in this shape:
 {{"title": "...", "hook": "...", "points": [{{"tag": "1", "headline": "...", "say": "..."}}],
   "cta": "Follow for daily AI tricks!", "description": "2 sentence YouTube description with the main keyword",
@@ -101,13 +129,42 @@ def _pollinations(cfg, prompt):
     return _json(r.json()["choices"][0]["message"]["content"]), "pollinations"
 
 
-def write_script(cfg, past_titles, rng=random, recent=()):
-    """recent: history entries; topics used in the last 20 videos and the last format are skipped."""
+def _weighted(rng, items, weights):
+    total = sum(weights)
+    x = rng.random() * total
+    for it, w in zip(items, weights):
+        x -= w
+        if x <= 0:
+            return it
+    return items[-1]
+
+
+def write_script(cfg, past_titles, rng=random, recent=(), insights=None, headlines=None):
+    """recent: history entries; topics used in the last 20 videos and the last format are skipped.
+    insights: learn.py results (formats that do well are picked more, best hooks are shown as examples).
+    headlines: today's AI headlines from trends.py (sometimes a news Short, otherwise only a timely angle)."""
+    insights = insights or {}
     used_topics = {v.get("topic") for v in list(recent)[-20:]}
     last_fmt = recent[-1].get("format") if recent else None
-    fmt = rng.choice([f for f in cfg["formats"] if f != last_fmt] or cfg["formats"])
-    topic = rng.choice([t for t in cfg["topics"] if t not in used_topics] or cfg["topics"])
-    prompt = _prompt(fmt, topic, past_titles)
+    g = cfg.get("learning", {})
+    news_w = min(2.0, insights.get("format_weights", {}).get(NEWS_FORMAT, 1.0))
+    if headlines and last_fmt != NEWS_FORMAT and rng.random() < g.get("news_share", 0.25) * news_w:
+        fmt, topic = NEWS_FORMAT, "today's AI news"
+    else:
+        fmts = [f for f in cfg["formats"] if f != last_fmt] or cfg["formats"]
+        fw = insights.get("format_weights", {})
+        explore = g.get("explore", 0.3)  # keep trying every format so a slow start doesn't kill one for good
+        if fw and rng.random() >= explore:
+            fmt = _weighted(rng, fmts, [max(0.2, fw.get(f, 1.0)) ** 2 for f in fmts])
+        else:
+            fmt = rng.choice(fmts)
+        fresh = [t for t in cfg["topics"] if t not in used_topics] or cfg["topics"]
+        topic = rng.choice(fresh)
+        good = [t for t in insights.get("good_topics", []) if t and t != "today's AI news"]
+        if good and rng.random() < g.get("follow_up_share", 0.2):
+            topic = f"a new, different angle on a topic that did well for us: {rng.choice(good)}"
+    print(f"  format: {fmt.split(':')[0]} | topic: {topic}")
+    prompt = _prompt(fmt, topic, past_titles, _learned(insights, headlines, fmt))
     for fn in (_gemini, _pollinations):
         try:
             sc, src = fn(cfg, prompt)

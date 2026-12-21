@@ -13,6 +13,7 @@
     "made_for_kids": false,
     "contains_synthetic_media": true
   },
+  "learning": {"explore": 0.3, "news_share": 0.25, "follow_up_share": 0.2},
   "formats": [
     "Free AI tool most people miss: one widely known free AI tool and 3 genuinely useful things it really does today",
     "Stop doing it by hand: one boring office or business task and the simple 3 step way to automate it",

@@ -50,7 +50,9 @@ def main():
         if a.script:
             sc = json.load(open(a.script, encoding="utf-8"))
         else:
-            sc = write_script(cfg, [v["title"] for v in hist["videos"]], recent=hist["videos"])
+            from agent import learn, trends
+            sc = write_script(cfg, [v["title"] for v in hist["videos"]], recent=hist["videos"],
+                              insights=learn.load(), headlines=trends.headlines())
         json.dump(sc, open(os.path.join(JOB, "script.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
         from agent.looks import pick_look
         seed = abs(hash((dt.date.today().isoformat(), a.slot, sc["title"]))) % 10**8
@@ -70,7 +72,7 @@ def main():
         video = finish(JOB, os.path.join(ROOT, "output", "nexo_short.mp4"))
         today = dt.date.today().isoformat()
         entry = {"date": today, "slot": a.slot + 1, "title": sc["title"], "topic": sc.get("topic"),
-                 "format": sc.get("format"), "look": sc.get("look")}
+                 "format": sc.get("format"), "look": sc.get("look"), "hook": sc.get("hook")}
         if not a.no_upload:
             from agent import growth
             from agent.youtube import upload
@@ -92,6 +94,10 @@ def main():
                 entry.update(instagram_id=ig_id, instagram_url=ig_info)
             growth.after_upload(vid, sc, g)
             growth.post_pending_comments(hist["videos"], g)  # earlier Shorts that are public by now
+            from agent import learn
+            summary = learn.update(hist, cfg)  # refresh stats, rebuild insights.json for the next run
+            if summary and a.slot == 0:
+                telegram(summary)  # once a day
             msg = (f"New AI and Automation Short ({privacy}): {sc['title']}\n"
                    f"Edit / publish in Studio: https://studio.youtube.com/video/{vid}/edit\n"
                    f"Watch: https://youtube.com/shorts/{vid}")
