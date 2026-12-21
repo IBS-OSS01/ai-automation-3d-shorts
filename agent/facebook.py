@@ -51,8 +51,10 @@ def _fb_ready(path):
 def caption(title, description, hashtags=None):
     """Facebook shows one text block; keep the title on top and drop the YouTube-only lines."""
     keep = [ln for ln in description.splitlines()
-            if "sub_confirmation" not in ln and "#shorts" not in ln.lower()]
+            if "sub_confirmation" not in ln and "#shorts" not in ln.lower() and "Reels on Facebook" not in ln]
+    import re
     tags = " ".join(hashtags or ["#AI", "#automation", "#reels"])
+    keep = re.sub(r"\n{3,}", "\n\n", "\n".join(keep)).splitlines()
     return (f"{title}\n\n" + "\n".join(keep).strip() + f"\n\n{tags}").strip()[:2200]
 
 

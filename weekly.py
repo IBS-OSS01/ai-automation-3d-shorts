@@ -67,13 +67,14 @@ def main():
         ucfg = json.loads(json.dumps(cfg))
         ucfg["upload"]["publish_times"] = [cfg["upload"].get("long_publish_time", "11:00")]
         desc = f"{sc.get('description', '')}\n\nChapters:\n{chapters_text(tl)}\n\n" \
+               "Daily AI Reels on Facebook: https://www.facebook.com/AInAutomate\n\n" \
                "Nexo is an animated AI host. Script, voice and visuals are made with AI tools.\n#AI #automation"
         tags = list(dict.fromkeys(sc.get("tags", []) + ["AI", "automation", "AI tools", "AI explained"]))
         vid, privacy = upload(video, sc["title"], desc, tags, ucfg, "en", 0)
         entry.update(youtube_id=vid, privacy=privacy)
         telegram(f"New weekly AI and Automation video ({privacy}): {sc['title']}\n"
                  f"Edit / publish in Studio: https://studio.youtube.com/video/{vid}/edit\n"
-                 f"Watch: https://youtu.be/{vid}")
+                 f"Watch: https://youtu.be/{vid}\nFacebook Page: https://www.facebook.com/AInAutomate")
     else:
         telegram_video(video, f"Weekly test render: {sc['title']}")
     hist["videos"].append(entry)
