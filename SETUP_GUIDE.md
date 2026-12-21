@@ -30,4 +30,6 @@ facebook.com > profile photo > See all profiles > pick the Page > profile photo 
 
 **4. Add GitHub Secrets** `FB_PAGE_ID` and `FB_PAGE_TOKEN` with the printed values. The next daily run posts the Reel and the Telegram alert shows its link.
 
+**Instagram Reels:** link an Instagram professional (Business or Creator) account to the Page (Page settings > Linked accounts), and tick `instagram_basic` and `instagram_content_publish` too when generating the token in step 3. The same `FB_PAGE_TOKEN` secret is used. Instagram has no API scheduling, so Instagram Reels go live as soon as the run finishes (about 3 h before the YouTube time).
+
 Limits: Reels must be 3 to 90 s and 9:16 (our Shorts are), max 30 API posts per Page per day. The weekly 16:9 video is not posted to Facebook.
