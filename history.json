@@ -15,6 +15,64 @@
       "format": "builtin",
       "youtube_id": "d-PrD2fkOEI",
       "privacy": "private"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": 2,
+      "title": "No code automation for small business",
+      "topic": "no code automation tools",
+      "format": "Prompt upgrade: a weak prompt vs a strong prompt for one everyday task, and why the strong one works",
+      "look": {
+        "seed": 70968717,
+        "theme": "matrix",
+        "set": "orbits",
+        "bits": "ico",
+        "outfit": "headphones",
+        "body": [
+          0.75,
+          0.88,
+          1.0
+        ],
+        "floor": "lines",
+        "camera": "low",
+        "chords": 2,
+        "beat": 0.558,
+        "robot_x": 0.6
+      },
+      "youtube_id": "jPsUu5BX384",
+      "privacy": "public at 2026-12-20T18:00:00Z UTC",
+      "comment_question": "Which task would you automate first?",
+      "series": "Better Prompts in 30 Seconds",
+      "publish_at": "2026-12-20T18:00:00Z"
+    },
+    {
+      "date": "2026-12-20",
+      "slot": 3,
+      "title": "Summarise long documents in 3 steps",
+      "topic": "summarising long documents",
+      "format": "Stop doing it by hand: one boring office or business task and the simple 3 step way to automate it",
+      "look": {
+        "seed": 21826377,
+        "theme": "gold",
+        "set": "pillars",
+        "bits": "cube",
+        "outfit": "headphones",
+        "body": [
+          0.75,
+          0.88,
+          1.0
+        ],
+        "floor": "lines",
+        "camera": "orbit_right",
+        "chords": 4,
+        "beat": 0.546,
+        "robot_x": -0.6
+      },
+      "youtube_id": "j7Nm0xcBjB0",
+      "privacy": "public at 2026-12-20T22:00:00Z UTC",
+      "comment_question": "What document do you dread reading the most?",
+      "series": "Automate the Boring Stuff",
+      "publish_at": "2026-12-20T22:00:00Z"
     }
   ]
 }

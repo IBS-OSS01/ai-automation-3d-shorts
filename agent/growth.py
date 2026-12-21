@@ -37,6 +37,8 @@ def metadata(sc, g=None):
         lines += ["", sc["comment_question"].strip()]
     if g.get("channel_url"):
         lines += ["", f"New AI and automation tips every day: {g['channel_url']}?sub_confirmation=1"]
+    if g.get("facebook_url"):
+        lines.append(f"Reels on Facebook: {g['facebook_url']}")
     if g.get("disclosure"):
         lines += ["", g["disclosure"]]
     lines += ["", " ".join(g.get("hashtags", ["#AI", "#automation"]) + ["#shorts"])]

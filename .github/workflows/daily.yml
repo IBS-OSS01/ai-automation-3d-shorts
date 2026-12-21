@@ -43,6 +43,7 @@ jobs:
     timeout-minutes: 15
     outputs:
       slot: ${{ steps.slot.outputs.slot }}
+      skip: ${{ steps.prep.outputs.skip }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -60,6 +61,7 @@ jobs:
           esac
           echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
       - name: Script, voice and timeline
+        id: prep
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
@@ -67,6 +69,7 @@ jobs:
           if [ -n "${{ inputs.script }}" ]; then ARGS="$ARGS --script ${{ inputs.script }}"; fi
           python daily.py $ARGS
       - uses: actions/upload-artifact@v4
+        if: steps.prep.outputs.skip != 'true'
         with:
           name: job-${{ github.run_id }}
           path: output/job
@@ -75,6 +78,7 @@ jobs:
   # 2) Blender renders the 3D frames, split over 8 machines at once
   render:
     needs: prep
+    if: needs.prep.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
@@ -104,6 +108,7 @@ jobs:
   # 3) captions, audio, final MP4, upload
   finish:
     needs: [prep, render]
+    if: needs.prep.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -130,6 +135,8 @@ jobs:
           YT_PRIVACY: ${{ inputs.privacy || vars.YT_PRIVACY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: |
           ARGS="--stage finish --slot ${{ needs.prep.outputs.slot }}"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.upload }}" = "false" ]; then

@@ -39,6 +39,13 @@ def main():
     r = cfg.get("render", {})
     res, samples = int(r.get("res", 540)), int(r.get("samples", 10))
     os.makedirs(JOB, exist_ok=True)
+    if a.stage == "prep" and not a.script:
+        today = dt.date.today().isoformat()
+        if any(v.get("date") == today and v.get("slot") == a.slot + 1 and v.get("youtube_id") for v in hist["videos"]):
+            print(f"slot {a.slot + 1} already uploaded today, skipping")
+            if os.environ.get("GITHUB_OUTPUT"):
+                open(os.environ["GITHUB_OUTPUT"], "a").write("skip=true\n")
+            return
     if a.stage in ("all", "prep"):
         if a.script:
             sc = json.load(open(a.script, encoding="utf-8"))
@@ -74,9 +81,26 @@ def main():
                          series=growth.series(sc, g))
             if privacy.startswith("public at "):
                 entry["publish_at"] = privacy.split()[2]
+            from agent import facebook
+            fb_id, fb_state = facebook.post_reel(video, title, facebook.caption(title, desc, g.get("fb_hashtags")),
+                                                 entry.get("publish_at"))
+            if fb_id:
+                entry.update(facebook_id=fb_id, facebook_state=fb_state)
+            from agent import instagram
+            ig_id, ig_info = instagram.post_reel(video, instagram.caption(facebook.caption(title, desc, [])))
+            if ig_id:
+                entry.update(instagram_id=ig_id, instagram_url=ig_info)
             growth.after_upload(vid, sc, g)
             growth.post_pending_comments(hist["videos"], g)  # earlier Shorts that are public by now
-            msg = f"New AI and Automation Short ({privacy}): {sc['title']}\nhttps://youtube.com/shorts/{vid}"
+            msg = (f"New AI and Automation Short ({privacy}): {sc['title']}\n"
+                   f"Edit / publish in Studio: https://studio.youtube.com/video/{vid}/edit\n"
+                   f"Watch: https://youtube.com/shorts/{vid}")
+            if facebook.enabled():
+                msg += (f"\nFacebook Reel ({fb_state}): {facebook.reel_url(fb_id)}" if fb_id
+                        else f"\nFacebook Reel {fb_state}")
+                msg += (f"\nInstagram Reel: {ig_info}" if ig_id else f"\nInstagram Reel {ig_info}")
+                if g.get("facebook_url"):
+                    msg += f"\nFacebook Page: {g['facebook_url']}"
             telegram(msg)
             telegram_video(video, msg)
         else:

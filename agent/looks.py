@@ -27,6 +27,8 @@ THEMES = {
                   wall=((0.45, 0.15, 0.45), (0.04, 0.01, 0.06)), card=((0.5, 0.1, 0.4), (0.15, 0.1, 0.5)),
                   hook=(0.15, 0.35, 0.6), badge=(0.45, 0.08, 0.3)),
 }
+# real-world places are picked more often than the neon studio
+ENVS = ["office", "server_room", "city_night", "living_room", "office", "city_night", "studio"]
 SETS = ["rings", "pillars", "arches", "orbits", "screens"]
 BITS = ["cube", "sphere", "ico", "torus"]
 OUTFITS = ["none", "headphones", "bowtie", "cap", "scarf"]
@@ -48,8 +50,10 @@ def pick_look(seed, recent=()):
     used_themes = [x.get("theme") for x in recent[-4:]]
     used_sets = [x.get("set") for x in recent[-2:]]
     theme = r.choice([t for t in THEMES if t not in used_themes] or list(THEMES))
+    used_envs = [x.get("env") for x in recent[-2:]]
     return {
         "seed": seed,
+        "env": r.choice([e for e in ENVS if e not in used_envs] or ENVS),
         "theme": theme,
         "set": r.choice([s for s in SETS if s not in used_sets] or SETS),
         "bits": r.choice(BITS),

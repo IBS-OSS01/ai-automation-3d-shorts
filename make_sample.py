@@ -22,8 +22,20 @@ GAP = 0.35
 def tts(text_, path, mode):
     tmp = path + ".raw"
     if mode == "edge":
+        import time
+
         import edge_tts
-        asyncio.run(edge_tts.Communicate(text_, "en-US-AndrewNeural", rate="+6%").save(tmp + ".mp3"))
+        voices = ["en-US-AndrewNeural"] * 4 + ["en-US-BrianNeural", "en-US-GuyNeural"]
+        for i, v in enumerate(voices):  # the Edge voice service sometimes drops a request; retry
+            try:
+                asyncio.run(edge_tts.Communicate(text_, v, rate="+6%").save(tmp + ".mp3"))
+                if os.path.getsize(tmp + ".mp3") > 1000:
+                    break
+            except Exception as e:
+                print(f"  voice try {i + 1} failed: {e.__class__.__name__}")
+            time.sleep(5 * (i + 1))
+        else:
+            raise RuntimeError("Edge voice failed 6 times")
         src = tmp + ".mp3"
     else:
         model = os.environ.get("PIPER_MODEL", "/tmp/piper/en-us-ryan-high.onnx")
