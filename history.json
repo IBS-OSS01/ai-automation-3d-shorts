@@ -73,6 +73,37 @@
       "comment_question": "What document do you dread reading the most?",
       "series": "Automate the Boring Stuff",
       "publish_at": "2026-12-20T22:00:00Z"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": 2,
+      "title": "Ace your job interview with AI",
+      "topic": "AI for job interviews practice",
+      "format": "Prompt upgrade: a weak prompt vs a strong prompt for one everyday task, and why the strong one works",
+      "look": {
+        "seed": 69604889,
+        "env": "city_night",
+        "theme": "candy",
+        "set": "arches",
+        "bits": "sphere",
+        "outfit": "scarf",
+        "body": [
+          0.75,
+          0.88,
+          1.0
+        ],
+        "floor": "grid",
+        "camera": "crane",
+        "chords": 2,
+        "beat": 0.585,
+        "robot_x": 0.0
+      },
+      "hook": "Stop practicing job interviews alone in front of a mirror.",
+      "youtube_id": "UQbNQlD_Dis",
+      "privacy": "public at 2026-12-21T18:00:00Z UTC",
+      "comment_question": "What job are you interviewing for?",
+      "series": "Better Prompts in 30 Seconds",
+      "publish_at": "2026-12-21T18:00:00Z"
     }
   ]
 }
