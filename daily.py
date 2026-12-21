@@ -32,20 +32,14 @@ def main():
     ap.add_argument("--no-upload", action="store_true")
     ap.add_argument("--script")
     ap.add_argument("--tts", default="edge")
-    ap.add_argument("--slot", type=int, default=0, help="0, 1 or 2: which of today's publish times")
+    ap.add_argument("--slot", type=int, default=0, help="0, 1 or 2: which publish time (tools/due_slot.py picks it)")
+    ap.add_argument("--publish-at", default="", help="UTC time YouTube makes it public, e.g. 2026-12-22T05:00:00Z")
     a = ap.parse_args()
     cfg = load("config.json", {})
     hist = load("history.json", {"videos": []})
     r = cfg.get("render", {})
     res, samples = int(r.get("res", 540)), int(r.get("samples", 10))
     os.makedirs(JOB, exist_ok=True)
-    if a.stage == "prep" and not a.script:
-        today = dt.date.today().isoformat()
-        if any(v.get("date") == today and v.get("slot") == a.slot + 1 and v.get("youtube_id") for v in hist["videos"]):
-            print(f"slot {a.slot + 1} already uploaded today, skipping")
-            if os.environ.get("GITHUB_OUTPUT"):
-                open(os.environ["GITHUB_OUTPUT"], "a").write("skip=true\n")
-            return
     if a.stage in ("all", "prep"):
         if a.script:
             sc = json.load(open(a.script, encoding="utf-8"))
@@ -78,11 +72,13 @@ def main():
             from agent.youtube import upload
             g = growth.load()
             title, desc, tags = growth.metadata(sc, g)
-            vid, privacy = upload(video, title, desc, tags, cfg, "en", a.slot)
+            vid, privacy = upload(video, title, desc, tags, cfg, "en", a.slot, a.publish_at or None)
             entry.update(youtube_id=vid, privacy=privacy, comment_question=sc.get("comment_question"),
                          series=growth.series(sc, g))
             if privacy.startswith("public at "):
                 entry["publish_at"] = privacy.split()[2]
+            elif a.publish_at and privacy == "public":
+                entry["publish_at"] = a.publish_at  # posted at once; still marks the slot as done
             from agent import facebook
             fb_id, fb_state = facebook.post_reel(video, title, facebook.caption(title, desc, g.get("fb_hashtags")),
                                                  entry.get("publish_at"))
@@ -96,7 +92,7 @@ def main():
             growth.post_pending_comments(hist["videos"], g)  # earlier Shorts that are public by now
             from agent import learn
             summary = learn.update(hist, cfg)  # refresh stats, rebuild insights.json for the next run
-            if summary and a.slot == 0:
+            if summary and a.slot == 1:  # with the 8 AM ET Short
                 telegram(summary)  # once a day
             msg = (f"New AI and Automation Short ({privacy}): {sc['title']}\n"
                    f"Edit / publish in Studio: https://studio.youtube.com/video/{vid}/edit\n"

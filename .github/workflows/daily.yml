@@ -2,12 +2,12 @@ name: Daily 3D AI Short
 
 on:
   schedule:
-    # 3 Shorts a day for US viewers. Each run starts about 3 hours early and YouTube publishes the
-    # Short at 8 AM, 1 PM and 5 PM New York time (daylight saving handled in agent/youtube.py).
-    # Odd minutes on purpose: GitHub often delays or skips runs at the top of the hour.
-    - cron: "17 9 * * *"    # slot 1, goes public 8:00 AM ET
-    - cron: "17 14 * * *"   # slot 2, goes public 1:00 PM ET
-    - cron: "17 18 * * *"   # slot 3, goes public 5:00 PM ET
+    # A Short goes public every 8 hours: 12 AM, 8 AM and 4 PM New York time (publish_times in config.json).
+    # GitHub often runs scheduled jobs late or skips them, so this runs every hour (twice, as a backup) and
+    # tools/due_slot.py picks the next slot that is coming up and not made yet. Each slot gets several chances;
+    # runs with nothing to do stop after a few seconds. Odd minutes on purpose: the top of the hour is busiest.
+    - cron: "23 * * * *"
+    - cron: "53 * * * *"
   workflow_dispatch:
     inputs:
       upload:
@@ -19,9 +19,9 @@ on:
         required: false
         default: ""
       slot:
-        description: "Which publish time: 1 (8 AM ET), 2 (1 PM ET) or 3 (5 PM ET)"
+        description: "Which publish time: 1 (12 AM ET), 2 (8 AM ET) or 3 (4 PM ET). Blank = next one due"
         required: false
-        default: "1"
+        default: ""
       privacy:
         description: "Optional: private, public or scheduled (blank = scheduled at the slot time)"
         required: false
@@ -29,9 +29,10 @@ on:
 
 permissions:
   contents: write
+  actions: read   # lets the hourly check see whether another Short is still being made
 
 concurrency:
-  group: short-${{ github.event.schedule || github.run_id }}
+  group: short-${{ github.run_id }}
 
 env:
   PYTHON_VERSION: "3.13"   # the bpy (Blender) package needs Python 3.13
@@ -42,34 +43,45 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     outputs:
-      slot: ${{ steps.slot.outputs.slot }}
-      skip: ${{ steps.prep.outputs.skip }}
+      slot: ${{ steps.due.outputs.slot }}
+      publish_at: ${{ steps.due.outputs.publish_at }}
+      skip: ${{ steps.due.outputs.skip }}
     steps:
       - uses: actions/checkout@v4
+      - name: Which slot is due?
+        id: due
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            # another Short still being made (a manual run, or the backup run)? Let it finish; next hour retries.
+            BUSY=$(gh api "repos/${{ github.repository }}/actions/workflows/daily.yml/runs?per_page=20" \
+              --jq '[.workflow_runs[] | select(.id != ${{ github.run_id }}) | select(.status == "in_progress" or .status == "queued" or .status == "waiting")] | length')
+            if [ "$BUSY" != "0" ]; then
+              echo "another run is busy, skipping"; echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0
+            fi
+            python3 tools/due_slot.py
+          else
+            python3 tools/due_slot.py --manual --slot "${{ inputs.slot }}"
+          fi
       - uses: actions/setup-python@v5
+        if: steps.due.outputs.skip != 'true'
         with:
           python-version: ${{ env.PYTHON_VERSION }}
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config
-      - run: pip install pycairo numpy requests edge-tts
-      - id: slot
-        run: |
-          case "${{ github.event.schedule }}" in
-            "17 9 * * *")  SLOT=0 ;;
-            "17 14 * * *") SLOT=1 ;;
-            "17 18 * * *") SLOT=2 ;;
-            *) SLOT=$(( ${{ inputs.slot || '1' }} - 1 )) ;;
-          esac
-          echo "slot=$SLOT" >> "$GITHUB_OUTPUT"
+      - if: steps.due.outputs.skip != 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config
+      - if: steps.due.outputs.skip != 'true'
+        run: pip install pycairo numpy requests edge-tts
       - name: Script, voice and timeline
-        id: prep
+        if: steps.due.outputs.skip != 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          ARGS="--stage prep --slot ${{ steps.slot.outputs.slot }}"
+          ARGS="--stage prep --slot ${{ steps.due.outputs.slot }}"
           if [ -n "${{ inputs.script }}" ]; then ARGS="$ARGS --script ${{ inputs.script }}"; fi
           python daily.py $ARGS
       - uses: actions/upload-artifact@v4
-        if: steps.prep.outputs.skip != 'true'
+        if: steps.due.outputs.skip != 'true'
         with:
           name: job-${{ github.run_id }}
           path: output/job
@@ -138,7 +150,7 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: |
-          ARGS="--stage finish --slot ${{ needs.prep.outputs.slot }}"
+          ARGS="--stage finish --slot ${{ needs.prep.outputs.slot }} --publish-at ${{ needs.prep.outputs.publish_at }}"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.upload }}" = "false" ]; then
             ARGS="$ARGS --no-upload"
           fi

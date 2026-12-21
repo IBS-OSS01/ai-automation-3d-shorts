@@ -7,7 +7,7 @@
    (not Little Trunk Tales). Add the three printed values as secrets `YT_CLIENT_ID`,
    `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`.
 3. Optional: `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` for alerts (same bot works).
-4. Each Short uploads as private and YouTube makes it public at 8 AM, 1 PM or 5 PM
+4. Each Short uploads as private and YouTube makes it public at 12 AM, 8 AM or 4 PM
    New York time (`publish_times` in config.json). To keep them private instead, add a repository variable
    `YT_PRIVACY` = `private`.
 5. Test: Actions tab, "Daily 3D AI Short", Run workflow, untick Upload, and download the video

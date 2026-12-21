@@ -7,7 +7,7 @@
   "upload": {
     "privacy": "scheduled",
     "publish_tz": "America/New_York",
-    "publish_times": ["08:00", "13:00", "17:00"],
+    "publish_times": ["00:00", "08:00", "16:00"],
     "long_publish_time": "11:00",
     "category_id": "28",
     "made_for_kids": false,

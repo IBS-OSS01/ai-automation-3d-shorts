@@ -23,11 +23,18 @@ def _creds():
     )
 
 
-def upload(video_path, title, description, tags, cfg, lang, slot=0):
+def upload(video_path, title, description, tags, cfg, lang, slot=0, publish_at=None):
     up = cfg["upload"]
     privacy = os.environ.get("YT_PRIVACY") or up["privacy"]
-    publish_at = None
-    if privacy == "scheduled":  # upload private now, YouTube makes it public at the slot's local time
+    if privacy != "scheduled":
+        publish_at = None
+    if privacy == "scheduled" and publish_at:  # exact time chosen by tools/due_slot.py
+        when = dt.datetime.strptime(publish_at, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+        if when < dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=2):
+            publish_at, privacy = None, "public"  # slot time already passed: post now
+        else:
+            privacy = "private"
+    elif privacy == "scheduled":  # upload private now, YouTube makes it public at the slot's local time
         from zoneinfo import ZoneInfo
         tz = ZoneInfo(up.get("publish_tz", "America/New_York"))
         times = up.get("publish_times", ["08:00"])
