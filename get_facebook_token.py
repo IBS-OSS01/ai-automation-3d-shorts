@@ -2,6 +2,7 @@
 
 1. Graph API Explorer (https://developers.facebook.com/tools/explorer/): pick your Meta app, choose
    "Get User Access Token", tick pages_show_list, pages_read_engagement, pages_manage_posts,
+   instagram_basic, instagram_content_publish (for Instagram Reels),
    click Generate Access Token, allow your Page, and copy the token.
 2. python get_facebook_token.py --app-id APP_ID --app-secret APP_SECRET --user-token PASTED_TOKEN
 3. Put the two printed values into GitHub Secrets: FB_PAGE_ID and FB_PAGE_TOKEN.
@@ -16,7 +17,7 @@ import sys
 import requests
 
 GRAPH = "https://graph.facebook.com/v25.0"
-NEEDED = {"pages_show_list", "pages_read_engagement", "pages_manage_posts"}
+NEEDED = {"pages_show_list", "pages_read_engagement", "pages_manage_posts", "instagram_basic", "instagram_content_publish"}
 
 
 def get(url, **params):

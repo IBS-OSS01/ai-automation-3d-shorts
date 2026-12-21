@@ -55,6 +55,8 @@ jobs:
           from agent import facebook as fb
           ok, info = fb.check()
           msg = 'Facebook: ' + info
+          from agent import instagram
+          msg += chr(10) + 'Instagram: ' + instagram.check()[1]
           if ok and __import__('os').environ.get('FB_DRAFT') == 'true':
               vid, state = fb.post_reel('fb_test.mp4', 'Connection test', 'Test Reel, not public', draft=True)
               msg += chr(10) + ('Test Reel upload OK, saved as ' + state + ', id ' + vid if vid else 'Test Reel ' + state)
