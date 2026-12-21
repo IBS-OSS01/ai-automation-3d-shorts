@@ -111,11 +111,19 @@ def check():
     if not enabled():
         return False, "FB_PAGE_ID / FB_PAGE_TOKEN secrets are missing"
     page, token = os.environ["FB_PAGE_ID"].strip(), os.environ["FB_PAGE_TOKEN"].strip()
-    r = requests.get(f"{GRAPH}/{page}", params={"fields": "id,name,link", "access_token": token}, timeout=60)
+    r = requests.get(f"{GRAPH}/{page}", params={"fields": "id,name,link,about,description,category,website,cover{source},picture{url,width}",
+                                               "access_token": token}, timeout=60)
     if not r.ok:
         return False, "token check failed: " + _err(r)
     j = r.json()
-    return True, f"Page '{j.get('name')}' (id {j.get('id')}) {j.get('link', '')}".strip()
+    lines = [f"Page '{j.get('name')}' (id {j.get('id')}) {j.get('link', '')}".strip(),
+             f"category: {j.get('category', '-')}",
+             f"bio: {j.get('about', '-')}",
+             f"description: {(j.get('description') or '-')[:150]}",
+             f"website: {j.get('website', '-')}",
+             f"cover: {(j.get('cover') or {}).get('source', 'none')}",
+             f"picture: {(j.get('picture') or {}).get('data', {}).get('url', 'none')}"]
+    return True, "\n".join(lines)
 
 
 def reel_url(vid):
