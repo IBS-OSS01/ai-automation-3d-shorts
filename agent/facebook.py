@@ -51,13 +51,16 @@ def _fb_ready(path):
 def caption(title, description, hashtags=None):
     """Facebook shows one text block; keep the title on top and drop the YouTube-only lines."""
     keep = [ln for ln in description.splitlines()
-            if "sub_confirmation" not in ln and "#shorts" not in ln.lower()]
+            if "sub_confirmation" not in ln and "#shorts" not in ln.lower() and "Reels on Facebook" not in ln]
+    import re
     tags = " ".join(hashtags or ["#AI", "#automation", "#reels"])
+    keep = re.sub(r"\n{3,}", "\n\n", "\n".join(keep)).splitlines()
     return (f"{title}\n\n" + "\n".join(keep).strip() + f"\n\n{tags}").strip()[:2200]
 
 
-def post_reel(video_path, title, description, publish_at=None):
+def post_reel(video_path, title, description, publish_at=None, draft=False):
     """Upload a Reel. publish_at: UTC 'YYYY-MM-DDTHH:MM:SSZ' to schedule, else publish now.
+    draft=True uploads it as an unpublished draft (for tests; find it in Meta Business Suite).
     Returns (video_id, state_text) or (None, reason) on failure. Never raises."""
     if not enabled():
         print("  (Facebook not set up, skipping Reel)")
@@ -86,6 +89,8 @@ def post_reel(video_path, title, description, publish_at=None):
             if ts > time.time() + 15 * 60:  # Meta needs some lead time; otherwise just publish now
                 data.update(video_state="SCHEDULED", scheduled_publish_time=str(ts))
                 state = f"scheduled for {publish_at} UTC"
+        if draft:
+            data["video_state"], state = "DRAFT", "draft (not public)"
         if "video_state" not in data:
             data["video_state"] = "PUBLISHED"
         r = requests.post(f"{GRAPH}/{page}/video_reels", data=data, timeout=120)
@@ -101,6 +106,27 @@ def post_reel(video_path, title, description, publish_at=None):
     except Exception as e:
         print(f"  Facebook Reel failed: {e}")
         return None, f"failed: {e}"
+
+
+def check():
+    """Confirm the token works for the Page. Returns (ok, text)."""
+    if not enabled():
+        return False, "FB_PAGE_ID / FB_PAGE_TOKEN secrets are missing"
+    page, token = os.environ["FB_PAGE_ID"].strip(), os.environ["FB_PAGE_TOKEN"].strip()
+    r = requests.get(f"{GRAPH}/{page}", params={"fields": "id,name,username,link,about,description,category,website,cover{source},picture{url,width}",
+                                               "access_token": token}, timeout=60)
+    if not r.ok:
+        return False, "token check failed: " + _err(r)
+    j = r.json()
+    lines = [f"Page '{j.get('name')}' (id {j.get('id')}) {j.get('link', '')}".strip(),
+             f"username: {j.get('username', '-')}",
+             f"category: {j.get('category', '-')}",
+             f"bio: {j.get('about', '-')}",
+             f"description: {(j.get('description') or '-')[:150]}",
+             f"website: {j.get('website', '-')}",
+             f"cover: {(j.get('cover') or {}).get('source', 'none')}",
+             f"picture: {(j.get('picture') or {}).get('data', {}).get('url', 'none')}"]
+    return True, "\n".join(lines)
 
 
 def reel_url(vid):

@@ -94,6 +94,8 @@ def main():
             if facebook.enabled():
                 msg += (f"\nFacebook Reel ({fb_state}): {facebook.reel_url(fb_id)}" if fb_id
                         else f"\nFacebook Reel {fb_state}")
+                if g.get("facebook_url"):
+                    msg += f"\nFacebook Page: {g['facebook_url']}"
             telegram(msg)
             telegram_video(video, msg)
         else:
