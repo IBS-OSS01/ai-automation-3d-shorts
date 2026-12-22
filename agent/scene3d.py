@@ -529,8 +529,9 @@ class World3D:
             sphere(f"ear{side}", 0.17, purple, loc=(side * 0.8, 0, 0.42), scale=(0.6, 1, 1), parent=self.head)
         self.mouth = []
         for i in range(7):
-            o = rounded_box(f"m{i}", (0.04, 0.03, 0.035), 0.015, cyan, segs=2, parent=self.head,
-                            loc=(-0.15 + i * 0.05, -0.53, 0.25))
+            # made at the origin, then moved: scaling a bar then grows it in place (it used to fly up the face)
+            o = rounded_box(f"m{i}", (0.04, 0.03, 0.035), 0.015, cyan, segs=2, parent=self.head)
+            o.location = (-0.15 + i * 0.05, -0.53, 0.25)
             self.mouth.append(o)
         bpy.ops.mesh.primitive_cylinder_add(radius=0.025, depth=0.35, location=(0, 0, 1.05))
         ant = obj_active()
@@ -753,5 +754,7 @@ if __name__ == "__main__":
         k, n_parts = (int(x) for x in args[args.index("--part") + 1].split("/"))
         todo = tl.get("frames3d") or list(range(int(tl["total"] * tl["fps"])))  # long videos: only Nexo frames
         only = todo[k::n_parts]
+    if tl.get("scene") == "sorter":  # machine explainers have their own set and cameras
+        from sorter3d import SorterWorld as World3D  # noqa: F811
     W3 = World3D(tl, res, samples)
     W3.render(out, only)

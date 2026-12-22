@@ -82,3 +82,9 @@ diagram / table / callout), checks length (1,500 to 2,200 words), the 15-word op
 hand-off to an existing video or playlist, and writes a trailer Short. Affiliate mentions appear only for real links
 in `growth.json`. `long_writer.description()` and `pinned_comment()` build the text; `samples/long_package_example.json`
 is a full example (Gemini routines, about 11 minutes).
+
+## Machine explainers (`agent/sorter3d.py`)
+A script with `"scene": "sorter"` renders in a 3D warehouse with a working cross-belt sorter instead of the studio. Each
+beat picks a camera with `"shot"` (hero, cell, scan, track, divert, slide, back, nexo, panel); `visual` still picks the
+2D overlay, and `"lead_in"` sets the seconds before the first word. The machine is our own generic design: never add a
+maker's logo or footage. To post `samples/sorter_cross_belt.json`, run "Daily 3D AI Short" by hand with it as the script.
