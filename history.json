@@ -161,6 +161,15 @@
         "robot_x": 0.0
       },
       "hook": null
+    },
+    {
+      "date": "2026-12-22",
+      "long": true,
+      "tutorial": true,
+      "title": "(first tutorial, restored)",
+      "topic": null,
+      "youtube_id": "cJQ9sahWSDQ",
+      "privacy": "private"
     }
   ]
 }

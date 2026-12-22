@@ -167,6 +167,4 @@ jobs:
         run: |
           git config user.name "nexo-bot"
           git config user.email "nexo-bot@users.noreply.github.com"
-          git add history.json insights.json 2>/dev/null || git add history.json
-          git commit -m "Add Short for $(date -u +%F)" || echo "nothing to save"
-          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          python3 tools/commit_state.py "Add Short for $(date -u +%F)" history.json insights.json
