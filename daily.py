@@ -74,6 +74,8 @@ def main():
             from agent.youtube import upload
             g = growth.load()
             title, desc, tags = growth.metadata(sc, g)
+            if sc.get("related_video"):  # trailer for a long video: send viewers to the full version
+                desc = f"Watch the full video: https://youtu.be/{sc['related_video']}\n\n{desc}"
             vid, privacy = upload(video, title, desc, tags, cfg, "en", a.slot, a.publish_at or None)
             entry.update(youtube_id=vid, privacy=privacy, comment_question=sc.get("comment_question"),
                          series=growth.series(sc, g))

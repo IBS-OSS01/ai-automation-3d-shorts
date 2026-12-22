@@ -716,6 +716,11 @@ class World3D:
         elif vis == "wide":  # pull back: whole set, card on top
             x, y, z = math.sin(t * 0.3) * 1.2, -13.8 + push * 0.5, 4.4
             tgt = (0, 0, 3.4)
+        elif vis == "nexo":  # long-video cutaway: Nexo on the left, text panel on the right (2D)
+            pi = ((seg or {}).get("point") or {}).get("interrupt")
+            punch = ease(lt / 0.25) * (1.6 if pi else 0.5)
+            x, y, z = self.rx + 0.4 + math.sin(t * 0.5) * 0.2, -9.0 + punch, 2.9
+            tgt = (self.rx + 1.9, 0, 2.5)
         elif vis in ("demo", "compare", "overlay"):  # Nexo small in the lower half, panel above
             x, y, z = self.rx * 0.5 + math.sin(t * 0.4) * 0.4, -12.5, 4.6
             tgt = (self.rx * 0.5, 0, 4.3)
@@ -746,6 +751,7 @@ if __name__ == "__main__":
     only = [int(x) for x in args[args.index("--only") + 1].split(",")] if "--only" in args else None
     if "--part" in args:  # k/N: render every N-th frame starting at k (for parallel GitHub jobs)
         k, n_parts = (int(x) for x in args[args.index("--part") + 1].split("/"))
-        only = list(range(k, int(tl["total"] * tl["fps"]), n_parts))
+        todo = tl.get("frames3d") or list(range(int(tl["total"] * tl["fps"])))  # long videos: only Nexo frames
+        only = todo[k::n_parts]
     W3 = World3D(tl, res, samples)
     W3.render(out, only)

@@ -63,6 +63,7 @@ themes and sets used most recently. Topics used in the last 20 videos are skippe
 - `trends.py` reads today's AI headlines (Google News RSS and Hacker News, no keys). About 1 in 4 Shorts is an
   "AI news, explained" Short built only from what a headline says; other Shorts may use them for a timely angle.
 - `tutorial.yml` makes a step-by-step tutorial every Monday, Wednesday and Friday (public 11 AM ET): one subject, 6 steps, each prompt shown on screen as a "copy this prompt" panel with a pause, and every prompt in the description. Topics are in `agent/tutorial_writer.py`; `samples/tutorial_emails.json` is a ready-made one.
+- `longform.yml` (`longform.py`, `agent/scenes2d.py`) makes the 10-15 minute videos on Mondays, Wednesdays and Fridays once `writer.write_long_package` exists: screen demos (labelled "Example screen"), workflow diagrams, comparison tables and callouts drawn in 2D, Nexo only in short 3D cutaways (only those frames go through Blender), chapters, a custom thumbnail, and a trailer Short queued for the next Short slot.
 - `keeper.yml` starts each Short when it is due and renews itself every ~5.5 hours, because GitHub cron alone skipped most runs. To stop all automatic posting, cancel the running "Schedule keeper" run and disable both workflows.
 - A daily "What's working" summary goes to Telegram with the 8 AM slot. Tune it in `config.json` under `learning`.
 

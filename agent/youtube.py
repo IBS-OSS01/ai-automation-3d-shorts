@@ -75,3 +75,15 @@ def upload(video_path, title, description, tags, cfg, lang, slot=0, publish_at=N
     shown = f"public at {publish_at} UTC" if publish_at else privacy
     print(f"  done: https://youtube.com/shorts/{vid} ({shown})")
     return vid, shown
+
+
+def set_thumbnail(video_id, path):
+    """Custom thumbnail (needs a phone-verified channel). Never fails the run."""
+    try:
+        yt = build("youtube", "v3", credentials=_creds(), cache_discovery=False)
+        yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(path, mimetype="image/png")).execute()
+        print("  thumbnail set")
+        return True
+    except Exception as e:
+        print("  thumbnail not set:", str(e)[:200])
+        return False
