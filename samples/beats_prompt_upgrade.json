@@ -1,0 +1,20 @@
+{
+  "title": "Stop using this weak ChatGPT prompt",
+  "topic": "weak vs strong prompts for emails",
+  "format": "beats",
+  "comment_keyword": "PROMPT",
+  "beats": [
+    {"say": "Stop typing write me an email. It ruins your output.", "visual": "closeup", "text": "STOP DOING THIS", "sfx": "bass"},
+    {"say": "Here's the weak prompt most people use.", "visual": "compare", "text": "Weak vs strong", "sfx": "whoosh",
+     "compare": {"left_label": "WEAK", "left": "Write me an email to my boss.", "right_label": "STRONG", "right": "Write a 90-word email to my boss asking to move Friday's meeting. Friendly, direct, one clear next step."}},
+    {"say": "The strong one gives length, goal, tone and a next step.", "visual": "overlay", "text": "Length. Goal. Tone.", "sfx": "pop"},
+    {"say": "Watch what happens when you paste it in.", "visual": "demo", "text": "Paste it in", "sfx": "click",
+     "demo": {"app": "ChatGPT", "typed": "Write a 90-word email to my boss asking to move Friday's meeting. Friendly, direct, one clear next step.", "reply": "Hi Sam, could we move Friday's meeting to Monday at 10? I'd like time to finish the report first. Does that work?"}},
+    {"say": "Short, clear, and ready to send.", "visual": "wide", "text": "Ready to send", "sfx": "ding"},
+    {"say": "Swap the goal and it works for any email.", "visual": "closeup", "text": "Works for any email", "sfx": "whoosh"},
+    {"say": "Always read it once before you hit send.", "visual": "overlay", "text": "Check before sending", "sfx": "pop"},
+    {"say": "Comment PROMPT and I'll pin the full template below.", "visual": "wide", "text": "Comment PROMPT", "sfx": "ding"}
+  ],
+  "description": "A weak prompt gives weak emails. Copy this strong prompt pattern.",
+  "tags": ["ChatGPT prompts", "email prompt"]
+}

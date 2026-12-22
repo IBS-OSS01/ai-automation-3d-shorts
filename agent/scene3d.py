@@ -547,16 +547,21 @@ class World3D:
 
     def cards(self):
         self.card_objs = []
-        cardm = mat_card("card", *self.th["card"])
-        rim = mat_emit("rim", CYAN, 5)
+        # high contrast (channel rule): dark navy panels, cyan rim, white / yellow / cyan text
+        cardm = mat_card("card", (0.010, 0.014, 0.034), (0.004, 0.006, 0.016))
+        rim = mat_emit("rim", (0.0, 0.79, 1.0, 1), 5)
         txt = mat_emit("txt", (1, 1, 1, 1), 4.0)
-        txt_cyan = mat_emit("txtc", CYAN, 4)
+        txt_cyan = mat_emit("txtc", (0.0, 0.79, 1.0, 1), 4)
+        txt_yel = mat_emit("txty", (1.0, 0.67, 0.003, 1), 4)
         badge = mat_plastic("badge", (*self.th["badge"], 1), rough=0.15, coat=1.0)
         red = mat_plastic("red", (0.85, 0.03, 0.08, 1), rough=0.2, coat=1.0)
-        pinkm = mat_plastic("pinkpanel", (*self.th["hook"], 1), rough=0.2, coat=1.0)
+        pinkm = cardm
         for seg in self.tl["segs"]:
+            vis = (seg.get("point") or {}).get("visual")
+            if vis and vis not in ("wide", "point"):
+                continue  # close-ups, demos, comparisons and punch-ins use 2D overlays instead of a 3D card
             root = empty("card_" + seg["kind"], (0, 0, 5.15))
-            if seg["kind"] == "point":
+            if seg["kind"] in ("point", "beat"):
                 p = seg["point"]
                 rounded_box("panel", (4.3, 0.18, 2.3), 0.3, cardm, segs=6, parent=root)
                 rounded_box("rimp", (4.42, 0.12, 2.42), 0.33, rim, segs=6, parent=root, loc=(0, 0.06, 0))
@@ -572,17 +577,20 @@ class World3D:
                 rounded_box("rimp", (4.52, 0.12, 2.72), 0.38, rim, segs=6, parent=root, loc=(0, 0.06, 0))
                 t = wrap(self.tl["title"].upper(), 16)
                 n = t.count("\n") + 1
-                text3d("ttl", t, 0.5 if n <= 3 else 0.42, txt, parent=root, loc=(0, -0.14, 0), font=self.font)
+                text3d("ttl", t, 0.5 if n <= 3 else 0.42, txt_yel, parent=root, loc=(0, -0.14, 0), font=self.font)
             else:
                 a, b = self.tl.get("cta", ["FOLLOW FOR", "DAILY AI TIPS"])
                 text3d("c1", a, 0.5, txt, parent=root, loc=(0, 0, 0.95), font=self.font)
                 text3d("c2", b, 0.68, txt_cyan, parent=root, loc=(0, 0, 0.15), font=self.font)
                 rounded_box("btn", (3.0, 0.3, 0.85), 0.42, red, segs=8, parent=root, loc=(0, 0, -0.9))
-                text3d("c3", "SUBSCRIBE", 0.45, txt, parent=root, loc=(0, -0.2, -0.92), font=self.font)
+                kw = self.tl.get("keyword")
+                lab = f"COMMENT {kw.upper()}"[:16] if kw else "SUBSCRIBE"
+                text3d("c3", lab, 0.45 if len(lab) <= 10 else 0.34, txt, parent=root, loc=(0, -0.2, -0.92), font=self.font)
             self.card_objs.append((seg, root))
 
     def camera(self):
         tgt = empty("target", (0, 0, 3.0 if self.wide else 3.15))
+        self.tgt, self.tgt_base = tgt, tuple(tgt.location)
         cd = bpy.data.cameras.new("cam")
         cd.lens = 50 if self.wide else 35
         cd.sensor_fit = "VERTICAL"
@@ -625,7 +633,7 @@ class World3D:
         squint = 0.0
         if kind == "hook":
             wave = ease(lt / 0.4) * (1 - ease((lt - 2.2) / 0.4))
-        elif kind == "point":
+        elif kind in ("point", "beat"):
             point = ease(lt / 0.3) * (1 - ease((lt - 1.4) / 0.4))
             look = point
         elif kind == "cta":
@@ -689,7 +697,7 @@ class World3D:
             root.location = (self.card_xz[0], 0, self.card_xz[1] + math.sin(t * 1.6) * 0.06)
         # camera drift + push-in on each point
         push = 0.0
-        if kind == "point":
+        if kind in ("point", "beat"):
             push = ease(lt / 0.8) * 0.9
         cam = self.look.get("camera", "drift")
         x, y, z = math.sin(t * 0.35) * 0.8, -10.5 + push, 3.6 + math.sin(t * 0.5) * 0.15
@@ -700,7 +708,19 @@ class World3D:
             z = 1.6 + math.sin(t * 0.5) * 0.1
         elif cam == "crane":
             z = 6.0 - 2.4 * ease(t / tl["total"])
-        self.cam.location = (x + (0 if self.wide else self.rx * 0.5), y, z)
+        tgt = self.tgt_base
+        vis = ((seg or {}).get("point") or {}).get("visual")
+        if vis == "closeup":  # hard cut to Nexo's face, slow push
+            x, y, z = self.rx + math.sin(t * 0.6) * 0.25, -6.6 + ease(lt / 2.5) * 0.6, 2.6
+            tgt = (self.rx, 0, 2.55)
+        elif vis == "wide":  # pull back: whole set, card on top
+            x, y, z = math.sin(t * 0.3) * 1.2, -13.8 + push * 0.5, 4.4
+            tgt = (0, 0, 3.4)
+        elif vis in ("demo", "compare", "overlay"):  # Nexo small in the lower half, panel above
+            x, y, z = self.rx * 0.5 + math.sin(t * 0.4) * 0.4, -12.5, 4.6
+            tgt = (self.rx * 0.5, 0, 4.3)
+        self.tgt.location = tgt
+        self.cam.location = (x + (0 if (self.wide or vis) else self.rx * 0.5), y, z)
 
     def render(self, outdir, only=None):
         os.makedirs(outdir, exist_ok=True)

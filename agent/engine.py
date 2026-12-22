@@ -504,8 +504,8 @@ def captions(c, words, t, y, max_w=None, cx=None):
         c.save()
         c.translate(x + wd / 2, y)
         c.scale(pop, pop)
-        if active:
-            c.set_source_rgba(*PINK, 0.95)
+        if active:  # high contrast: yellow box, dark text
+            c.set_source_rgba(1.0, 0.839, 0.039, 0.97)
             rrect(c, -wd / 2 - 14, -size * 0.85, wd + 28, size * 1.12, 18)
             c.fill()
         # outline
@@ -516,7 +516,13 @@ def captions(c, words, t, y, max_w=None, cx=None):
         c.set_source_rgb(0.05, 0.03, 0.12)
         c.set_line_width(10)
         c.stroke_preserve()
-        c.set_source_rgb(1, 1, 1) if not active else c.set_source_rgb(1, 1, 1)
+        if active:
+            c.new_path()
+            c.move_to(-wd / 2, 0)
+            c.text_path(g[0].upper())
+            c.set_source_rgb(0.043, 0.059, 0.098)
+        else:
+            c.set_source_rgb(1, 1, 1)
         c.fill()
         c.restore()
         x += wd + gap

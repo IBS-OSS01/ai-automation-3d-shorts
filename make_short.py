@@ -18,6 +18,7 @@ import numpy as np
 ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
 from agent import engine as E  # noqa: E402
+from agent import overlays as OV  # noqa: E402
 from make_sample import GAP, SR, music, read, tts, whoosh  # noqa: E402
 
 FPS = 24
@@ -27,9 +28,49 @@ def arg(name, default):
     return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else default
 
 
+def beat_lines(script):
+    """Beat-by-beat scripts (8-12 beats of 2-4 s): first beat is the hook, last is the ending."""
+    bs = [b for b in script["beats"] if (b.get("say") or "").strip()]
+    out = []
+    for i, b in enumerate(bs):
+        kind = "hook" if i == 0 else ("cta" if i == len(bs) - 1 else "beat")
+        p = dict(b)
+        p.setdefault("headline", b.get("text") or "")
+        p.setdefault("tag", b.get("tag") or "")
+        p.setdefault("hold", {"demo": 1.6, "compare": 0.9}.get(b.get("visual"), 0))  # time to read the panel
+        out.append((kind, b["say"], p))
+    return out
+
+
+def sfx(kind, n_sec=0.6):
+    """Short synthesised sound effects for beat changes."""
+    n = int(n_sec * SR)
+    tt = np.arange(n) / SR
+    rng = np.random.default_rng(len(kind))
+    if kind == "pop":
+        f = 900 * np.exp(-tt * 18) + 300
+        return 0.35 * np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-tt * 22)
+    if kind == "ding":
+        x = sum(np.sin(2 * np.pi * f * tt) * g for f, g in ((1318, 1), (2637, 0.35), (3951, 0.12)))
+        return 0.22 * x * np.exp(-tt * 5)
+    if kind == "bass":
+        f = 110 * np.exp(-tt * 3) + 38
+        x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.minimum(1, tt * 60) * np.exp(-tt * 2.2)
+        return 0.6 * np.tanh(1.6 * x)
+    if kind == "click":  # one key press
+        k = int(0.018 * SR)
+        x = np.zeros(n)
+        x[:k] = rng.standard_normal(k) * np.exp(-np.arange(k) / (0.003 * SR))
+        return 0.3 * x
+    return whoosh(n)
+
+
 def voice_and_timeline(script, work, mode, look=None):
-    lines = [("hook", script["hook"], None)] + [("point", p["say"], p) for p in script["points"]] + \
-            [("cta", script["cta"], None)]
+    if script.get("beats"):
+        lines = beat_lines(script)
+    else:
+        lines = [("hook", script["hook"], None)] + [("point", p["say"], p) for p in script["points"]] + \
+                [("cta", script["cta"], None)]
     t, segs, clips = 1.0, [], []  # 1 s for the robot to fly in
     for i, (kind, line, p) in enumerate(lines):
         wp = tts(line, os.path.join(work, f"v{i}.wav"), mode)
@@ -45,7 +86,7 @@ def voice_and_timeline(script, work, mode, look=None):
         i0 = int(s["t0"] * 30)
         e = s["env"][: len(env) - i0]
         env[i0:i0 + len(e)] = np.maximum(env[i0:i0 + len(e)], e)
-    tl = {"look": look, "aspect": script.get("aspect", "portrait"), "fps": FPS, "total": total, "title": script["title"], "cta": script.get("cta_card", ["FOLLOW FOR", "DAILY AI TIPS"]),
+    tl = {"look": look, "aspect": script.get("aspect", "portrait"), "fps": FPS, "total": total, "title": script["title"], "cta": script.get("cta_card", ["FOLLOW FOR", "DAILY AI TIPS"]), "keyword": script.get("comment_keyword"),
           "segs": [{k: v for k, v in s.items() if k in ("kind", "t0", "t1", "t_next", "point")} for s in segs],
           "env": [round(float(x), 3) for x in env]}
     with open(os.path.join(work, "timeline.json"), "w", encoding="utf-8") as f:
@@ -61,11 +102,27 @@ def voice_and_timeline(script, work, mode, look=None):
     duck = np.convolve(duck, np.ones(2400) / 2400, mode="same")
     from agent.looks import CHORDS
     mus = (music(total, chords=CHORDS[look["chords"]], beat=look["beat"]) if look else music(total)) * duck
+    def add(at, x):
+        i0 = max(0, int(at * SR))
+        if i0 < len(mus):
+            mus[i0:i0 + len(x)] += x[: len(mus) - i0]
+
     for s in segs:
-        if s["kind"] != "hook":
-            i0 = max(0, int((s["t0"] - 0.4) * SR))
-            w = whoosh(int(0.5 * SR))
-            mus[i0:i0 + len(w)] += w[: len(mus) - i0]
+        b = s["point"] or {}
+        kind = b.get("sfx")
+        if not kind:  # older scripts: a whoosh between lines
+            if s["kind"] != "hook":
+                add(s["t0"] - 0.4, whoosh(int(0.5 * SR)))
+            continue
+        add(s["t0"] - (0.35 if kind == "whoosh" else 0.02), sfx(kind, 0.5 if kind == "whoosh" else 0.9))
+        if b.get("visual") == "demo":  # keyboard clicks while the prompt types itself in
+            end = s.get("t_next", s["t1"] + 0.3)
+            t_type = max(0.6, (end - s["t0"]) * 0.55)
+            rng = np.random.default_rng(int(s["t0"] * 100))
+            tt = s["t0"] + 0.2
+            while tt < s["t0"] + 0.2 + t_type:
+                add(tt, sfx("click", 0.03) * rng.uniform(0.6, 1.0))
+                tt += rng.uniform(0.06, 0.13)
     final = voice + mus
     final = final / max(1.0, np.abs(final).max() * 1.05)
     ap = os.path.join(work, "mix.wav")
@@ -102,20 +159,20 @@ def prompt_panel(c, prompt, step, a):
     E.rrect(c, x, y, w, h, 28)
     c.set_source_rgba(0.04, 0.05, 0.1, 0.94 * a)
     c.fill_preserve()
-    c.set_source_rgba(*E.CYAN, 0.9 * a)
+    c.set_source_rgba(*OV.CYAN, 0.9 * a)
     c.set_line_width(4)
     c.stroke()
     E.rrect(c, x + pad, y + 30, 64, 44, 12)
-    c.set_source_rgba(*E.PINK, a)
+    c.set_source_rgba(*OV.YELLOW, a)
     c.fill()
     E.text(c, str(step), x + pad + 32, y + 64, 32, (1, 1, 1), a, shadow=False)
-    E.text(c, "COPY THIS PROMPT", x + pad + 86, y + 64, 32, E.CYAN, a, align="left", shadow=False)
+    E.text(c, "COPY THIS PROMPT", x + pad + 86, y + 64, 32, OV.CYAN, a, align="left", shadow=False)
     yy = y + 120 + lh * 0.7
     for ln in lines:
         xx = x + pad
         for wd in ln.split():
             hi = "[" in wd or "]" in wd
-            E.text(c, wd, xx, yy, size, E.PINK if hi else (1, 1, 1), a, align="left", shadow=False)
+            E.text(c, wd, xx, yy, size, OV.YELLOW if hi else (1, 1, 1), a, align="left", shadow=False)
             xx += E.text_w(c, wd + " ", size)
         yy += lh
     c.restore()
@@ -165,6 +222,8 @@ def composite(frames_dir, tl, words, audio, out_path):
         c.fill()
         seg = next((sg for sg in tl["segs"] if sg["t0"] - 0.3 <= t < sg.get("t_next", sg["t1"] + 0.3)), None)
         pr = (seg or {}).get("point") or {}
+        if pr.get("visual"):
+            OV.draw(c, seg, t)
         if pr.get("prompt"):
             fade_in = min(1, (t - seg["t0"] + 0.3) / 0.4)
             nxt = next((sg for sg in tl["segs"] if sg["t0"] > seg["t0"]), None)
