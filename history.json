@@ -245,6 +245,46 @@
       "facebook_state": "scheduled for 2026-12-22T13:00:00Z UTC",
       "instagram_id": "18086977148746900",
       "instagram_url": "https://www.instagram.com/reel/DhPntAVOptu/"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": 3,
+      "title": "Claude Quick Write: stop typing your emails",
+      "topic": "claude_quick_write.json",
+      "format": "builtin",
+      "look": {
+        "seed": 84103186,
+        "env": "city_night",
+        "theme": "ocean",
+        "set": "pillars",
+        "bits": "sphere",
+        "outfit": "cap",
+        "body": [
+          0.92,
+          0.94,
+          0.98
+        ],
+        "floor": "dots",
+        "camera": "low",
+        "chords": 0,
+        "beat": 0.479,
+        "robot_x": 0.0
+      },
+      "hook": "Stop typing your emails. Claude can now write while you talk.",
+      "asset": {
+        "kind": "prompt",
+        "title": "Talk-to-email prompt",
+        "text": "Turn what I say next into a clear email to [name]. Keep it under [80] words, friendly but professional. Put my one main ask in the last line, with a deadline if I mention one. Remove filler words like um, so and basically. Don't add facts I didn't say."
+      },
+      "featured_tool": "Claude",
+      "comment_keyword": "PROMPT",
+      "youtube_id": "ormF9_biC90",
+      "privacy": "public at 2026-12-22T21:00:00Z UTC",
+      "comment_question": "What message would you dictate first?",
+      "series": "Quick AI Tips",
+      "publish_at": "2026-12-22T21:00:00Z",
+      "facebook_id": "1533116215670067",
+      "facebook_state": "scheduled for 2026-12-22T21:00:00Z UTC"
     }
   ]
 }
