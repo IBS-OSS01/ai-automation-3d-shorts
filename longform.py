@@ -260,21 +260,27 @@ def main():
         from agent.youtube import set_thumbnail, upload
         ucfg = json.loads(json.dumps(cfg))
         ucfg["upload"]["publish_times"] = [cfg.get("tutorial", {}).get("publish_time", "11:00")]
-        asset = raw.get("asset") or {}
-        desc = raw.get("description", "")
-        if asset.get("text"):
-            desc += f"\n\nFree {asset.get('title', 'prompt sheet')}:\n{asset['text']}"
-        desc += f"\n\nChapters:\n{chapters_text(tl)}"
-        nv = raw.get("next_video_hint") or {}
-        if isinstance(nv, dict) and nv.get("youtube_id"):
-            desc += f"\n\nWatch next: {nv.get('title', '')} https://youtu.be/{nv['youtube_id']}"
-        if "AI" not in desc[-400:] or "disclos" not in desc.lower():
+        try:  # one description builder shared with the growth work, so the two can't drift
+            from agent import long_writer
+            desc = long_writer.description(raw, chapters_text(tl))
+        except (ImportError, AttributeError):
+            asset = raw.get("asset") or {}
+            desc = raw.get("description", "")
+            if asset.get("text"):
+                desc += f"\n\nFree {asset.get('title', 'prompt sheet')}:\n{asset['text']}"
+            desc += f"\n\nChapters:\n{chapters_text(tl)}"
+            nv = raw.get("next_video_hint") or {}
+            if isinstance(nv, dict) and nv.get("youtube_id"):
+                desc += f"\n\nWatch next: {nv.get('title', '')} https://youtu.be/{nv['youtube_id']}"
             desc += ("\n\nScreens shown are example mock-ups. Nexo is an animated AI host; script, voice and "
                      "visuals are made with AI tools.")
         tags = list(dict.fromkeys(raw.get("tags", []) + ["AI tutorial", "AI automation"]))[:15]
         vid, privacy = upload(video, title, desc[:4900], tags, ucfg, "en", 0)
         set_thumbnail(vid, thumb)
-        entry.update(youtube_id=vid, privacy=privacy)
+        entry.update(youtube_id=vid, privacy=privacy, asset=raw.get("asset"),
+                     comment_question=raw.get("comment_question"), featured_tool=raw.get("featured_tool"))
+        if privacy.startswith("public at "):
+            entry["publish_at"] = privacy.split()[2]  # comments.yml posts the first comment once it's public
         if raw.get("trailer"):  # queued for the next Short slot; links back to this video
             tr = dict(raw["trailer"])
             tr["related_video"] = vid
@@ -285,8 +291,8 @@ def main():
                 open(os.environ["GITHUB_OUTPUT"], "a").write(f"trailer=queue/trailer-{vid}.json\n")
         telegram(f"New long video ({privacy}): {title}\nEdit / publish in Studio: "
                  f"https://studio.youtube.com/video/{vid}/edit\nWatch: https://youtu.be/{vid}"
-                 + ("\nA 30-40 s trailer Short follows in the next Short slot. In Studio, set its Related video "
-                    "to this one (YouTube doesn't allow that through the API)." if raw.get("trailer") else ""))
+                 + ("\nA 30-40 s trailer Short follows in the next Short slot. Optional: in Studio, set its Related "
+                    "video to this one (YouTube doesn't allow that through the API)." if raw.get("trailer") else ""))
     else:
         telegram_video(video, f"Long video test render: {title}")
     hist["videos"].append(entry)
