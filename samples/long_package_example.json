@@ -835,6 +835,101 @@
       ]
     },
     {
+      "title": "Four mistakes to avoid",
+      "beats": [
+        {
+          "say": "Before you build your second routine, here are four mistakes I see all the time, and how to dodge each one.",
+          "visual": "callout",
+          "text": "4 MISTAKES",
+          "callout": {
+            "title": "Avoid these",
+            "body": "Vague jobs, no approval step, too much at once, never checking the output."
+          }
+        },
+        {
+          "say": "Mistake one is a vague job. 'Help me with email' gives you mush. 'List the five emails that need a reply today, oldest first' gives you something you can act on.",
+          "visual": "table",
+          "text": "VAGUE VS CLEAR",
+          "table": {
+            "columns": [
+              "Vague",
+              "Clear"
+            ],
+            "rows": [
+              [
+                "Help with email",
+                "List 5 emails needing a reply today"
+              ],
+              [
+                "Plan my week",
+                "Top 3 priorities from Monday's calendar"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Mistake two is skipping approvals. Anything that sends, deletes or books should always stop and ask you first. Drafts are fine. Sending on its own is not.",
+          "visual": "nexo",
+          "text": "ALWAYS ASK FIRST"
+        },
+        {
+          "say": "Mistake three is building six routines on day one. You won't know which one broke. Add one, run it for a week, then add the next.",
+          "visual": "diagram",
+          "text": "ONE AT A TIME",
+          "diagram": {
+            "nodes": [
+              "Build one",
+              "Run a week",
+              "Fix it",
+              "Add the next"
+            ],
+            "caption": "Grow slowly"
+          }
+        },
+        {
+          "say": "Mistake four is never reading the output. Skim every briefing for the first two weeks. If something is wrong, fix the prompt, not the result.",
+          "visual": "callout",
+          "text": "CHECK THE OUTPUT",
+          "callout": {
+            "title": "First two weeks",
+            "body": "Read every result. Fix the prompt when it is wrong."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Quick recap",
+      "beats": [
+        {
+          "say": "Let's recap the whole setup in under a minute, so you can pause here and build along.",
+          "visual": "nexo",
+          "text": "60 SECOND RECAP"
+        },
+        {
+          "say": "First, pick one small, repeating job. Second, write the prompt with the formula: when, what to read, what to make, and what to never do. Third, keep an approval step on anything that acts for you.",
+          "visual": "diagram",
+          "text": "THE THREE STEPS",
+          "diagram": {
+            "nodes": [
+              "Pick one job",
+              "Write the prompt",
+              "Keep approvals"
+            ],
+            "caption": "The whole system"
+          }
+        },
+        {
+          "say": "Then test it, read the first results, and tune the wording. The full prompt sheet with all six routines is free in the description and the pinned comment. Copy it, build your first routine tonight, and see how much calmer your Monday feels.",
+          "visual": "callout",
+          "text": "PROMPTS IN DESCRIPTION",
+          "callout": {
+            "title": "Free prompt sheet",
+            "body": "Six routines, ready to copy. Replace the [brackets]."
+          }
+        }
+      ]
+    },
+    {
       "title": "What to watch next",
       "beats": [
         {
