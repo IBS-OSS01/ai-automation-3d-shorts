@@ -15,7 +15,8 @@ GNEWS = "https://news.google.com/rss/search"
 QUERIES = ["artificial intelligence when:2d", "AI tool launch when:2d", "AI automation jobs when:2d",
            "robotics when:3d"]
 SKIP = re.compile(r"\b(stock|shares|earnings|price target|crypto|bitcoin|lawsuit|election|trump|biden|war|killed|"
-                  r"dies|death|suicide|porn|nsfw)\b", re.I)
+                  r"dies|death|suicide|porn|nsfw|health|medical|doctor\w*|patient\w*|hospital\w*|cancer|drug|fda|loan|invest\w*|tax|"
+                  r"lawyer|court|judge|sued|scam victims)\b", re.I)
 
 
 def _google_news(q, n=8):

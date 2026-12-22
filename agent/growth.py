@@ -57,7 +57,10 @@ def first_comment(sc, g=None):
     q = (sc.get("comment_question") or "").strip()
     if not q:
         return None
-    return f"{q} Tell me below, the best answers may become a future Short."
+    # just the question, no reward for answering (YouTube's fake engagement rules) and worded a bit differently
+    # each time so it never looks like copy-paste comment spam
+    lead = ["", "Quick question: ", "Over to you: ", "I'm curious: "][sum(map(ord, q)) % 4]
+    return lead + q
 
 
 def _creds():
