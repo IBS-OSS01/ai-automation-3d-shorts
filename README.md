@@ -62,4 +62,5 @@ themes and sets used most recently. Topics used in the last 20 videos are skippe
   Shorts takes a new angle on a topic that did well.
 - `trends.py` reads today's AI headlines (Google News RSS and Hacker News, no keys). About 1 in 4 Shorts is an
   "AI news, explained" Short built only from what a headline says; other Shorts may use them for a timely angle.
+- `keeper.yml` starts each Short when it is due and renews itself every ~5.5 hours, because GitHub cron alone skipped most runs. To stop all automatic posting, cancel the running "Schedule keeper" run and disable both workflows.
 - A daily "What's working" summary goes to Telegram with the 8 AM slot. Tune it in `config.json` under `learning`.

@@ -1,0 +1,53 @@
+name: Schedule keeper
+
+# GitHub runs cron schedules late or not at all on busy days (on 21 Dec it ran 2 of 18 hourly runs).
+# This workflow keeps itself alive instead: it checks every 15 minutes whether a Short is due, starts
+# the Daily workflow when one is, and after about 5.5 hours starts a fresh copy of itself.
+# Runs started with GITHUB_TOKEN via workflow_dispatch are allowed, and public repos have free minutes.
+# The cron below only restarts the chain if it ever stops.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 */2 * * *"
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: keeper
+  cancel-in-progress: false
+
+jobs:
+  keep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start each Short when it is due
+        run: |
+          END=$(( $(date +%s) + 330*60 ))
+          while [ "$(date +%s)" -lt "$END" ]; do
+            git pull -q || true
+            BUSY=$(gh api "repos/$REPO/actions/workflows/daily.yml/runs?per_page=20" \
+              --jq '[.workflow_runs[] | select(.status == "in_progress" or .status == "queued" or .status == "waiting")] | length' || echo 1)
+            if [ "$BUSY" = "0" ]; then
+              rm -f /tmp/due; GITHUB_OUTPUT=/tmp/due python3 tools/due_slot.py
+              if grep -q "skip=false" /tmp/due; then
+                SLOT=$(( $(grep '^slot=' /tmp/due | cut -d= -f2) + 1 ))
+                echo "$(date -u +%H:%M) starting the Daily workflow for slot $SLOT"
+                gh api -X POST "repos/$REPO/actions/workflows/daily.yml/dispatches" -f ref=main -f "inputs[slot]=$SLOT" || true
+                sleep 120
+              fi
+            else
+              echo "$(date -u +%H:%M) a Short is being made"
+            fi
+            sleep 900
+          done
+      - name: Hand over to a fresh copy
+        if: success() || failure()   # a manual Cancel stops the chain
+        run: gh api -X POST "repos/$REPO/actions/workflows/keeper.yml/dispatches" -f ref=main
