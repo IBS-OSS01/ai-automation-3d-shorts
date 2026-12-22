@@ -11,6 +11,8 @@ Instagram's API has no scheduling, so the Reel goes live when the run finishes.
 Limit: 100 API posts per account per 24 h.
 """
 import os
+import subprocess
+import tempfile
 import time
 
 import requests
@@ -54,8 +56,31 @@ def caption(text, hashtags=None):
     return (text.strip() + "\n\n" + tags)[:2200]
 
 
-def post_reel(video_path, text):
-    """Upload and publish a Reel. Returns (media_id, permalink_or_reason). Never raises."""
+def _reencode(path):
+    """Full re-encode to Instagram's safest format (H.264 high, yuv420p, 30 fps CFR, AAC 48 kHz stereo)."""
+    out = os.path.join(tempfile.mkdtemp(), "ig.mp4")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-c:v", "libx264", "-profile:v", "high",
+                    "-pix_fmt", "yuv420p", "-r", "30", "-g", "60", "-b:v", "6M", "-maxrate", "8M", "-bufsize", "16M",
+                    "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "128k", "-movflags", "+faststart", out], check=True)
+    return out
+
+
+def post_reel(video_path, text, attempts=2):
+    """Upload and publish a Reel. Returns (media_id, permalink_or_reason). Never raises.
+    If Instagram rejects the upload or processing (e.g. ProcessingFailedError), the next attempt uses a
+    new container and a fully re-encoded file."""
+    why = "not set up"
+    for n in range(attempts):
+        mid, why = _post_once(video_path if n == 0 else None, text, video_path)
+        if mid:
+            return mid, why
+        if "lookup failed" in why or "not set up" in why or "no Instagram" in why or "publish " in why:
+            break  # not a file problem; a retry won't help (and publish errors could duplicate)
+        print(f"  Instagram attempt {n + 1} failed, retrying with a re-encoded file")
+    return None, why
+
+
+def _post_once(ready_path, text, original):
     if not enabled():
         return None, "not set up"
     try:
@@ -69,7 +94,7 @@ def post_reel(video_path, text):
         if not r.ok:
             raise RuntimeError("container " + _err(r))
         cid = r.json()["id"]
-        path = _fb_ready(video_path)
+        path = ready_path and _fb_ready(ready_path) or _reencode(original)
         with open(path, "rb") as f:
             r = requests.post(f"https://rupload.facebook.com/ig-api-upload/{cid}", data=f,
                               headers={"Authorization": f"OAuth {token}", "offset": "0",
@@ -94,5 +119,5 @@ def post_reel(video_path, text):
         print(f"  Instagram Reel published: {link}")
         return mid, link
     except Exception as e:
-        print(f"  Instagram Reel failed: {e}")
+        print(f"  Instagram Reel attempt failed: {e}")
         return None, f"failed: {e}"
