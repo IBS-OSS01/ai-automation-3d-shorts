@@ -281,7 +281,7 @@ def main():
                      comment_question=raw.get("comment_question"), featured_tool=raw.get("featured_tool"))
         if privacy.startswith("public at "):
             entry["publish_at"] = privacy.split()[2]  # comments.yml posts the first comment once it's public
-        if raw.get("trailer"):  # queued for the next Short slot; links back to this video
+        if raw.get("trailer") and privacy.startswith("public"):  # next Short slot, links back (not for private tests)
             tr = dict(raw["trailer"])
             tr["related_video"] = vid
             os.makedirs(os.path.join(ROOT, "queue"), exist_ok=True)
