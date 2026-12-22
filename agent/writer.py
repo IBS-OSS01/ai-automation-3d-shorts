@@ -417,3 +417,22 @@ def write_long_script(cfg, past_titles, rng=random, recent=()):
                 print(f"  Gemini {model} failed (long): {e}")
         time.sleep(40 * (attempt + 1))
     raise RuntimeError(f"no long script this week: {last}")
+
+
+# ---------------------------------------------------------------- 10 to 15 minute long videos (Sandeep's rules L1-L6)
+def write_long_package(cfg, hist, rng=random, topic=None, pillar=None):
+    """Full long-video package (see agent/long_writer.py). Pillars rotate A tutorial, B comparison, C ROI workflow;
+    the topic is researched from today's AI headlines (niche + trending) unless one is given."""
+    from agent import long_writer, trends
+    vids = hist.get("videos", []) if isinstance(hist, dict) else list(hist)
+    longs = [v for v in vids if v.get("longform")]
+    pillar = pillar or "ABC"[len(longs) % 3]
+    past = [v["title"] for v in vids if v.get("title")]
+    heads = trends.headlines(limit=15)
+    why = "given"
+    if not topic:
+        topic, why = long_writer.pick_topic(cfg, pillar, past, heads, rng)
+    pkg = long_writer.write_long_package(cfg, past, topic, pillar, rng, recent=vids, headlines=heads)
+    pkg["topic_why"] = why
+    return pkg
+

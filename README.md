@@ -74,3 +74,11 @@ words) with a 12-word pattern-interrupt hook and ONE copy-paste `asset` (prompt,
 "Grab the full prompt in the description. Comment PROMPT if you want more prompts like this." The asset goes in the
 description at publish time and in the first comment (`.github/workflows/comments.yml` posts it hourly once the
 Short is public; pin it by hand). Affiliate lines appear only for tools listed in `growth.json` `affiliate_links`.
+
+## Long videos, 10 to 15 minutes (Sandeep's rules L1-L6, `agent/long_writer.py`)
+`writer.write_long_package(cfg, hist)` rotates pillars (A tutorial, B comparison, C business ROI workflow), picks a
+niche + trending topic from today's headlines, writes an outline and then each chapter as beats (nexo / screen /
+diagram / table / callout), checks length (1,500 to 2,200 words), the 15-word opening and visual changes, adds the
+hand-off to an existing video or playlist, and writes a trailer Short. Affiliate mentions appear only for real links
+in `growth.json`. `long_writer.description()` and `pinned_comment()` build the text; `samples/long_package_example.json`
+is a full example (Gemini routines, about 11 minutes).
