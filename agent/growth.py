@@ -29,7 +29,15 @@ def metadata(sc, g=None):
     title = sc["title"].strip()
     tags = list(dict.fromkeys([t.strip() for t in sc.get("tags", []) if t.strip()] + g.get("base_tags", [])))
     lines = [sc.get("description", "").strip()]
-    if sc.get("points"):
+    asset = sc.get("asset") or {}
+    if asset.get("text"):  # the copy-paste prompt / steps promised in the video, always here at publish time
+        label = {"prompt": "Copy-paste prompt", "workflow": "Steps", "before_after": "Template"}.get(asset.get("kind"),
+                                                                                                   "Copy this")
+        lines += ["", f"{label}{': ' + asset['title'] if asset.get('title') else ''}", asset["text"].strip()]
+    aff = affiliate(sc, g)
+    if aff:
+        lines += ["", aff]
+    if sc.get("points") and not asset.get("text"):
         lines.append("")
         lines.append("In this Short:")
         lines += [f"{p.get('tag') or '-'}. {p['headline']}" for p in sc["points"]]
@@ -53,8 +61,29 @@ def metadata(sc, g=None):
     return title[:100], desc[:4900], out
 
 
+def affiliate(sc, g=None):
+    """Affiliate line for the featured tool, only when Sandeep has added a real link for it in growth.json
+    ("affiliate_links": {"Make": "https://..."}). Never a placeholder. Always says it is an affiliate link."""
+    g = g if g is not None else load()
+    tool = (sc.get("featured_tool") or "").strip()
+    links = {k.lower(): v for k, v in (g.get("affiliate_links") or {}).items() if str(v).startswith("http")}
+    if not tool or tool.lower() not in links:
+        return None
+    return f"Try {tool}: {links[tool.lower()]} (affiliate link: I may earn a small commission at no extra cost to you)"
+
+
 def first_comment(sc, g=None):
     q = (sc.get("comment_question") or "").strip()
+    asset = sc.get("asset") or {}
+    if asset.get("text"):
+        # the asset itself, so the comment really holds what the video promised (pin it in YouTube Studio)
+        out = [f"{asset.get('title') or 'The prompt from the video'}:", asset["text"].strip()]
+        aff = affiliate(sc, g)
+        if aff:
+            out += ["", aff]
+        if q:
+            out += ["", q]
+        return "\n".join(out)[:9000]
     if not q:
         return None
     # just the question, no reward for answering (YouTube's fake engagement rules) and worded a bit differently
@@ -118,7 +147,7 @@ def post_pending_comments(videos, g=None, limit=6):
     now = dt.datetime.now(dt.timezone.utc)
     todo = []
     for v in videos:
-        if not v.get("youtube_id") or v.get("commented") or not v.get("comment_question"):
+        if not v.get("youtube_id") or v.get("commented") or not (v.get("comment_question") or v.get("asset")):
             continue
         at = v.get("publish_at")
         if at and dt.datetime.strptime(at, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc) > now:
@@ -134,6 +163,9 @@ def post_pending_comments(videos, g=None, limit=6):
     n = 0
     for v in todo[-limit:]:
         try:
+            if _has_own_comment(yt, v["youtube_id"]):  # another run already posted it
+                v["commented"] = True
+                continue
             yt.commentThreads().insert(part="snippet", body={"snippet": {
                 "videoId": v["youtube_id"],
                 "topLevelComment": {"snippet": {"textOriginal": first_comment(v, g)}}}}).execute()
@@ -146,6 +178,17 @@ def post_pending_comments(videos, g=None, limit=6):
                 break
     print(f"  growth: posted {n} first comments")
     return n
+
+
+_ME = {}
+
+
+def _has_own_comment(yt, video_id):
+    if "id" not in _ME:
+        _ME["id"] = yt.channels().list(part="id", mine=True).execute()["items"][0]["id"]
+    r = yt.commentThreads().list(part="snippet", videoId=video_id, maxResults=50, order="time").execute()
+    return any(t["snippet"]["topLevelComment"]["snippet"].get("authorChannelId", {}).get("value") == _ME["id"]
+               for t in r.get("items", []))
 
 
 def _why(e):

@@ -38,8 +38,40 @@ HOOK_RULES = """Hook and retention rules:
 """
 
 
+# Sandeep's standing Shorts rules (22 Dec 2026): zero-fluff hook, one copy-paste asset, 28-38 s, a beat every
+# 2-4 s with a changing visual, a comment-keyword ending, and the promised asset in the description and comment.
+SHORT_RULES = """Short rules (these replace the line-length rules above):
+- HOOK (beat 1): max 12 words. Start with a pattern interrupt, a bold true claim, a specific mistake or a direct
+  outcome, e.g. "Stop using this weak ChatGPT prompt. It ruins your output." Never open with a generic question
+  ("Did you know", "Think you need", "Have you ever"), "Hi", "Hey guys", "In this video", "Today" or the channel name.
+- ONE ASSET: the video delivers exactly one concrete thing people can use right now: an exact copy-paste prompt,
+  a specific tool workflow (numbered steps), or a real before vs after. Never vague advice. Whatever the format,
+  build it around that asset. Put the full asset in "asset.text" (max 600 characters; a prompt uses [brackets]
+  for the parts people fill in).
+- LENGTH: 7 to 11 beats, 80 to 105 spoken words in total (the fixed ending beat is added after yours).
+  Brisk and energetic, no filler words ("basically", "so", "actually", "really").
+- BEATS: each beat is 2 to 4 seconds: "say" 6 to 12 words. "visual" is one of closeup, wide, demo, compare,
+  overlay, point, and never the same visual twice in a row. Use at least one demo or compare beat.
+  "text" is the on-screen text, 3 to 6 words. "sfx" is one of whoosh, pop, click, ding, bass.
+  A demo beat adds "demo": {"app": a widely known tool, "typed": what is typed (max 200 chars),
+  "reply": a short believable answer (max 160 chars)}. A compare beat adds "compare": {"left_label": "WEAK" or
+  "BEFORE", "left": max 90 chars, "right_label": "STRONG" or "AFTER", "right": max 90 chars}.
+  A point beat adds "tag" (number as text) and "headline" (2 to 4 words).
+- HONEST: the title and hook promise only what the beats and the asset deliver. Demo replies must be realistic,
+  never claim exact numbers or results the tool did not show.
+- Your last beat loops back to the hook's idea so the video replays smoothly. Do NOT ask for likes, comments
+  or subscribes: a fixed ending beat with a comment keyword is added after yours.
+- "comment_keyword": one easy word in capitals linked to the asset (PROMPT, TEMPLATE, STEPS, WORKFLOW).
+- "comment_question": one short, easy question viewers can answer in a few words.
+- "title": under 55 characters, curiosity-driven but accurate, main keyword (tool, task or job) in the first
+  3 words, no emojis, no clickbait.
+- "featured_tool": the main tool used, or "".
+- "description": 2 SEO sentences with the main keyword. "tags": 8 search phrases people really type.
+"""
+
 NEWS_FORMAT = ("AI news, explained: take ONE headline from today's list and explain in plain words what it means "
-               "for normal people or small businesses, plus one thing they can do about it")
+               "for normal people or small businesses, plus one copy-paste prompt or exact steps to try it today. Prefer "
+               "a niche, practical feature launch over big-company drama")
 
 
 # The ending every video gets, Shorts and long videos alike (Sandeep's ask: like, share, comment, and subscribe
@@ -92,22 +124,77 @@ def _learned(insights, headlines, fmt):
 
 def _prompt(fmt, topic, past, extra=""):
     avoid = "; ".join(past[-40:]) or "none"
-    return f"""You write scripts for a 20 to 35 second YouTube Short on the channel "AI and Automation".
-A friendly 3D robot host named Nexo speaks every line.
+    return f"""You are the executive producer, viral scriptwriter and retention editor for the YouTube Shorts
+channel "AI and Automation" (@AInAutomate). Write a 28 to 38 second Short. A friendly 3D robot host named Nexo
+speaks every line.
 
 Format: {fmt}
 Topic: {topic}
 Do not repeat these earlier titles: {avoid}
 
 {RULES}
-{HOOK_RULES}
+{SHORT_RULES}
 {extra}
 
 Return ONLY JSON in this shape:
-{{"title": "...", "hook": "...", "points": [{{"tag": "1", "headline": "...", "say": "..."}}],
-  "cta": "one line that loops back to the hook", "description": "2 sentence YouTube description with the main keyword",
-  "comment_question": "...", "tags": ["8 short search tags"]}}
-Use exactly 3 points."""
+{{"title": "...", "featured_tool": "ChatGPT",
+  "asset": {{"kind": "prompt", "title": "short name of the asset", "text": "the full copy-paste prompt"}},
+  "beats": [{{"say": "...", "visual": "closeup", "text": "...", "sfx": "whoosh"}},
+            {{"say": "...", "visual": "compare", "text": "...", "sfx": "pop",
+              "compare": {{"left_label": "WEAK", "left": "...", "right_label": "STRONG", "right": "..."}}}},
+            {{"say": "...", "visual": "demo", "text": "...", "sfx": "click",
+              "demo": {{"app": "ChatGPT", "typed": "...", "reply": "..."}}}}],
+  "comment_keyword": "PROMPT", "comment_question": "...",
+  "description": "...", "tags": ["..."]}}"""
+
+
+VISUALS = {"closeup", "wide", "demo", "compare", "overlay", "point"}
+SFX = {"whoosh", "pop", "click", "ding", "bass"}
+GENERIC_OPEN = re.compile(r"^\s*(did you know|think you|have you ever|ever wonder|hi\b|hey\b|hello|in this video|"
+                          r"today\b|welcome)", re.I)
+ENDINGS = {
+    "prompt": "Grab the full prompt in the description. Comment {kw} if you want more prompts like this.",
+    "workflow": "All the steps are in the description. Comment {kw} if you want more workflows like this.",
+    "before_after": "The full template is in the description. Comment {kw} if you want more like this.",
+}
+
+
+def _beats(d):
+    """Check a beat-by-beat script, add the fixed comment-keyword ending, and fill hook/points/cta so the
+    older card renderer still works. Raises ValueError when the script breaks the rules."""
+    beats = [b for b in d.get("beats", []) if isinstance(b, dict) and b.get("say")]
+    if not 6 <= len(beats) <= 12:
+        raise ValueError(f"{len(beats)} beats")
+    asset = d.get("asset") or {}
+    if not (asset.get("text") or "").strip():
+        raise ValueError("no copy-paste asset")
+    if len(beats[0]["say"].split()) > 13 or GENERIC_OPEN.search(beats[0]["say"]):
+        raise ValueError(f"weak hook: {beats[0]['say']}")
+    words = sum(len(b["say"].split()) for b in beats)
+    if not 65 <= words <= 125:
+        raise ValueError(f"{words} spoken words")
+    last = None
+    for b in beats:
+        v = b.get("visual") if b.get("visual") in VISUALS else "wide"
+        if v == "demo" and not (b.get("demo") or {}).get("typed"):
+            v = "overlay"
+        if v == "compare" and not (b.get("compare") or {}).get("right"):
+            v = "overlay"
+        if v == last:
+            v = "closeup" if v != "closeup" else "wide"
+        b["visual"], last = v, v
+        b["sfx"] = b.get("sfx") if b.get("sfx") in SFX else "whoosh"
+        b["text"] = " ".join(str(b.get("text") or b["say"]).split()[:6])
+    kw = re.sub(r"[^A-Z]", "", str(d.get("comment_keyword") or "").upper())[:12] or "PROMPT"
+    kind = asset.get("kind") if asset.get("kind") in ENDINGS else "prompt"
+    end = {"say": ENDINGS[kind].format(kw=kw), "visual": "overlay" if last != "overlay" else "closeup",
+           "text": f'COMMENT "{kw}"', "sfx": "ding", "end": True}
+    beats.append(end)
+    d.update(beats=beats, comment_keyword=kw, asset=dict(asset, kind=kind), hook=beats[0]["say"], cta=end["say"],
+             cta_card=[f'COMMENT "{kw}"', "PROMPT BELOW" if kind == "prompt" else "STEPS BELOW"])
+    d["points"] = [{"tag": b.get("tag", ""), "headline": b.get("headline") or b["text"], "say": b["say"]}
+                   for b in beats[1:-1]]
+    return d
 
 
 def _json(text):
@@ -115,6 +202,13 @@ def _json(text):
     if not m:
         raise ValueError("no JSON")
     d = json.loads(m.group(0))
+    if d.get("beats"):
+        if not d.get("title"):
+            raise ValueError("no title")
+        d["title"] = d["title"].strip()[:60]
+        d.setdefault("description", d["title"])
+        d.setdefault("tags", [])
+        return _beats(d)
     pts = [p for p in d.get("points", []) if p.get("say") and p.get("headline")]
     if len(pts) < 2 or not d.get("title") or not d.get("hook"):
         raise ValueError("incomplete script")
@@ -218,8 +312,9 @@ def write_script(cfg, past_titles, rng=random, recent=(), insights=None, headlin
                 ask = (prompt + f"\n\nYour draft \"{sc['title']}\" was too close to our earlier Short \"{twin}\". "
                        "Write a clearly different angle, hook and points.")
                 raise ValueError(f"too similar to: {twin}")
-            sc.update(source=src, format=fmt, topic=topic, cta=end_cta(sc.get("cta"), "short", rng),
-                      cta_card=END_CARD["short"])
+            sc.update(source=src, format=fmt, topic=topic)
+            if not sc.get("beats"):  # old-style script: keep the PR 6 ending
+                sc.update(cta=end_cta(sc.get("cta"), "short", rng), cta_card=END_CARD["short"])
             print(f"  script from {src}: {sc['title']}")
             return sc
         except Exception as e:
@@ -230,6 +325,8 @@ def write_script(cfg, past_titles, rng=random, recent=(), insights=None, headlin
     for path in sorted(glob.glob(os.path.join(os.path.dirname(__file__), "..", "samples", "*.json"))):
         sc = json.load(open(path, encoding="utf-8"))
         if sc["title"].lower() not in used:
+            if sc.get("beats") and not sc["beats"][-1].get("end"):
+                sc = _beats(sc)
             sc.update(source="builtin", format="builtin", topic=os.path.basename(path),
                       cta=end_cta(sc.get("cta"), "short", rng), cta_card=END_CARD["short"])
             print(f"  using ready-made script: {sc['title']}")
