@@ -44,6 +44,9 @@ jobs:
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_APP_ID: ${{ secrets.FB_APP_ID }}
+          FB_APP_SECRET: ${{ secrets.FB_APP_SECRET }}
           FB_DRAFT: ${{ inputs.fb_draft }}
         run: |
           if [ -z "$FB_PAGE_ID" ]; then echo "result=Facebook: not set up" >> "$GITHUB_OUTPUT"; exit 0; fi
@@ -54,7 +57,7 @@ jobs:
           import sys; sys.path.insert(0, '.')
           from agent import facebook as fb
           ok, info = fb.check()
-          msg = 'Facebook: ' + info
+          msg = 'Facebook: ' + info + chr(10) + fb.token_status()[1]
           from agent import instagram
           msg += chr(10) + 'Instagram: ' + instagram.check()[1]
           if ok and __import__('os').environ.get('FB_DRAFT') == 'true':

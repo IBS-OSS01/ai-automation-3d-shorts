@@ -129,5 +129,60 @@ def check():
     return True, "\n".join(lines)
 
 
+NEEDED_SCOPES = {"pages_manage_posts", "pages_read_engagement", "instagram_basic", "instagram_content_publish"}
+
+
+def token_status(warn_days=14):
+    """Health of FB_PAGE_TOKEN without ever printing it. Returns (level, text), level 'ok', 'warn' or 'fail'.
+
+    Checks with Meta's debug_token: still valid, never-expiring (expires_at 0), Page type, scopes, and
+    the separate 90-day "data access" clock (data_access_expires_at). Meta lists pages_manage_posts as a
+    permission that doesn't lapse, but reading data (e.g. instagram_basic for the Instagram account lookup)
+    can stop when data access expires, so we warn before that date too.
+    Uses FB_APP_ID + FB_APP_SECRET for the check when set, otherwise the Page token itself.
+    """
+    if not enabled():
+        return "ok", "Facebook not set up"
+    token = os.environ["FB_PAGE_TOKEN"].strip()
+    app_id, app_secret = os.environ.get("FB_APP_ID", "").strip(), os.environ.get("FB_APP_SECRET", "").strip()
+    checker = f"{app_id}|{app_secret}" if app_id and app_secret else token
+    try:
+        r = requests.get(f"{GRAPH}/debug_token", params={"input_token": token, "access_token": checker}, timeout=60)
+    except Exception as e:
+        return "warn", f"Facebook token check could not run: {e.__class__.__name__}"
+    if not r.ok:
+        return "fail", "Facebook token no longer works: " + _err(r)
+    d = r.json().get("data", {})
+    if not d.get("is_valid"):
+        why = (d.get("error") or {}).get("message", "invalid")
+        return "fail", f"Facebook token no longer works: {why}"
+    now, day = time.time(), 86400
+    problems, level = [], "ok"
+    exp = int(d.get("expires_at") or 0)
+    if exp:
+        left = (exp - now) / day
+        when = time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime(exp))
+        problems.append(f"token is short-lived and expires {when} ({left:.1f} days). "
+                        "Make a non-expiring one with get_facebook_token.py")
+        level = "fail" if left < 3 else "warn"
+    dax = int(d.get("data_access_expires_at") or 0)
+    if dax and (dax - now) / day < warn_days:
+        when = time.strftime("%Y-%m-%d", time.gmtime(dax))
+        problems.append(f"Meta's 90-day data access ends {when}: re-run get_facebook_token.py before then "
+                        "(Instagram lookups can stop; setting the IG_USER_ID secret avoids that lookup)")
+        level = "fail" if (dax - now) / day < 2 else max(level, "warn", key=["ok", "warn", "fail"].index)
+    if d.get("type") and d["type"] != "PAGE":
+        problems.append(f"token type is {d['type']}, not PAGE")
+        level = max(level, "warn", key=["ok", "warn", "fail"].index)
+    missing = NEEDED_SCOPES - set(d.get("scopes") or [])
+    if d.get("scopes") is not None and missing:
+        problems.append("missing permissions: " + ", ".join(sorted(missing)))
+        level = max(level, "warn", key=["ok", "warn", "fail"].index)
+    if not problems:
+        dtxt = time.strftime("%Y-%m-%d", time.gmtime(dax)) if dax else "n/a"
+        return "ok", f"Facebook token OK (never expires; data access until {dtxt})"
+    return level, "Facebook token " + ("PROBLEM" if level == "fail" else "warning") + ": " + "; ".join(problems)
+
+
 def reel_url(vid):
     return f"https://www.facebook.com/reel/{vid}"

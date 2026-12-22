@@ -84,6 +84,8 @@ def main():
             elif a.publish_at and privacy == "public":
                 entry["publish_at"] = a.publish_at  # posted at once; still marks the slot as done
             from agent import facebook
+            tok_level, tok_info = facebook.token_status()
+            print(" ", tok_info)
             fb_id, fb_state = facebook.post_reel(video, title, facebook.caption(title, desc, g.get("fb_hashtags")),
                                                  entry.get("publish_at"))
             if fb_id:
@@ -107,6 +109,8 @@ def main():
                 msg += (f"\nInstagram Reel: {ig_info}" if ig_id else f"\nInstagram Reel {ig_info}")
                 if g.get("facebook_url"):
                     msg += f"\nFacebook Page: {g['facebook_url']}"
+                if tok_level == "fail" or (tok_level == "warn" and a.slot == 0):  # warnings once a day
+                    msg += ("\n\n⚠️ " if tok_level == "warn" else "\n\n🚨 ") + tok_info
             telegram(msg)
             telegram_video(video, msg)
         else:
