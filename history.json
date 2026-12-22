@@ -170,6 +170,20 @@
       "topic": null,
       "youtube_id": "cJQ9sahWSDQ",
       "privacy": "private"
+    },
+    {
+      "date": "2026-12-22",
+      "long": true,
+      "longform": true,
+      "tutorial": true,
+      "title": "Gemini Routines: Automate Your Monday in 10 Minutes",
+      "titles": [
+        "Gemini Routines: Automate Your Monday in 10 Minutes",
+        "Your First Gemini Agent Routine (Google Workspace)",
+        "Stop Starting Monday in Your Inbox: Gemini Routines"
+      ],
+      "topic": "Gemini agent routines in Google Workspace: an automatic Monday briefing",
+      "pillar": "C"
     }
   ]
 }
