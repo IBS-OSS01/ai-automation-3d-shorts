@@ -184,6 +184,29 @@
       ],
       "topic": "Gemini agent routines in Google Workspace: an automatic Monday briefing",
       "pillar": "C"
+    },
+    {
+      "date": "2026-12-22",
+      "long": true,
+      "longform": true,
+      "tutorial": true,
+      "title": "Gemini Routines: Automate Your Monday in 10 Minutes",
+      "titles": [
+        "Gemini Routines: Automate Your Monday in 10 Minutes",
+        "Your First Gemini Agent Routine (Google Workspace)",
+        "Stop Starting Monday in Your Inbox: Gemini Routines"
+      ],
+      "topic": "Gemini agent routines in Google Workspace: an automatic Monday briefing",
+      "pillar": "C",
+      "youtube_id": "Xkx4gHC6Mz0",
+      "privacy": "private",
+      "asset": {
+        "kind": "prompt_sheet",
+        "title": "6 Gemini routines to copy",
+        "text": "1) Monday briefing\nEvery Monday at 7 AM [time zone], look at my Gmail from the last 7 days and my calendar for this week. Create a Google Doc named \"Monday briefing [date]\" with 3 sections: emails from [client domain or people] I haven't answered (oldest first, with subject, sender and link), this week's meetings with one prep note each, and anything overdue. Ignore newsletters, receipts and automated emails. Never send, delete or reply to anything. Only draft.\n\n2) Friday wins\nEvery Friday at 4 PM, list what I finished this week based on my sent emails and calendar, as 5 to 10 bullets in a Doc named \"Weekly wins [date]\". Never send anything.\n\n3) Invoice tidy-up\nWhen an email with an invoice attachment arrives, save the attachment to my Drive folder \"[Invoices folder]\" and add a row with sender, date and amount to the sheet \"[Invoice log]\". Never pay, reply or delete.\n\n4) Meeting prep\nThe evening before each meeting with [client domain], create a one-page Doc with the last 3 emails with that person, open questions, and 3 suggested talking points. Never contact anyone.\n\n5) Follow-up drafts\nAfter each meeting with [client domain], draft a follow-up email with a thank-you, the agreed next steps and dates. Save it as a draft only. Never send.\n\n6) Inbox zero helper\nEvery weekday at 8 AM, draft replies to the 3 oldest unanswered emails from [client domain]. Keep each under 100 words, friendly and clear. Save as drafts only. Never send."
+      },
+      "comment_question": "Which weekly job would you hand to a routine first?",
+      "featured_tool": "Google Workspace"
     }
   ]
 }
