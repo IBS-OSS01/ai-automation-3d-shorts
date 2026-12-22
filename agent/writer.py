@@ -11,7 +11,9 @@ RULES = """Rules:
 - Accuracy first: only state things that are well known and true today. No made up numbers, dates,
   prices, product launches or quotes. Name real tools only when they are widely known (for example
   ChatGPT, Gemini, Claude, Copilot, Zapier, Make, Canva, Notion) and only for what they really do.
-- No promises of money or guaranteed results, no medical, legal or financial advice, no politics.
+- No promises of money or guaranteed results, no politics. Nexo is an AI host, so never talk about medical,
+  health, legal, tax, investing or other money advice at all (YouTube does not allow AI personas on these).
+- Nothing shocking, scary or upsetting made up to get views. No fake urgency.
 - Spoken lines are short: hook max 18 words, each point "say" max 28 words, cta max 12 words.
 - "headline" is 2 to 4 words for the 3D card. "tag" is the point number as text ("1", "2", "3"),
   or "" when the format is not a list.
@@ -155,6 +157,20 @@ def _pollinations(cfg, prompt):
     return _json(r.json()["choices"][0]["message"]["content"]), "pollinations"
 
 
+def _words(text):
+    return {w for w in re.findall(r"[a-z0-9]+", (text or "").lower()) if len(w) > 3}
+
+
+def _too_similar(sc, recent, n=40, limit=0.5):
+    """Title of a recent Short whose title + hook share too many words with this draft, else None."""
+    mine = _words(sc.get("title", "") + " " + sc.get("hook", ""))
+    for v in list(recent)[-n:]:
+        other = _words(v.get("title", "") + " " + v.get("hook", ""))
+        if mine and other and len(mine & other) / len(mine | other) > limit:
+            return v.get("title")
+    return None
+
+
 def _weighted(rng, items, weights):
     total = sum(weights)
     x = rng.random() * total
@@ -191,11 +207,17 @@ def write_script(cfg, past_titles, rng=random, recent=(), insights=None, headlin
             topic = f"a new, different angle on a topic that did well for us: {rng.choice(good)}"
     print(f"  format: {fmt.split(':')[0]} | topic: {topic}")
     prompt = _prompt(fmt, topic, past_titles, _learned(insights, headlines, fmt))
-    for fn in (_gemini, _pollinations):
+    ask = prompt
+    for fn in (_gemini, _gemini, _pollinations):
         try:
-            sc, src = fn(cfg, prompt)
+            sc, src = fn(cfg, ask)
             if sc["title"].strip().lower() in {t.lower() for t in past_titles}:
                 raise ValueError("repeated title")
+            twin = _too_similar(sc, recent)
+            if twin:  # YouTube's spam policy: no high volumes of similar content with minimal changes
+                ask = (prompt + f"\n\nYour draft \"{sc['title']}\" was too close to our earlier Short \"{twin}\". "
+                       "Write a clearly different angle, hook and points.")
+                raise ValueError(f"too similar to: {twin}")
             sc.update(source=src, format=fmt, topic=topic, cta=end_cta(sc.get("cta"), "short", rng),
                       cta_card=END_CARD["short"])
             print(f"  script from {src}: {sc['title']}")
