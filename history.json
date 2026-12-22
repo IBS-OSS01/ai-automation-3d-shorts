@@ -135,6 +135,32 @@
       "comment_question": "What app would you build first?",
       "series": "AI Myth vs Fact",
       "publish_at": "2026-12-22T05:00:00Z"
+    },
+    {
+      "date": "2026-12-22",
+      "slot": 2,
+      "title": "Stop using this weak ChatGPT prompt",
+      "topic": "weak vs strong prompts for emails",
+      "format": "beats",
+      "look": {
+        "seed": 88855270,
+        "env": "server_room",
+        "theme": "sunset",
+        "set": "rings",
+        "bits": "sphere",
+        "outfit": "bowtie",
+        "body": [
+          1.0,
+          0.8,
+          0.88
+        ],
+        "floor": "dots",
+        "camera": "low",
+        "chords": 3,
+        "beat": 0.59,
+        "robot_x": 0.0
+      },
+      "hook": null
     }
   ]
 }
