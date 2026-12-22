@@ -12,7 +12,7 @@ RULES = """Rules:
   prices, product launches or quotes. Name real tools only when they are widely known (for example
   ChatGPT, Gemini, Claude, Copilot, Zapier, Make, Canva, Notion) and only for what they really do.
 - No promises of money or guaranteed results, no medical, legal or financial advice, no politics.
-- Spoken lines are short: hook max 18 words, each point "say" max 28 words, cta max 10 words.
+- Spoken lines are short: hook max 18 words, each point "say" max 28 words, cta max 12 words.
 - "headline" is 2 to 4 words for the 3D card. "tag" is the point number as text ("1", "2", "3"),
   or "" when the format is not a list.
 - The title is max 45 characters, catchy, no clickbait lies, no emojis.
@@ -26,8 +26,8 @@ HOOK_RULES = """Hook and retention rules:
 - The hook must be honest: the points must fully deliver what the hook and title promise.
 - Every point gives one concrete, usable thing (a tool, a step, a phrase to type). No filler or vague advice.
 - Order the points so the most surprising or useful one comes last, so people watch to the end.
-- The cta is one short line that loops back to the hook's idea so the video replays smoothly, and asks to
-  follow. Never invent a "part 2" unless it exists.
+- The cta is one short line that loops back to the hook's idea so the video replays smoothly. Do not ask for
+  likes, shares or subscribes in it (a fixed ending with that ask is added after it). Never invent a "part 2".
 - The title is what a person would type in YouTube search, or a clear curiosity line that the video answers.
   Put the main keyword (tool name, job or task) in the first 3 words.
 - "comment_question" is one short, easy question viewers can answer in a few words in the comments
@@ -38,6 +38,32 @@ HOOK_RULES = """Hook and retention rules:
 
 NEWS_FORMAT = ("AI news, explained: take ONE headline from today's list and explain in plain words what it means "
                "for normal people or small businesses, plus one thing they can do about it")
+
+
+# The ending every video gets, Shorts and long videos alike (Sandeep's ask: like, share, comment, and subscribe
+# if they liked it and don't want to miss the next update). Other video types should call end_cta() too.
+END_ASKS = {
+    "short": [
+        "If this helped, hit like, share it with a friend, and comment below. Subscribe so you never miss the next AI update!",
+        "Like this if it helped, share it with someone who needs it, and tell me in the comments. Subscribe so you don't miss the next one!",
+        "Found it useful? Like, share and comment. And subscribe so the next AI update comes straight to you!",
+    ],
+    "long": [
+        "If this video helped you, please like it, share it with a friend or your team, and drop your answer in the comments. "
+        "And if you don't want to miss the next AI update, subscribe and turn on notifications.",
+        "If you got value from this, give it a like, share it with someone who would use it, and tell me in the comments. "
+        "Subscribe so you never miss the next AI update.",
+    ],
+}
+END_CARD = {"short": ["LIKE & SHARE", "COMMENT BELOW"], "long": ["LIKE & SHARE", "COMMENT BELOW"]}  # + SUBSCRIBE button
+
+
+def end_cta(lead="", kind="short", rng=random):
+    """The video's last spoken line: the script's own closing line (if any) plus the standard ask."""
+    lead = re.sub(r"\s*(please\s+)?(follow|subscribe|like|share)\b.*$", "", (lead or "").strip(), flags=re.I).strip()
+    if lead and lead[-1] not in ".!?":
+        lead += "."
+    return (lead + " " if lead else "") + rng.choice(END_ASKS[kind])
 
 
 def _learned(insights, headlines, fmt):
@@ -77,7 +103,7 @@ Do not repeat these earlier titles: {avoid}
 
 Return ONLY JSON in this shape:
 {{"title": "...", "hook": "...", "points": [{{"tag": "1", "headline": "...", "say": "..."}}],
-  "cta": "Follow for daily AI tricks!", "description": "2 sentence YouTube description with the main keyword",
+  "cta": "one line that loops back to the hook", "description": "2 sentence YouTube description with the main keyword",
   "comment_question": "...", "tags": ["8 short search tags"]}}
 Use exactly 3 points."""
 
@@ -170,7 +196,8 @@ def write_script(cfg, past_titles, rng=random, recent=(), insights=None, headlin
             sc, src = fn(cfg, prompt)
             if sc["title"].strip().lower() in {t.lower() for t in past_titles}:
                 raise ValueError("repeated title")
-            sc.update(source=src, format=fmt, topic=topic)
+            sc.update(source=src, format=fmt, topic=topic, cta=end_cta(sc.get("cta"), "short", rng),
+                      cta_card=END_CARD["short"])
             print(f"  script from {src}: {sc['title']}")
             return sc
         except Exception as e:
@@ -181,7 +208,8 @@ def write_script(cfg, past_titles, rng=random, recent=(), insights=None, headlin
     for path in sorted(glob.glob(os.path.join(os.path.dirname(__file__), "..", "samples", "*.json"))):
         sc = json.load(open(path, encoding="utf-8"))
         if sc["title"].lower() not in used:
-            sc.update(source="builtin", format="builtin", topic=os.path.basename(path))
+            sc.update(source="builtin", format="builtin", topic=os.path.basename(path),
+                      cta=end_cta(sc.get("cta"), "short", rng), cta_card=END_CARD["short"])
             print(f"  using ready-made script: {sc['title']}")
             return sc
     raise RuntimeError("no script writer worked today and all ready-made scripts are used")
@@ -216,7 +244,8 @@ Long video rules (these replace the length rules above):
 - Exactly 5 chapters. Each chapter has a short title (2 to 4 words) and 5 lines.
 - Each line has "say" (1 or 2 sentences, max 32 words) and "headline" (2 to 4 words for the 3D card).
 - Chapter 5 is a quick recap plus one action the viewer can take today.
-- The outro (max 25 words) asks a question for the comments and invites people to subscribe.
+- The outro (max 20 words) asks one easy question for the comments. Do not ask for likes, shares or subscribes
+  (a fixed ending with that ask is added after it).
 - Title max 60 characters.
 
 Return ONLY JSON:
@@ -233,7 +262,7 @@ def to_points(long_sc):
             pts.append({"tag": str(ci) if li == 0 else "", "headline": ch["title"] if li == 0 else ln["headline"],
                         "say": ln["say"], "chapter": ci if li == 0 else None, "chapter_title": ch["title"]})
     return {"title": long_sc["title"], "hook": long_sc["hook"], "points": pts, "cta": long_sc["outro"],
-            "cta_card": ["COMMENT BELOW", "AND SUBSCRIBE"], "description": long_sc.get("description", ""),
+            "cta_card": END_CARD["long"], "description": long_sc.get("description", ""),
             "tags": long_sc.get("tags", [])}
 
 
@@ -260,7 +289,7 @@ def write_long_script(cfg, past_titles, rng=random, recent=()):
                 if len(chs) < 4 or not d.get("title") or not d.get("hook"):
                     raise ValueError("incomplete long script")
                 d["chapters"] = chs[:5]
-                d.setdefault("outro", "What would you automate first? Tell me in the comments, and subscribe!")
+                d["outro"] = end_cta(d.get("outro") or "What would you automate first?", "long", rng)
                 d.update(topic=topic, source=f"gemini:{model}")
                 print(f"  long script from {model}: {d['title']}")
                 return d
