@@ -1,0 +1,34 @@
+{
+  "title": "Write emails with AI: copy these 5 prompts",
+  "topic": "Write professional emails in seconds with free AI",
+  "hook": "By the end of this video you'll write clear, polite emails in seconds with free AI. Every prompt is on screen, so pause and copy.",
+  "steps": [
+    {"title": "Open your AI", "prompt": "", "lines": [
+      {"headline": "Any free AI", "say": "Open any free AI chat assistant, like ChatGPT, Gemini, Claude or Copilot. They all work for this."},
+      {"headline": "New chat", "say": "Start a new chat, so old conversations don't confuse the answer."},
+      {"headline": "Keep it private", "say": "One rule first: never paste passwords, bank details or private customer data."}]},
+    {"title": "Set your style", "prompt": "You are my email assistant. I work as [your job]. Write in a friendly, professional tone, short sentences, no jargon. Ask me questions if anything is unclear.", "lines": [
+      {"headline": "Tell it who you are", "say": "First, tell the AI who you are and how you like to write."},
+      {"headline": "Pause and copy", "say": "Pause and copy this prompt. Replace the part in brackets with your job."},
+      {"headline": "It remembers", "say": "Now the AI keeps this style for every email in the same chat."}]},
+    {"title": "Write from notes", "prompt": "Turn these rough notes into a clear email to [name]: [your notes]. Keep it under 120 words and end with one clear next step.", "lines": [
+      {"headline": "Rough notes in", "say": "Here's the big time saver. Type your messy notes, the AI writes the email."},
+      {"headline": "Copy this one", "say": "Copy this prompt, then add the person's name and your notes in the brackets."},
+      {"headline": "Make it better", "say": "Not quite right? Reply with something short, like make it warmer, or make it shorter."}]},
+    {"title": "Reply fast", "prompt": "Here is an email I received: [paste email]. Write a polite reply that says [your answer]. Keep my style and keep it short.", "lines": [
+      {"headline": "Paste and reply", "say": "To answer an email, paste it in and say what you want your answer to be."},
+      {"headline": "Pause here", "say": "Pause and copy this prompt. Remove any private details before you paste."},
+      {"headline": "Check the facts", "say": "Always read the reply before sending. AI can get dates, names or numbers wrong."}]},
+    {"title": "Hard emails", "prompt": "Help me write a calm, kind email to [name] about [the problem]. I want to [your goal]. Give me two versions: one short, one more detailed.", "lines": [
+      {"headline": "Tricky messages", "say": "AI is great for hard emails, like saying no, chasing a payment or fixing a mistake."},
+      {"headline": "Two versions", "say": "Copy this prompt. Asking for two versions lets you pick the one that sounds like you."},
+      {"headline": "Your words win", "say": "Change any line that doesn't feel right. You're the one sending it."}]},
+    {"title": "Make it a habit", "prompt": "Write a subject line for this email that is clear and under 8 words: [paste email].", "lines": [
+      {"headline": "Subject line", "say": "Last step: let the AI suggest a clear subject line, so people actually open it."},
+      {"headline": "Copy and go", "say": "Copy this final prompt and paste your finished email into the brackets."},
+      {"headline": "Try tomorrow", "say": "Tomorrow, write your first three emails this way and see how much time you save."}]}
+  ],
+  "outro": "Every prompt is in the description. Which task should I turn into a tutorial next?",
+  "description": "Learn to write clear, professional emails in seconds with any free AI chat assistant. Copy the exact prompts from this video and start today.",
+  "tags": ["write emails with AI", "ChatGPT email prompts", "AI email writing", "Gemini prompts", "AI for work", "AI tutorial for beginners", "how to use ChatGPT", "email templates AI", "AI productivity", "free AI tools"]
+}

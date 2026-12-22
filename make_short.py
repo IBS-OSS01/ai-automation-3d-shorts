@@ -36,7 +36,7 @@ def voice_and_timeline(script, work, mode, look=None):
         env, dur = E.wav_env(wp, fps=30)
         segs.append(dict(kind=kind, t0=t, t1=t + dur, env=env, words=E.word_times(line, t, dur), point=p))
         clips.append((t, read(wp)))
-        t += dur + GAP
+        t += dur + GAP + float((p or {}).get("hold", 0))  # tutorials: time to copy a prompt
     total = t + 1.6
     for a, b in zip(segs, segs[1:]):
         a["t_next"] = b["t0"]
@@ -76,6 +76,49 @@ def voice_and_timeline(script, work, mode, look=None):
         w.writeframes((final * 32767).astype(np.int16).tobytes())
     words = [w for s in segs for w in s["words"]]
     return tl, ap, words
+
+
+def prompt_panel(c, prompt, step, a):
+    """A big "copy this prompt" window for tutorial videos. [bracketed] parts are highlighted."""
+    if a <= 0 or not prompt:
+        return
+    land = E.W > E.H
+    x, y, w = (1010, 150, 840) if land else (70, 330, E.W - 140)
+    size, lh, pad = (40, 54, 40) if land else (46, 62, 44)
+    E.text_w(c, "x", size)  # sets the font
+    words, lines, cur = prompt.split(), [], ""
+    for wd in words:
+        t = (cur + " " + wd).strip()
+        if E.text_w(c, t, size) > w - 2 * pad and cur:
+            lines.append(cur)
+            cur = wd
+        else:
+            cur = t
+    lines.append(cur)
+    lines = lines[:9]
+    h = 120 + len(lines) * lh + pad
+    c.save()
+    c.translate(0, (1 - a) * 30)
+    E.rrect(c, x, y, w, h, 28)
+    c.set_source_rgba(0.04, 0.05, 0.1, 0.94 * a)
+    c.fill_preserve()
+    c.set_source_rgba(*E.CYAN, 0.9 * a)
+    c.set_line_width(4)
+    c.stroke()
+    E.rrect(c, x + pad, y + 30, 64, 44, 12)
+    c.set_source_rgba(*E.PINK, a)
+    c.fill()
+    E.text(c, str(step), x + pad + 32, y + 64, 32, (1, 1, 1), a, shadow=False)
+    E.text(c, "COPY THIS PROMPT", x + pad + 86, y + 64, 32, E.CYAN, a, align="left", shadow=False)
+    yy = y + 120 + lh * 0.7
+    for ln in lines:
+        xx = x + pad
+        for wd in ln.split():
+            hi = "[" in wd or "]" in wd
+            E.text(c, wd, xx, yy, size, E.PINK if hi else (1, 1, 1), a, align="left", shadow=False)
+            xx += E.text_w(c, wd + " ", size)
+        yy += lh
+    c.restore()
 
 
 def composite(frames_dir, tl, words, audio, out_path):
@@ -120,6 +163,17 @@ def composite(frames_dir, tl, words, audio, out_path):
         c.set_source(g)
         c.rectangle(0, top, E.W, band)
         c.fill()
+        seg = next((sg for sg in tl["segs"] if sg["t0"] - 0.3 <= t < sg.get("t_next", sg["t1"] + 0.3)), None)
+        pr = (seg or {}).get("point") or {}
+        if pr.get("prompt"):
+            fade_in = min(1, (t - seg["t0"] + 0.3) / 0.4)
+            nxt = next((sg for sg in tl["segs"] if sg["t0"] > seg["t0"]), None)
+            same = nxt and ((nxt.get("point") or {}).get("prompt") == pr["prompt"])
+            prev_same = any(sg["t1"] <= seg["t0"] and (sg.get("point") or {}).get("prompt") == pr["prompt"]
+                            for sg in tl["segs"])
+            end = seg.get("t_next", seg["t1"] + 0.3)
+            fade_out = 1 if same else min(1, (end - t) / 0.4)
+            prompt_panel(c, pr["prompt"], pr.get("step", ""), min(1 if prev_same else fade_in, fade_out))
         E.captions(c, words, t, cap_y, cap_w, cap_x)
         c.set_source_rgba(1, 1, 1, 0.15)
         E.rrect(c, 60, 60, E.W - 120, 12, 6)

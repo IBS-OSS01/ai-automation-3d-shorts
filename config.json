@@ -13,6 +13,7 @@
     "made_for_kids": false,
     "contains_synthetic_media": true
   },
+  "tutorial": {"day": "Wednesday", "publish_time": "11:00"},
   "learning": {"explore": 0.3, "news_share": 0.25, "follow_up_share": 0.2},
   "formats": [
     "Free AI tool most people miss: one widely known free AI tool and 3 genuinely useful things it really does today",
