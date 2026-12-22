@@ -61,6 +61,13 @@ jobs:
                 gh api -X POST "repos/$REPO/actions/workflows/$WF.yml/dispatches" -f ref=main || true
               fi
             done
+            # hourly check: one Telegram status message per hour (once, even if GitHub's own cron fires too)
+            HOUR=$(date -u +%Y-%m-%dT%H)
+            DONE=$(gh api "repos/$REPO/actions/workflows/watchdog.yml/runs?per_page=5" \
+              --jq "[.workflow_runs[] | select(.created_at | startswith(\"$HOUR\"))] | length" || echo 1)
+            if [ "$DONE" = "0" ]; then
+              gh api -X POST "repos/$REPO/actions/workflows/watchdog.yml/dispatches" -f ref=main || true
+            fi
             sleep 900
           done
       - name: Hand over to a fresh copy

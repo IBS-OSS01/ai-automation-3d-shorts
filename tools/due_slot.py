@@ -16,7 +16,8 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EARLIEST = dt.timedelta(hours=5)    # start at most this long before a slot goes public
 LATEST = dt.timedelta(minutes=45)   # a run takes ~20 min, so don't start a slot later than this
-GAP = dt.timedelta(hours=4)         # never put two Shorts closer than this (e.g. next to a manual one)
+GAP = dt.timedelta(hours=4)
+CATCH_UP = dt.timedelta(hours=3)    # a slot missed by up to this long is still made, and posted at once         # never put two Shorts closer than this (e.g. next to a manual one)
 
 
 def parse(s):
@@ -55,7 +56,10 @@ def pick(cfg, hist, now, slot=None, manual=False):
     done = taken(hist)
     for i, when in slots(cfg, now):
         if when < now + LATEST:
-            continue
+            # automatic runs catch up a slot GitHub missed (posted straight away); manual runs never go back
+            if manual or slot is not None or when < now - CATCH_UP or any(abs(when - t) < GAP for t in done):
+                continue
+            return i, when
         if slot is not None:
             if i == slot:
                 return i, when
