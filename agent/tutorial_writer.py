@@ -29,7 +29,25 @@ TUTORIAL_TOPICS = [
     "Prepare for a job interview with AI practice questions",
     "Make a presentation outline and speaker notes with AI",
     "Write a clear company FAQ page with AI",
+    "Write a newsletter for your customers with AI",
+    "Turn a long video or podcast transcript into notes with AI",
+    "Plan healthy weekly meals and a shopping list with AI",
+    "Write clear instructions and checklists for your team with AI",
+    "Brainstorm business or side project ideas with AI",
+    "Research a topic quickly and check sources with AI",
+    "Write polite follow-ups and reminders with AI",
+    "Create a training quiz for staff or students with AI",
+    "Translate and adapt messages for other languages with AI",
+    "Plan a trip itinerary with AI, step by step",
+    "Write a simple website About page with AI",
+    "Organise your to-do list and priorities with AI",
+    "Write job ads and interview questions with AI",
+    "Make sense of a spreadsheet's data with AI",
+    "Write a short story or bedtime story with AI",
+    "Create a content calendar for a small business with AI",
 ]
+NEW_TOPIC = ("a new, practical everyday task (work or home) that a beginner can finish with a free AI chat "
+             "assistant in 10 minutes, clearly different from every earlier title")
 
 
 def _prompt(topic, past):
@@ -98,7 +116,8 @@ def prompts_text(sc):
 
 def write_tutorial_script(cfg, past_titles, rng=random, recent=()):
     used = {v.get("topic") for v in recent}
-    topic = rng.choice([t for t in TUTORIAL_TOPICS if t not in used] or TUTORIAL_TOPICS)
+    fresh = [t for t in TUTORIAL_TOPICS if t not in used]
+    topic = rng.choice(fresh) if fresh else NEW_TOPIC  # never repeat a subject; Gemini finds a new one
     prompt = _prompt(topic, past_titles)
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     last = None
