@@ -65,3 +65,11 @@ themes and sets used most recently. Topics used in the last 20 videos are skippe
 - `tutorial.yml` makes a step-by-step tutorial every Monday, Wednesday and Friday (public 11 AM ET): one subject, 6 steps, each prompt shown on screen as a "copy this prompt" panel with a pause, and every prompt in the description. Topics are in `agent/tutorial_writer.py`; `samples/tutorial_emails.json` is a ready-made one.
 - `keeper.yml` starts each Short when it is due and renews itself every ~5.5 hours, because GitHub cron alone skipped most runs. To stop all automatic posting, cancel the running "Schedule keeper" run and disable both workflows.
 - A daily "What's working" summary goes to Telegram with the 8 AM slot. Tune it in `config.json` under `learning`.
+
+## Shorts rules (Sandeep, 22 Dec 2026)
+Every Short script is beat by beat (`beats`: say / visual / text / sfx, 2 to 4 s each, 7 to 11 beats, 80 to 105
+words) with a 12-word pattern-interrupt hook and ONE copy-paste `asset` (prompt, workflow steps or before/after).
+`writer._beats()` rejects weak hooks, wrong lengths and missing assets, fixes repeated visuals, and adds the ending:
+"Grab the full prompt in the description. Comment PROMPT if you want more prompts like this." The asset goes in the
+description at publish time and in the first comment (`.github/workflows/comments.yml` posts it hourly once the
+Short is public; pin it by hand). Affiliate lines appear only for tools listed in `growth.json` `affiliate_links`.

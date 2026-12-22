@@ -66,7 +66,9 @@ def main():
         video = finish(JOB, os.path.join(ROOT, "output", "nexo_short.mp4"))
         today = dt.date.today().isoformat()
         entry = {"date": today, "slot": a.slot + 1, "title": sc["title"], "topic": sc.get("topic"),
-                 "format": sc.get("format"), "look": sc.get("look"), "hook": sc.get("hook")}
+                 "format": sc.get("format"), "look": sc.get("look"), "hook": sc.get("hook"),
+                 "asset": sc.get("asset"), "featured_tool": sc.get("featured_tool"),
+                 "comment_keyword": sc.get("comment_keyword")}
         if not a.no_upload:
             from agent import growth
             from agent.youtube import upload

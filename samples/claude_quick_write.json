@@ -1,0 +1,28 @@
+{
+  "title": "Claude Quick Write: stop typing your emails",
+  "featured_tool": "Claude",
+  "asset": {
+    "kind": "prompt",
+    "title": "Talk-to-email prompt",
+    "text": "Turn what I say next into a clear email to [name]. Keep it under [80] words, friendly but professional. Put my one main ask in the last line, with a deadline if I mention one. Remove filler words like um, so and basically. Don't add facts I didn't say."
+  },
+  "beats": [
+    {"say": "Stop typing your emails. Claude can now write while you talk.", "visual": "closeup", "text": "STOP TYPING EMAILS", "sfx": "bass"},
+    {"say": "Claude's new Quick Write beta works in almost any text box.", "visual": "wide", "text": "NEW: QUICK WRITE (BETA)", "sfx": "whoosh"},
+    {"say": "Here's the mistake: you talk, but never tell it how.", "visual": "overlay", "text": "THE MISTAKE", "sfx": "pop"},
+    {"say": "Rambling in means rambling out. Add one instruction first.", "visual": "compare", "text": "BEFORE vs AFTER", "sfx": "whoosh",
+     "compare": {"left_label": "BEFORE", "left": "hey so um can you maybe send the numbers when you get a sec",
+                 "right_label": "AFTER", "right": "Hi Sam, could you send the Q4 numbers by Friday? Thanks!"}},
+    {"say": "Say this prompt, then just talk about what you need.", "visual": "demo", "text": "SAY THIS FIRST", "sfx": "click",
+     "demo": {"app": "Claude", "typed": "Turn what I say next into a clear email to Sam. Under 80 words, friendly but professional, one clear ask at the end.",
+              "reply": "Hi Sam, quick one: could you send the Q4 numbers by Friday noon? Thanks so much, Dana"}},
+    {"say": "Clean email, one clear ask, zero filler words.", "visual": "closeup", "text": "ONE CLEAR ASK", "sfx": "ding"},
+    {"say": "Swap the name and the word limit for any message.", "visual": "point", "tag": "1", "headline": "Change two words", "text": "CHANGE [NAME] + LIMIT", "sfx": "pop"},
+    {"say": "Works for Slack replies, customer emails, even LinkedIn posts.", "visual": "overlay", "text": "SLACK, EMAIL, LINKEDIN", "sfx": "whoosh"},
+    {"say": "So next time, talk. Don't type.", "visual": "closeup", "text": "TALK. DON'T TYPE.", "sfx": "bass"}
+  ],
+  "comment_keyword": "PROMPT",
+  "comment_question": "What message would you dictate first?",
+  "description": "Claude's new Quick Write beta lets you dictate into almost any text box on desktop. Use this talk-to-email prompt so your dictated emails come out short, clear and ready to send.",
+  "tags": ["Claude Quick Write", "Claude dictation", "AI email writing", "dictate emails with AI", "Claude AI tips", "AI productivity", "voice to text AI", "ChatGPT email prompt"]
+}
