@@ -1,0 +1,995 @@
+{
+  "pillar": "C",
+  "topic": "Gemini agent routines in Google Workspace: an automatic Monday briefing",
+  "titles": [
+    "Gemini Routines: Automate Your Monday in 10 Minutes",
+    "Your First Gemini Agent Routine (Google Workspace)",
+    "Stop Starting Monday in Your Inbox: Gemini Routines"
+  ],
+  "thumbnail": {
+    "words": "MONDAY ON AUTOPILOT",
+    "accent": "yellow",
+    "layout": "Left: Nexo pointing at a glowing Google Doc titled MONDAY BRIEFING. Right: huge yellow text MONDAY ON AUTOPILOT on #0B0F19, small Gemini-style sparkle icon. Small cyan tag: NEW."
+  },
+  "featured_tool": "Google Workspace",
+  "asset": {
+    "kind": "prompt_sheet",
+    "title": "6 Gemini routines to copy",
+    "text": "1) Monday briefing\nEvery Monday at 7 AM [time zone], look at my Gmail from the last 7 days and my calendar for this week. Create a Google Doc named \"Monday briefing [date]\" with 3 sections: emails from [client domain or people] I haven't answered (oldest first, with subject, sender and link), this week's meetings with one prep note each, and anything overdue. Ignore newsletters, receipts and automated emails. Never send, delete or reply to anything. Only draft.\n\n2) Friday wins\nEvery Friday at 4 PM, list what I finished this week based on my sent emails and calendar, as 5 to 10 bullets in a Doc named \"Weekly wins [date]\". Never send anything.\n\n3) Invoice tidy-up\nWhen an email with an invoice attachment arrives, save the attachment to my Drive folder \"[Invoices folder]\" and add a row with sender, date and amount to the sheet \"[Invoice log]\". Never pay, reply or delete.\n\n4) Meeting prep\nThe evening before each meeting with [client domain], create a one-page Doc with the last 3 emails with that person, open questions, and 3 suggested talking points. Never contact anyone.\n\n5) Follow-up drafts\nAfter each meeting with [client domain], draft a follow-up email with a thank-you, the agreed next steps and dates. Save it as a draft only. Never send.\n\n6) Inbox zero helper\nEvery weekday at 8 AM, draft replies to the 3 oldest unanswered emails from [client domain]. Keep each under 100 words, friendly and clear. Save as drafts only. Never send."
+  },
+  "chapters": [
+    {
+      "title": "Your Monday briefing, done for you",
+      "beats": [
+        {
+          "say": "Stop starting Monday in your inbox. Let Gemini write your briefing first.",
+          "visual": "nexo",
+          "text": "STOP STARTING IN YOUR INBOX"
+        },
+        {
+          "say": "Here's the result. Monday at 7 AM, a Google Doc appears with every email that needs a reply, every meeting this week, and a short list of what's overdue. On the screen right now, that's an example of what it can look like.",
+          "visual": "screen",
+          "text": "THE FINISHED BRIEFING",
+          "screen": {
+            "app": "Google Docs",
+            "steps": [
+              {
+                "do": "output",
+                "text": "Monday briefing: 4 emails need a reply today, 6 meetings this week, 2 overdue items"
+              },
+              {
+                "do": "output",
+                "text": "1. Reply to Priya about the invoice (sent Friday)"
+              },
+              {
+                "do": "output",
+                "text": "2. Prep slides for Wednesday client call"
+              }
+            ]
+          }
+        },
+        {
+          "say": "You'll learn three things. One, how to pick the right job for a routine. Two, the exact prompt formula that makes it reliable. Three, how to test it and control what it's allowed to do. And at the end, you'll get five more routines you can copy, free, in the description.",
+          "visual": "diagram",
+          "text": "3 STEPS",
+          "diagram": {
+            "nodes": [
+              "Pick the job",
+              "Write the routine",
+              "Test and control"
+            ],
+            "caption": "What you'll build today"
+          }
+        }
+      ]
+    },
+    {
+      "title": "What a Gemini routine is",
+      "beats": [
+        {
+          "say": "In December, Google started rolling out the Gemini agent inside Google Workspace. It works in Gmail, Docs, Drive and Chat, and it can run tasks for you in the background.",
+          "visual": "callout",
+          "text": "GEMINI AGENT IN WORKSPACE",
+          "callout": {
+            "title": "Gemini agent",
+            "body": "Rolling out to Workspace Business and Enterprise plans. Your admin controls access."
+          }
+        },
+        {
+          "say": "A routine is simply a task you describe once in plain language, with a schedule or a starter. Every Monday at 7. Or whenever an email arrives from a client. Then the agent does it on its own.",
+          "visual": "diagram",
+          "text": "TASK + SCHEDULE = ROUTINE",
+          "diagram": {
+            "nodes": [
+              "Schedule or starter",
+              "Plain-language task",
+              "Result in Docs or Gmail"
+            ],
+            "caption": "A routine"
+          }
+        },
+        {
+          "say": "Who can use it? Google says it's rolling out to Business Standard, Business Plus and Enterprise plans, and new self-service customers get it first. Your Workspace admin decides if it's switched on. Personal Gmail accounts aren't included.",
+          "visual": "table",
+          "text": "WHO CAN USE IT",
+          "table": {
+            "columns": [
+              "Plan",
+              "Gemini agent"
+            ],
+            "rows": [
+              [
+                "Business Standard / Plus",
+                "Yes, rolling out"
+              ],
+              [
+                "Business Starter",
+                "Standalone app only"
+              ],
+              [
+                "Enterprise Standard / Plus",
+                "Rolling out"
+              ],
+              [
+                "Personal Gmail",
+                "No"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "If you don't have it yet, stay with me anyway. The prompt formula works in any AI assistant, and you'll be ready the day it lands.",
+          "visual": "nexo",
+          "text": "STAY FOR THE FORMULA"
+        }
+      ]
+    },
+    {
+      "title": "What it can and can't do",
+      "beats": [
+        {
+          "say": "Before we build, let's be clear about what this agent can do, so you don't expect magic. It works under your own Google account, so it can read the Gmail, Drive, Docs, Calendar and Chat content that your account can already open. Nothing more.",
+          "visual": "callout",
+          "text": "IT SEES WHAT YOU SEE",
+          "callout": {
+            "title": "Access",
+            "body": "Works under your account: Gmail, Drive, Docs, Calendar and Chat content you can already open."
+          }
+        },
+        {
+          "say": "It runs in Google's cloud, so a routine keeps going after you close your laptop. That's the big difference from a normal chat, where nothing happens until you type.",
+          "visual": "diagram",
+          "text": "RUNS IN THE CLOUD",
+          "diagram": {
+            "nodes": [
+              "You set it once",
+              "Google's cloud runs it",
+              "Result waits for you"
+            ],
+            "caption": "Background work"
+          }
+        },
+        {
+          "say": "What it shouldn't do is make decisions for you. It drafts, sorts, summarises and reminds. You still read, decide and send. Keep that split and routines stay useful instead of scary.",
+          "visual": "table",
+          "text": "AGENT vs YOU",
+          "table": {
+            "columns": [
+              "The agent",
+              "You"
+            ],
+            "rows": [
+              [
+                "Drafts",
+                "Decide"
+              ],
+              [
+                "Sorts",
+                "Approve"
+              ],
+              [
+                "Summarises",
+                "Send"
+              ],
+              [
+                "Reminds",
+                "Fix mistakes"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Wait, one more thing, because this trips up a lot of people.",
+          "visual": "nexo",
+          "text": "WAIT. ONE MORE THING.",
+          "interrupt": true
+        },
+        {
+          "say": "AI summaries can miss things or get details wrong. Treat the briefing as a smart to-do list, not as the final truth, and open the original email before you act.",
+          "visual": "diagram",
+          "text": "CHECK BEFORE YOU ACT",
+          "diagram": {
+            "nodes": [
+              "AI briefing",
+              "Open the original",
+              "Then act"
+            ],
+            "caption": "Summaries can be wrong"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Step 1: pick the right job",
+      "beats": [
+        {
+          "say": "Step one. Pick one narrow, boring job that repeats every week and has a clear finished result. A briefing. A summary. A tidy folder.",
+          "visual": "callout",
+          "text": "STEP 1: ONE NARROW JOB",
+          "callout": {
+            "title": "Good routine jobs",
+            "body": "Repeats weekly. Uses data you already have. Ends in one clear result, like a doc or a draft."
+          }
+        },
+        {
+          "say": "Now, here's the mistake most people make. They ask one routine to manage their whole inbox. It gets vague, it gets slow, and you stop trusting it.",
+          "visual": "nexo",
+          "text": "THE BIG MISTAKE",
+          "interrupt": true
+        },
+        {
+          "say": "Look at the difference. On the left, 'handle my email'. On the right, 'every Monday, list emails from clients that I haven't answered, oldest first'. The right one is small, so you can check it in ten seconds.",
+          "visual": "table",
+          "text": "VAGUE vs NARROW",
+          "table": {
+            "columns": [
+              "Vague",
+              "Narrow"
+            ],
+            "rows": [
+              [
+                "Handle my email",
+                "List unanswered client emails, oldest first"
+              ],
+              [
+                "Organise my files",
+                "Move new invoices into the Invoices folder"
+              ],
+              [
+                "Plan my week",
+                "List this week's meetings with prep notes"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "For this video, our job is the Monday briefing: unanswered emails, this week's meetings, and anything overdue. Write your own job down now in one sentence.",
+          "visual": "diagram",
+          "text": "OUR JOB: MONDAY BRIEFING",
+          "diagram": {
+            "nodes": [
+              "Unanswered emails",
+              "This week's meetings",
+              "Overdue items",
+              "Briefing doc"
+            ],
+            "caption": "The Monday briefing"
+          }
+        },
+        {
+          "say": "Not sure what to pick? If you run a shop, try a daily list of customer questions you haven't answered. If you freelance, a Friday list of unpaid invoices. If you manage a team, a Monday list of this week's deadlines.",
+          "visual": "table",
+          "text": "IDEAS BY ROLE",
+          "table": {
+            "columns": [
+              "You are",
+              "First routine"
+            ],
+            "rows": [
+              [
+                "Shop owner",
+                "Unanswered customer questions"
+              ],
+              [
+                "Freelancer",
+                "Unpaid invoices on Friday"
+              ],
+              [
+                "Team lead",
+                "This week's deadlines"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Step 2: the routine prompt formula",
+      "beats": [
+        {
+          "say": "Step two, the prompt. Reliable routines have five parts: when it runs, what it looks at, what it produces, the format, and what it must never do.",
+          "visual": "diagram",
+          "text": "5-PART FORMULA",
+          "diagram": {
+            "nodes": [
+              "When",
+              "Look at",
+              "Produce",
+              "Format",
+              "Never do"
+            ],
+            "caption": "The routine prompt formula"
+          }
+        },
+        {
+          "say": "When: every Monday at 7 AM. Look at: my Gmail from the last seven days and my calendar for this week. Produce: a new Google Doc called Monday briefing plus the date.",
+          "visual": "callout",
+          "text": "WHEN, LOOK AT, PRODUCE",
+          "callout": {
+            "title": "Parts 1 to 3",
+            "body": "Every Monday at 7 AM. Look at my Gmail from the last 7 days and this week's calendar. Create a Doc named Monday briefing [date]."
+          }
+        },
+        {
+          "say": "Format: three short sections with bullet points, newest problems first, and a link to each email. Never: don't send, delete or reply to anything. Only draft.",
+          "visual": "table",
+          "text": "FORMAT AND NEVER",
+          "table": {
+            "columns": [
+              "Part",
+              "Write"
+            ],
+            "rows": [
+              [
+                "Format",
+                "3 sections, bullets, a link to each email"
+              ],
+              [
+                "Never",
+                "Don't send, delete or reply. Only draft."
+              ]
+            ]
+          }
+        },
+        {
+          "say": "That last part matters more than you think. It turns a risky robot into a safe assistant. You stay the one who presses send.",
+          "visual": "nexo",
+          "text": "YOU PRESS SEND"
+        }
+      ]
+    },
+    {
+      "title": "Make the prompt yours",
+      "beats": [
+        {
+          "say": "A copied prompt is a starting point. Three small edits make it fit your work. First, tell it who matters: write your client email domains, or the names of your top five contacts, so it doesn't flag every random sender.",
+          "visual": "callout",
+          "text": "EDIT 1: WHO MATTERS",
+          "callout": {
+            "title": "Who matters",
+            "body": "Emails from [@clientdomain.com] or from [Priya, Sam, Lee]. Ignore everyone else for this list."
+          }
+        },
+        {
+          "say": "Second, set your time zone and working hours in the prompt. Every Monday at 7 AM is not the same everywhere, and you want the doc ready before your first coffee, not in the middle of the night.",
+          "visual": "diagram",
+          "text": "EDIT 2: YOUR TIME ZONE",
+          "diagram": {
+            "nodes": [
+              "Every Monday 7 AM",
+              "[Your time zone]",
+              "Ready before coffee"
+            ],
+            "caption": "Set your time"
+          }
+        },
+        {
+          "say": "Third, choose where the result lands. A doc is great for reading. But you could also ask for a short email draft to yourself, so the briefing sits on top of your inbox. Pick one place and stick to it.",
+          "visual": "table",
+          "text": "EDIT 3: WHERE IT LANDS",
+          "table": {
+            "columns": [
+              "Output",
+              "Best for"
+            ],
+            "rows": [
+              [
+                "Google Doc",
+                "Longer briefings"
+              ],
+              [
+                "Draft email to me",
+                "Quick morning read"
+              ],
+              [
+                "Chat message",
+                "Teams already in Chat"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Those three edits take two minutes and make the difference between a demo and a tool you'll use every week.",
+          "visual": "nexo",
+          "text": "2 MINUTES, BIG DIFFERENCE"
+        }
+      ]
+    },
+    {
+      "title": "Create the routine in Gemini",
+      "beats": [
+        {
+          "say": "Google's help page says you create a routine by starting a chat with your Gemini agent, in Workspace Studio or another Workspace app, and describing the schedule and the task in plain language. So that's all we do.",
+          "visual": "callout",
+          "text": "JUST DESCRIBE IT",
+          "callout": {
+            "title": "How Google says to create it",
+            "body": "Start a chat with your Gemini agent and describe the schedule and the task in plain language."
+          }
+        },
+        {
+          "say": "Open the Gemini agent chat and paste the full prompt. Replace the parts in brackets with your own details, like your time zone and your client domain.",
+          "visual": "screen",
+          "text": "PASTE THE PROMPT",
+          "screen": {
+            "app": "Gemini agent",
+            "steps": [
+              {
+                "do": "click",
+                "target": "Gemini agent chat"
+              },
+              {
+                "do": "type",
+                "text": "Every Monday at 7 AM [time zone], look at my Gmail from the last 7 days and my calendar for this week. Create a Google Doc named Monday briefing [date]..."
+              },
+              {
+                "do": "output",
+                "text": "I can set that up as a weekly routine. Here's what it will do..."
+              }
+            ]
+          }
+        },
+        {
+          "say": "Read its summary before you confirm. It should repeat your schedule, the sources and the never-do rules. If anything is missing, say so in the chat and fix it now, not next Monday.",
+          "visual": "table",
+          "text": "CHECK THE SUMMARY",
+          "table": {
+            "columns": [
+              "Check",
+              "The summary should say"
+            ],
+            "rows": [
+              [
+                "Schedule",
+                "Mondays, 7 AM"
+              ],
+              [
+                "Sources",
+                "Gmail and Calendar"
+              ],
+              [
+                "Rules",
+                "Won't send or delete"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Remember, these screens are examples to show the steps. Your wording and layout may look a little different.",
+          "visual": "nexo",
+          "text": "EXAMPLE SCREENS"
+        }
+      ]
+    },
+    {
+      "title": "Step 3: approvals keep you in control",
+      "beats": [
+        {
+          "say": "Step three, control. Google says before the agent sends an email, shares a file or changes data in a connected app, it pauses and shows an approval card.",
+          "visual": "callout",
+          "text": "STEP 3: APPROVAL CARDS",
+          "callout": {
+            "title": "Approval card",
+            "body": "Shown before the agent sends an email, shares a file or modifies data in a connected app."
+          }
+        },
+        {
+          "say": "The card gives you four choices: allow once, allow for this task, allow always, or deny. And typing yes in the chat does not count as approval. You have to use the card.",
+          "visual": "table",
+          "text": "4 CHOICES",
+          "table": {
+            "columns": [
+              "Choice",
+              "Use it when"
+            ],
+            "rows": [
+              [
+                "Allow once",
+                "You want to check every time"
+              ],
+              [
+                "Allow for this task",
+                "One run, then ask again"
+              ],
+              [
+                "Allow always",
+                "Low-risk, repeated action"
+              ],
+              [
+                "Deny",
+                "Anything you didn't expect"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Now, here's where people get burned. They hit allow always on day one. Don't. Run it for two weeks on allow once, then decide.",
+          "visual": "nexo",
+          "text": "DON'T ALLOW ALWAYS ON DAY 1",
+          "interrupt": true
+        },
+        {
+          "say": "Our briefing routine only creates a doc in your own Drive, and our prompt says never send or delete, so it shouldn't need risky approvals at all. That's the point of a narrow job.",
+          "visual": "diagram",
+          "text": "NARROW = SAFE",
+          "diagram": {
+            "nodes": [
+              "Read Gmail and Calendar",
+              "Write your Doc",
+              "No sending"
+            ],
+            "caption": "Low-risk by design"
+          }
+        },
+        {
+          "say": "And if a card ever appears that you didn't expect, choose deny, then ask the agent in the chat why it wanted to do that. Usually the prompt is too broad, and one extra never-do line fixes it.",
+          "visual": "screen",
+          "text": "UNEXPECTED? DENY.",
+          "screen": {
+            "app": "Gemini agent",
+            "steps": [
+              {
+                "do": "output",
+                "text": "Approval needed: send email to 3 people"
+              },
+              {
+                "do": "click",
+                "target": "Deny"
+              },
+              {
+                "do": "type",
+                "text": "Why did you want to send emails? Only draft."
+              },
+              {
+                "do": "output",
+                "text": "Understood. I'll only create drafts."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Test it and fix the first errors",
+      "beats": [
+        {
+          "say": "Don't wait until Monday to find out it works. Ask the agent to run the routine once right now, as a test.",
+          "visual": "callout",
+          "text": "RUN A TEST NOW",
+          "callout": {
+            "title": "Test run",
+            "body": "Type: Run my Monday briefing routine once now as a test."
+          }
+        },
+        {
+          "say": "The most common first problem is too much noise: newsletters and receipts in the unanswered list. Fix it with one extra line: ignore newsletters, receipts and automated emails.",
+          "visual": "screen",
+          "text": "FIX: TOO MUCH NOISE",
+          "screen": {
+            "app": "Gemini agent",
+            "steps": [
+              {
+                "do": "error",
+                "text": "Unanswered list includes 14 newsletters and receipts"
+              },
+              {
+                "do": "fix",
+                "text": "Ignore newsletters, receipts and automated emails."
+              },
+              {
+                "do": "output",
+                "text": "Updated the routine."
+              }
+            ]
+          }
+        },
+        {
+          "say": "The second common problem is links that don't open. Ask for the email subject and sender next to every link, so you can always search for it.",
+          "visual": "table",
+          "text": "FIX: BROKEN LINKS",
+          "table": {
+            "columns": [
+              "Problem",
+              "One-line fix"
+            ],
+            "rows": [
+              [
+                "Newsletters in the list",
+                "Ignore newsletters, receipts and automated emails"
+              ],
+              [
+                "Links don't open",
+                "Show subject and sender next to each link"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Here's the part most tutorials skip: the first run is never perfect, and that's fine.",
+          "visual": "nexo",
+          "text": "THE FIRST RUN IS NEVER PERFECT",
+          "interrupt": true
+        },
+        {
+          "say": "Two small fixes, and now the test briefing is something you'd actually read. That's the whole loop: run, read, fix one line.",
+          "visual": "diagram",
+          "text": "RUN, READ, FIX",
+          "diagram": {
+            "nodes": [
+              "Run",
+              "Read",
+              "Fix one line"
+            ],
+            "caption": "Repeat until you trust it"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Privacy and good habits",
+      "beats": [
+        {
+          "say": "A quick word on privacy, because a routine reads your mail. Only include sources the job really needs. Our briefing needs Gmail and Calendar. It doesn't need your whole Drive, so don't mention Drive in the prompt.",
+          "visual": "callout",
+          "text": "ONLY WHAT IT NEEDS",
+          "callout": {
+            "title": "Least access",
+            "body": "Name only the sources the job needs. Briefing = Gmail + Calendar. Not your whole Drive."
+          }
+        },
+        {
+          "say": "Never put passwords, bank details or other people's private information into a routine prompt. If your company has AI rules, check them first, and tell your admin what you're setting up.",
+          "visual": "table",
+          "text": "NO PASSWORDS. CHECK YOUR RULES.",
+          "table": {
+            "columns": [
+              "Don't",
+              "Do"
+            ],
+            "rows": [
+              [
+                "Put passwords in prompts",
+                "Follow your company's AI rules"
+              ],
+              [
+                "Add other people's private data",
+                "Tell your admin what you set up"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "And once a month, open your routines list and ask: do I still read this? If not, turn it off. Fewer, better routines beat a pile of noise.",
+          "visual": "diagram",
+          "text": "MONTHLY CHECK",
+          "diagram": {
+            "nodes": [
+              "Open Routines",
+              "Still useful?",
+              "Keep or turn off"
+            ],
+            "caption": "Once a month"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Turn it off, edit it, keep it tidy",
+      "beats": [
+        {
+          "say": "Once it's running, you manage it in Workspace Studio. Google's help page lists the path: Gemini agent settings, then Routines.",
+          "visual": "screen",
+          "text": "WORKSPACE STUDIO > ROUTINES",
+          "screen": {
+            "app": "Workspace Studio",
+            "steps": [
+              {
+                "do": "click",
+                "target": "Gemini agent settings"
+              },
+              {
+                "do": "click",
+                "target": "Routines"
+              },
+              {
+                "do": "output",
+                "text": "Monday briefing: Mondays 7:00 AM: On"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Click More next to a routine, and you can turn it on, turn it off, or edit it. Going on holiday? Turn it off for two weeks instead of deleting it.",
+          "visual": "table",
+          "text": "MORE: ON, OFF, EDIT",
+          "table": {
+            "columns": [
+              "In the More menu",
+              "Use it when"
+            ],
+            "rows": [
+              [
+                "Turn off",
+                "You're on holiday"
+              ],
+              [
+                "Turn on",
+                "You're back"
+              ],
+              [
+                "Edit",
+                "The job changes"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "To change what it does, choose Edit and rewrite the task in plain language, just like you did at the start. Then run one test again, so you know the change worked before next Monday.",
+          "visual": "screen",
+          "text": "EDIT, THEN TEST AGAIN",
+          "screen": {
+            "app": "Workspace Studio",
+            "steps": [
+              {
+                "do": "click",
+                "target": "Edit"
+              },
+              {
+                "do": "type",
+                "text": "Also add a section: emails waiting on someone else."
+              },
+              {
+                "do": "output",
+                "text": "Routine updated."
+              }
+            ]
+          }
+        },
+        {
+          "say": "And keep a simple rule: one routine, one job. When you want something new, make a new routine instead of stretching the old one.",
+          "visual": "nexo",
+          "text": "ONE ROUTINE, ONE JOB"
+        }
+      ]
+    },
+    {
+      "title": "Five more routines to copy",
+      "beats": [
+        {
+          "say": "Now let's turn one routine into a system. Here are five more you can copy from the free prompt sheet in the description.",
+          "visual": "callout",
+          "text": "5 MORE ROUTINES",
+          "callout": {
+            "title": "Free prompt sheet",
+            "body": "All six routine prompts are in the description and the pinned comment. Replace the [brackets]."
+          }
+        },
+        {
+          "say": "Friday wins: every Friday at 4, list what I finished this week from my sent mail and calendar. Invoice tidy: when an email with an invoice arrives, save the attachment to my Invoices folder.",
+          "visual": "table",
+          "text": "ROUTINES 2 AND 3",
+          "table": {
+            "columns": [
+              "Routine",
+              "When"
+            ],
+            "rows": [
+              [
+                "Friday wins summary",
+                "Fridays 4 PM"
+              ],
+              [
+                "Invoice tidy-up",
+                "When an invoice email arrives"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Meeting prep: the evening before each client meeting, create a one-page prep doc. Follow-up drafts: after each meeting, draft a follow-up email, but never send it. Inbox zero helper: each morning, draft replies to the three oldest client emails.",
+          "visual": "diagram",
+          "text": "ROUTINES 4 TO 6",
+          "diagram": {
+            "nodes": [
+              "Meeting prep",
+              "Follow-up drafts",
+              "Inbox zero helper"
+            ],
+            "caption": "Routines 4 to 6"
+          }
+        },
+        {
+          "say": "Quick time math. If reading your inbox to plan the week takes thirty minutes, and the briefing cuts it to ten, that's twenty minutes back every Monday. Over a year, that's more than two full working days.",
+          "visual": "table",
+          "text": "THE TIME MATH",
+          "table": {
+            "columns": [
+              "",
+              "Per week",
+              "Per year"
+            ],
+            "rows": [
+              [
+                "Planning by hand",
+                "30 min",
+                "26 hours"
+              ],
+              [
+                "With the briefing",
+                "10 min",
+                "9 hours"
+              ],
+              [
+                "Time back",
+                "20 min",
+                "17 hours"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "If one routine saves you twenty minutes a week, six of them give you back hours every month. Start with one, trust it, then add the next.",
+          "visual": "nexo",
+          "text": "START WITH ONE"
+        }
+      ]
+    },
+    {
+      "title": "What to watch next",
+      "beats": [
+        {
+          "say": "Quick recap: pick one narrow job, write it with the five-part formula, then test it and keep approvals tight.",
+          "visual": "diagram",
+          "text": "RECAP",
+          "diagram": {
+            "nodes": [
+              "Narrow job",
+              "5-part prompt",
+              "Test and control"
+            ],
+            "caption": "Your first Gemini routine"
+          }
+        },
+        {
+          "say": "The full prompt sheet with all six routines is in the description and in the pinned comment. Copy it, replace the brackets, and tell me in the comments which routine you set up first. I read them.",
+          "visual": "callout",
+          "text": "FREE PROMPT SHEET BELOW",
+          "callout": {
+            "title": "Your free prompt sheet",
+            "body": "All 6 routines are in the description and pinned comment. Replace the [brackets] and start with one."
+          }
+        },
+        {
+          "say": "Now that your briefing writes itself, the next step is making your replies faster too.",
+          "visual": "nexo",
+          "text": "NEXT STEP"
+        },
+        {
+          "say": "Watch our Automate the Boring Stuff playlist next. It's linked in the description, so you can keep building while it's fresh.",
+          "visual": "callout",
+          "text": "NEXT: AUTOMATE THE BORING STUFF",
+          "callout": {
+            "title": "Watch next",
+            "body": "Automate the Boring Stuff playlist: linked in the description."
+          },
+          "handoff": true
+        }
+      ]
+    }
+  ],
+  "next_video_hint": {
+    "title": "Automate the Boring Stuff (playlist)",
+    "youtube_id": null,
+    "playlist": "Automate the Boring Stuff"
+  },
+  "description": "Set up your first Gemini agent routine in Google Workspace: an automatic Monday briefing with unanswered emails, this week's meetings and overdue items. You'll learn the 5-part routine prompt formula, how approval cards keep you in control, and how to test and fix a routine. Free prompt sheet with 6 routines below.",
+  "tags": [
+    "Gemini routines",
+    "Gemini agent Google Workspace",
+    "Google Workspace AI",
+    "Gemini minis",
+    "automate Gmail with AI",
+    "AI weekly briefing",
+    "Workspace Studio",
+    "Gemini for business",
+    "AI automation for small business",
+    "Gemini agent tutorial"
+  ],
+  "comment_question": "Which weekly job would you hand to a routine first?",
+  "sources": [
+    "https://support.google.com/workspace-studio/answer/18991145?hl=en",
+    "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+    "https://9to5google.com/2026/12/09/gemini-agent-google-workspace/"
+  ],
+  "trailer": {
+    "title": "Gemini routines: stop starting Monday in your inbox",
+    "featured_tool": "Gemini",
+    "asset": {
+      "kind": "prompt",
+      "title": "Monday briefing routine prompt",
+      "text": "Every Monday at 7 AM [time zone], look at my Gmail from the last 7 days and my calendar for this week. Create a Google Doc named \"Monday briefing [date]\" with 3 sections: emails from [client domain or people] I haven't answered (oldest first, with subject, sender and link), this week's meetings with one prep note each, and anything overdue. Ignore newsletters, receipts and automated emails. Never send, delete or reply to anything. Only draft."
+    },
+    "beats": [
+      {
+        "say": "Stop starting Monday in your inbox. Let Gemini brief you instead.",
+        "visual": "closeup",
+        "text": "STOP STARTING IN YOUR INBOX",
+        "sfx": "bass"
+      },
+      {
+        "say": "Gemini's agent in Google Workspace can now run routines on a schedule.",
+        "visual": "wide",
+        "text": "GEMINI ROUTINES",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "Most people ask it to handle everything. That's the mistake.",
+        "visual": "overlay",
+        "text": "THE MISTAKE",
+        "sfx": "pop"
+      },
+      {
+        "say": "Give it one narrow job instead. Watch the difference.",
+        "visual": "compare",
+        "text": "VAGUE vs NARROW",
+        "sfx": "whoosh",
+        "compare": {
+          "left_label": "WEAK",
+          "left": "Handle my email",
+          "right_label": "STRONG",
+          "right": "Every Monday 7 AM, list unanswered client emails, oldest first"
+        }
+      },
+      {
+        "say": "Describe the schedule and the task in the agent chat.",
+        "visual": "demo",
+        "text": "DESCRIBE IT ONCE",
+        "sfx": "click",
+        "demo": {
+          "app": "Gemini agent",
+          "typed": "Every Monday at 7 AM, list client emails I haven't answered and this week's meetings in a new Doc. Never send anything.",
+          "reply": "I can set that up as a weekly routine. Here's what it will do..."
+        }
+      },
+      {
+        "say": "Add one rule: never send or delete. Only draft.",
+        "visual": "closeup",
+        "text": "NEVER SEND. ONLY DRAFT.",
+        "sfx": "ding"
+      },
+      {
+        "say": "Every Monday, your briefing is waiting before you log in.",
+        "visual": "point",
+        "tag": "1",
+        "headline": "Briefing ready",
+        "text": "MONDAY, HANDLED",
+        "sfx": "pop"
+      },
+      {
+        "say": "The full tutorial, with five more routines, is on our channel.",
+        "visual": "overlay",
+        "text": "FULL TUTORIAL ON CHANNEL",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "So stop starting Monday in your inbox.",
+        "visual": "closeup",
+        "text": "START MONDAY READY",
+        "sfx": "bass"
+      }
+    ],
+    "comment_keyword": "ROUTINE",
+    "comment_question": "Which weekly job would you automate first?",
+    "description": "Gemini agent routines in Google Workspace can write your Monday briefing automatically. Copy the routine prompt below, and watch the full tutorial for five more.",
+    "tags": [
+      "Gemini routines",
+      "Gemini agent",
+      "Google Workspace AI",
+      "AI automation",
+      "Gemini tips",
+      "AI productivity",
+      "automate Gmail",
+      "Workspace Studio"
+    ]
+  }
+}
