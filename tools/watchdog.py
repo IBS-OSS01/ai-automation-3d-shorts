@@ -41,9 +41,17 @@ def statuses(ids):
         from agent.growth import _client
         r = _client().videos().list(part="status", id=",".join(ids[:50])).execute()
         return {it["id"]: it["status"].get("privacyStatus") for it in r.get("items", [])}
-    except Exception as e:
-        print("status check failed:", str(e)[:200])
-        return {}
+    except Exception as e:  # the upload-only token can't read status: ask YouTube's public oEmbed instead
+        print("status check via API failed, using public check:", str(e)[:120])
+        out = {}
+        for i in ids:
+            try:
+                r = requests.get("https://www.youtube.com/oembed", params={"url": f"https://youtu.be/{i}",
+                                 "format": "json"}, timeout=15)
+                out[i] = "public" if r.status_code == 200 else ("private" if r.status_code in (401, 403) else None)
+            except Exception:
+                pass
+        return out
 
 
 def busy(workflow):
