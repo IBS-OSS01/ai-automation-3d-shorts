@@ -594,7 +594,7 @@ class World3D:
                 text3d("c2", b, 0.68, txt_cyan, parent=root, loc=(0, 0, 0.15), font=self.font)
                 rounded_box("btn", (3.0, 0.3, 0.85), 0.42, red, segs=8, parent=root, loc=(0, 0, -0.9))
                 kw = self.tl.get("keyword")
-                lab = "SEE COMMENTS" if kw else "FOLLOW"
+                lab = "PROMPT BELOW" if kw else "FOLLOW"
                 text3d("c3", lab, 0.45 if len(lab) <= 10 else 0.34, txt, parent=root, loc=(0, -0.2, -0.92), font=self.font)
             self.card_objs.append((seg, root))
 
