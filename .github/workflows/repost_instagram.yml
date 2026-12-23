@@ -36,7 +36,9 @@ jobs:
           run-id: ${{ inputs.run_id }}
           github-token: ${{ github.token }}
       - name: Show the video's format
-        run: ffprobe -v error -show_entries stream=codec_name,profile,width,height,r_frame_rate,avg_frame_rate,pix_fmt,sample_rate,channels:format=duration,size,bit_rate sent/nexo_short.mp4
+        run: |
+          find sent -type f
+          ffprobe -v error -show_entries stream=codec_name,profile,width,height,r_frame_rate,avg_frame_rate,pix_fmt,sample_rate,channels:format=duration,size,bit_rate "$(find sent -name '*.mp4' | head -1)"
       - name: Post to Instagram
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
@@ -44,7 +46,7 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python repost_instagram.py sent/nexo_short.mp4 sent/script.json "${{ inputs.youtube_id }}" --not-before "${{ inputs.not_before }}"
+        run: python repost_instagram.py "$(find sent -name '*.mp4' | head -1)" "$(find sent -name script.json | head -1)" "${{ inputs.youtube_id }}" --not-before "${{ inputs.not_before }}"
       - name: Save the Instagram link (avoids duplicates)
         run: |
           git config user.name "nexo-bot"
