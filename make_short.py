@@ -71,7 +71,7 @@ def short_outro(script):
     "like, share, comment, subscribe" line. Returns (spoken line, card lines)."""
     kw = (script.get("comment_keyword") or "").strip().upper()
     if kw:
-        return f"Comment {kw} and I'll send it to you.", ["COMMENT", f'"{kw}"']
+        return f"Comment {kw}. The full prompt is in the comments.", ["COMMENT", f'"{kw}"']
     return "Follow for one new AI trick a day.", ["FOLLOW FOR", "DAILY AI TIPS"]
 
 
