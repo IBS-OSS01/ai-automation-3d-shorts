@@ -6,6 +6,8 @@
     python longform.py --stage finish [--no-upload]
 
 Script format: chapters of beats; visual is nexo | screen | diagram | table | callout (see agent/scenes2d.py).
+A package with "scene": "hub" plays in the 3D parcel warehouse (agent/hub3d.py): there, "machine" beats show a machine
+full screen, and "machine" and "nexo" beats pick their camera with "shot".
 """
 import argparse
 import datetime as dt
@@ -44,7 +46,7 @@ def flatten(raw):
             beats.append(b)
     titles = raw.get("titles") or [raw.get("title", "AI tutorial")]
     return {"title": titles[0], "beats": beats, "aspect": "landscape", "hook": beats[0]["say"],
-            "cta_card": ["", ""], "description": raw.get("description", ""), "tags": raw.get("tags", [])}
+            "cta_card": ["", ""], "scene": raw.get("scene"), "lead_in": raw.get("lead_in", 1.0), "description": raw.get("description", ""), "tags": raw.get("tags", [])}
 
 
 def screen_sfx(tl, mix_path):
@@ -124,7 +126,7 @@ def composite(work, out_path):
             si += 1
         seg = segs[si]
         b = seg.get("point") or {}
-        if b.get("visual") == "nexo" or t < segs[0]["t0"]:
+        if b.get("visual") in S.VISUALS_3D or t < segs[0]["t0"]:
             path = nearest_frame(frames_dir, f)
             if path:
                 if last_img[0] != path:
@@ -170,7 +172,12 @@ def thumbnail(work, raw, out):
     c.set_source_rgb(*S.NAVY)
     c.paint()
     nexo = [f for f in tl.get("frames3d", [])]
-    path = nearest_frame(os.path.join(work, "frames"), nexo[len(nexo) // 8]) if nexo else None
+    pick = nexo[len(nexo) // 8] if nexo else None
+    shot = th.get("shot")  # machine videos: show this camera instead of Nexo
+    seg = next((s for s in tl["segs"] if shot and (s.get("point") or {}).get("shot") == shot), None)
+    if seg:
+        pick = int((seg["t0"] + (seg["t1"] - seg["t0"]) * th.get("moment", 0.5)) * FPS)
+    path = nearest_frame(os.path.join(work, "frames"), pick) if pick is not None else None
     if path:
         img = cairo.ImageSurface.create_from_png(path)
         c.save()
@@ -240,7 +247,7 @@ def main():
         # only Nexo cutaways (and the fly-in) go through Blender
         frames = set()
         for s in tl["segs"]:
-            if (s.get("point") or {}).get("visual") == "nexo":
+            if (s.get("point") or {}).get("visual") in S.VISUALS_3D:
                 frames.update(range(max(0, int((s["t0"] - 0.3) * FPS)), int(s.get("t_next", s["t1"] + 0.3) * FPS) + 1))
         frames.update(range(0, int(tl["segs"][0]["t0"] * FPS) + 1))
         tl["frames3d"] = sorted(f for f in frames if f < int(tl["total"] * FPS))
