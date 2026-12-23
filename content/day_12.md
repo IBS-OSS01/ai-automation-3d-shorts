@@ -61,7 +61,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: CALLOUT: CLOUD OR SELF-HOSTED: You can use n8n in two ways. n8n Cloud runs it for you, with a free trial to start. Or you can host the free community version yourself, on your own computer or]  
   [ON-SCREEN TEXT] CLOUD OR SELF-HOSTED
 - **[1:28]** [VOICEOVER] Here's what an n8n workflow looks like on screen: boxes joined by lines, each box one step. This is an example of the one we'll build, with the form on the left, the AI in the middle, and Gmail on the right.  
-  [VISUAL: SCREEN DEMO (n8n): output [Form Trigger] ---> [AI step] ---> [Gmail]; output 3 nodes, 2 connections]  
+  [VISUAL: SCREEN DEMO (n8n): output (Form Trigger) ---> (AI step) ---> (Gmail); output 3 nodes, 2 connections]  
   [ON-SCREEN TEXT] WHAT IT LOOKS LIKE
 - **[1:42]** [VOICEOVER] If you've used Zapier or Make, this will feel familiar. If you haven't, even better, no bad habits.  
   [VISUAL: NEXO (presenter cutaway)]  
@@ -124,7 +124,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 #### Step 4: write the AI prompt
 
 - **[4:44]** [VOICEOVER] Now paste the AI prompt from the description into the message box. Then drag the form fields into it from the left panel, so the AI sees the real answers. In n8n, those fields appear as expressions in double curly brackets.  
-  [VISUAL: SCREEN DEMO (n8n): type Summarise this new lead in 3 lines: who, what they need, budget and deadline.; type Rate urgency High / Medium / Low with one reason. Draft a 2-sentence reply.; type Lead: {{ $json['Name'] }} / {{ $json['What do you need?'] }} / {{ $json['Budget'] }}]  
+  [VISUAL: SCREEN DEMO (n8n): type Summarise this new lead in 3 lines: who, what they need, budget and deadline.; type Rate urgency High / Medium / Low with one reason. Draft a 2-sentence reply.; type Lead: {{ $json('Name') }} / {{ $json('What do you need?') }} / {{ $json('Budget') }}]  
   [ON-SCREEN TEXT] 4: THE PROMPT
 - **[4:57]** [VOICEOVER] Here's why each line of the prompt matters. The three-line summary saves you reading. The urgency rating tells you who to answer first. The draft reply saves typing. And use only the form data stops the AI inventing details about your lead.  
   [VISUAL: TABLE: Prompt line | Saves you / 3-line summary | Reading time; Urgency rating | Deciding who's first; 2-sentence reply | Typing; Only the form data | Invented details]  
@@ -240,7 +240,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 ```
 A beginner n8n tutorial: build your first AI workflow with no code. A form catches each new lead, an AI step summarises it, rates urgency and drafts a reply, and Gmail sends it to your inbox. Free checklist and prompt below.
 
-FREE: n8n first workflow checklist + AI prompt (copy it, replace the [brackets])
+FREE: n8n first workflow checklist + AI prompt (copy it, replace the parts in brackets)
 n8n FIRST WORKFLOW CHECKLIST: form lead > AI summary > email
 1) Sign up for n8n Cloud (free trial) or run the free self-hosted version.
 2) New workflow > add trigger: n8n Form Trigger ("On form submission"). Fields: Name, Email, What do you need?, Budget, Deadline.
@@ -321,7 +321,7 @@ What's the next thing you'd automate after leads? Best idea gets its own video.
 ```
 1) n8n Form Trigger: Name, Email, Need, Budget, Deadline
 2) AI step: "Summarise this lead in 3 lines, rate urgency High/Medium/Low with one reason, draft a 2-sentence reply. Use only the form data."
-3) Gmail: send to me, subject New lead: [name]
+3) Gmail: send to me, subject New lead: (name)
 4) Test with a fake lead
 5) Switch it on, share the form link
 6) Check Executions after day one
@@ -335,7 +335,7 @@ Build a no-code n8n workflow that summarises every new form lead with AI and ema
 Steps: n8n first workflow checklist
 1) n8n Form Trigger: Name, Email, Need, Budget, Deadline
 2) AI step: "Summarise this lead in 3 lines, rate urgency High/Medium/Low with one reason, draft a 2-sentence reply. Use only the form data."
-3) Gmail: send to me, subject New lead: [name]
+3) Gmail: send to me, subject New lead: (name)
 4) Test with a fake lead
 5) Switch it on, share the form link
 6) Check Executions after day one
@@ -356,7 +356,7 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 n8n first workflow checklist:
 1) n8n Form Trigger: Name, Email, Need, Budget, Deadline
 2) AI step: "Summarise this lead in 3 lines, rate urgency High/Medium/Low with one reason, draft a 2-sentence reply. Use only the form data."
-3) Gmail: send to me, subject New lead: [name]
+3) Gmail: send to me, subject New lead: (name)
 4) Test with a fake lead
 5) Switch it on, share the form link
 6) Check Executions after day one
@@ -373,7 +373,7 @@ Comment FLOW and I'll DM you the n8n first workflow checklist. Or copy it right 
 
 1) n8n Form Trigger: Name, Email, Need, Budget, Deadline
 2) AI step: "Summarise this lead in 3 lines, rate urgency High/Medium/Low with one reason, draft a 2-sentence reply. Use only the form data."
-3) Gmail: send to me, subject New lead: [name]
+3) Gmail: send to me, subject New lead: (name)
 4) Test with a fake lead
 5) Switch it on, share the form link
 6) Check Executions after day one
@@ -397,12 +397,12 @@ Here's the n8n first workflow checklist from the video:
 
 1) n8n Form Trigger: Name, Email, Need, Budget, Deadline
 2) AI step: "Summarise this lead in 3 lines, rate urgency High/Medium/Low with one reason, draft a 2-sentence reply. Use only the form data."
-3) Gmail: send to me, subject New lead: [name]
+3) Gmail: send to me, subject New lead: (name)
 4) Test with a fake lead
 5) Switch it on, share the form link
 6) Check Executions after day one
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**
@@ -424,7 +424,7 @@ n8n first workflow checklist:
 
 1) n8n Form Trigger: Name, Email, Need, Budget, Deadline
 2) AI step: "Summarise this lead in 3 lines, rate urgency High/Medium/Low with one reason, draft a 2-sentence reply. Use only the form data."
-3) Gmail: send to me, subject New lead: [name]
+3) Gmail: send to me, subject New lead: (name)
 4) Test with a fake lead
 5) Switch it on, share the form link
 6) Check Executions after day one

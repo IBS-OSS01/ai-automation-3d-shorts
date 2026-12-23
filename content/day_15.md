@@ -22,11 +22,11 @@
 **Copy-paste asset (Polite invoice reminder prompt):**
 
 ```
-Write 3 invoice reminder emails for [client name], invoice [number], [amount], due [date]:
+Write 3 invoice reminder emails for (client name), invoice (number), (amount), due (date):
 1) Friendly reminder, 3 days after the due date.
-2) Firmer reminder, 10 days after, with the payment link [link].
+2) Firmer reminder, 10 days after, with the payment link (link).
 3) Final reminder, 21 days after, asking them to reply with a payment date.
-Each under 80 words, polite, no threats, no blame. Same sign-off: [your name].
+Each under 80 words, polite, no threats, no blame. Same sign-off: (your name).
 ```
 
 **YouTube description:**
@@ -35,11 +35,11 @@ Each under 80 words, polite, no threats, no blame. Same sign-off: [your name].
 Stop writing awkward invoice reminders by hand. Copy this prompt to get three polite, clear reminder emails at once.
 
 Copy-paste prompt: Polite invoice reminder prompt
-Write 3 invoice reminder emails for [client name], invoice [number], [amount], due [date]:
+Write 3 invoice reminder emails for (client name), invoice (number), (amount), due (date):
 1) Friendly reminder, 3 days after the due date.
-2) Firmer reminder, 10 days after, with the payment link [link].
+2) Firmer reminder, 10 days after, with the payment link (link).
 3) Final reminder, 21 days after, asking them to reply with a payment date.
-Each under 80 words, polite, no threats, no blame. Same sign-off: [your name].
+Each under 80 words, polite, no threats, no blame. Same sign-off: (your name).
 
 How late do your clients usually pay?
 
@@ -55,11 +55,11 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 
 ```
 Polite invoice reminder prompt:
-Write 3 invoice reminder emails for [client name], invoice [number], [amount], due [date]:
+Write 3 invoice reminder emails for (client name), invoice (number), (amount), due (date):
 1) Friendly reminder, 3 days after the due date.
-2) Firmer reminder, 10 days after, with the payment link [link].
+2) Firmer reminder, 10 days after, with the payment link (link).
 3) Final reminder, 21 days after, asking them to reply with a payment date.
-Each under 80 words, polite, no threats, no blame. Same sign-off: [your name].
+Each under 80 words, polite, no threats, no blame. Same sign-off: (your name).
 
 How late do your clients usually pay?
 ```
@@ -71,11 +71,11 @@ Chasing invoices by hand is costing you money.
 
 Comment PAID and I'll DM you the polite invoice reminder prompt. Or copy it right here:
 
-Write 3 invoice reminder emails for [client name], invoice [number], [amount], due [date]:
+Write 3 invoice reminder emails for (client name), invoice (number), (amount), due (date):
 1) Friendly reminder, 3 days after the due date.
-2) Firmer reminder, 10 days after, with the payment link [link].
+2) Firmer reminder, 10 days after, with the payment link (link).
 3) Final reminder, 21 days after, asking them to reply with a payment date.
-Each under 80 words, polite, no threats, no blame. Same sign-off: [your name].
+Each under 80 words, polite, no threats, no blame. Same sign-off: (your name).
 
 How late do your clients usually pay?
 
@@ -94,13 +94,13 @@ Sent! Check your DMs for the polite invoice reminder prompt.
 ```
 Here's the polite invoice reminder prompt from the video:
 
-Write 3 invoice reminder emails for [client name], invoice [number], [amount], due [date]:
+Write 3 invoice reminder emails for (client name), invoice (number), (amount), due (date):
 1) Friendly reminder, 3 days after the due date.
-2) Firmer reminder, 10 days after, with the payment link [link].
+2) Firmer reminder, 10 days after, with the payment link (link).
 3) Final reminder, 21 days after, asking them to reply with a payment date.
-Each under 80 words, polite, no threats, no blame. Same sign-off: [your name].
+Each under 80 words, polite, no threats, no blame. Same sign-off: (your name).
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**
@@ -120,11 +120,11 @@ Made with AI: script, voice and Nexo the robot host are AI-generated.
 ```
 Polite invoice reminder prompt:
 
-Write 3 invoice reminder emails for [client name], invoice [number], [amount], due [date]:
+Write 3 invoice reminder emails for (client name), invoice (number), (amount), due (date):
 1) Friendly reminder, 3 days after the due date.
-2) Firmer reminder, 10 days after, with the payment link [link].
+2) Firmer reminder, 10 days after, with the payment link (link).
 3) Final reminder, 21 days after, asking them to reply with a payment date.
-Each under 80 words, polite, no threats, no blame. Same sign-off: [your name].
+Each under 80 words, polite, no threats, no blame. Same sign-off: (your name).
 
 More like this: https://www.youtube.com/@AInAutomate
 ```

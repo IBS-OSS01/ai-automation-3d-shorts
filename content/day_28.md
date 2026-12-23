@@ -249,20 +249,20 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 ```
 Notion AI vs Gemini in Google Docs, compared on the jobs teams actually do with notes: summarising meetings, finding action items, answering questions across past notes, and sharing updates. Based on each company's published features (they change often, so check before you buy). Screens in this video are mock-ups, not live recordings. Free team notes template and prompts below.
 
-FREE: Team notes template + AI prompts (copy it, replace the [brackets])
+FREE: Team notes template + AI prompts (copy it, replace the parts in brackets)
 TEAM NOTES TEMPLATE (works in Notion or Google Docs)
-TITLE: [Meeting / topic] - [date]
-ATTENDEES: [names]
+TITLE: (Meeting / topic) - (date)
+ATTENDEES: (names)
 DECISIONS: 1) ... (owner) 2) ...
-ACTIONS: [task] | [owner] | [due date]
+ACTIONS: (task) | (owner) | (due date)
 OPEN QUESTIONS: ...
-LINKS: [related docs]
+LINKS: (related docs)
 
 AI PROMPTS (paste into Notion AI or Gemini in Docs):
 1) "Summarise these notes into Decisions, Actions (owner + due date) and Open questions. Don't add anything that isn't in the notes."
 2) "List every action item that has no owner or no due date."
 3) "Write a 5-line update for people who missed the meeting."
-4) (Workspace Q&A) "What did we decide about [topic] in the last month? Link the notes."
+4) (Workspace Q&A) "What did we decide about (topic) in the last month? Link the notes."
 
 PICK: Notion AI if your team already works in Notion pages and databases. Gemini in Docs if your team lives in Google Docs, Drive and Meet. Check each plan's current AI features before paying.
 
@@ -295,18 +295,18 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 ```
 FREE Team notes template + AI prompts:
 TEAM NOTES TEMPLATE (works in Notion or Google Docs)
-TITLE: [Meeting / topic] - [date]
-ATTENDEES: [names]
+TITLE: (Meeting / topic) - (date)
+ATTENDEES: (names)
 DECISIONS: 1) ... (owner) 2) ...
-ACTIONS: [task] | [owner] | [due date]
+ACTIONS: (task) | (owner) | (due date)
 OPEN QUESTIONS: ...
-LINKS: [related docs]
+LINKS: (related docs)
 
 AI PROMPTS (paste into Notion AI or Gemini in Docs):
 1) "Summarise these notes into Decisions, Actions (owner + due date) and Open questions. Don't add anything that isn't in the notes."
 2) "List every action item that has no owner or no due date."
 3) "Write a 5-line update for people who missed the meeting."
-4) (Workspace Q&A) "What did we decide about [topic] in the last month? Link the notes."
+4) (Workspace Q&A) "What did we decide about (topic) in the last month? Link the notes."
 
 PICK: Notion AI if your team already works in Notion pages and databases. Gemini in Docs if your team lives in Google Docs, Drive and Meet. Check each plan's current AI features before paying.
 
@@ -403,7 +403,7 @@ TEAM NOTES: Decisions / Actions (owner, due) / Open questions.
 Prompt for Notion AI or Gemini in Docs: "Summarise these notes into Decisions, Actions (owner + due date) and Open questions. Don't add anything that isn't in the notes."
 Pick the one your team already works in.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**

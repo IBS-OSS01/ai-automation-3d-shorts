@@ -8,7 +8,7 @@
   "asset": {
    "kind": "workflow",
    "title": "n8n first workflow checklist",
-   "text": "1) n8n Form Trigger: Name, Email, Need, Budget, Deadline\n2) AI step: \"Summarise this lead in 3 lines, rate urgency High/Medium/Low with one reason, draft a 2-sentence reply. Use only the form data.\"\n3) Gmail: send to me, subject New lead: [name]\n4) Test with a fake lead\n5) Switch it on, share the form link\n6) Check Executions after day one"
+   "text": "1) n8n Form Trigger: Name, Email, Need, Budget, Deadline\n2) AI step: \"Summarise this lead in 3 lines, rate urgency High/Medium/Low with one reason, draft a 2-sentence reply. Use only the form data.\"\n3) Gmail: send to me, subject New lead: (name)\n4) Test with a fake lead\n5) Switch it on, share the form link\n6) Check Executions after day one"
   },
   "beats": [
    {
@@ -247,7 +247,7 @@
        "steps": [
         {
          "do": "output",
-         "text": "[Form Trigger] ---> [AI step] ---> [Gmail]"
+         "text": "(Form Trigger) ---> (AI step) ---> (Gmail)"
         },
         {
          "do": "output",
@@ -519,7 +519,7 @@
         },
         {
          "do": "type",
-         "text": "Lead: {{ $json['Name'] }} / {{ $json['What do you need?'] }} / {{ $json['Budget'] }}"
+         "text": "Lead: {{ $json('Name') }} / {{ $json('What do you need?') }} / {{ $json('Budget') }}"
         }
        ]
       }
@@ -1028,7 +1028,7 @@
    "asset": {
     "kind": "workflow",
     "title": "n8n first workflow checklist",
-    "text": "1) n8n Form Trigger: Name, Email, Need, Budget, Deadline\n2) AI step: \"Summarise this lead in 3 lines, rate urgency High/Medium/Low with one reason, draft a 2-sentence reply. Use only the form data.\"\n3) Gmail: send to me, subject New lead: [name]\n4) Test with a fake lead\n5) Switch it on, share the form link\n6) Check Executions after day one"
+    "text": "1) n8n Form Trigger: Name, Email, Need, Budget, Deadline\n2) AI step: \"Summarise this lead in 3 lines, rate urgency High/Medium/Low with one reason, draft a 2-sentence reply. Use only the form data.\"\n3) Gmail: send to me, subject New lead: (name)\n4) Test with a fake lead\n5) Switch it on, share the form link\n6) Check Executions after day one"
    },
    "beats": [
     {

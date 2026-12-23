@@ -8,7 +8,7 @@
   "asset": {
    "kind": "prompt",
    "title": "Weekly content prompt",
-   "text": "My business: [what you do, for whom]. This week's theme: [theme or offer].\nPlan 7 days of posts. For each day: the platform, the post type (tip, story, behind the scenes, question, offer), a hook line, the full post text under 80 words, and one image idea.\nMix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: [3 words]."
+   "text": "My business: (what you do, for whom). This week's theme: (theme or offer).\nPlan 7 days of posts. For each day: the platform, the post type (tip, story, behind the scenes, question, offer), a hook line, the full post text under 80 words, and one image idea.\nMix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: (3 words)."
   },
   "beats": [
    {

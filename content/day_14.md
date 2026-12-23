@@ -73,7 +73,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: CALLOUT: MAKE: VISUAL CANVAS: Make uses a visual canvas. Each app is a circle called a module, and you connect them with lines, with routers and filters for different paths. It takes a littl]  
   [ON-SCREEN TEXT] MAKE: VISUAL CANVAS
 - **[2:06]** [VOICEOVER] n8n also uses a canvas, with nodes joined by lines, and it shows the data going in and out of every node. It's very powerful, and it's the most technical feel of the three, especially if you self-host.  
-  [VISUAL: SCREEN DEMO (n8n): click; output [Form Trigger] ---> [AI step] ---> [Gmail]; output Input / output data shown per node]  
+  [VISUAL: SCREEN DEMO (n8n): click; output (Form Trigger) ---> (AI step) ---> (Gmail); output Input / output data shown per node]  
   [ON-SCREEN TEXT] n8n: NODE CANVAS
 - **[2:19]** [VOICEOVER] So for setup speed, as a rough guide for beginners. Zapier is usually quickest for simple jobs. Make is a short learning curve, then fast. n8n has the steepest start, but rewards people who like to tinker.  
   [VISUAL: TABLE: Tool | Beginner feel / Zapier | Quickest for simple jobs; Make | Short learning curve; n8n | Most technical start]  
@@ -243,7 +243,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 ```
 Zapier vs Make vs n8n compared for small businesses, using each tool's own documentation: how fast you can set up, app connections, branching and logic, self-hosting, AI features and how each one counts usage for pricing. No made-up speed tests, just a clear way to pick. Free decision sheet below.
 
-FREE: Automation tool decision sheet (copy it, replace the [brackets])
+FREE: Automation tool decision sheet (copy it, replace the parts in brackets)
 AUTOMATION TOOL DECISION SHEET
 Score each 1-5 for YOUR business, then add up.
 1) Setup speed: how fast can I build my first automation? (Zapier is usually simplest)
@@ -416,7 +416,7 @@ Score 1-5 for your business:
 5) Price at my volume: tasks (Zapier), operations/credits (Make), executions (n8n Cloud). Check official pricing pages.
 Then test your top 2 on the same small automation.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 ```

@@ -66,10 +66,10 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: CALLOUT: Real customer details: Names, emails, phones, addresses and account numbers. The AI almost never needs them.]  
   [ON-SCREEN TEXT] MISTAKE 1
 - **[1:41]** [VOICEOVER] Here's what to remove every time, and what to put instead. Replace the name with customer one. The email with email one. The order number with order one. The reply comes back just as good, and you put the real details back in yourself.  
-  [VISUAL: TABLE: Remove | Replace with / Name | [CUSTOMER 1]; Email or phone | [EMAIL 1] / [PHONE 1]; Order or account no. | [ORDER 1]; Home address | [TOWN]; Health details | Leave out entirely]  
+  [VISUAL: TABLE: Remove | Replace with / Name | (CUSTOMER 1); Email or phone | (EMAIL 1) / (PHONE 1); Order or account no. | (ORDER 1); Home address | (TOWN); Health details | Leave out entirely]  
   [ON-SCREEN TEXT] WHAT TO REMOVE
 - **[1:55]** [VOICEOVER] Here's a before and after. The raw version has a full name, an email and an order number. The clean version has labels. Ask for a reply with each, and you'll see the answers are practically identical, except one of them never exposed your customer.  
-  [VISUAL: SCREEN DEMO (ChatGPT): type RAW: Maria Lopez, maria.lopez@mail.com, order 88231, wants a refund; type CLEAN: [CUSTOMER 1], [EMAIL 1], order [ORDER 1], wants a refund]  
+  [VISUAL: SCREEN DEMO (ChatGPT): type RAW: Maria Lopez, maria.lopez@mail.com, order 88231, wants a refund; type CLEAN: (CUSTOMER 1), (EMAIL 1), order (ORDER 1), wants a refund]  
   [ON-SCREEN TEXT] RAW vs CLEAN
 - **[2:10]** [VOICEOVER] The AI writes the same quality reply for customer one as it does for Maria Lopez. Promise.  
   [VISUAL: NEXO (presenter cutaway)]  
@@ -78,7 +78,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 #### The fix: the anonymise prompt
 
 - **[2:16]** [VOICEOVER] Doing that by hand gets boring, so here's a shortcut. If your company allows a tool for this, paste the text with the anonymise prompt from the description, and it swaps every personal detail for a label. Here's an example.  
-  [VISUAL: SCREEN DEMO (ChatGPT): type Rewrite the text, replacing every name, email, phone, address, account or order number with a label like [CUSTOMER 1]. Then list the labels.; output Hi [CUSTOMER 1], about order [ORDER 1]... Labels used: CUSTOMER 1, ORDER 1, EMAIL 1]  
+  [VISUAL: SCREEN DEMO (ChatGPT): type Rewrite the text, replacing every name, email, phone, address, account or order number with a label like (CUSTOMER 1). Then list the labels.; output Hi (CUSTOMER 1), about order (ORDER 1)... Labels used: CUSTOMER 1, ORDER 1, EMAIL 1]  
   [ON-SCREEN TEXT] THE ANONYMISE PROMPT
 - **[2:30]** [VOICEOVER] Wait, isn't that still pasting the real data? Yes, once, which is why it's best done in a tool your company approves, or in a temporary chat, which we'll cover in a minute. For the most sensitive data, do it by hand, it only takes a minute.  
   [VISUAL: CALLOUT: Still pasting once: Use an approved tool or a temporary chat for this step, and remove the most sensitive details by hand.]  
@@ -87,7 +87,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: TABLE: Usually caught | Check yourself / Names | Unique job titles; Emails and phones | Nicknames; Order numbers | Details in context; Addresses | Screenshots]  
   [ON-SCREEN TEXT] WHAT IT CATCHES
 - **[2:59]** [VOICEOVER] Then work with the clean version. Ask for your reply, your summary or your analysis using only the labels. When you're happy, swap the real details back in yourself before you send anything.  
-  [VISUAL: SCREEN DEMO (ChatGPT): type Write a friendly reply to [CUSTOMER 1] about the late order [ORDER 1].; output Hi [CUSTOMER 1], I'm sorry your order [ORDER 1] arrived late...]  
+  [VISUAL: SCREEN DEMO (ChatGPT): type Write a friendly reply to (CUSTOMER 1) about the late order (ORDER 1).; output Hi (CUSTOMER 1), I'm sorry your order (ORDER 1) arrived late...]  
   [ON-SCREEN TEXT] WORK WITH LABELS
 
 #### Mistake 2: never checking your settings
@@ -236,16 +236,16 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 ```
 Five common AI privacy mistakes people make with work data, and the simple fix for each: anonymise before you paste, check training and history settings, manage shared links, limit connected apps, and follow your company's AI rules. General good-practice tips, not legal advice. Free checklist and anonymise prompt below.
 
-FREE: AI privacy checklist + anonymise prompt (copy it, replace the [brackets])
+FREE: AI privacy checklist + anonymise prompt (copy it, replace the parts in brackets)
 AI PRIVACY CHECKLIST (work data)
-1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use [CUSTOMER], [AMOUNT] instead.
+1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use (CUSTOMER), (AMOUNT) instead.
 2) Settings: check your model-training and chat-history settings in each AI app (ChatGPT: Data controls; Gemini: Gemini Apps activity; Claude: Privacy). Use temporary or incognito chats for one-off sensitive tasks.
 3) Shared links: anyone with the link may see the chat. Review and delete old shared links.
 4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use.
 5) Company policy: use the AI tools your company approves, on your work account, and ask before using customer data.
 
-ANONYMISE PROMPT: Rewrite the text below, replacing every name, email, phone number, address, account or order number with a label like [CUSTOMER 1] or [ORDER 1]. Keep everything else the same. Then list the labels you used.
-[paste text]
+ANONYMISE PROMPT: Rewrite the text below, replacing every name, email, phone number, address, account or order number with a label like (CUSTOMER 1) or (ORDER 1). Keep everything else the same. Then list the labels you used.
+(paste text)
 
 Chapters:
 0:00 Five habits that leak your data
@@ -275,14 +275,14 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 ```
 FREE AI privacy checklist + anonymise prompt:
 AI PRIVACY CHECKLIST (work data)
-1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use [CUSTOMER], [AMOUNT] instead.
+1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use (CUSTOMER), (AMOUNT) instead.
 2) Settings: check your model-training and chat-history settings in each AI app (ChatGPT: Data controls; Gemini: Gemini Apps activity; Claude: Privacy). Use temporary or incognito chats for one-off sensitive tasks.
 3) Shared links: anyone with the link may see the chat. Review and delete old shared links.
 4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use.
 5) Company policy: use the AI tools your company approves, on your work account, and ask before using customer data.
 
-ANONYMISE PROMPT: Rewrite the text below, replacing every name, email, phone number, address, account or order number with a label like [CUSTOMER 1] or [ORDER 1]. Keep everything else the same. Then list the labels you used.
-[paste text]
+ANONYMISE PROMPT: Rewrite the text below, replacing every name, email, phone number, address, account or order number with a label like (CUSTOMER 1) or (ORDER 1). Keep everything else the same. Then list the labels you used.
+(paste text)
 
 Which of the five mistakes surprised you most?
 ```
@@ -303,7 +303,7 @@ Which of the five mistakes surprised you most?
 | 8-11s | Three: sharing chat links that anyone can open. | numbered_point, zoom 1.12x to 1.0x | 3: SHARED CHAT LINKS | pop |
 | 11-14s | Four: connecting your inbox when you don't need to. | text_overlay, zoom 1.0x to 1.12x | 4: TOO MUCH ACCESS | whoosh |
 | 14-17s | Five: ignoring your company's AI rules. | numbered_point, zoom 1.12x to 1.0x | 5: SKIPPING THE RULES | pop |
-| 17-20s | The fix for the first one takes ten seconds. | side_by_side: RAW "Refund for Maria Lopez, maria@mail.com" vs SAFE "Refund for [CUSTOMER 1], [EMAIL 1]", zoom 1.0x to 1.12x | RAW vs SAFE | whoosh |
+| 17-20s | The fix for the first one takes ten seconds. | side_by_side: RAW "Refund for Maria Lopez, maria@mail.com" vs SAFE "Refund for (CUSTOMER 1), (EMAIL 1)", zoom 1.0x to 1.12x | RAW vs SAFE | whoosh |
 | 20-24s | All five fixes are in the full video on our channel. | nexo_wide, zoom 1.12x to 1.0x | ALL 5 FIXES: FULL VIDEO | ding |
 | 24-27s | Steps are in the description. Comment SAFE for more. | comment_keyword_card, zoom 1.0x to 1.12x | COMMENT "SAFE" | ding |
 
@@ -311,7 +311,7 @@ Which of the five mistakes surprised you most?
 
 ```
 AI PRIVACY CHECKLIST (work data)
-1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use [CUSTOMER], [AMOUNT] instead.
+1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use (CUSTOMER), (AMOUNT) instead.
 2) Settings: check your model-training and chat-history settings in each AI app (ChatGPT: Data controls; Gemini: Gemini Apps activity; Claude: Privacy). Use temporary or incognito chats for one-off sensitive tasks.
 3) Shared links: anyone with the link may see the chat. Review and delete old shared links.
 4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use.
@@ -324,7 +324,7 @@ Five everyday AI habits that put work data at risk, and the quick fix for each. 
 
 Steps: AI privacy checklist
 AI PRIVACY CHECKLIST (work data)
-1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use [CUSTOMER], [AMOUNT] instead.
+1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use (CUSTOMER), (AMOUNT) instead.
 2) Settings: check your model-training and chat-history settings in each AI app (ChatGPT: Data controls; Gemini: Gemini Apps activity; Claude: Privacy). Use temporary or incognito chats for one-off sensitive tasks.
 3) Shared links: anyone with the link may see the chat. Review and delete old shared links.
 4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use.
@@ -344,7 +344,7 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 ```
 AI privacy checklist:
 AI PRIVACY CHECKLIST (work data)
-1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use [CUSTOMER], [AMOUNT] instead.
+1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use (CUSTOMER), (AMOUNT) instead.
 2) Settings: check your model-training and chat-history settings in each AI app (ChatGPT: Data controls; Gemini: Gemini Apps activity; Claude: Privacy). Use temporary or incognito chats for one-off sensitive tasks.
 3) Shared links: anyone with the link may see the chat. Review and delete old shared links.
 4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use.
@@ -360,7 +360,7 @@ These five habits leak your work data into AI.
 Comment SAFE and I'll DM you the ai privacy checklist. Or copy it right here:
 
 AI PRIVACY CHECKLIST (work data)
-1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use [CUSTOMER], [AMOUNT] instead.
+1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use (CUSTOMER), (AMOUNT) instead.
 2) Settings: check your model-training and chat-history settings in each AI app (ChatGPT: Data controls; Gemini: Gemini Apps activity; Claude: Privacy). Use temporary or incognito chats for one-off sensitive tasks.
 3) Shared links: anyone with the link may see the chat. Review and delete old shared links.
 4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use.
@@ -383,12 +383,12 @@ Sent! Check your DMs for the ai privacy checklist.
 Here's the ai privacy checklist from the video:
 
 AI PRIVACY CHECKLIST (work data)
-1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use [CUSTOMER], [AMOUNT] instead.
+1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use (CUSTOMER), (AMOUNT) instead.
 2) Settings: check your model-training and chat-history settings in each AI app (ChatGPT: Data controls; Gemini: Gemini Apps activity; Claude: Privacy). Use temporary or incognito chats for one-off sensitive tasks.
 3) Shared links: anyone with the link may see the chat. Review and delete old shared links.
 4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**
@@ -409,7 +409,7 @@ Made with AI: script, voice and Nexo the robot host are AI-generated.
 AI privacy checklist:
 
 AI PRIVACY CHECKLIST (work data)
-1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use [CUSTOMER], [AMOUNT] instead.
+1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use (CUSTOMER), (AMOUNT) instead.
 2) Settings: check your model-training and chat-history settings in each AI app (ChatGPT: Data controls; Gemini: Gemini Apps activity; Claude: Privacy). Use temporary or incognito chats for one-off sensitive tasks.
 3) Shared links: anyone with the link may see the chat. Review and delete old shared links.
 4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use.

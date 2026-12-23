@@ -98,7 +98,7 @@
   "asset": {
    "kind": "checklist",
    "title": "Same-prompt test sheet",
-   "text": "SAME-PROMPT TEST SHEET (run each prompt in ChatGPT, Gemini and Claude, score 1-5)\n1) EMAIL: \"Reply to this customer email in under 100 words, warm and clear: [paste, names removed]\"\n2) DOCUMENT: \"Turn these notes into a one-page proposal with headings: [paste notes]\"\n3) SPREADSHEET: upload a small sample sheet (no private data): \"What are the 3 biggest changes month to month? Show the numbers.\"\n4) SUMMARY: upload a 10-page PDF: \"Summarise in 5 bullets, then list 3 questions I should ask.\"\n5) RESEARCH: \"What should a small [business type] know about [topic]? Give sources.\" (then check the sources)\n6) YOUR OWN TASK: the job you do most every week.\n\nSCORE: Accuracy / Tone / Format / Speed to a usable answer. Also note: does it connect to the apps you use (Google Workspace, Microsoft 365), and which plan you'd need."
+   "text": "SAME-PROMPT TEST SHEET (run each prompt in ChatGPT, Gemini and Claude, score 1-5)\n1) EMAIL: \"Reply to this customer email in under 100 words, warm and clear: (paste, names removed)\"\n2) DOCUMENT: \"Turn these notes into a one-page proposal with headings: (paste notes)\"\n3) SPREADSHEET: upload a small sample sheet (no private data): \"What are the 3 biggest changes month to month? Show the numbers.\"\n4) SUMMARY: upload a 10-page PDF: \"Summarise in 5 bullets, then list 3 questions I should ask.\"\n5) RESEARCH: \"What should a small (business type) know about (topic)? Give sources.\" (then check the sources)\n6) YOUR OWN TASK: the job you do most every week.\n\nSCORE: Accuracy / Tone / Format / Speed to a usable answer. Also note: does it connect to the apps you use (Google Workspace, Microsoft 365), and which plan you'd need."
   },
   "comment_question": "Which AI assistant do you use most at work, and for what?",
   "description": "ChatGPT vs Gemini vs Claude for everyday office work, compared honestly using each company's own feature pages: emails, documents, spreadsheets, PDFs, research, and how each connects to Google Workspace or Microsoft 365. No made-up benchmark scores, just a clear way to choose, plus a free same-prompt test sheet so you can decide with your own tasks.",
@@ -290,7 +290,7 @@
        "steps": [
         {
          "do": "type",
-         "text": "Turn these notes into a one-page proposal with headings: [notes]"
+         "text": "Turn these notes into a one-page proposal with headings: (notes)"
         },
         {
          "do": "output",
@@ -353,7 +353,7 @@
        "steps": [
         {
          "do": "type",
-         "text": "[sales_sample.xlsx] What are the 3 biggest changes month to month? Show the numbers."
+         "text": "(sales_sample.xlsx) What are the 3 biggest changes month to month? Show the numbers."
         },
         {
          "do": "output",
@@ -418,7 +418,7 @@
        "steps": [
         {
          "do": "type",
-         "text": "[supplier_terms.pdf] Summarise in 5 bullets, then 3 questions I should ask."
+         "text": "(supplier_terms.pdf) Summarise in 5 bullets, then 3 questions I should ask."
         },
         {
          "do": "output",
@@ -468,7 +468,7 @@
         },
         {
          "do": "output",
-         "text": "Key points: allergen labelling, ingredients list... Sources: [links to official guidance]"
+         "text": "Key points: allergen labelling, ingredients list... Sources: (links to official guidance)"
         }
        ]
       }

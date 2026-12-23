@@ -40,7 +40,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] ASK YOUR DOCS
 - **[0:05]** [VOICEOVER] Here's what we'll set up. You add your contracts, policies or reports to a notebook, ask a plain question, and get an answer with little numbered citations. Click a number, and it shows you the exact passage. This is an example screen.  
-  [VISUAL: SCREEN DEMO (NotebookLM): type What does our supplier contract say about late deliveries?; output Late deliveries over 5 days allow a 10% credit [1]. You must report it within 48 hours [2].; click]  
+  [VISUAL: SCREEN DEMO (NotebookLM): type What does our supplier contract say about late deliveries?; output Late deliveries over 5 days allow a 10% credit (1). You must report it within 48 hours (2).; click]  
   [ON-SCREEN TEXT] THE RESULT
 - **[0:19]** [VOICEOVER] The tool is NotebookLM, from Google. What makes it different from a normal chatbot is that it's built to answer from the sources you give it, and it shows you where each answer came from. That makes it much easier to trust, and to check.  
   [VISUAL: CALLOUT: Answers from your sources: Built to answer from the sources you add, with citations showing where each answer came from.]  
@@ -115,13 +115,13 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 #### Step 3: ask good questions
 
 - **[3:48]** [VOICEOVER] Now ask a question in the chat, in plain words, like you'd ask a colleague. Let's ask which supplier allows the longest payment terms. Notice the answer compares all three contracts.  
-  [VISUAL: SCREEN DEMO (NotebookLM): type Which supplier gives us the longest payment terms?; output Supplier B offers 60 days [1]; A and C offer 30 days [2][3].]  
+  [VISUAL: SCREEN DEMO (NotebookLM): type Which supplier gives us the longest payment terms?; output Supplier B offers 60 days (1); A and C offer 30 days (2)(3).]  
   [ON-SCREEN TEXT] 3: ASK
 - **[3:59]** [VOICEOVER] Here are four kinds of questions that work brilliantly. Understand: summarise it for me. Find: where does it mention this. Decide: what are the risks for us. And create: draft something using only these sources. The question pack has examples of each.  
   [VISUAL: TABLE: Type | Example / Understand | Summarise in 5 bullets; Find | Where does it mention refunds?; Decide | What are the risks for us?; Create | Draft a team briefing]  
   [ON-SCREEN TEXT] 4 QUESTION TYPES
 - **[4:13]** [VOICEOVER] Try the find question with a quote request. Ask it to quote the exact lines. That gives you the precise wording, which matters a lot for contracts and policies.  
-  [VISUAL: SCREEN DEMO (NotebookLM): type Where do the contracts mention price increases? Quote the exact lines.; output Supplier A: "Prices may be reviewed annually with 30 days' notice" [1]]  
+  [VISUAL: SCREEN DEMO (NotebookLM): type Where do the contracts mention price increases? Quote the exact lines.; output Supplier A: "Prices may be reviewed annually with 30 days' notice" (1)]  
   [ON-SCREEN TEXT] ASK FOR QUOTES
 - **[4:23]** [VOICEOVER] Here's the trick most people miss: ask if the sources disagree. It finds contradictions humans skim past.  
   [VISUAL: NEXO (presenter cutaway)]  
@@ -178,7 +178,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: CALLOUT: Training made easy: Turn a handbook or process into a quiz that checks new staff understood it.]  
   [ON-SCREEN TEXT] 7: STAFF QUIZZES
 - **[6:45]** [VOICEOVER] Here's an example. Ask for a ten-question multiple-choice quiz about your returns policy, with the answers and the source for each. Some versions of NotebookLM also have built-in flashcards and quizzes in the Studio panel.  
-  [VISUAL: SCREEN DEMO (NotebookLM): type Make a 10-question multiple-choice quiz about our returns policy, with answers and sources.; output Q1: How many days do customers have to return an unopened item? a) 7 b) 14 c) 30. Answer: b [1]]  
+  [VISUAL: SCREEN DEMO (NotebookLM): type Make a 10-question multiple-choice quiz about our returns policy, with answers and sources.; output Q1: How many days do customers have to return an unopened item? a) 7 b) 14 c) 30. Answer: b (1)]  
   [ON-SCREEN TEXT] QUIZ IN ACTION
 - **[6:57]** [VOICEOVER] Review the quiz before you use it. Make sure every answer matches the policy, and remove any trick questions. A good quiz checks the things that matter, like refunds, safety and customer data.  
   [VISUAL: CALLOUT: Check the answers: Make sure every answer matches the policy. Focus on what matters most.]  
@@ -235,7 +235,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: CALLOUT: 20 pages, one evening: A new supplier agreement, twenty pages, and one evening to decide.]  
   [ON-SCREEN TEXT] THE SITUATION
 - **[9:28]** [VOICEOVER] You create a notebook called New supplier, add the agreement and your current supplier's terms, then ask for the five biggest differences in a table, with citations.  
-  [VISUAL: SCREEN DEMO (NotebookLM): type Compare the new agreement with our current supplier's terms. Show the 5 biggest differences in a table, with citations.; output Payment: 30 vs 45 days [1][4]. Minimum order: 500 vs 200 units [2][5]. Notice to cancel: 90 vs 30 days [3][6]...]  
+  [VISUAL: SCREEN DEMO (NotebookLM): type Compare the new agreement with our current supplier's terms. Show the 5 biggest differences in a table, with citations.; output Payment: 30 vs 45 days (1)(4). Minimum order: 500 vs 200 units (2)(5). Notice to cancel: 90 vs 30 days (3)(6)...]  
   [ON-SCREEN TEXT] COMPARE IN ONE ASK
 - **[9:37]** [VOICEOVER] Then you ask the decide question: what risks does this create for a small shop, and what should I ask before signing. In two minutes, you have a short list of questions for the supplier.  
   [VISUAL: CALLOUT: QUESTIONS TO ASK: Then you ask the decide question: what risks does this create for a small shop, and what should I ask before signing. In two minutes, you have a short list of q]  
@@ -261,10 +261,10 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 ```
 A step-by-step NotebookLM tutorial for small businesses and busy professionals: add your PDFs, Google Docs and web pages as sources, ask questions and get answers with clickable citations, then create briefings, audio overviews and staff quizzes. Free question pack below.
 
-FREE: NotebookLM question pack (copy it, replace the [brackets])
+FREE: NotebookLM question pack (copy it, replace the parts in brackets)
 NOTEBOOKLM QUESTION PACK (paste into the chat of a notebook with your documents)
 UNDERSTAND: "Summarise these sources in 5 bullets for a busy business owner." / "What are the 3 most important numbers or dates, and where are they?"
-FIND: "Where do the sources mention [topic]? Quote the exact lines." / "Do any sources disagree with each other? Show both sides."
+FIND: "Where do the sources mention (topic)? Quote the exact lines." / "Do any sources disagree with each other? Show both sides."
 DECIDE: "List the risks or obligations for us, with the source for each." / "What questions should I ask before signing or deciding?"
 CREATE: "Draft a one-page briefing for my team using only these sources." / "Make a 10-question quiz to check new staff understand this policy."
 CHECK: "Which parts of your last answer are directly in the sources, and which are your interpretation?"
@@ -301,7 +301,7 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 FREE NotebookLM question pack:
 NOTEBOOKLM QUESTION PACK (paste into the chat of a notebook with your documents)
 UNDERSTAND: "Summarise these sources in 5 bullets for a busy business owner." / "What are the 3 most important numbers or dates, and where are they?"
-FIND: "Where do the sources mention [topic]? Quote the exact lines." / "Do any sources disagree with each other? Show both sides."
+FIND: "Where do the sources mention (topic)? Quote the exact lines." / "Do any sources disagree with each other? Show both sides."
 DECIDE: "List the risks or obligations for us, with the source for each." / "What questions should I ask before signing or deciding?"
 CREATE: "Draft a one-page briefing for my team using only these sources." / "Make a 10-question quiz to check new staff understand this policy."
 CHECK: "Which parts of your last answer are directly in the sources, and which are your interpretation?"
@@ -324,7 +324,7 @@ What's the most painful document you have to read at work?
 | 0-3s | Ask your own documents questions. Get sourced answers. | nexo_closeup, zoom 1.0x to 1.12x | YOUR DOCS, ANSWERING | bass |
 | 3-6s | Google's NotebookLM answers only from files you add. | nexo_wide, zoom 1.12x to 1.0x | ONLY FROM YOUR FILES | whoosh |
 | 6-9s | Add your PDFs, docs or website links as sources. | numbered_point, zoom 1.0x to 1.12x | 1: ADD YOUR SOURCES | pop |
-| 9-12s | Ask a real question, like you'd ask a colleague. | screen_mockup: types "What does our supplier contract say about late deliveries?", reply "Late deliveries over 5 days allow a 10% credit [1]. You must report it within 48 hours [2].", zoom 1.12x to 1.0x | 2: ASK ANYTHING | click |
+| 9-12s | Ask a real question, like you'd ask a colleague. | screen_mockup: types "What does our supplier contract say about late deliveries?", reply "Late deliveries over 5 days allow a 10% credit (1). You must report it within 48 hours (2).", zoom 1.12x to 1.0x | 2: ASK ANYTHING | click |
 | 12-16s | Every answer has numbers. Click them to see the source. | numbered_point, zoom 1.0x to 1.12x | 3: CLICK TO CHECK | pop |
 | 16-18s | Searching forty pages, or asking one question? | side_by_side: SEARCH "Ctrl+F through 40 pages" vs ASK "One question, sourced answer", zoom 1.12x to 1.0x | SEARCH vs ASK | whoosh |
 | 18-21s | Only add documents you're allowed to share. | text_overlay, zoom 1.0x to 1.12x | ONLY SHAREABLE DOCS | whoosh |
@@ -336,7 +336,7 @@ What's the most painful document you have to read at work?
 ```
 Add your PDFs to a NotebookLM notebook, then ask:
 1) "Summarise these sources in 5 bullets for a busy business owner."
-2) "Where do the sources mention [topic]? Quote the exact lines."
+2) "Where do the sources mention (topic)? Quote the exact lines."
 3) "List the risks or obligations for us, with the source for each."
 4) "Which parts of your answer are directly in the sources?"
 Click the citation numbers to check.
@@ -350,7 +350,7 @@ Use Google NotebookLM to ask your own documents questions and get answers with c
 Copy-paste prompt: NotebookLM question pack
 Add your PDFs to a NotebookLM notebook, then ask:
 1) "Summarise these sources in 5 bullets for a busy business owner."
-2) "Where do the sources mention [topic]? Quote the exact lines."
+2) "Where do the sources mention (topic)? Quote the exact lines."
 3) "List the risks or obligations for us, with the source for each."
 4) "Which parts of your answer are directly in the sources?"
 Click the citation numbers to check.
@@ -371,7 +371,7 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 NotebookLM question pack:
 Add your PDFs to a NotebookLM notebook, then ask:
 1) "Summarise these sources in 5 bullets for a busy business owner."
-2) "Where do the sources mention [topic]? Quote the exact lines."
+2) "Where do the sources mention (topic)? Quote the exact lines."
 3) "List the risks or obligations for us, with the source for each."
 4) "Which parts of your answer are directly in the sources?"
 Click the citation numbers to check.
@@ -388,7 +388,7 @@ Comment NOTEBOOK and I'll DM you the notebooklm question pack. Or copy it right 
 
 Add your PDFs to a NotebookLM notebook, then ask:
 1) "Summarise these sources in 5 bullets for a busy business owner."
-2) "Where do the sources mention [topic]? Quote the exact lines."
+2) "Where do the sources mention (topic)? Quote the exact lines."
 3) "List the risks or obligations for us, with the source for each."
 4) "Which parts of your answer are directly in the sources?"
 Click the citation numbers to check.
@@ -412,12 +412,12 @@ Here's the notebooklm question pack from the video:
 
 Add your PDFs to a NotebookLM notebook, then ask:
 1) "Summarise these sources in 5 bullets for a busy business owner."
-2) "Where do the sources mention [topic]? Quote the exact lines."
+2) "Where do the sources mention (topic)? Quote the exact lines."
 3) "List the risks or obligations for us, with the source for each."
 4) "Which parts of your answer are directly in the sources?"
 Click the citation numbers to check.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**
@@ -439,7 +439,7 @@ NotebookLM question pack:
 
 Add your PDFs to a NotebookLM notebook, then ask:
 1) "Summarise these sources in 5 bullets for a busy business owner."
-2) "Where do the sources mention [topic]? Quote the exact lines."
+2) "Where do the sources mention (topic)? Quote the exact lines."
 3) "List the risks or obligations for us, with the source for each."
 4) "Which parts of your answer are directly in the sources?"
 Click the citation numbers to check.

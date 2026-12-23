@@ -8,7 +8,7 @@
   "asset": {
    "kind": "prompt",
    "title": "Repurpose prompt",
-   "text": "Here is my blog post: [paste]. Turn it into 5 posts:\n1) LinkedIn: a story-style post, 120 words, one lesson.\n2) Instagram caption: 3 short lines + a question.\n3) X / Threads: one punchy line under 200 characters.\n4) Facebook: friendly, ends with a question for business owners.\n5) Email newsletter intro: 60 words, links to the post.\nUse only ideas from the post. Keep my tone: [describe]."
+   "text": "Here is my blog post: (paste). Turn it into 5 posts:\n1) LinkedIn: a story-style post, 120 words, one lesson.\n2) Instagram caption: 3 short lines + a question.\n3) X / Threads: one punchy line under 200 characters.\n4) Facebook: friendly, ends with a question for business owners.\n5) Email newsletter intro: 60 words, links to the post.\nUse only ideas from the post. Keep my tone: (describe)."
   },
   "beats": [
    {

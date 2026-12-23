@@ -100,7 +100,7 @@ Check these in each app (names can change, so search the help page if a menu mov
 - Claude: Settings > Privacy > model-training setting.
 - Work account? Your company's admin settings may already control this. Ask them.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**

@@ -8,7 +8,7 @@
   "asset": {
    "kind": "prompt",
    "title": "Agent setup template",
-   "text": "ROLE: You are the friendly [job title, e.g. customer helper] for [business name].\nKNOWLEDGE: Answer only from the attached [FAQ / price list / policies].\nRULES:\n1) If the answer isn't in the file, say \"Let me check with the team\" and ask for their email.\n2) Never promise refunds, discounts or delivery dates.\n3) Keep replies under [60] words.\nTONE: [warm, simple, no jargon]."
+   "text": "ROLE: You are the friendly (job title, e.g. customer helper) for (business name).\nKNOWLEDGE: Answer only from the attached (FAQ / price list / policies).\nRULES:\n1) If the answer isn't in the file, say \"Let me check with the team\" and ask for their email.\n2) Never promise refunds, discounts or delivery dates.\n3) Keep replies under (60) words.\nTONE: (warm, simple, no jargon)."
   },
   "beats": [
    {
@@ -64,7 +64,7 @@
     "sfx": "click",
     "demo": {
      "app": "Gemini",
-     "typed": "Role: friendly helper for [business]. Use only the attached FAQ. Never promise refunds or discounts.",
+     "typed": "Role: friendly helper for (business). Use only the attached FAQ. Never promise refunds or discounts.",
      "reply": "Hi! We're open 8 to 6, Monday to Saturday. Want our gluten-free list?"
     }
    },
@@ -95,6 +95,6 @@
   ]
  },
  "fb_hook": "Small business owners: this is how to set up an AI helper that sticks to your real facts.",
- "ig_dm": "Here's your AI agent template (works in a Gemini Gem or a custom GPT):\n\nYou are the friendly customer helper for [business name], a [type of business] in [town].\nYour job: draft short replies to customer questions that I will check and send.\nUse ONLY the attached FAQ file. If the answer is not in it, write: \"Good question, let me check and get back to you today.\"\nNever promise refunds, discounts, delivery dates or anything about health or safety.\nKeep each reply under [60] words, warm and simple. End with one helpful next step.\n\nReplace the [brackets], attach your FAQ as the Gem's knowledge, and test it with 5 real customer questions.\nFull step-by-step build: https://www.youtube.com/@AInAutomate",
+ "ig_dm": "Here's your AI agent template (works in a Gemini Gem or a custom GPT):\n\nYou are the friendly customer helper for (business name), a (type of business) in (town).\nYour job: draft short replies to customer questions that I will check and send.\nUse ONLY the attached FAQ file. If the answer is not in it, write: \"Good question, let me check and get back to you today.\"\nNever promise refunds, discounts, delivery dates or anything about health or safety.\nKeep each reply under (60) words, warm and simple. End with one helpful next step.\n\nReplace the (brackets), attach your FAQ as the Gem's knowledge, and test it with 5 real customer questions.\nFull step-by-step build: https://www.youtube.com/@AInAutomate",
  "ig_public_reply": "Sent! Check your DMs for the template 📩"
 }

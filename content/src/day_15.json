@@ -8,7 +8,7 @@
   "asset": {
    "kind": "prompt",
    "title": "Polite invoice reminder prompt",
-   "text": "Write 3 invoice reminder emails for [client name], invoice [number], [amount], due [date]:\n1) Friendly reminder, 3 days after the due date.\n2) Firmer reminder, 10 days after, with the payment link [link].\n3) Final reminder, 21 days after, asking them to reply with a payment date.\nEach under 80 words, polite, no threats, no blame. Same sign-off: [your name]."
+   "text": "Write 3 invoice reminder emails for (client name), invoice (number), (amount), due (date):\n1) Friendly reminder, 3 days after the due date.\n2) Firmer reminder, 10 days after, with the payment link (link).\n3) Final reminder, 21 days after, asking them to reply with a payment date.\nEach under 80 words, polite, no threats, no blame. Same sign-off: (your name)."
   },
   "beats": [
    {

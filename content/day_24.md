@@ -105,7 +105,7 @@ Here's the notebooklm audio overview steps from the video:
 5) Generate, then play or download it.
 Tip: only upload documents you're allowed to share, and check key facts against the original.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**

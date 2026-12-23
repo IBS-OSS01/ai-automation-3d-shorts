@@ -22,7 +22,7 @@
 **Copy-paste asset (SOP prompt):**
 
 ```
-I'm going to describe how I do [task], messily. Turn it into a one-page SOP:
+I'm going to describe how I do (task), messily. Turn it into a one-page SOP:
 - Title and purpose (1 line)
 - When to do it and how long it takes
 - What you need before starting
@@ -31,7 +31,7 @@ I'm going to describe how I do [task], messily. Turn it into a one-page SOP:
 - Who to ask if stuck
 Ask me up to 3 questions if a step is unclear. Don't invent steps I didn't mention.
 
-My description: [talk or type it out]
+My description: (talk or type it out)
 ```
 
 **YouTube description:**
@@ -40,7 +40,7 @@ My description: [talk or type it out]
 Turn a messy explanation of any task into a clear one-page SOP with one prompt. Copy it below; works in Gemini, ChatGPT or Claude.
 
 Copy-paste prompt: SOP prompt
-I'm going to describe how I do [task], messily. Turn it into a one-page SOP:
+I'm going to describe how I do (task), messily. Turn it into a one-page SOP:
 - Title and purpose (1 line)
 - When to do it and how long it takes
 - What you need before starting
@@ -49,7 +49,7 @@ I'm going to describe how I do [task], messily. Turn it into a one-page SOP:
 - Who to ask if stuck
 Ask me up to 3 questions if a step is unclear. Don't invent steps I didn't mention.
 
-My description: [talk or type it out]
+My description: (talk or type it out)
 
 Which task do you explain over and over?
 
@@ -65,7 +65,7 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 
 ```
 SOP prompt:
-I'm going to describe how I do [task], messily. Turn it into a one-page SOP:
+I'm going to describe how I do (task), messily. Turn it into a one-page SOP:
 - Title and purpose (1 line)
 - When to do it and how long it takes
 - What you need before starting
@@ -74,7 +74,7 @@ I'm going to describe how I do [task], messily. Turn it into a one-page SOP:
 - Who to ask if stuck
 Ask me up to 3 questions if a step is unclear. Don't invent steps I didn't mention.
 
-My description: [talk or type it out]
+My description: (talk or type it out)
 
 Which task do you explain over and over?
 ```
@@ -86,7 +86,7 @@ If it's only in your head, it isn't a process.
 
 Comment SOP and I'll DM you the sop prompt. Or copy it right here:
 
-I'm going to describe how I do [task], messily. Turn it into a one-page SOP:
+I'm going to describe how I do (task), messily. Turn it into a one-page SOP:
 - Title and purpose (1 line)
 - When to do it and how long it takes
 - What you need before starting
@@ -95,7 +95,7 @@ I'm going to describe how I do [task], messily. Turn it into a one-page SOP:
 - Who to ask if stuck
 Ask me up to 3 questions if a step is unclear. Don't invent steps I didn't mention.
 
-My description: [talk or type it out]
+My description: (talk or type it out)
 
 Which task do you explain over and over?
 
@@ -114,7 +114,7 @@ Sent! Check your DMs for the sop prompt.
 ```
 Here's the sop prompt from the video:
 
-I'm going to describe how I do [task], messily. Turn it into a one-page SOP:
+I'm going to describe how I do (task), messily. Turn it into a one-page SOP:
 - Title and purpose (1 line)
 - When to do it and how long it takes
 - What you need before starting
@@ -123,9 +123,9 @@ I'm going to describe how I do [task], messily. Turn it into a one-page SOP:
 - Who to ask if stuck
 Ask me up to 3 questions if a step is unclear. Don't invent steps I didn't mention.
 
-My description: [talk or type it out]
+My description: (talk or type it out)
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**
@@ -145,7 +145,7 @@ Made with AI: script, voice and Nexo the robot host are AI-generated.
 ```
 SOP prompt:
 
-I'm going to describe how I do [task], messily. Turn it into a one-page SOP:
+I'm going to describe how I do (task), messily. Turn it into a one-page SOP:
 - Title and purpose (1 line)
 - When to do it and how long it takes
 - What you need before starting
@@ -154,7 +154,7 @@ I'm going to describe how I do [task], messily. Turn it into a one-page SOP:
 - Who to ask if stuck
 Ask me up to 3 questions if a step is unclear. Don't invent steps I didn't mention.
 
-My description: [talk or type it out]
+My description: (talk or type it out)
 
 More like this: https://www.youtube.com/@AInAutomate
 ```

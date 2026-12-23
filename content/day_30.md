@@ -255,12 +255,12 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 ```
 A practical AI content system for small businesses and creators: one idea with a real example, one master prompt that turns it into six formats, a Google Sheet to track it all, a human review step, and an optional Make automation. Includes honest time maths and the mistakes to avoid. Screens are mock-ups. Free sheet and prompt below.
 
-FREE: AI content system sheet + master prompt (copy it, replace the [brackets])
+FREE: AI content system sheet + master prompt (copy it, replace the parts in brackets)
 AI CONTENT SYSTEM SHEET (Google Sheet columns)
 Idea | Audience | Key point | Proof/example | Status | Mon long post | Tue short tip | Wed carousel | Thu story/poll | Fri email | Sat recap | Approved? | Posted?
 
 MASTER PROMPT (Gemini, ChatGPT or Claude):
-"Here is one idea for [audience]: [idea]. Key point: [point]. Real example: [example].
+"Here is one idea for (audience): (idea). Key point: (point). Real example: (example).
 Write: 1) a LinkedIn/Facebook post (120-180 words) 2) three short tips (1-2 lines each) 3) a 6-slide carousel outline 4) a story poll question 5) a 100-word email 6) a Saturday recap.
 Rules: use only the facts I gave you, no made-up numbers, plain words, no hashtags except 3 at the end of the post."
 
@@ -301,7 +301,7 @@ AI CONTENT SYSTEM SHEET (Google Sheet columns)
 Idea | Audience | Key point | Proof/example | Status | Mon long post | Tue short tip | Wed carousel | Thu story/poll | Fri email | Sat recap | Approved? | Posted?
 
 MASTER PROMPT (Gemini, ChatGPT or Claude):
-"Here is one idea for [audience]: [idea]. Key point: [point]. Real example: [example].
+"Here is one idea for (audience): (idea). Key point: (point). Real example: (example).
 Write: 1) a LinkedIn/Facebook post (120-180 words) 2) three short tips (1-2 lines each) 3) a 6-slide carousel outline 4) a story poll question 5) a 100-word email 6) a Saturday recap.
 Rules: use only the facts I gave you, no made-up numbers, plain words, no hashtags except 3 at the end of the post."
 
@@ -335,7 +335,7 @@ What's one idea from your business you could turn into a week of posts?
 **Copy-paste asset (One idea to a week of posts):**
 
 ```
-"Here is one idea for [audience]: [idea]. Key point: [point]. Real example: [example]. Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers."
+"Here is one idea for (audience): (idea). Key point: (point). Real example: (example). Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers."
 ```
 
 **YouTube description:**
@@ -344,7 +344,7 @@ What's one idea from your business you could turn into a week of posts?
 Turn one idea into a week of posts with one AI prompt and a simple sheet. Prompt below; full content system on our channel.
 
 Copy-paste prompt: One idea to a week of posts
-"Here is one idea for [audience]: [idea]. Key point: [point]. Real example: [example]. Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers."
+"Here is one idea for (audience): (idea). Key point: (point). Real example: (example). Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers."
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 
@@ -362,7 +362,7 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 
 ```
 One idea to a week of posts:
-"Here is one idea for [audience]: [idea]. Key point: [point]. Real example: [example]. Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers."
+"Here is one idea for (audience): (idea). Key point: (point). Real example: (example). Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers."
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 
@@ -376,7 +376,7 @@ One idea on Monday becomes a full week of posts.
 
 Comment POSTS and I'll DM you the one idea to a week of posts. Or copy it right here:
 
-"Here is one idea for [audience]: [idea]. Key point: [point]. Real example: [example]. Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers."
+"Here is one idea for (audience): (idea). Key point: (point). Real example: (example). Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers."
 
 How many hours a week do you spend writing posts?
 
@@ -395,9 +395,9 @@ Sent! Check your DMs for the one idea to a week of posts.
 ```
 Here's the one idea to a week of posts from the video:
 
-"Here is one idea for [audience]: [idea]. Key point: [point]. Real example: [example]. Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers."
+"Here is one idea for (audience): (idea). Key point: (point). Real example: (example). Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers."
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 ```
@@ -421,7 +421,7 @@ Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may
 ```
 One idea to a week of posts:
 
-"Here is one idea for [audience]: [idea]. Key point: [point]. Real example: [example]. Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers."
+"Here is one idea for (audience): (idea). Key point: (point). Real example: (example). Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers."
 
 More like this: https://www.youtube.com/@AInAutomate
 

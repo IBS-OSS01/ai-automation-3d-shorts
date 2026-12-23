@@ -22,13 +22,13 @@
 **Copy-paste asset (Repurpose prompt):**
 
 ```
-Here is my blog post: [paste]. Turn it into 5 posts:
+Here is my blog post: (paste). Turn it into 5 posts:
 1) LinkedIn: a story-style post, 120 words, one lesson.
 2) Instagram caption: 3 short lines + a question.
 3) X / Threads: one punchy line under 200 characters.
 4) Facebook: friendly, ends with a question for business owners.
 5) Email newsletter intro: 60 words, links to the post.
-Use only ideas from the post. Keep my tone: [describe].
+Use only ideas from the post. Keep my tone: (describe).
 ```
 
 **YouTube description:**
@@ -37,13 +37,13 @@ Use only ideas from the post. Keep my tone: [describe].
 Turn one blog post into five platform-native social posts with one prompt. Copy it below; works in Claude, ChatGPT or Gemini.
 
 Copy-paste prompt: Repurpose prompt
-Here is my blog post: [paste]. Turn it into 5 posts:
+Here is my blog post: (paste). Turn it into 5 posts:
 1) LinkedIn: a story-style post, 120 words, one lesson.
 2) Instagram caption: 3 short lines + a question.
 3) X / Threads: one punchy line under 200 characters.
 4) Facebook: friendly, ends with a question for business owners.
 5) Email newsletter intro: 60 words, links to the post.
-Use only ideas from the post. Keep my tone: [describe].
+Use only ideas from the post. Keep my tone: (describe).
 
 Which platform do you struggle to post on?
 
@@ -59,13 +59,13 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 
 ```
 Repurpose prompt:
-Here is my blog post: [paste]. Turn it into 5 posts:
+Here is my blog post: (paste). Turn it into 5 posts:
 1) LinkedIn: a story-style post, 120 words, one lesson.
 2) Instagram caption: 3 short lines + a question.
 3) X / Threads: one punchy line under 200 characters.
 4) Facebook: friendly, ends with a question for business owners.
 5) Email newsletter intro: 60 words, links to the post.
-Use only ideas from the post. Keep my tone: [describe].
+Use only ideas from the post. Keep my tone: (describe).
 
 Which platform do you struggle to post on?
 ```
@@ -77,13 +77,13 @@ One blog post is five posts you haven't written.
 
 Comment REPURPOSE and I'll DM you the repurpose prompt. Or copy it right here:
 
-Here is my blog post: [paste]. Turn it into 5 posts:
+Here is my blog post: (paste). Turn it into 5 posts:
 1) LinkedIn: a story-style post, 120 words, one lesson.
 2) Instagram caption: 3 short lines + a question.
 3) X / Threads: one punchy line under 200 characters.
 4) Facebook: friendly, ends with a question for business owners.
 5) Email newsletter intro: 60 words, links to the post.
-Use only ideas from the post. Keep my tone: [describe].
+Use only ideas from the post. Keep my tone: (describe).
 
 Which platform do you struggle to post on?
 
@@ -102,15 +102,15 @@ Sent! Check your DMs for the repurpose prompt.
 ```
 Here's the repurpose prompt from the video:
 
-Here is my blog post: [paste]. Turn it into 5 posts:
+Here is my blog post: (paste). Turn it into 5 posts:
 1) LinkedIn: a story-style post, 120 words, one lesson.
 2) Instagram caption: 3 short lines + a question.
 3) X / Threads: one punchy line under 200 characters.
 4) Facebook: friendly, ends with a question for business owners.
 5) Email newsletter intro: 60 words, links to the post.
-Use only ideas from the post. Keep my tone: [describe].
+Use only ideas from the post. Keep my tone: (describe).
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**
@@ -130,13 +130,13 @@ Made with AI: script, voice and Nexo the robot host are AI-generated.
 ```
 Repurpose prompt:
 
-Here is my blog post: [paste]. Turn it into 5 posts:
+Here is my blog post: (paste). Turn it into 5 posts:
 1) LinkedIn: a story-style post, 120 words, one lesson.
 2) Instagram caption: 3 short lines + a question.
 3) X / Threads: one punchy line under 200 characters.
 4) Facebook: friendly, ends with a question for business owners.
 5) Email newsletter intro: 60 words, links to the post.
-Use only ideas from the post. Keep my tone: [describe].
+Use only ideas from the post. Keep my tone: (describe).
 
 More like this: https://www.youtube.com/@AInAutomate
 ```

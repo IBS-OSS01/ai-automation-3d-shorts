@@ -149,7 +149,7 @@
     1.12
    ],
    "overlay_type": "comment_keyword_card",
-   "on_screen_text": "COMMENT \"TODO\"",
+   "on_screen_text": "COMMENT \"TASKS\"",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/ding.wav"

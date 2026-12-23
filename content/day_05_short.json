@@ -4,7 +4,7 @@
   "asset": {
     "kind": "prompt",
     "title": "Meeting-to-action prompt",
-    "text": "Here are my meeting notes: [paste]. Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with \"?\" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates."
+    "text": "Here are my meeting notes: (paste). Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with \"?\" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates."
   },
   "beats": [
     {

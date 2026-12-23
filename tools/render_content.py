@@ -123,7 +123,7 @@ def social(d, sc, g):
                                f"Or copy it right here:\n\n{a['text']}\n\n{q}\n\n{note}\n{tags}")
     d.setdefault("ig_public_reply", f"Sent! Check your DMs for the {a['title'].lower()}.")
     d.setdefault("ig_dm", f"Here's the {a['title'].lower()} from the video:\n\n{a['text']}\n\n"
-                          f"Replace the [brackets] with your details. Full walkthroughs: {more}")
+                          f"Replace the (brackets) with your details. Full walkthroughs: {more}")
     d.setdefault("fb_caption", f"{d.get('fb_hook', sc['beats'][0]['say'])}\n\nGrab the {a['title'].lower()} in the "
                                f"first comment.\n\n{q}\n\n{note}")
     d.setdefault("fb_first_comment", f"{a['title']}:\n\n{a['text']}\n\nMore like this: {more}")

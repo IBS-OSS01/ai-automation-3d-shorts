@@ -81,7 +81,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: CALLOUT: Side-by-side editing: ChatGPT canvas, Claude's side panel, Gemini inside Google Docs (supported plans).]  
   [ON-SCREEN TEXT] JOB 2: DOCUMENTS
 - **[2:25]** [VOICEOVER] Here's the test prompt from the sheet: turn these notes into a one-page proposal with headings. Run it in each one. Look at the structure, the tone, and whether it added anything you didn't say.  
-  [VISUAL: SCREEN DEMO (Claude): type Turn these notes into a one-page proposal with headings: [notes]; output PROPOSAL: Website refresh for Riverside Bakery. 1. The goal. 2. What we'll do. 3. Timeline. 4. Price.]  
+  [VISUAL: SCREEN DEMO (Claude): type Turn these notes into a one-page proposal with headings: (notes); output PROPOSAL: Website refresh for Riverside Bakery. 1. The goal. 2. What we'll do. 3. Timeline. 4. Price.]  
   [ON-SCREEN TEXT] THE PROPOSAL TEST
 - **[2:36]** [VOICEOVER] Microsoft 365 users, there's news here too. Microsoft's own Copilot is built into its apps, and Anthropic has announced Claude for Microsoft 365 for Word, Excel and PowerPoint on some plans. Check what your company's plan includes.  
   [VISUAL: TABLE: If you use | Check / Word, Excel, PowerPoint | Copilot in your plan; Claude | Claude for Microsoft 365; Google Docs | Gemini in Workspace]  
@@ -96,7 +96,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: CALLOUT: Ask your data questions: All three can analyse an uploaded sheet. Gemini also works inside Google Sheets (supported plans).]  
   [ON-SCREEN TEXT] JOB 3: SPREADSHEETS
 - **[3:15]** [VOICEOVER] Here's the test. Upload a small sample sheet, with no private data, and ask: what are the three biggest changes month to month, show the numbers. Then check the numbers yourself against the sheet.  
-  [VISUAL: SCREEN DEMO (ChatGPT): type [sales_sample.xlsx] What are the 3 biggest changes month to month? Show the numbers.; output 1) March sales +32% (from $4,100 to $5,410). 2) Returns doubled in May (12 to 24).]  
+  [VISUAL: SCREEN DEMO (ChatGPT): type (sales_sample.xlsx) What are the 3 biggest changes month to month? Show the numbers.; output 1) March sales +32% (from $4,100 to $5,410). 2) Returns doubled in May (12 to 24).]  
   [ON-SCREEN TEXT] THE SPREADSHEET TEST
 - **[3:26]** [VOICEOVER] Here's the rule with numbers: always check them. AI can misread a column or round something oddly. Verify before you put it in a report.  
   [VISUAL: NEXO (presenter cutaway)]  
@@ -114,7 +114,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] JOB 4: LONG PDFs
 - **[4:12]** [VOICEOVER] The test: upload a ten-page PDF and ask for five bullets, then three questions you should ask. The questions are the clever part. They show whether the assistant really understood the document.  
-  [VISUAL: SCREEN DEMO (Claude): type [supplier_terms.pdf] Summarise in 5 bullets, then 3 questions I should ask.; output Questions: 1) Who pays return shipping? 2) What happens after the 12-month term? 3) Can prices change mid-contract?]  
+  [VISUAL: SCREEN DEMO (Claude): type (supplier_terms.pdf) Summarise in 5 bullets, then 3 questions I should ask.; output Questions: 1) Who pays return shipping? 2) What happens after the 12-month term? 3) Can prices change mid-contract?]  
   [ON-SCREEN TEXT] THE PDF TEST
 - **[4:22]** [VOICEOVER] For contracts and anything legal, use the summary to know what to look at, then read those parts yourself or ask a professional. An AI summary is a map, not a lawyer.  
   [VISUAL: CALLOUT: Contracts: Use AI to find what matters, then read it yourself or ask a professional.]  
@@ -129,7 +129,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: CALLOUT: Web + deep research: All three can search with sources, and each has a deeper research mode on some plans.]  
   [ON-SCREEN TEXT] JOB 5: RESEARCH
 - **[4:56]** [VOICEOVER] The test: ask what a small business in your field should know about a topic, and ask for sources. Then click two of the sources. Do they exist, and do they say what the answer claims?  
-  [VISUAL: SCREEN DEMO (Gemini): type What should a small bakery know about food labelling rules in the UK? Give sources.; output Key points: allergen labelling, ingredients list... Sources: [links to official guidance]]  
+  [VISUAL: SCREEN DEMO (Gemini): type What should a small bakery know about food labelling rules in the UK? Give sources.; output Key points: allergen labelling, ingredients list... Sources: (links to official guidance)]  
   [ON-SCREEN TEXT] THE RESEARCH TEST
 - **[5:08]** [VOICEOVER] Score research on three things: are the sources real and official, does the answer match the sources, and is it up to date. The best research assistant is the one you can verify, not the one that sounds most confident.  
   [VISUAL: TABLE: Check | Good sign / Sources real? | Official sites, working links; Matches sources? | Same facts; Up to date? | Recent dates]  
@@ -239,13 +239,13 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 ```
 ChatGPT vs Gemini vs Claude for everyday office work, compared honestly using each company's own feature pages: emails, documents, spreadsheets, PDFs, research, and how each connects to Google Workspace or Microsoft 365. No made-up benchmark scores, just a clear way to choose, plus a free same-prompt test sheet so you can decide with your own tasks.
 
-FREE: Same-prompt test sheet (copy it, replace the [brackets])
+FREE: Same-prompt test sheet (copy it, replace the parts in brackets)
 SAME-PROMPT TEST SHEET (run each prompt in ChatGPT, Gemini and Claude, score 1-5)
-1) EMAIL: "Reply to this customer email in under 100 words, warm and clear: [paste, names removed]"
-2) DOCUMENT: "Turn these notes into a one-page proposal with headings: [paste notes]"
+1) EMAIL: "Reply to this customer email in under 100 words, warm and clear: (paste, names removed)"
+2) DOCUMENT: "Turn these notes into a one-page proposal with headings: (paste notes)"
 3) SPREADSHEET: upload a small sample sheet (no private data): "What are the 3 biggest changes month to month? Show the numbers."
 4) SUMMARY: upload a 10-page PDF: "Summarise in 5 bullets, then list 3 questions I should ask."
-5) RESEARCH: "What should a small [business type] know about [topic]? Give sources." (then check the sources)
+5) RESEARCH: "What should a small (business type) know about (topic)? Give sources." (then check the sources)
 6) YOUR OWN TASK: the job you do most every week.
 
 SCORE: Accuracy / Tone / Format / Speed to a usable answer. Also note: does it connect to the apps you use (Google Workspace, Microsoft 365), and which plan you'd need.
@@ -278,11 +278,11 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 ```
 FREE Same-prompt test sheet:
 SAME-PROMPT TEST SHEET (run each prompt in ChatGPT, Gemini and Claude, score 1-5)
-1) EMAIL: "Reply to this customer email in under 100 words, warm and clear: [paste, names removed]"
-2) DOCUMENT: "Turn these notes into a one-page proposal with headings: [paste notes]"
+1) EMAIL: "Reply to this customer email in under 100 words, warm and clear: (paste, names removed)"
+2) DOCUMENT: "Turn these notes into a one-page proposal with headings: (paste notes)"
 3) SPREADSHEET: upload a small sample sheet (no private data): "What are the 3 biggest changes month to month? Show the numbers."
 4) SUMMARY: upload a 10-page PDF: "Summarise in 5 bullets, then list 3 questions I should ask."
-5) RESEARCH: "What should a small [business type] know about [topic]? Give sources." (then check the sources)
+5) RESEARCH: "What should a small (business type) know about (topic)? Give sources." (then check the sources)
 6) YOUR OWN TASK: the job you do most every week.
 
 SCORE: Accuracy / Tone / Format / Speed to a usable answer. Also note: does it connect to the apps you use (Google Workspace, Microsoft 365), and which plan you'd need.
@@ -401,7 +401,7 @@ Run the same 5 prompts in ChatGPT, Gemini and Claude:
 5) Your most common weekly task
 Score accuracy, tone, format and speed 1-5. Note which apps it connects to.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**

@@ -8,7 +8,7 @@
   "asset": {
    "kind": "prompt",
    "title": "Job post prompt",
-   "text": "Write a job post for [role] at [business], a [type of business] in [town].\nInclude: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range [range], hours [hours], and how to apply.\nPlain, warm language. No jargon like \"rockstar\" or \"fast-paced environment\". Use inclusive wording and no requirements that aren't needed for the job."
+   "text": "Write a job post for (role) at (business), a (type of business) in (town).\nInclude: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range (range), hours (hours), and how to apply.\nPlain, warm language. No jargon like \"rockstar\" or \"fast-paced environment\". Use inclusive wording and no requirements that aren't needed for the job."
   },
   "beats": [
    {

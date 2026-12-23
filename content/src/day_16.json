@@ -103,7 +103,7 @@
   "asset": {
    "kind": "checklist",
    "title": "Invoice reminder kit (sheet, scenario, 3 templates)",
-   "text": "INVOICE REMINDER KIT (Make + Google Sheets + Gmail)\nSHEET COLUMNS: Invoice no | Client | Email | Amount | Due date | Paid? (Yes/No) | Last reminder (0/3/10/21)\n\nMAKE SCENARIO (runs once a day):\n1) Schedule: every day at 9:00\n2) Google Sheets: Search rows where Paid? = No\n3) Set a variable: days overdue = today minus Due date\n4) Router with 3 routes + filters: 3-9 days and Last reminder < 3 > friendly; 10-20 days and < 10 > firmer; 21+ days and < 21 > final\n5) Gmail: Send an email (the matching template)\n6) Google Sheets: Update row, Last reminder = 3 / 10 / 21\n\nTEMPLATES:\nDAY 3: Hi [Client], a friendly reminder that invoice [no] for [amount] was due on [date]. Here's the payment link: [link]. Thanks so much!\nDAY 10: Hi [Client], following up on invoice [no] for [amount], now 10 days overdue. Could you let me know when we can expect payment? Link: [link].\nDAY 21: Hi [Client], invoice [no] for [amount] is now 3 weeks overdue. Please reply with a payment date, or let me know if there's an issue I can help with.\n\nSAFETY: test with your own email first; stop the scenario for any client you're talking to directly; never automate threats or fees."
+   "text": "INVOICE REMINDER KIT (Make + Google Sheets + Gmail)\nSHEET COLUMNS: Invoice no | Client | Email | Amount | Due date | Paid? (Yes/No) | Last reminder (0/3/10/21)\n\nMAKE SCENARIO (runs once a day):\n1) Schedule: every day at 9:00\n2) Google Sheets: Search rows where Paid? = No\n3) Set a variable: days overdue = today minus Due date\n4) Router with 3 routes + filters: 3-9 days and Last reminder < 3 > friendly; 10-20 days and < 10 > firmer; 21+ days and < 21 > final\n5) Gmail: Send an email (the matching template)\n6) Google Sheets: Update row, Last reminder = 3 / 10 / 21\n\nTEMPLATES:\nDAY 3: Hi (Client), a friendly reminder that invoice (no) for (amount) was due on (date). Here's the payment link: (link). Thanks so much!\nDAY 10: Hi (Client), following up on invoice (no) for (amount), now 10 days overdue. Could you let me know when we can expect payment? Link: (link).\nDAY 21: Hi (Client), invoice (no) for (amount) is now 3 weeks overdue. Please reply with a payment date, or let me know if there's an issue I can help with.\n\nSAFETY: test with your own email first; stop the scenario for any client you're talking to directly; never automate threats or fees."
   },
   "comment_question": "What's the longest a client has made you wait for payment?",
   "description": "A practical business automation: polite invoice reminders that send themselves. A Google Sheet tracks invoices, a Make scenario checks every morning, and Gmail sends a friendly reminder on day 3, a firmer one on day 10 and a final ask on day 21, then marks the sheet. Free kit with the sheet layout, scenario steps and all three email templates below.",
@@ -723,7 +723,7 @@
         },
         {
          "do": "output",
-         "text": "Pay here in one click: [payment link]  Thanks so much, Sam"
+         "text": "Pay here in one click: (payment link)  Thanks so much, Sam"
         }
        ]
       }

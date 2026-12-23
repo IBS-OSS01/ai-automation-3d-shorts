@@ -39,7 +39,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] MEETING MESS, FIXED
 - **[0:06]** [VOICEOVER] Here's where we're going. You paste in messy notes or a transcript, and you get back clear decisions, an action table with owners and dates, open questions, and a follow-up email ready to check. This is an example screen of the finished result.  
-  [VISUAL: SCREEN DEMO (ChatGPT): type [messy notes from Tuesday's planning call]; output DECISIONS: Launch moves to March 3. ACTIONS: Send venue quote (Ana, Thu) | Draft flyer (Raj, ?); output OPEN QUESTION: Who approves the budget?]  
+  [VISUAL: SCREEN DEMO (ChatGPT): type (messy notes from Tuesday's planning call); output DECISIONS: Launch moves to March 3. ACTIONS: Send venue quote (Ana, Thu) | Draft flyer (Raj, ?); output OPEN QUESTION: Who approves the budget?]  
   [ON-SCREEN TEXT] THE FINISHED PLAN
 - **[0:20]** [VOICEOVER] And here's why it matters, with an example. If a team of five spends ten minutes after every meeting working out who does what, and you have eight meetings a week, that's over six hours of people's time every week. Your numbers will be different, but they're rarely small.  
   [VISUAL: TABLE:  | Example / People | 5; Meetings a week | 8; Confusion after each | 10 min each; Team time lost | 6.7 hours a week]  
@@ -99,7 +99,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 #### Level 1: the meeting-to-action prompt
 
 - **[3:16]** [VOICEOVER] Here's level one. Open your AI assistant, paste the meeting-to-action prompt from the description, and paste your notes underneath. Here's an example with notes from a small team's planning call.  
-  [VISUAL: SCREEN DEMO (ChatGPT): type Here are my meeting notes. Give me: 1) DECISIONS 2) ACTIONS: Task | Owner | Due date 3) OPEN QUESTIONS 4) RISKS 5) FOLLOW-UP EMAIL; type [notes] launch march? ana venue quote thu, raj flyer, budget tbc, sam out next wk]  
+  [VISUAL: SCREEN DEMO (ChatGPT): type Here are my meeting notes. Give me: 1) DECISIONS 2) ACTIONS: Task | Owner | Due date 3) OPEN QUESTIONS 4) RISKS 5) FOLLOW-UP EMAIL; type (notes) launch march? ana venue quote thu, raj flyer, budget tbc, sam out next wk]  
   [ON-SCREEN TEXT] LEVEL 1: THE PROMPT
 - **[3:26]** [VOICEOVER] And here's the kind of output you get back. Decisions on top, then a clean table. Notice the question marks. Raj's flyer has no due date because nobody said one, so the AI flags it instead of making one up.  
   [VISUAL: CALLOUT: THE OUTPUT: And here's the kind of output you get back. Decisions on top, then a clean table. Notice the question marks. Raj's flyer has no due date because nobody said one]  
@@ -192,7 +192,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: TABLE: Meeting | Add this line / Client call | Highlight anything we promised the client; One-to-one | List support they asked for; Stand-up | Only blockers and today's actions; Planning | Group actions by week]  
   [ON-SCREEN TEXT] TWEAKS BY TYPE
 - **[8:13]** [VOICEOVER] Here's an example with a client call. Because of that one line, the AI pulls the promises to the top, so you never forget that you said you'd send a revised quote by Friday.  
-  [VISUAL: SCREEN DEMO (ChatGPT): type Client call. Highlight anything we promised the client. [notes]; output PROMISED TO CLIENT: revised quote by Friday; sample photos by Monday.; output ACTIONS: Revise quote | me | Fri]  
+  [VISUAL: SCREEN DEMO (ChatGPT): type Client call. Highlight anything we promised the client. (notes); output PROMISED TO CLIENT: revised quote by Friday; sample photos by Monday.; output ACTIONS: Revise quote | me | Fri]  
   [ON-SCREEN TEXT] CLIENT CALL EXAMPLE
 - **[8:25]** [VOICEOVER] Promises to clients are the actions that cost you most when they slip. Put them on top, every time.  
   [VISUAL: NEXO (presenter cutaway)]  
@@ -242,20 +242,20 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 ```
 A practical AI workflow for busy teams: turn messy meeting notes or a transcript into decisions, an action table with owners and dates, open questions and a follow-up email, in about five minutes. Then automate it with Make so the action plan lands in your inbox on its own. Free prompt sheet below.
 
-FREE: Meeting-to-action prompt sheet (copy it, replace the [brackets])
+FREE: Meeting-to-action prompt sheet (copy it, replace the parts in brackets)
 MEETING-TO-ACTION PROMPT
-Here are my notes or transcript from a meeting: [paste].
+Here are my notes or transcript from a meeting: (paste).
 Give me:
 1) DECISIONS: what was decided, one line each.
 2) ACTIONS: a table with Task (starts with a verb) | Owner | Due date. If no owner or date was said, write "?".
 3) OPEN QUESTIONS: anything unclear or not agreed.
 4) RISKS: anything that could block the actions.
-5) FOLLOW-UP EMAIL: a short email to [attendees] with the decisions and actions, under 150 words, friendly, for me to check before sending.
+5) FOLLOW-UP EMAIL: a short email to (attendees) with the decisions and actions, under 150 words, friendly, for me to check before sending.
 Use only what is in the notes. Never invent owners or dates.
 
 CHECK-UP PROMPT (run after): Compare your action list with the notes. List anything you added that isn't in the notes, and anything in the notes you missed.
 
-WEEKLY PROMPT: Here are this week's action tables: [paste]. List overdue items by owner and draft one friendly reminder per owner.
+WEEKLY PROMPT: Here are this week's action tables: (paste). List overdue items by owner and draft one friendly reminder per owner.
 
 Chapters:
 0:00 The five-minute meeting fix
@@ -287,18 +287,18 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 ```
 FREE Meeting-to-action prompt sheet:
 MEETING-TO-ACTION PROMPT
-Here are my notes or transcript from a meeting: [paste].
+Here are my notes or transcript from a meeting: (paste).
 Give me:
 1) DECISIONS: what was decided, one line each.
 2) ACTIONS: a table with Task (starts with a verb) | Owner | Due date. If no owner or date was said, write "?".
 3) OPEN QUESTIONS: anything unclear or not agreed.
 4) RISKS: anything that could block the actions.
-5) FOLLOW-UP EMAIL: a short email to [attendees] with the decisions and actions, under 150 words, friendly, for me to check before sending.
+5) FOLLOW-UP EMAIL: a short email to (attendees) with the decisions and actions, under 150 words, friendly, for me to check before sending.
 Use only what is in the notes. Never invent owners or dates.
 
 CHECK-UP PROMPT (run after): Compare your action list with the notes. List anything you added that isn't in the notes, and anything in the notes you missed.
 
-WEEKLY PROMPT: Here are this week's action tables: [paste]. List overdue items by owner and draft one friendly reminder per owner.
+WEEKLY PROMPT: Here are this week's action tables: (paste). List overdue items by owner and draft one friendly reminder per owner.
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 
@@ -328,7 +328,7 @@ How many meetings a week do you sit through? I'll do a video on the busiest answ
 **Copy-paste asset (Meeting-to-action prompt):**
 
 ```
-Here are my meeting notes: [paste]. Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with "?" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates.
+Here are my meeting notes: (paste). Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with "?" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates.
 ```
 
 **YouTube description:**
@@ -337,7 +337,7 @@ Here are my meeting notes: [paste]. Give me: 1) DECISIONS, one line each. 2) ACT
 Turn messy meeting notes into decisions, an action table and a follow-up email with one AI prompt. Copy it below; the full workflow is on our channel.
 
 Copy-paste prompt: Meeting-to-action prompt
-Here are my meeting notes: [paste]. Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with "?" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates.
+Here are my meeting notes: (paste). Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with "?" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates.
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 
@@ -355,7 +355,7 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 
 ```
 Meeting-to-action prompt:
-Here are my meeting notes: [paste]. Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with "?" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates.
+Here are my meeting notes: (paste). Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with "?" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates.
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 
@@ -369,7 +369,7 @@ Every meeting ends in a mess. Here's the fix.
 
 Comment ACTION and I'll DM you the meeting-to-action prompt. Or copy it right here:
 
-Here are my meeting notes: [paste]. Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with "?" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates.
+Here are my meeting notes: (paste). Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with "?" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates.
 
 How many meetings do you have a week?
 
@@ -388,9 +388,9 @@ Sent! Check your DMs for the meeting-to-action prompt.
 ```
 Here's the meeting-to-action prompt from the video:
 
-Here are my meeting notes: [paste]. Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with "?" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates.
+Here are my meeting notes: (paste). Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with "?" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 ```
@@ -414,7 +414,7 @@ Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may
 ```
 Meeting-to-action prompt:
 
-Here are my meeting notes: [paste]. Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with "?" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates.
+Here are my meeting notes: (paste). Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with "?" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates.
 
 More like this: https://www.youtube.com/@AInAutomate
 

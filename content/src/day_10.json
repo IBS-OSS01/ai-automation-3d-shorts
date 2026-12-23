@@ -8,7 +8,7 @@
   "asset": {
    "kind": "prompt",
    "title": "Interview-me prompt",
-   "text": "Before you answer, interview me. Ask me up to 5 short questions, one at a time, about my goal, audience, constraints and what a great result looks like. Wait for each answer. When you have enough, say \"Ready\" and give your best answer based only on what I told you.\n\nMy task: [what you want help with]"
+   "text": "Before you answer, interview me. Ask me up to 5 short questions, one at a time, about my goal, audience, constraints and what a great result looks like. Wait for each answer. When you have enough, say \"Ready\" and give your best answer based only on what I told you.\n\nMy task: (what you want help with)"
   },
   "beats": [
    {

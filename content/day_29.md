@@ -22,9 +22,9 @@
 **Copy-paste asset (Weekly content prompt):**
 
 ```
-My business: [what you do, for whom]. This week's theme: [theme or offer].
+My business: (what you do, for whom). This week's theme: (theme or offer).
 Plan 7 days of posts. For each day: the platform, the post type (tip, story, behind the scenes, question, offer), a hook line, the full post text under 80 words, and one image idea.
-Mix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: [3 words].
+Mix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: (3 words).
 ```
 
 **YouTube description:**
@@ -33,9 +33,9 @@ Mix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business
 Plan seven days of social posts with one prompt: hooks, full text and image ideas with a 4-2-1 mix. Copy it below; the full content system is tomorrow on our channel.
 
 Copy-paste prompt: Weekly content prompt
-My business: [what you do, for whom]. This week's theme: [theme or offer].
+My business: (what you do, for whom). This week's theme: (theme or offer).
 Plan 7 days of posts. For each day: the platform, the post type (tip, story, behind the scenes, question, offer), a hook line, the full post text under 80 words, and one image idea.
-Mix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: [3 words].
+Mix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: (3 words).
 
 Which day of the week do you find hardest to post?
 
@@ -51,9 +51,9 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 
 ```
 Weekly content prompt:
-My business: [what you do, for whom]. This week's theme: [theme or offer].
+My business: (what you do, for whom). This week's theme: (theme or offer).
 Plan 7 days of posts. For each day: the platform, the post type (tip, story, behind the scenes, question, offer), a hook line, the full post text under 80 words, and one image idea.
-Mix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: [3 words].
+Mix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: (3 words).
 
 Which day of the week do you find hardest to post?
 ```
@@ -65,9 +65,9 @@ Seven days of posts. One prompt. Five minutes.
 
 Comment WEEK and I'll DM you the weekly content prompt. Or copy it right here:
 
-My business: [what you do, for whom]. This week's theme: [theme or offer].
+My business: (what you do, for whom). This week's theme: (theme or offer).
 Plan 7 days of posts. For each day: the platform, the post type (tip, story, behind the scenes, question, offer), a hook line, the full post text under 80 words, and one image idea.
-Mix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: [3 words].
+Mix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: (3 words).
 
 Which day of the week do you find hardest to post?
 
@@ -86,11 +86,11 @@ Sent! Check your DMs for the weekly content prompt.
 ```
 Here's the weekly content prompt from the video:
 
-My business: [what you do, for whom]. This week's theme: [theme or offer].
+My business: (what you do, for whom). This week's theme: (theme or offer).
 Plan 7 days of posts. For each day: the platform, the post type (tip, story, behind the scenes, question, offer), a hook line, the full post text under 80 words, and one image idea.
-Mix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: [3 words].
+Mix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: (3 words).
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**
@@ -110,9 +110,9 @@ Made with AI: script, voice and Nexo the robot host are AI-generated.
 ```
 Weekly content prompt:
 
-My business: [what you do, for whom]. This week's theme: [theme or offer].
+My business: (what you do, for whom). This week's theme: (theme or offer).
 Plan 7 days of posts. For each day: the platform, the post type (tip, story, behind the scenes, question, offer), a hook line, the full post text under 80 words, and one image idea.
-Mix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: [3 words].
+Mix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: (3 words).
 
 More like this: https://www.youtube.com/@AInAutomate
 ```

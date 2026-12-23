@@ -3,7 +3,7 @@
 ## Daily 9:16 vertical video (about 32 s, 89 words)
 
 **Title:** Turn messy notes into a to-do list  
-**Comment keyword:** TODO  
+**Comment keyword:** TASKS  
 **Featured tool:** ChatGPT
 
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
@@ -18,7 +18,7 @@
 | 20-22s | Works in ChatGPT, Gemini or Claude. Same prompt. | nexo_wide, zoom 1.12x to 1.0x | ANY AI ASSISTANT | whoosh |
 | 22-26s | Paste the result into your notes app or task manager. | numbered_point, zoom 1.0x to 1.12x | PASTE INTO YOUR APP | whoosh |
 | 26-29s | Messy in, clear plan out. Every single time. | nexo_closeup, zoom 1.12x to 1.0x | MESSY IN, PLAN OUT | ding |
-| 29-32s | Prompt's in the description. Comment TODO for more. | comment_keyword_card, zoom 1.0x to 1.12x | COMMENT "TODO" | ding |
+| 29-32s | Prompt's in the description. Comment TASKS for more. | comment_keyword_card, zoom 1.0x to 1.12x | COMMENT "TASKS" | ding |
 
 **Copy-paste asset (Notes-to-tasks prompt):**
 
@@ -26,7 +26,7 @@
 Turn these notes into a to-do list. For each task: start with a verb, add who owns it (or "me"), and a due date if one is mentioned. Group by Today, This week, Later. List anything unclear as a question at the end. Don't add tasks I didn't mention.
 
 NOTES:
-[paste your notes]
+(paste your notes)
 ```
 
 **YouTube description:**
@@ -38,7 +38,7 @@ Copy-paste prompt: Notes-to-tasks prompt
 Turn these notes into a to-do list. For each task: start with a verb, add who owns it (or "me"), and a due date if one is mentioned. Group by Today, This week, Later. List anything unclear as a question at the end. Don't add tasks I didn't mention.
 
 NOTES:
-[paste your notes]
+(paste your notes)
 
 What's the messiest note on your phone right now?
 
@@ -57,7 +57,7 @@ Notes-to-tasks prompt:
 Turn these notes into a to-do list. For each task: start with a verb, add who owns it (or "me"), and a due date if one is mentioned. Group by Today, This week, Later. List anything unclear as a question at the end. Don't add tasks I didn't mention.
 
 NOTES:
-[paste your notes]
+(paste your notes)
 
 What's the messiest note on your phone right now?
 ```
@@ -67,12 +67,12 @@ What's the messiest note on your phone right now?
 ```
 Your messy notes are hiding a to-do list.
 
-Comment TODO and I'll DM you the notes-to-tasks prompt. Or copy it right here:
+Comment TASKS and I'll DM you the notes-to-tasks prompt. Or copy it right here:
 
 Turn these notes into a to-do list. For each task: start with a verb, add who owns it (or "me"), and a due date if one is mentioned. Group by Today, This week, Later. List anything unclear as a question at the end. Don't add tasks I didn't mention.
 
 NOTES:
-[paste your notes]
+(paste your notes)
 
 What's the messiest note on your phone right now?
 
@@ -80,7 +80,7 @@ Made with AI: script, voice and Nexo the robot host are AI-generated.
 #AI #AItools #automation #productivity
 ```
 
-**ManyChat (Instagram, keyword TODO): public reply to the comment:**
+**ManyChat (Instagram, keyword TASKS): public reply to the comment:**
 
 ```
 Sent! Check your DMs for the notes-to-tasks prompt.
@@ -94,9 +94,9 @@ Here's the notes-to-tasks prompt from the video:
 Turn these notes into a to-do list. For each task: start with a verb, add who owns it (or "me"), and a due date if one is mentioned. Group by Today, This week, Later. List anything unclear as a question at the end. Don't add tasks I didn't mention.
 
 NOTES:
-[paste your notes]
+(paste your notes)
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**
@@ -119,7 +119,7 @@ Notes-to-tasks prompt:
 Turn these notes into a to-do list. For each task: start with a verb, add who owns it (or "me"), and a due date if one is mentioned. Group by Today, This week, Later. List anything unclear as a question at the end. Don't add tasks I didn't mention.
 
 NOTES:
-[paste your notes]
+(paste your notes)
 
 More like this: https://www.youtube.com/@AInAutomate
 ```

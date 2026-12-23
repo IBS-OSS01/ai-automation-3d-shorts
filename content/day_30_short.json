@@ -4,7 +4,7 @@
   "asset": {
     "kind": "prompt",
     "title": "One idea to a week of posts",
-    "text": "\"Here is one idea for [audience]: [idea]. Key point: [point]. Real example: [example]. Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers.\""
+    "text": "\"Here is one idea for (audience): (idea). Key point: (point). Real example: (example). Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers.\""
   },
   "beats": [
     {

@@ -46,8 +46,8 @@ SHORT_RULES = """Short rules (these replace the line-length rules above):
   ("Did you know", "Think you need", "Have you ever"), "Hi", "Hey guys", "In this video", "Today" or the channel name.
 - ONE ASSET: the video delivers exactly one concrete thing people can use right now: an exact copy-paste prompt,
   a specific tool workflow (numbered steps), or a real before vs after. Never vague advice. Whatever the format,
-  build it around that asset. Put the full asset in "asset.text" (max 600 characters; a prompt uses [brackets]
-  for the parts people fill in).
+  build it around that asset. Put the full asset in "asset.text" (max 600 characters; a prompt uses (round brackets)
+  for the parts people fill in, never square brackets).
 - LENGTH: 7 to 11 beats, 82 to 105 spoken words in total (the fixed 3-second ending beat is added after yours).
   Brisk and energetic, no filler words ("basically", "so", "actually", "really").
 - BEATS: each beat is 2 to 4 seconds: "say" 6 to 12 words. "visual" is one of closeup, wide, demo, compare,

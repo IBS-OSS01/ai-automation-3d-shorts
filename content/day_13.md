@@ -103,7 +103,7 @@ Answer 4 questions:
 3) Do you want to self-host or keep data on your own server? Look at n8n.
 4) Budget: each counts usage differently (tasks, operations or credits, executions). Price your real monthly volume on each official pricing page before choosing.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 ```

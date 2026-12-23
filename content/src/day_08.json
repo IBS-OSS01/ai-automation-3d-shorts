@@ -8,7 +8,7 @@
   "asset": {
    "kind": "prompt",
    "title": "Year-in-review prompt",
-   "text": "Here is my list of what happened this year: [paste calendar highlights, finished projects, wins, problems]. Give me: 1) my 3 biggest wins, 2) the month I got the most done and why, 3) 2 things that drained time for little result, 4) one habit to keep and one to drop in 2027. Use only what I gave you."
+   "text": "Here is my list of what happened this year: (paste calendar highlights, finished projects, wins, problems). Give me: 1) my 3 biggest wins, 2) the month I got the most done and why, 3) 2 things that drained time for little result, 4) one habit to keep and one to drop in 2027. Use only what I gave you."
   },
   "beats": [
    {
@@ -38,7 +38,7 @@
     "sfx": "click",
     "demo": {
      "app": "Gemini",
-     "typed": "Here's what happened this year: [highlights]. Give me my 3 biggest wins and my most productive month.",
+     "typed": "Here's what happened this year: (highlights). Give me my 3 biggest wins and my most productive month.",
      "reply": "Biggest wins: launched the website, 40 new clients, hired help. Best month: March, fewer meetings."
     }
    },

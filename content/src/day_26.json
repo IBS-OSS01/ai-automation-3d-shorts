@@ -8,7 +8,7 @@
   "asset": {
    "kind": "prompt",
    "title": "NotebookLM question pack",
-   "text": "Add your PDFs to a NotebookLM notebook, then ask:\n1) \"Summarise these sources in 5 bullets for a busy business owner.\"\n2) \"Where do the sources mention [topic]? Quote the exact lines.\"\n3) \"List the risks or obligations for us, with the source for each.\"\n4) \"Which parts of your answer are directly in the sources?\"\nClick the citation numbers to check."
+   "text": "Add your PDFs to a NotebookLM notebook, then ask:\n1) \"Summarise these sources in 5 bullets for a busy business owner.\"\n2) \"Where do the sources mention (topic)? Quote the exact lines.\"\n3) \"List the risks or obligations for us, with the source for each.\"\n4) \"Which parts of your answer are directly in the sources?\"\nClick the citation numbers to check."
   },
   "beats": [
    {
@@ -39,7 +39,7 @@
     "demo": {
      "app": "NotebookLM",
      "typed": "What does our supplier contract say about late deliveries?",
-     "reply": "Late deliveries over 5 days allow a 10% credit [1]. You must report it within 48 hours [2]."
+     "reply": "Late deliveries over 5 days allow a 10% credit (1). You must report it within 48 hours (2)."
     }
    },
    {
@@ -103,7 +103,7 @@
   "asset": {
    "kind": "prompt_sheet",
    "title": "NotebookLM question pack",
-   "text": "NOTEBOOKLM QUESTION PACK (paste into the chat of a notebook with your documents)\nUNDERSTAND: \"Summarise these sources in 5 bullets for a busy business owner.\" / \"What are the 3 most important numbers or dates, and where are they?\"\nFIND: \"Where do the sources mention [topic]? Quote the exact lines.\" / \"Do any sources disagree with each other? Show both sides.\"\nDECIDE: \"List the risks or obligations for us, with the source for each.\" / \"What questions should I ask before signing or deciding?\"\nCREATE: \"Draft a one-page briefing for my team using only these sources.\" / \"Make a 10-question quiz to check new staff understand this policy.\"\nCHECK: \"Which parts of your last answer are directly in the sources, and which are your interpretation?\"\n\nSETUP: notebooklm.google.com > New notebook > add sources (PDFs, Google Docs, websites, pasted text) > ask > click the citation numbers to check. Only add documents you're allowed to share."
+   "text": "NOTEBOOKLM QUESTION PACK (paste into the chat of a notebook with your documents)\nUNDERSTAND: \"Summarise these sources in 5 bullets for a busy business owner.\" / \"What are the 3 most important numbers or dates, and where are they?\"\nFIND: \"Where do the sources mention (topic)? Quote the exact lines.\" / \"Do any sources disagree with each other? Show both sides.\"\nDECIDE: \"List the risks or obligations for us, with the source for each.\" / \"What questions should I ask before signing or deciding?\"\nCREATE: \"Draft a one-page briefing for my team using only these sources.\" / \"Make a 10-question quiz to check new staff understand this policy.\"\nCHECK: \"Which parts of your last answer are directly in the sources, and which are your interpretation?\"\n\nSETUP: notebooklm.google.com > New notebook > add sources (PDFs, Google Docs, websites, pasted text) > ask > click the citation numbers to check. Only add documents you're allowed to share."
   },
   "comment_question": "What's the most painful document you have to read at work?",
   "description": "A step-by-step NotebookLM tutorial for small businesses and busy professionals: add your PDFs, Google Docs and web pages as sources, ask questions and get answers with clickable citations, then create briefings, audio overviews and staff quizzes. Free question pack below.",
@@ -142,11 +142,11 @@
         },
         {
          "do": "output",
-         "text": "Late deliveries over 5 days allow a 10% credit [1]. You must report it within 48 hours [2]."
+         "text": "Late deliveries over 5 days allow a 10% credit (1). You must report it within 48 hours (2)."
         },
         {
          "do": "click",
-         "target": "[1] supplier_terms.pdf, page 4"
+         "target": "(1) supplier_terms.pdf, page 4"
         }
        ]
       }
@@ -446,7 +446,7 @@
         },
         {
          "do": "output",
-         "text": "Supplier B offers 60 days [1]; A and C offer 30 days [2][3]."
+         "text": "Supplier B offers 60 days (1); A and C offer 30 days (2)(3)."
         }
        ]
       }
@@ -493,7 +493,7 @@
         },
         {
          "do": "output",
-         "text": "Supplier A: \"Prices may be reviewed annually with 30 days' notice\" [1]"
+         "text": "Supplier A: \"Prices may be reviewed annually with 30 days' notice\" (1)"
         }
        ]
       }
@@ -527,7 +527,7 @@
        "steps": [
         {
          "do": "click",
-         "target": "[1]"
+         "target": "(1)"
         },
         {
          "do": "output",
@@ -703,7 +703,7 @@
         },
         {
          "do": "output",
-         "text": "Q1: How many days do customers have to return an unopened item? a) 7 b) 14 c) 30. Answer: b [1]"
+         "text": "Q1: How many days do customers have to return an unopened item? a) 7 b) 14 c) 30. Answer: b (1)"
         }
        ]
       }
@@ -921,7 +921,7 @@
         },
         {
          "do": "output",
-         "text": "Payment: 30 vs 45 days [1][4]. Minimum order: 500 vs 200 units [2][5]. Notice to cancel: 90 vs 30 days [3][6]..."
+         "text": "Payment: 30 vs 45 days (1)(4). Minimum order: 500 vs 200 units (2)(5). Notice to cancel: 90 vs 30 days (3)(6)..."
         }
        ]
       }
@@ -939,7 +939,7 @@
         },
         {
          "do": "output",
-         "text": "Risk: 90-day cancellation notice [3]. Ask: can this be reduced to 30 days?"
+         "text": "Risk: 90-day cancellation notice (3). Ask: can this be reduced to 30 days?"
         }
        ]
       }
@@ -994,7 +994,7 @@
    "asset": {
     "kind": "prompt",
     "title": "NotebookLM question pack",
-    "text": "Add your PDFs to a NotebookLM notebook, then ask:\n1) \"Summarise these sources in 5 bullets for a busy business owner.\"\n2) \"Where do the sources mention [topic]? Quote the exact lines.\"\n3) \"List the risks or obligations for us, with the source for each.\"\n4) \"Which parts of your answer are directly in the sources?\"\nClick the citation numbers to check."
+    "text": "Add your PDFs to a NotebookLM notebook, then ask:\n1) \"Summarise these sources in 5 bullets for a busy business owner.\"\n2) \"Where do the sources mention (topic)? Quote the exact lines.\"\n3) \"List the risks or obligations for us, with the source for each.\"\n4) \"Which parts of your answer are directly in the sources?\"\nClick the citation numbers to check."
    },
    "beats": [
     {
@@ -1025,7 +1025,7 @@
      "demo": {
       "app": "NotebookLM",
       "typed": "What does our supplier contract say about late deliveries?",
-      "reply": "Late deliveries over 5 days allow a 10% credit [1]. You must report it within 48 hours [2]."
+      "reply": "Late deliveries over 5 days allow a 10% credit (1). You must report it within 48 hours (2)."
      }
     },
     {

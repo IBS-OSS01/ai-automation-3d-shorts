@@ -22,8 +22,8 @@
 **Copy-paste asset (Job post prompt):**
 
 ```
-Write a job post for [role] at [business], a [type of business] in [town].
-Include: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range [range], hours [hours], and how to apply.
+Write a job post for (role) at (business), a (type of business) in (town).
+Include: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range (range), hours (hours), and how to apply.
 Plain, warm language. No jargon like "rockstar" or "fast-paced environment". Use inclusive wording and no requirements that aren't needed for the job.
 ```
 
@@ -33,8 +33,8 @@ Plain, warm language. No jargon like "rockstar" or "fast-paced environment". Use
 Write a clear, specific job post that attracts the right applicants: a real week of tasks, three must-haves, pay and hours. Copy the prompt below.
 
 Copy-paste prompt: Job post prompt
-Write a job post for [role] at [business], a [type of business] in [town].
-Include: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range [range], hours [hours], and how to apply.
+Write a job post for (role) at (business), a (type of business) in (town).
+Include: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range (range), hours (hours), and how to apply.
 Plain, warm language. No jargon like "rockstar" or "fast-paced environment". Use inclusive wording and no requirements that aren't needed for the job.
 
 What role are you hiring for next?
@@ -51,8 +51,8 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 
 ```
 Job post prompt:
-Write a job post for [role] at [business], a [type of business] in [town].
-Include: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range [range], hours [hours], and how to apply.
+Write a job post for (role) at (business), a (type of business) in (town).
+Include: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range (range), hours (hours), and how to apply.
 Plain, warm language. No jargon like "rockstar" or "fast-paced environment". Use inclusive wording and no requirements that aren't needed for the job.
 
 What role are you hiring for next?
@@ -65,8 +65,8 @@ Most job posts attract the wrong people.
 
 Comment HIRE and I'll DM you the job post prompt. Or copy it right here:
 
-Write a job post for [role] at [business], a [type of business] in [town].
-Include: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range [range], hours [hours], and how to apply.
+Write a job post for (role) at (business), a (type of business) in (town).
+Include: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range (range), hours (hours), and how to apply.
 Plain, warm language. No jargon like "rockstar" or "fast-paced environment". Use inclusive wording and no requirements that aren't needed for the job.
 
 What role are you hiring for next?
@@ -86,11 +86,11 @@ Sent! Check your DMs for the job post prompt.
 ```
 Here's the job post prompt from the video:
 
-Write a job post for [role] at [business], a [type of business] in [town].
-Include: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range [range], hours [hours], and how to apply.
+Write a job post for (role) at (business), a (type of business) in (town).
+Include: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range (range), hours (hours), and how to apply.
 Plain, warm language. No jargon like "rockstar" or "fast-paced environment". Use inclusive wording and no requirements that aren't needed for the job.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**
@@ -110,8 +110,8 @@ Made with AI: script, voice and Nexo the robot host are AI-generated.
 ```
 Job post prompt:
 
-Write a job post for [role] at [business], a [type of business] in [town].
-Include: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range [range], hours [hours], and how to apply.
+Write a job post for (role) at (business), a (type of business) in (town).
+Include: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range (range), hours (hours), and how to apply.
 Plain, warm language. No jargon like "rockstar" or "fast-paced environment". Use inclusive wording and no requirements that aren't needed for the job.
 
 More like this: https://www.youtube.com/@AInAutomate

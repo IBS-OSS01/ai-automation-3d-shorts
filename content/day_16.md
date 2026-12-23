@@ -169,7 +169,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: TABLE: Include | Why / Invoice number | They can find it; Amount | No need to open it; Due date | Clear and factual; Payment link | Pay in one click; Your name | A real person]  
   [ON-SCREEN TEXT] WHAT TO INCLUDE
 - **[6:51]** [VOICEOVER] Here's the improved day-three email with the payment link button. The client reads it on their phone, taps the link, and pays. No logging in to anything, no searching for bank details.  
-  [VISUAL: SCREEN DEMO (Gmail): output Hi Ana, a friendly reminder: invoice 104, $850, due 2 January.; output Pay here in one click: [payment link]  Thanks so much, Sam]  
+  [VISUAL: SCREEN DEMO (Gmail): output Hi Ana, a friendly reminder: invoice 104, $850, due 2 January.; output Pay here in one click: (payment link)  Thanks so much, Sam]  
   [ON-SCREEN TEXT] PAY ON THE PHONE
 - **[7:02]** [VOICEOVER] Every extra step between reading and paying costs you days. Remove them all.  
   [VISUAL: NEXO (presenter cutaway)]  
@@ -246,7 +246,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 ```
 A practical business automation: polite invoice reminders that send themselves. A Google Sheet tracks invoices, a Make scenario checks every morning, and Gmail sends a friendly reminder on day 3, a firmer one on day 10 and a final ask on day 21, then marks the sheet. Free kit with the sheet layout, scenario steps and all three email templates below.
 
-FREE: Invoice reminder kit (sheet, scenario, 3 templates) (copy it, replace the [brackets])
+FREE: Invoice reminder kit (sheet, scenario, 3 templates) (copy it, replace the parts in brackets)
 INVOICE REMINDER KIT (Make + Google Sheets + Gmail)
 SHEET COLUMNS: Invoice no | Client | Email | Amount | Due date | Paid? (Yes/No) | Last reminder (0/3/10/21)
 
@@ -259,9 +259,9 @@ MAKE SCENARIO (runs once a day):
 6) Google Sheets: Update row, Last reminder = 3 / 10 / 21
 
 TEMPLATES:
-DAY 3: Hi [Client], a friendly reminder that invoice [no] for [amount] was due on [date]. Here's the payment link: [link]. Thanks so much!
-DAY 10: Hi [Client], following up on invoice [no] for [amount], now 10 days overdue. Could you let me know when we can expect payment? Link: [link].
-DAY 21: Hi [Client], invoice [no] for [amount] is now 3 weeks overdue. Please reply with a payment date, or let me know if there's an issue I can help with.
+DAY 3: Hi (Client), a friendly reminder that invoice (no) for (amount) was due on (date). Here's the payment link: (link). Thanks so much!
+DAY 10: Hi (Client), following up on invoice (no) for (amount), now 10 days overdue. Could you let me know when we can expect payment? Link: (link).
+DAY 21: Hi (Client), invoice (no) for (amount) is now 3 weeks overdue. Please reply with a payment date, or let me know if there's an issue I can help with.
 
 SAFETY: test with your own email first; stop the scenario for any client you're talking to directly; never automate threats or fees.
 
@@ -307,9 +307,9 @@ MAKE SCENARIO (runs once a day):
 6) Google Sheets: Update row, Last reminder = 3 / 10 / 21
 
 TEMPLATES:
-DAY 3: Hi [Client], a friendly reminder that invoice [no] for [amount] was due on [date]. Here's the payment link: [link]. Thanks so much!
-DAY 10: Hi [Client], following up on invoice [no] for [amount], now 10 days overdue. Could you let me know when we can expect payment? Link: [link].
-DAY 21: Hi [Client], invoice [no] for [amount] is now 3 weeks overdue. Please reply with a payment date, or let me know if there's an issue I can help with.
+DAY 3: Hi (Client), a friendly reminder that invoice (no) for (amount) was due on (date). Here's the payment link: (link). Thanks so much!
+DAY 10: Hi (Client), following up on invoice (no) for (amount), now 10 days overdue. Could you let me know when we can expect payment? Link: (link).
+DAY 21: Hi (Client), invoice (no) for (amount) is now 3 weeks overdue. Please reply with a payment date, or let me know if there's an issue I can help with.
 
 SAFETY: test with your own email first; stop the scenario for any client you're talking to directly; never automate threats or fees.
 
@@ -433,7 +433,7 @@ Here's the invoice reminder kit from the video:
 6) Update row: Last reminder
 Test with your own email first.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 ```

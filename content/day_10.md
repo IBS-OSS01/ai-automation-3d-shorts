@@ -25,7 +25,7 @@
 ```
 Before you answer, interview me. Ask me up to 5 short questions, one at a time, about my goal, audience, constraints and what a great result looks like. Wait for each answer. When you have enough, say "Ready" and give your best answer based only on what I told you.
 
-My task: [what you want help with]
+My task: (what you want help with)
 ```
 
 **YouTube description:**
@@ -36,7 +36,7 @@ Get better AI answers by making the AI interview you first. Copy the interview-m
 Copy-paste prompt: Interview-me prompt
 Before you answer, interview me. Ask me up to 5 short questions, one at a time, about my goal, audience, constraints and what a great result looks like. Wait for each answer. When you have enough, say "Ready" and give your best answer based only on what I told you.
 
-My task: [what you want help with]
+My task: (what you want help with)
 
 What would you use the interview trick for first?
 
@@ -54,7 +54,7 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 Interview-me prompt:
 Before you answer, interview me. Ask me up to 5 short questions, one at a time, about my goal, audience, constraints and what a great result looks like. Wait for each answer. When you have enough, say "Ready" and give your best answer based only on what I told you.
 
-My task: [what you want help with]
+My task: (what you want help with)
 
 What would you use the interview trick for first?
 ```
@@ -68,7 +68,7 @@ Comment ASK and I'll DM you the interview-me prompt. Or copy it right here:
 
 Before you answer, interview me. Ask me up to 5 short questions, one at a time, about my goal, audience, constraints and what a great result looks like. Wait for each answer. When you have enough, say "Ready" and give your best answer based only on what I told you.
 
-My task: [what you want help with]
+My task: (what you want help with)
 
 What would you use the interview trick for first?
 
@@ -89,9 +89,9 @@ Here's the interview-me prompt from the video:
 
 Before you answer, interview me. Ask me up to 5 short questions, one at a time, about my goal, audience, constraints and what a great result looks like. Wait for each answer. When you have enough, say "Ready" and give your best answer based only on what I told you.
 
-My task: [what you want help with]
+My task: (what you want help with)
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**
@@ -113,7 +113,7 @@ Interview-me prompt:
 
 Before you answer, interview me. Ask me up to 5 short questions, one at a time, about my goal, audience, constraints and what a great result looks like. Wait for each answer. When you have enough, say "Ready" and give your best answer based only on what I told you.
 
-My task: [what you want help with]
+My task: (what you want help with)
 
 More like this: https://www.youtube.com/@AInAutomate
 ```

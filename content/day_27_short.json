@@ -4,7 +4,7 @@
   "asset": {
     "kind": "prompt",
     "title": "SOP prompt",
-    "text": "I'm going to describe how I do [task], messily. Turn it into a one-page SOP:\n- Title and purpose (1 line)\n- When to do it and how long it takes\n- What you need before starting\n- Numbered steps, each starting with a verb, max 12 steps\n- Common mistakes and how to avoid them\n- Who to ask if stuck\nAsk me up to 3 questions if a step is unclear. Don't invent steps I didn't mention.\n\nMy description: [talk or type it out]"
+    "text": "I'm going to describe how I do (task), messily. Turn it into a one-page SOP:\n- Title and purpose (1 line)\n- When to do it and how long it takes\n- What you need before starting\n- Numbered steps, each starting with a verb, max 12 steps\n- Common mistakes and how to avoid them\n- Who to ask if stuck\nAsk me up to 3 questions if a step is unclear. Don't invent steps I didn't mention.\n\nMy description: (talk or type it out)"
   },
   "beats": [
     {

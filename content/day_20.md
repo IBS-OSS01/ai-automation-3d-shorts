@@ -100,7 +100,7 @@ Now check your last answer. For each claim:
 3) If anything was wrong, give a corrected answer.
 Don't defend your first answer. Be honest about uncertainty.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**

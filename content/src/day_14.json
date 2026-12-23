@@ -259,7 +259,7 @@
         },
         {
          "do": "output",
-         "text": "[Form] --- [Router] --- [Sheets] / [Email]"
+         "text": "(Form) --- (Router) --- (Sheets) / (Email)"
         },
         {
          "do": "output",
@@ -281,7 +281,7 @@
         },
         {
          "do": "output",
-         "text": "[Form Trigger] ---> [AI step] ---> [Gmail]"
+         "text": "(Form Trigger) ---> (AI step) ---> (Gmail)"
         },
         {
          "do": "output",

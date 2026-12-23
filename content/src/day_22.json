@@ -8,7 +8,7 @@
   "asset": {
    "kind": "prompt",
    "title": "Calm-reply prompt",
-   "text": "Here is an upset customer message: [paste, names removed]. Write a reply that:\n1) Starts by acknowledging how they feel, in one sentence, without blaming them.\n2) Says sorry for the specific problem (not a generic sorry).\n3) States the facts and what we will do, by when: [your fix].\n4) Gives one direct way to reach a real person: [contact].\nUnder 90 words. Calm, warm, no excuses, no promises beyond [your fix]."
+   "text": "Here is an upset customer message: (paste, names removed). Write a reply that:\n1) Starts by acknowledging how they feel, in one sentence, without blaming them.\n2) Says sorry for the specific problem (not a generic sorry).\n3) States the facts and what we will do, by when: (your fix).\n4) Gives one direct way to reach a real person: (contact).\nUnder 90 words. Calm, warm, no excuses, no promises beyond (your fix)."
   },
   "beats": [
    {

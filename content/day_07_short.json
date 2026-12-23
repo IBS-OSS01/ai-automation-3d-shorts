@@ -4,7 +4,7 @@
   "asset": {
     "kind": "workflow",
     "title": "AI privacy checklist",
-    "text": "AI PRIVACY CHECKLIST (work data)\n1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use [CUSTOMER], [AMOUNT] instead.\n2) Settings: check your model-training and chat-history settings in each AI app (ChatGPT: Data controls; Gemini: Gemini Apps activity; Claude: Privacy). Use temporary or incognito chats for one-off sensitive tasks.\n3) Shared links: anyone with the link may see the chat. Review and delete old shared links.\n4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use."
+    "text": "AI PRIVACY CHECKLIST (work data)\n1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use (CUSTOMER), (AMOUNT) instead.\n2) Settings: check your model-training and chat-history settings in each AI app (ChatGPT: Data controls; Gemini: Gemini Apps activity; Claude: Privacy). Use temporary or incognito chats for one-off sensitive tasks.\n3) Shared links: anyone with the link may see the chat. Review and delete old shared links.\n4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use."
   },
   "beats": [
     {
@@ -58,7 +58,7 @@
         "left_label": "RAW",
         "left": "Refund for Maria Lopez, maria@mail.com",
         "right_label": "SAFE",
-        "right": "Refund for [CUSTOMER 1], [EMAIL 1]"
+        "right": "Refund for (CUSTOMER 1), (EMAIL 1)"
       }
     },
     {

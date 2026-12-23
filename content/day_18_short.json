@@ -4,7 +4,7 @@
   "asset": {
     "kind": "prompt",
     "title": "Brand voice brief",
-    "text": "BRAND VOICE BRIEF (paste at the start of a chat, or save in a Claude Project / custom GPT / Gem):\nWe are [business], we help [who] with [what].\nOur voice is: [3 words, e.g. warm, direct, practical].\nWe always: [e.g. use short sentences, say \"you\", give one clear next step].\nWe never: [e.g. use jargon, exclamation marks, hype words like revolutionary].\nWords we use: [list]. Words we avoid: [list].\nExample of our writing: [paste 2-3 real sentences you wrote]."
+    "text": "BRAND VOICE BRIEF (paste at the start of a chat, or save in a Claude Project / custom GPT / Gem):\nWe are (business), we help (who) with (what).\nOur voice is: (3 words, e.g. warm, direct, practical).\nWe always: (e.g. use short sentences, say \"you\", give one clear next step).\nWe never: (e.g. use jargon, exclamation marks, hype words like revolutionary).\nWords we use: (list). Words we avoid: (list).\nExample of our writing: (paste 2-3 real sentences you wrote)."
   },
   "beats": [
     {
@@ -60,7 +60,7 @@
       "sfx": "click",
       "demo": {
         "app": "Claude",
-        "typed": "Project instructions: [brand voice brief]. Write a post about our January opening hours.",
+        "typed": "Project instructions: (brand voice brief). Write a post about our January opening hours.",
         "reply": "New year, same friendly faces. We're open 8 to 6 from Monday. Pop in and say hi."
       }
     },

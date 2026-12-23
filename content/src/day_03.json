@@ -8,7 +8,7 @@
   "asset": {
    "kind": "prompt",
    "title": "Notes-to-tasks prompt",
-   "text": "Turn these notes into a to-do list. For each task: start with a verb, add who owns it (or \"me\"), and a due date if one is mentioned. Group by Today, This week, Later. List anything unclear as a question at the end. Don't add tasks I didn't mention.\n\nNOTES:\n[paste your notes]"
+   "text": "Turn these notes into a to-do list. For each task: start with a verb, add who owns it (or \"me\"), and a due date if one is mentioned. Group by Today, This week, Later. List anything unclear as a question at the end. Don't add tasks I didn't mention.\n\nNOTES:\n(paste your notes)"
   },
   "beats": [
    {
@@ -89,7 +89,7 @@
     "sfx": "ding"
    }
   ],
-  "comment_keyword": "TODO",
+  "comment_keyword": "TASKS",
   "comment_question": "What's the messiest note on your phone right now?",
   "description": "Turn messy notes into a clear to-do list with owners and dates. Copy the notes-to-tasks prompt below; it works in ChatGPT, Gemini or Claude.",
   "tags": [

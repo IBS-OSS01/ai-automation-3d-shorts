@@ -15,7 +15,7 @@
   "asset": {
     "kind": "prompt_sheet",
     "title": "Meeting-to-action prompt sheet",
-    "text": "MEETING-TO-ACTION PROMPT\nHere are my notes or transcript from a meeting: [paste].\nGive me:\n1) DECISIONS: what was decided, one line each.\n2) ACTIONS: a table with Task (starts with a verb) | Owner | Due date. If no owner or date was said, write \"?\".\n3) OPEN QUESTIONS: anything unclear or not agreed.\n4) RISKS: anything that could block the actions.\n5) FOLLOW-UP EMAIL: a short email to [attendees] with the decisions and actions, under 150 words, friendly, for me to check before sending.\nUse only what is in the notes. Never invent owners or dates.\n\nCHECK-UP PROMPT (run after): Compare your action list with the notes. List anything you added that isn't in the notes, and anything in the notes you missed.\n\nWEEKLY PROMPT: Here are this week's action tables: [paste]. List overdue items by owner and draft one friendly reminder per owner."
+    "text": "MEETING-TO-ACTION PROMPT\nHere are my notes or transcript from a meeting: (paste).\nGive me:\n1) DECISIONS: what was decided, one line each.\n2) ACTIONS: a table with Task (starts with a verb) | Owner | Due date. If no owner or date was said, write \"?\".\n3) OPEN QUESTIONS: anything unclear or not agreed.\n4) RISKS: anything that could block the actions.\n5) FOLLOW-UP EMAIL: a short email to (attendees) with the decisions and actions, under 150 words, friendly, for me to check before sending.\nUse only what is in the notes. Never invent owners or dates.\n\nCHECK-UP PROMPT (run after): Compare your action list with the notes. List anything you added that isn't in the notes, and anything in the notes you missed.\n\nWEEKLY PROMPT: Here are this week's action tables: (paste). List overdue items by owner and draft one friendly reminder per owner."
   },
   "comment_question": "How many meetings a week do you sit through? I'll do a video on the busiest answer's setup.",
   "description": "A practical AI workflow for busy teams: turn messy meeting notes or a transcript into decisions, an action table with owners and dates, open questions and a follow-up email, in about five minutes. Then automate it with Make so the action plan lands in your inbox on its own. Free prompt sheet below.",
@@ -47,7 +47,7 @@
             "steps": [
               {
                 "do": "type",
-                "text": "[messy notes from Tuesday's planning call]"
+                "text": "(messy notes from Tuesday's planning call)"
               },
               {
                 "do": "output",
@@ -333,7 +333,7 @@
               },
               {
                 "do": "type",
-                "text": "[notes] launch march? ana venue quote thu, raj flyer, budget tbc, sam out next wk"
+                "text": "(notes) launch march? ana venue quote thu, raj flyer, budget tbc, sam out next wk"
               }
             ]
           }
@@ -758,7 +758,7 @@
             "steps": [
               {
                 "do": "type",
-                "text": "Client call. Highlight anything we promised the client. [notes]"
+                "text": "Client call. Highlight anything we promised the client. (notes)"
               },
               {
                 "do": "output",
@@ -960,7 +960,7 @@
     "asset": {
       "kind": "prompt",
       "title": "Meeting-to-action prompt",
-      "text": "Here are my meeting notes: [paste]. Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with \"?\" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates."
+      "text": "Here are my meeting notes: (paste). Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with \"?\" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates."
     },
     "beats": [
       {

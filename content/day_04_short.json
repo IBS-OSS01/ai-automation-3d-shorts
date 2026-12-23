@@ -4,7 +4,7 @@
   "asset": {
     "kind": "prompt",
     "title": "Goal-to-plan prompt",
-    "text": "My goal for 2027: [goal]. I have about [hours] hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear."
+    "text": "My goal for 2027: (goal). I have about (hours) hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear."
   },
   "beats": [
     {

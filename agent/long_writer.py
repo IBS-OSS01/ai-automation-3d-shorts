@@ -56,8 +56,8 @@ LONG_RULES = """Long video rules (these replace the line-length rules above):
   menu name, describe the action in plain words instead. Say who can use a feature if it is limited.
 - Mark the pattern-interrupt nexo beats with "interrupt": true. One every 2 to 3 minutes, a mini hook like
   "Now, here is the mistake most people make when..." (never made-up statistics like "90% of people").
-- The video gives away ONE free asset: a copy-paste prompt sheet or checklist (max 1,500 characters, [brackets] for
-  the parts people fill in). Say it is in the description and the pinned comment.
+- The video gives away ONE free asset: a copy-paste prompt sheet or checklist (max 1,500 characters, (round brackets) for
+  the parts people fill in; never square brackets). Say it is in the description and the pinned comment.
 - Never mention affiliate or partner links. Never promise anything the video does not deliver.
 """
 
@@ -249,7 +249,7 @@ def description(pkg, chapters_text="", growth_cfg=None):
     lines = [pkg.get("description", "").strip()]
     a = pkg.get("asset") or {}
     if a.get("text"):
-        lines += ["", f"FREE: {a.get('title', 'Prompt sheet')} (copy it, replace the [brackets])", a["text"].strip()]
+        lines += ["", f"FREE: {a.get('title', 'Prompt sheet')} (copy it, replace the parts in brackets)", a["text"].strip()]
     if chapters_text:
         lines += ["", "Chapters:", chapters_text.strip()]
     h = pkg.get("next_video_hint") or {}

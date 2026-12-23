@@ -4,7 +4,7 @@
   "asset": {
     "kind": "prompt",
     "title": "NotebookLM question pack",
-    "text": "Add your PDFs to a NotebookLM notebook, then ask:\n1) \"Summarise these sources in 5 bullets for a busy business owner.\"\n2) \"Where do the sources mention [topic]? Quote the exact lines.\"\n3) \"List the risks or obligations for us, with the source for each.\"\n4) \"Which parts of your answer are directly in the sources?\"\nClick the citation numbers to check."
+    "text": "Add your PDFs to a NotebookLM notebook, then ask:\n1) \"Summarise these sources in 5 bullets for a busy business owner.\"\n2) \"Where do the sources mention (topic)? Quote the exact lines.\"\n3) \"List the risks or obligations for us, with the source for each.\"\n4) \"Which parts of your answer are directly in the sources?\"\nClick the citation numbers to check."
   },
   "beats": [
     {
@@ -35,7 +35,7 @@
       "demo": {
         "app": "NotebookLM",
         "typed": "What does our supplier contract say about late deliveries?",
-        "reply": "Late deliveries over 5 days allow a 10% credit [1]. You must report it within 48 hours [2]."
+        "reply": "Late deliveries over 5 days allow a 10% credit (1). You must report it within 48 hours (2)."
       }
     },
     {

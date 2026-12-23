@@ -110,7 +110,7 @@ Your first n8n workflow, in 5 steps:
 5) Turn it on, and check the run history after day one
 Idea to start: new form entry > AI summary > email to me.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**

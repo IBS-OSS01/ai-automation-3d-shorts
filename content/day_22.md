@@ -22,12 +22,12 @@
 **Copy-paste asset (Calm-reply prompt):**
 
 ```
-Here is an upset customer message: [paste, names removed]. Write a reply that:
+Here is an upset customer message: (paste, names removed). Write a reply that:
 1) Starts by acknowledging how they feel, in one sentence, without blaming them.
 2) Says sorry for the specific problem (not a generic sorry).
-3) States the facts and what we will do, by when: [your fix].
-4) Gives one direct way to reach a real person: [contact].
-Under 90 words. Calm, warm, no excuses, no promises beyond [your fix].
+3) States the facts and what we will do, by when: (your fix).
+4) Gives one direct way to reach a real person: (contact).
+Under 90 words. Calm, warm, no excuses, no promises beyond (your fix).
 ```
 
 **YouTube description:**
@@ -36,12 +36,12 @@ Under 90 words. Calm, warm, no excuses, no promises beyond [your fix].
 Reply to an angry customer calmly and quickly with one prompt: acknowledge, apologise specifically, give the fix and a contact. Copy it below.
 
 Copy-paste prompt: Calm-reply prompt
-Here is an upset customer message: [paste, names removed]. Write a reply that:
+Here is an upset customer message: (paste, names removed). Write a reply that:
 1) Starts by acknowledging how they feel, in one sentence, without blaming them.
 2) Says sorry for the specific problem (not a generic sorry).
-3) States the facts and what we will do, by when: [your fix].
-4) Gives one direct way to reach a real person: [contact].
-Under 90 words. Calm, warm, no excuses, no promises beyond [your fix].
+3) States the facts and what we will do, by when: (your fix).
+4) Gives one direct way to reach a real person: (contact).
+Under 90 words. Calm, warm, no excuses, no promises beyond (your fix).
 
 What's the hardest customer message you've had to answer?
 
@@ -57,12 +57,12 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 
 ```
 Calm-reply prompt:
-Here is an upset customer message: [paste, names removed]. Write a reply that:
+Here is an upset customer message: (paste, names removed). Write a reply that:
 1) Starts by acknowledging how they feel, in one sentence, without blaming them.
 2) Says sorry for the specific problem (not a generic sorry).
-3) States the facts and what we will do, by when: [your fix].
-4) Gives one direct way to reach a real person: [contact].
-Under 90 words. Calm, warm, no excuses, no promises beyond [your fix].
+3) States the facts and what we will do, by when: (your fix).
+4) Gives one direct way to reach a real person: (contact).
+Under 90 words. Calm, warm, no excuses, no promises beyond (your fix).
 
 What's the hardest customer message you've had to answer?
 ```
@@ -74,12 +74,12 @@ Never answer an angry email while you're angry.
 
 Comment CALM and I'll DM you the calm-reply prompt. Or copy it right here:
 
-Here is an upset customer message: [paste, names removed]. Write a reply that:
+Here is an upset customer message: (paste, names removed). Write a reply that:
 1) Starts by acknowledging how they feel, in one sentence, without blaming them.
 2) Says sorry for the specific problem (not a generic sorry).
-3) States the facts and what we will do, by when: [your fix].
-4) Gives one direct way to reach a real person: [contact].
-Under 90 words. Calm, warm, no excuses, no promises beyond [your fix].
+3) States the facts and what we will do, by when: (your fix).
+4) Gives one direct way to reach a real person: (contact).
+Under 90 words. Calm, warm, no excuses, no promises beyond (your fix).
 
 What's the hardest customer message you've had to answer?
 
@@ -98,14 +98,14 @@ Sent! Check your DMs for the calm-reply prompt.
 ```
 Here's the calm-reply prompt from the video:
 
-Here is an upset customer message: [paste, names removed]. Write a reply that:
+Here is an upset customer message: (paste, names removed). Write a reply that:
 1) Starts by acknowledging how they feel, in one sentence, without blaming them.
 2) Says sorry for the specific problem (not a generic sorry).
-3) States the facts and what we will do, by when: [your fix].
-4) Gives one direct way to reach a real person: [contact].
-Under 90 words. Calm, warm, no excuses, no promises beyond [your fix].
+3) States the facts and what we will do, by when: (your fix).
+4) Gives one direct way to reach a real person: (contact).
+Under 90 words. Calm, warm, no excuses, no promises beyond (your fix).
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**
@@ -125,12 +125,12 @@ Made with AI: script, voice and Nexo the robot host are AI-generated.
 ```
 Calm-reply prompt:
 
-Here is an upset customer message: [paste, names removed]. Write a reply that:
+Here is an upset customer message: (paste, names removed). Write a reply that:
 1) Starts by acknowledging how they feel, in one sentence, without blaming them.
 2) Says sorry for the specific problem (not a generic sorry).
-3) States the facts and what we will do, by when: [your fix].
-4) Gives one direct way to reach a real person: [contact].
-Under 90 words. Calm, warm, no excuses, no promises beyond [your fix].
+3) States the facts and what we will do, by when: (your fix).
+4) Gives one direct way to reach a real person: (contact).
+Under 90 words. Calm, warm, no excuses, no promises beyond (your fix).
 
 More like this: https://www.youtube.com/@AInAutomate
 ```

@@ -40,7 +40,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] INBOX, PRE-DRAFTED
 - **[0:05]** [VOICEOVER] Here's the result. Every new customer email gets a label, a category and a drafted reply sitting in Gmail's drafts. You read it, tweak a word if needed, and press send. This is an example screen.  
-  [VISUAL: SCREEN DEMO (Gmail): output [AI-draft-ready] Do you deliver Saturdays? (question, normal); output [AI-draft-ready] My order was damaged (complaint, HIGH); output Draft: Hi! We deliver to Northgate on Tuesdays and Fridays. Want me to book Friday?]  
+  [VISUAL: SCREEN DEMO (Gmail): output (AI-draft-ready) Do you deliver Saturdays? (question, normal); output (AI-draft-ready) My order was damaged (complaint, HIGH); output Draft: Hi! We deliver to Northgate on Tuesdays and Fridays. Want me to book Friday?]  
   [ON-SCREEN TEXT] THE RESULT
 - **[0:17]** [VOICEOVER] The golden rule of this build: it never sends anything by itself. It drafts, sorts and flags. You stay the one who presses send on every single customer email. That's what makes it safe to use with real customers.  
   [VISUAL: CALLOUT: Never auto-send: It drafts, sorts and flags. You press send on every customer email.]  
@@ -258,11 +258,11 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 ```
 A practical automation for small businesses: Make watches your customer emails, an AI step sorts each one by category and urgency and drafts a short reply using only your FAQ, and Gmail saves it as a draft for you to check and send. Complaints and urgent emails get flagged for a personal reply. Nothing is ever sent automatically. Free kit below.
 
-FREE: Customer reply drafts kit (scenario + AI prompt + rules) (copy it, replace the [brackets])
+FREE: Customer reply drafts kit (scenario + AI prompt + rules) (copy it, replace the parts in brackets)
 CUSTOMER EMAIL DRAFTS: Make + Gmail + AI (you approve every reply)
 SCENARIO: 1) Gmail: Watch emails (label: Customers, or a support inbox) 2) AI module: sort + draft (prompt below) 3) Router: Urgent / Normal / Spam 4) Gmail: Create a draft reply (never auto-send) 5) Gmail: add label AI-draft-ready 6) Urgent only: send yourself an alert.
 
-AI PROMPT: You draft replies for [business]. Use ONLY these facts: [paste FAQ: hours, prices, delivery, returns, contact].
+AI PROMPT: You draft replies for (business). Use ONLY these facts: (paste FAQ: hours, prices, delivery, returns, contact).
 For the email below: 1) CATEGORY: question / order / complaint / refund / spam 2) URGENCY: high (complaint, refund, deadline within 48h) / normal 3) DRAFT: under 100 words, warm, answer first, one next step. If the answer isn't in the facts, write: "Thanks for your message, I'll check and reply today." Never promise refunds, discounts or dates.
 Email: {{email text}}
 
@@ -301,7 +301,7 @@ FREE Customer reply drafts kit (scenario + AI prompt + rules):
 CUSTOMER EMAIL DRAFTS: Make + Gmail + AI (you approve every reply)
 SCENARIO: 1) Gmail: Watch emails (label: Customers, or a support inbox) 2) AI module: sort + draft (prompt below) 3) Router: Urgent / Normal / Spam 4) Gmail: Create a draft reply (never auto-send) 5) Gmail: add label AI-draft-ready 6) Urgent only: send yourself an alert.
 
-AI PROMPT: You draft replies for [business]. Use ONLY these facts: [paste FAQ: hours, prices, delivery, returns, contact].
+AI PROMPT: You draft replies for (business). Use ONLY these facts: (paste FAQ: hours, prices, delivery, returns, contact).
 For the email below: 1) CATEGORY: question / order / complaint / refund / spam 2) URGENCY: high (complaint, refund, deadline within 48h) / normal 3) DRAFT: under 100 words, warm, answer first, one next step. If the answer isn't in the facts, write: "Thanks for your message, I'll check and reply today." Never promise refunds, discounts or dates.
 Email: {{email text}}
 
@@ -427,7 +427,7 @@ Here's the customer reply drafts setup from the video:
 6) Urgent: alert yourself
 You read and send every reply.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 ```

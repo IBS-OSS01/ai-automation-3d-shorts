@@ -8,7 +8,7 @@
   "asset": {
    "kind": "prompt",
    "title": "One idea to a week of posts",
-   "text": "\"Here is one idea for [audience]: [idea]. Key point: [point]. Real example: [example]. Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers.\""
+   "text": "\"Here is one idea for (audience): (idea). Key point: (point). Real example: (example). Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers.\""
   },
   "beats": [
    {
@@ -97,7 +97,7 @@
   "asset": {
    "kind": "sheet",
    "title": "AI content system sheet + master prompt",
-   "text": "AI CONTENT SYSTEM SHEET (Google Sheet columns)\nIdea | Audience | Key point | Proof/example | Status | Mon long post | Tue short tip | Wed carousel | Thu story/poll | Fri email | Sat recap | Approved? | Posted?\n\nMASTER PROMPT (Gemini, ChatGPT or Claude):\n\"Here is one idea for [audience]: [idea]. Key point: [point]. Real example: [example].\nWrite: 1) a LinkedIn/Facebook post (120-180 words) 2) three short tips (1-2 lines each) 3) a 6-slide carousel outline 4) a story poll question 5) a 100-word email 6) a Saturday recap.\nRules: use only the facts I gave you, no made-up numbers, plain words, no hashtags except 3 at the end of the post.\"\n\nAUTOMATION (optional, Make): Google Sheets 'Watch new rows' (Status = Ready) > AI module with the master prompt > write outputs back to the row > you review and set Approved = Yes > post manually or via your scheduler.\nRULE: a human reads every post before it goes out, and no post claims results you can't prove."
+   "text": "AI CONTENT SYSTEM SHEET (Google Sheet columns)\nIdea | Audience | Key point | Proof/example | Status | Mon long post | Tue short tip | Wed carousel | Thu story/poll | Fri email | Sat recap | Approved? | Posted?\n\nMASTER PROMPT (Gemini, ChatGPT or Claude):\n\"Here is one idea for (audience): (idea). Key point: (point). Real example: (example).\nWrite: 1) a LinkedIn/Facebook post (120-180 words) 2) three short tips (1-2 lines each) 3) a 6-slide carousel outline 4) a story poll question 5) a 100-word email 6) a Saturday recap.\nRules: use only the facts I gave you, no made-up numbers, plain words, no hashtags except 3 at the end of the post.\"\n\nAUTOMATION (optional, Make): Google Sheets 'Watch new rows' (Status = Ready) > AI module with the master prompt > write outputs back to the row > you review and set Approved = Yes > post manually or via your scheduler.\nRULE: a human reads every post before it goes out, and no post claims results you can't prove."
   },
   "comment_question": "What's one idea from your business you could turn into a week of posts?",
   "description": "A practical AI content system for small businesses and creators: one idea with a real example, one master prompt that turns it into six formats, a Google Sheet to track it all, a human review step, and an optional Make automation. Includes honest time maths and the mistakes to avoid. Screens are mock-ups. Free sheet and prompt below.",
@@ -970,7 +970,7 @@
    "asset": {
     "kind": "prompt",
     "title": "One idea to a week of posts",
-    "text": "\"Here is one idea for [audience]: [idea]. Key point: [point]. Real example: [example]. Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers.\""
+    "text": "\"Here is one idea for (audience): (idea). Key point: (point). Real example: (example). Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers.\""
    },
    "beats": [
     {

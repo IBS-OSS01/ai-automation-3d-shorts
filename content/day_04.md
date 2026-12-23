@@ -22,7 +22,7 @@
 **Copy-paste asset (Goal-to-plan prompt):**
 
 ```
-My goal for 2027: [goal]. I have about [hours] hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
+My goal for 2027: (goal). I have about (hours) hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
 ```
 
 **YouTube description:**
@@ -31,7 +31,7 @@ My goal for 2027: [goal]. I have about [hours] hours a week. Turn it into: 1) on
 Turn a vague New Year goal into a real weekly plan with one AI prompt. Copy the goal-to-plan prompt below.
 
 Copy-paste prompt: Goal-to-plan prompt
-My goal for 2027: [goal]. I have about [hours] hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
+My goal for 2027: (goal). I have about (hours) hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
 
 What's your one big goal for 2027?
 
@@ -47,7 +47,7 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 
 ```
 Goal-to-plan prompt:
-My goal for 2027: [goal]. I have about [hours] hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
+My goal for 2027: (goal). I have about (hours) hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
 
 What's your one big goal for 2027?
 ```
@@ -59,7 +59,7 @@ One prompt turns vague goals into a weekly plan.
 
 Comment GOALS and I'll DM you the goal-to-plan prompt. Or copy it right here:
 
-My goal for 2027: [goal]. I have about [hours] hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
+My goal for 2027: (goal). I have about (hours) hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
 
 What's your one big goal for 2027?
 
@@ -78,9 +78,9 @@ Sent! Check your DMs for the goal-to-plan prompt.
 ```
 Here's the goal-to-plan prompt from the video:
 
-My goal for 2027: [goal]. I have about [hours] hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
+My goal for 2027: (goal). I have about (hours) hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**
@@ -100,7 +100,7 @@ Made with AI: script, voice and Nexo the robot host are AI-generated.
 ```
 Goal-to-plan prompt:
 
-My goal for 2027: [goal]. I have about [hours] hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
+My goal for 2027: (goal). I have about (hours) hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
 
 More like this: https://www.youtube.com/@AInAutomate
 ```

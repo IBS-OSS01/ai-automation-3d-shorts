@@ -64,7 +64,7 @@ Tutorial rules (these replace the length rules above):
 - Exactly 6 steps, in the order the viewer does them. Each step has a short title (2 to 4 words) and exactly 4 lines.
 - Each line has "say" (1 or 2 sentences, max 30 words) and "headline" (2 to 4 words for the 3D card).
 - At least 4 steps include "prompt": the exact text the viewer types into the AI, written in first person,
-  max 220 characters, with [square brackets] for the parts they replace (for example [your business]).
+  max 220 characters, with (round brackets) for the parts they replace (for example (your business)); never square brackets.
   A step without a prompt is a plain action, such as opening the tool or checking the answer.
 - In a step with a prompt, the SECOND line says "Pause and copy this prompt" or similar, and another line says
   what good output looks like and how to improve it with a short follow-up.
