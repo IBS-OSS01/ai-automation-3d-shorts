@@ -121,6 +121,9 @@ def main():
             lines.append(f"🎬 Long video today: {lv[-1].get('title', '')} ({lv[-1].get('privacy', '')})")
         elif busy("longform.yml") or busy("weekly.yml") or busy("tutorial.yml"):
             lines.append("🎬 Long video today: being made right now")
+        elif not (json.load(open("long_plan.json")) if os.path.exists("long_plan.json") else {}).get(
+                now.date().isoformat(), {"approved": True}).get("approved", False):
+            lines.append("⏸ Long video today: held until Sandeep approves it (long_plan.json)")
         elif et > pub:
             lines.append("❌ Long video today: not made yet")
             problems += 1

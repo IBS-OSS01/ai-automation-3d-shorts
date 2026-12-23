@@ -56,7 +56,19 @@ jobs:
               [ "$HR" -ge 8 ] && [ "$HR" -lt 13 ] || continue
               RUNS=$(gh api "repos/$REPO/actions/workflows/$WF.yml/runs?per_page=10" \
                 --jq "[.workflow_runs[] | select(.created_at | startswith(\"$TODAY\"))] | length" || echo 1)
-              if [ "$RUNS" = "0" ]; then
+              [ "$RUNS" = "0" ] || continue
+              # long_plan.json holds a day for a hand-made long video: approved = start it with that script,
+              # not approved = start nothing (Sandeep checks it first). No entry = the automatic video.
+              PLAN=""
+              if [ "$WF" = longform ] && [ -f long_plan.json ]; then
+                PLAN=$(python3 -c "import json,sys; e=json.load(open('long_plan.json')).get(sys.argv[1]); print('' if e is None else (e.get('script','') if e.get('approved') else 'HOLD'))" "$TODAY" || echo "")
+              fi
+              if [ "$PLAN" = "HOLD" ]; then
+                echo "$(date -u +%H:%M) long video held for approval in long_plan.json"
+              elif [ -n "$PLAN" ]; then
+                echo "$(date -u +%H:%M) starting the planned long video $PLAN"
+                gh api -X POST "repos/$REPO/actions/workflows/longform.yml/dispatches" -f ref=main -f "inputs[script]=$PLAN" || true
+              else
                 echo "$(date -u +%H:%M) starting the $WF video"
                 gh api -X POST "repos/$REPO/actions/workflows/$WF.yml/dispatches" -f ref=main || true
               fi
