@@ -1,0 +1,558 @@
+{
+ "long": [
+  {
+   "chapter": "Two homes for your team's notes",
+   "start_sec": 0.0,
+   "end_sec": 5.3,
+   "visual_type": "nexo",
+   "on_screen_text": "NOTION OR DOCS?",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Two homes for your team's notes",
+   "start_sec": 5.3,
+   "end_sec": 17.7,
+   "visual_type": "callout",
+   "on_screen_text": "THE TWO CONTENDERS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Two homes for your team's notes",
+   "start_sec": 17.7,
+   "end_sec": 26.2,
+   "visual_type": "nexo",
+   "on_screen_text": "REAL JOBS, NOT DEMOS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Two homes for your team's notes",
+   "start_sec": 26.2,
+   "end_sec": 41.2,
+   "visual_type": "callout",
+   "on_screen_text": "HOW WE COMPARE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The five jobs we'll test",
+   "start_sec": 41.2,
+   "end_sec": 53.9,
+   "visual_type": "table",
+   "on_screen_text": "5 JOBS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "The five jobs we'll test",
+   "start_sec": 53.9,
+   "end_sec": 64.7,
+   "visual_type": "nexo",
+   "on_screen_text": "SAME PROMPT, FAIR FIGHT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The five jobs we'll test",
+   "start_sec": 64.7,
+   "end_sec": 79.3,
+   "visual_type": "callout",
+   "on_screen_text": "OUR TEST NOTES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The five jobs we'll test",
+   "start_sec": 79.3,
+   "end_sec": 87.8,
+   "visual_type": "nexo",
+   "on_screen_text": "THE REAL TEST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Meet the contenders",
+   "start_sec": 87.8,
+   "end_sec": 100.6,
+   "visual_type": "callout",
+   "on_screen_text": "NOTION AI",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Meet the contenders",
+   "start_sec": 100.6,
+   "end_sec": 113.3,
+   "visual_type": "nexo",
+   "on_screen_text": "GEMINI IN DOCS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Meet the contenders",
+   "start_sec": 113.3,
+   "end_sec": 125.7,
+   "visual_type": "table",
+   "on_screen_text": "QUICK MAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Meet the contenders",
+   "start_sec": 125.7,
+   "end_sec": 134.5,
+   "visual_type": "nexo",
+   "on_screen_text": "CHECK THE PLAN PAGES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 1: write up a meeting",
+   "start_sec": 134.5,
+   "end_sec": 146.3,
+   "visual_type": "screen",
+   "on_screen_text": "JOB 1: NOTION",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Job 1: write up a meeting",
+   "start_sec": 146.3,
+   "end_sec": 155.8,
+   "visual_type": "callout",
+   "on_screen_text": "JOB 1: GEMINI",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 1: write up a meeting",
+   "start_sec": 155.8,
+   "end_sec": 169.8,
+   "visual_type": "nexo",
+   "on_screen_text": "JOB 1 RESULT: A TIE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 1: write up a meeting",
+   "start_sec": 169.8,
+   "end_sec": 178.6,
+   "visual_type": "callout",
+   "on_screen_text": "MEET USERS: NOTE THIS",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Job 2: pull out action items",
+   "start_sec": 178.6,
+   "end_sec": 192.6,
+   "visual_type": "nexo",
+   "on_screen_text": "JOB 2: ACTIONS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Job 2: pull out action items",
+   "start_sec": 192.6,
+   "end_sec": 203.4,
+   "visual_type": "screen",
+   "on_screen_text": "THE ACTIONS PROMPT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 2: pull out action items",
+   "start_sec": 203.4,
+   "end_sec": 219.4,
+   "visual_type": "callout",
+   "on_screen_text": "NOTION'S EDGE: DATABASES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 2: pull out action items",
+   "start_sec": 219.4,
+   "end_sec": 229.8,
+   "visual_type": "nexo",
+   "on_screen_text": "FORGOTTEN TASKS? NOTION",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 3: search past notes",
+   "start_sec": 229.8,
+   "end_sec": 243.9,
+   "visual_type": "callout",
+   "on_screen_text": "JOB 3: SEARCH",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Job 3: search past notes",
+   "start_sec": 243.9,
+   "end_sec": 254.3,
+   "visual_type": "screen",
+   "on_screen_text": "JOB 3: NOTION",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 3: search past notes",
+   "start_sec": 254.3,
+   "end_sec": 262.5,
+   "visual_type": "callout",
+   "on_screen_text": "JOB 3: GEMINI",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 3: search past notes",
+   "start_sec": 262.5,
+   "end_sec": 277.8,
+   "visual_type": "nexo",
+   "on_screen_text": "JOB 3 RESULT: DEPENDS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 4: share an update",
+   "start_sec": 277.8,
+   "end_sec": 287.3,
+   "visual_type": "screen",
+   "on_screen_text": "JOB 4: THE UPDATE",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Job 4: share an update",
+   "start_sec": 287.3,
+   "end_sec": 302.0,
+   "visual_type": "callout",
+   "on_screen_text": "JOB 4 RESULT: CLOSE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 4: share an update",
+   "start_sec": 302.0,
+   "end_sec": 309.8,
+   "visual_type": "nexo",
+   "on_screen_text": "READ BEFORE SENDING",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Job 4: share an update",
+   "start_sec": 309.8,
+   "end_sec": 320.3,
+   "visual_type": "callout",
+   "on_screen_text": "TWO VERSIONS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 5: stay organised",
+   "start_sec": 320.3,
+   "end_sec": 332.0,
+   "visual_type": "nexo",
+   "on_screen_text": "JOB 5: ORGANISATION",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Job 5: stay organised",
+   "start_sec": 332.0,
+   "end_sec": 345.1,
+   "visual_type": "table",
+   "on_screen_text": "HOW YOU FIND THINGS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 5: stay organised",
+   "start_sec": 345.1,
+   "end_sec": 351.6,
+   "visual_type": "nexo",
+   "on_screen_text": "DISCIPLINED? GOOGLE WORKS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 5: stay organised",
+   "start_sec": 351.6,
+   "end_sec": 361.4,
+   "visual_type": "callout",
+   "on_screen_text": "A NAMING RULE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Privacy and admin controls",
+   "start_sec": 361.4,
+   "end_sec": 373.5,
+   "visual_type": "nexo",
+   "on_screen_text": "PRIVACY FIRST",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Privacy and admin controls",
+   "start_sec": 373.5,
+   "end_sec": 387.5,
+   "visual_type": "table",
+   "on_screen_text": "3 PRIVACY QUESTIONS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Privacy and admin controls",
+   "start_sec": 387.5,
+   "end_sec": 397.0,
+   "visual_type": "nexo",
+   "on_screen_text": "NO PASSWORDS IN NOTES",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Cost: how to compare fairly",
+   "start_sec": 397.0,
+   "end_sec": 413.3,
+   "visual_type": "callout",
+   "on_screen_text": "COMPARE COST FAIRLY",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Cost: how to compare fairly",
+   "start_sec": 413.3,
+   "end_sec": 427.7,
+   "visual_type": "table",
+   "on_screen_text": "START WITH WHAT YOU PAY FOR",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Cost: how to compare fairly",
+   "start_sec": 427.7,
+   "end_sec": 435.2,
+   "visual_type": "nexo",
+   "on_screen_text": "USE WHAT YOU HAVE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Cost: how to compare fairly",
+   "start_sec": 435.2,
+   "end_sec": 447.3,
+   "visual_type": "callout",
+   "on_screen_text": "THE HIDDEN COST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The scorecard",
+   "start_sec": 447.3,
+   "end_sec": 462.9,
+   "visual_type": "table",
+   "on_screen_text": "THE SCORECARD",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "The scorecard",
+   "start_sec": 462.9,
+   "end_sec": 472.7,
+   "visual_type": "nexo",
+   "on_screen_text": "NO KNOCKOUT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The scorecard",
+   "start_sec": 472.7,
+   "end_sec": 482.5,
+   "visual_type": "callout",
+   "on_screen_text": "THE TIEBREAKER",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Which team should pick which",
+   "start_sec": 482.5,
+   "end_sec": 497.8,
+   "visual_type": "table",
+   "on_screen_text": "WHO PICKS WHAT",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Which team should pick which",
+   "start_sec": 497.8,
+   "end_sec": 509.3,
+   "visual_type": "callout",
+   "on_screen_text": "THE 2-WEEK TRIAL",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Which team should pick which",
+   "start_sec": 509.3,
+   "end_sec": 518.4,
+   "visual_type": "nexo",
+   "on_screen_text": "MOVING IS THE COST",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Four mistakes with AI notes",
+   "start_sec": 518.4,
+   "end_sec": 532.8,
+   "visual_type": "table",
+   "on_screen_text": "4 MISTAKES",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Four mistakes with AI notes",
+   "start_sec": 532.8,
+   "end_sec": 547.4,
+   "visual_type": "callout",
+   "on_screen_text": "NO INVENTED OWNERS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Four mistakes with AI notes",
+   "start_sec": 547.4,
+   "end_sec": 560.2,
+   "visual_type": "screen",
+   "on_screen_text": "THE CHECK PROMPT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Four mistakes with AI notes",
+   "start_sec": 560.2,
+   "end_sec": 565.1,
+   "visual_type": "nexo",
+   "on_screen_text": "TEN SECONDS OF CHECKING",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The template that works in both",
+   "start_sec": 565.1,
+   "end_sec": 574.6,
+   "visual_type": "callout",
+   "on_screen_text": "TEMPLATE FIRST",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "The template that works in both",
+   "start_sec": 574.6,
+   "end_sec": 583.1,
+   "visual_type": "diagram",
+   "on_screen_text": "THE TEMPLATE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The template that works in both",
+   "start_sec": 583.1,
+   "end_sec": 592.9,
+   "visual_type": "nexo",
+   "on_screen_text": "FREE TEMPLATE BELOW",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Recap",
+   "start_sec": 592.9,
+   "end_sec": 605.6,
+   "visual_type": "diagram",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Recap",
+   "start_sec": 605.6,
+   "end_sec": 615.1,
+   "visual_type": "callout",
+   "on_screen_text": "NEXT: MEETING NOTES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Recap",
+   "start_sec": 615.1,
+   "end_sec": 623.9,
+   "visual_type": "nexo",
+   "on_screen_text": "DECISIONS STOP DISAPPEARING",
+   "sfx_cue": "none"
+  }
+ ],
+ "short": [
+  {
+   "beat": 1,
+   "start_sec": 0.0,
+   "end_sec": 3.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "NOTION OR GOOGLE DOCS?",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/bass.wav"
+  },
+  {
+   "beat": 2,
+   "start_sec": 3.2,
+   "end_sec": 7.0,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "BOTH HAVE AI NOW",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 3,
+   "start_sec": 7.0,
+   "end_sec": 10.8,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "NOTION: LINKED PAGES",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 4,
+   "start_sec": 10.8,
+   "end_sec": 14.3,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "GEMINI: GOOGLE TEAMS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 5,
+   "start_sec": 14.3,
+   "end_sec": 17.1,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "screen_mockup",
+   "on_screen_text": "SAME PROMPT, BOTH",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/click.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 17.1,
+   "end_sec": 20.0,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "side_by_side",
+   "on_screen_text": "THE REAL RULE",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 7,
+   "start_sec": 20.0,
+   "end_sec": 22.8,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "FULL COMPARISON ON CHANNEL",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/ding.wav"
+  },
+  {
+   "beat": 8,
+   "start_sec": 22.8,
+   "end_sec": 25.7,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "comment_keyword_card",
+   "on_screen_text": "COMMENT \"NOTES\"",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/ding.wav"
+  }
+ ]
+}

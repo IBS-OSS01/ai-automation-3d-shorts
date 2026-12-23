@@ -1,0 +1,78 @@
+{
+  "title": "Notion AI or Gemini for team notes?",
+  "featured_tool": "Notion AI",
+  "asset": {
+    "kind": "template",
+    "title": "Team notes template + AI prompts",
+    "text": "TEAM NOTES: Decisions / Actions (owner, due) / Open questions.\nPrompt for Notion AI or Gemini in Docs: \"Summarise these notes into Decisions, Actions (owner + due date) and Open questions. Don't add anything that isn't in the notes.\"\nPick the one your team already works in."
+  },
+  "beats": [
+    {
+      "say": "Your team's notes live in one of two places.",
+      "visual": "closeup",
+      "text": "NOTION OR GOOGLE DOCS?",
+      "sfx": "bass"
+    },
+    {
+      "say": "Both now have AI built in. Which one should you use?",
+      "visual": "wide",
+      "text": "BOTH HAVE AI NOW",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Notion AI shines when notes live in linked pages and databases.",
+      "visual": "point",
+      "text": "NOTION: LINKED PAGES",
+      "sfx": "pop",
+      "tag": "1",
+      "headline": "Notion AI"
+    },
+    {
+      "say": "Gemini fits teams already living in Docs, Drive and Meet.",
+      "visual": "point",
+      "text": "GEMINI: GOOGLE TEAMS",
+      "sfx": "pop",
+      "tag": "2",
+      "headline": "Gemini in Docs"
+    },
+    {
+      "say": "Same prompt in both: decisions, actions, open questions.",
+      "visual": "demo",
+      "text": "SAME PROMPT, BOTH",
+      "sfx": "click",
+      "demo": {
+        "app": "AI notes",
+        "typed": "Summarise into Decisions, Actions (owner + due) and Open questions.",
+        "reply": "Decisions: launch 3 Feb. Actions: Priya, pricing page, Fri. Open: budget?"
+      }
+    },
+    {
+      "say": "Pick the tool your team opens every day.",
+      "visual": "compare",
+      "text": "THE REAL RULE",
+      "sfx": "whoosh",
+      "compare": {
+        "left_label": "DON'T",
+        "left": "Switch everyone to a new app",
+        "right_label": "DO",
+        "right": "Add AI where you already work"
+      }
+    },
+    {
+      "say": "Full side-by-side comparison is on our channel now.",
+      "visual": "wide",
+      "text": "FULL COMPARISON ON CHANNEL",
+      "sfx": "ding"
+    }
+  ],
+  "comment_keyword": "NOTES",
+  "comment_question": "Where do your team's notes live right now?",
+  "description": "Notion AI vs Gemini in Google Docs for team notes: which fits your team? Free notes template and prompts below; full comparison on our channel. Screens are mock-ups.",
+  "tags": [
+    "Notion AI",
+    "Gemini in Google Docs",
+    "team notes",
+    "AI meeting notes",
+    "Notion vs Google Docs"
+  ]
+}
