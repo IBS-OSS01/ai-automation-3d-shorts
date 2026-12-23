@@ -7,6 +7,7 @@ Steps: voice lines -> timeline.json -> Blender renders 3D frames -> captions + p
 drawn on top -> music, voice and whooshes mixed -> final 1080x1920 MP4.
 """
 import json
+import re
 import os
 import subprocess
 import sys
@@ -65,7 +66,26 @@ def sfx(kind, n_sec=0.6):
     return whoosh(n)
 
 
+def short_outro(script):
+    """Sandeep 2026-12-23: the outro is at most 3 seconds with ONE comment-keyword ask, never the long
+    "like, share, comment, subscribe" line. Returns (spoken line, card lines)."""
+    kw = (script.get("comment_keyword") or "").strip().upper()
+    if kw:
+        return f"Comment {kw} and I'll send it to you.", ["COMMENT", f'"{kw}"']
+    return "Follow for one new AI trick a day.", ["FOLLOW FOR", "DAILY AI TIPS"]
+
+
 def voice_and_timeline(script, work, mode, look=None):
+    portrait = script.get("aspect", "portrait") == "portrait"
+    if portrait and script.get("format") != "tutorial":
+        say, card = short_outro(script)
+        if script.get("beats"):
+            last = script["beats"][-1]
+            if len((last.get("say") or "").split()) > 10 or re.search(r"(?i)\bsubscribe|like.{0,12}share", last.get("say", "")):
+                script = dict(script, beats=script["beats"][:-1] + [dict(last, say=say, text=card[0])])
+        else:
+            script = dict(script, cta=say)
+        script["cta_card"] = card
     if script.get("beats"):
         lines = beat_lines(script)
     else:
@@ -78,7 +98,7 @@ def voice_and_timeline(script, work, mode, look=None):
         segs.append(dict(kind=kind, t0=t, t1=t + dur, env=env, words=E.word_times(line, t, dur), point=p))
         clips.append((t, read(wp)))
         t += dur + GAP + float((p or {}).get("hold", 0))  # tutorials: time to copy a prompt
-    total = t + 1.6
+    total = t + (0.5 if portrait else 1.6)
     for a, b in zip(segs, segs[1:]):
         a["t_next"] = b["t0"]
     env = np.zeros(int(total * 30) + 2)
@@ -189,9 +209,9 @@ def composite(frames_dir, tl, words, audio, out_path):
     else:
         E.W, E.H = 1080, 1920
     # Shorts: YouTube covers the bottom ~25% (title, channel) and the right edge (like/comment buttons),
-    # so captions sit at 72% height and stay left of the buttons.
+    # so captions sit at 78% height and stay left of the buttons.
     portrait = E.H > E.W
-    cap_y = int(E.H * 0.72) if portrait else E.H - 90
+    cap_y = int(E.H * 0.78) if portrait else E.H - 90  # below Nexo (camera frames him higher), above the Shorts UI
     cap_w, cap_x = (E.W - 330, E.W / 2 - 60) if portrait else (E.W - 200, E.W / 2)
     n = int(tl["total"] * FPS)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, E.W, E.H)

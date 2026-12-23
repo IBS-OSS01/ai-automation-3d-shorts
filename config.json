@@ -6,14 +6,15 @@
   "render": {"res": 540, "samples": 10},
   "upload": {
     "privacy": "scheduled",
-    "publish_tz": "America/New_York",
-    "publish_times": ["00:00", "08:00", "16:00"],
-    "long_publish_time": "11:00",
+    "publish_tz": "Asia/Kolkata",
+    "publish_times": ["19:30"],
+    "schedule_since": "2026-12-24T00:00:00Z",
+    "long_publish_time": "18:30",
     "category_id": "28",
     "made_for_kids": false,
     "contains_synthetic_media": true
   },
-  "tutorial": {"days": "Monday, Wednesday, Friday", "publish_time": "11:00"},
+  "tutorial": {"days": "Monday, Wednesday, Friday", "publish_time": "18:30"},
   "long_queue": [
     {"id": "no-code-agent", "pillar": "A", "asked": "Sandeep 2026-12-23 (YouTube ideas)",
      "topic": "Build your first no-code AI agent in about 15 minutes: one free, widely available no-code tool (pick one with clear official docs, e.g. a custom Gem in Gemini or a custom GPT), set up step by step for one small-business job such as answering customer FAQs from your own notes. Follows on from our Short 'What is an AI agent? Explained in 30s'"},

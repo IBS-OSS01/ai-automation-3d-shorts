@@ -110,8 +110,8 @@ def main():
             else:
                 state = f"starts at {fmt(t - dt.timedelta(hours=5))}"
             lines.append(f"⏱ Next Short in {left(t - now)} ({fmt(t)}): {state}")
-    # long video days (Mon/Wed/Fri 11 AM ET) and Sunday weekly
-    et = now.astimezone(ZoneInfo("America/New_York"))
+    # long video days (Mon/Wed/Fri 6:30 PM IST) and Sunday weekly
+    et = now.astimezone(ZoneInfo(cfg["upload"].get("publish_tz", "America/New_York")))  # local publish time zone
     if et.isoweekday() in (1, 3, 5, 7):
         today = et.date().isoformat()
         lv = [v for v in hist.get("videos", []) if v.get("long") and v.get("date") == today and v.get("youtube_id")]
@@ -130,7 +130,7 @@ def main():
             problems += 1
             alerts += 1
         else:
-            lines.append(f"🎬 Long video today at {fmt(pub.astimezone(UTC))}: starts after 3:30 AM ET")
+            lines.append(f"🎬 Long video today at {fmt(pub.astimezone(UTC))}: starts by 2:00 PM IST")
     head = "Hourly video check: all on track" if not problems else f"Hourly video check: {problems} need attention"
     msg = head + "\n" + "\n".join(lines)
     print(msg)

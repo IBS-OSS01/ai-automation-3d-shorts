@@ -2,7 +2,7 @@ name: Daily 3D AI Short
 
 on:
   schedule:
-    # A Short goes public every 8 hours: 12 AM, 8 AM and 4 PM New York time (publish_times in config.json).
+    # One vertical video a day, public at 7:30 PM IST (publish_times in config.json, Sandeep 2026-12-23).
     # GitHub often runs scheduled jobs late or skips them, so this runs every hour (twice, as a backup) and
     # tools/due_slot.py picks the next slot that is coming up and not made yet. Each slot gets several chances;
     # runs with nothing to do stop after a few seconds. Odd minutes on purpose: the top of the hour is busiest.

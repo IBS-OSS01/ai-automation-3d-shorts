@@ -27,8 +27,9 @@ THEMES = {
                   wall=((0.45, 0.15, 0.45), (0.04, 0.01, 0.06)), card=((0.5, 0.1, 0.4), (0.15, 0.1, 0.5)),
                   hook=(0.15, 0.35, 0.6), badge=(0.45, 0.08, 0.3)),
 }
-# real-world places are picked more often than the neon studio
-ENVS = ["office", "server_room", "city_night", "living_room", "office", "city_night", "studio"]
+# Sandeep 2026-12-23: always the dark studio (#0F172A) with cyan rim light, no beige rooms or white windows.
+# Videos still differ by set pieces, floor, camera move, outfit, music and robot position.
+ENVS = ["studio"]
 SETS = ["rings", "pillars", "arches", "orbits", "screens"]
 BITS = ["cube", "sphere", "ico", "torus"]
 OUTFITS = ["none", "headphones", "bowtie", "cap", "scarf"]

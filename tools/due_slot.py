@@ -35,6 +35,9 @@ def slots(cfg, now):
         for i, t in enumerate(up["publish_times"]):
             hh, mm = (int(x) for x in t.split(":"))
             out.append((i, dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=tz).astimezone(dt.timezone.utc)))
+    since = up.get("schedule_since")  # slots of an older schedule are never "missed" under the new one
+    if since:
+        out = [x for x in out if x[1] >= parse(since)]
     return sorted(out, key=lambda x: x[1])
 
 

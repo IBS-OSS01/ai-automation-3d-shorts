@@ -27,6 +27,8 @@ CYAN = (0.15, 0.85, 1.0, 1)
 VIOLET = (0.45, 0.25, 1.0, 1)
 PINK = (1.0, 0.2, 0.6, 1)
 WHITE = (0.92, 0.94, 0.98, 1)
+NAVY_LIN = (0.0033, 0.0048, 0.0097, 1)      # #0B0F19 board face (linear)
+STUDIO_LIN = (0.0052, 0.0091, 0.0232)       # #0F172A dark studio walls and world (linear)
 
 
 def ease(x):
@@ -67,14 +69,19 @@ def mat_emit(name, color, strength=4.0):
     return m
 
 
+def mat_flat(name, color, strength=1.0):
+    """Unlit board face: pure emission, so it never shows reflections or glare over its text
+    (Sandeep's rule: roughness 1, specular/IOR 0, clearcoat 0, no lighting on the screen)."""
+    return mat_emit(name, color, strength)
+
+
 def mat_glass_dark(name):
     m = bpy.data.materials.new(name)
     m.use_nodes = True
     b = m.node_tree.nodes["Principled BSDF"]
     b.inputs["Base Color"].default_value = (0.01, 0.012, 0.03, 1)
-    b.inputs["Roughness"].default_value = 0.05
-    b.inputs["Coat Weight"].default_value = 1.0
-    b.inputs["Coat Roughness"].default_value = 0.02
+    b.inputs["Roughness"].default_value = 0.4   # soft, so the face visor shows no hard glare
+    b.inputs["Coat Weight"].default_value = 0.0
     return m
 
 
@@ -107,8 +114,8 @@ def mat_floor(kind="grid"):
     nt.nodes.clear()
     out = nt.nodes.new("ShaderNodeOutputMaterial")
     bsdf = nt.nodes.new("ShaderNodeBsdfPrincipled")
-    bsdf.inputs["Base Color"].default_value = (0.02, 0.01, 0.05, 1)
-    bsdf.inputs["Roughness"].default_value = 0.18
+    bsdf.inputs["Base Color"].default_value = (*STUDIO_LIN, 1)
+    bsdf.inputs["Roughness"].default_value = 0.55
     em = nt.nodes.new("ShaderNodeEmission")
     em.inputs["Color"].default_value = CYAN
     em.inputs["Strength"].default_value = 1.3
@@ -314,7 +321,7 @@ class World3D:
         self.sc.world = w
         w.use_nodes = True
         bg = w.node_tree.nodes["Background"]
-        bg.inputs["Color"].default_value = (*self.th["world"], 1)
+        bg.inputs["Color"].default_value = (*STUDIO_LIN, 1)
         bg.inputs["Strength"].default_value = 1.0
 
     def studio(self):
@@ -336,13 +343,13 @@ class World3D:
         sep = nt.nodes.new("ShaderNodeSeparateXYZ")
         ramp = nt.nodes.new("ShaderNodeValToRGB")
         ramp.color_ramp.elements[0].position = 0.35
-        ramp.color_ramp.elements[0].color = (*self.th["wall"][0], 1)
+        ramp.color_ramp.elements[0].color = (*[c * 1.6 for c in STUDIO_LIN], 1)
         ramp.color_ramp.elements[1].position = 0.75
-        ramp.color_ramp.elements[1].color = (*self.th["wall"][1], 1)
+        ramp.color_ramp.elements[1].color = (*STUDIO_LIN, 1)
         nt.links.new(tc.outputs["Generated"], sep.inputs[0])
         nt.links.new(sep.outputs["Y"], ramp.inputs[0])
         nt.links.new(ramp.outputs[0], em.inputs["Color"])
-        em.inputs["Strength"].default_value = 1.2
+        em.inputs["Strength"].default_value = 1.0
         nt.links.new(em.outputs[0], out.inputs[0])
         wall.data.materials.append(m)
         self.set_pieces()
@@ -358,15 +365,16 @@ class World3D:
         # lights
         bpy.ops.object.light_add(type="AREA", location=(-3.5, -5, 6))
         key = obj_active()
-        key.data.energy = 1400
-        key.data.size = 4
+        key.data.energy = 650   # soft key: big and dim, no hot spot on Nexo's head
+        key.data.size = 9
         key.data.color = (1, 0.95, 0.95)
         key.rotation_euler = (math.radians(50), 0, math.radians(-30))
-        for loc, col in (((4, 3, 4), CYAN[:3]), ((-4, 3, 3), PINK[:3])):
+        # subtle cyan / blue rim lights from behind
+        for loc, col in (((3.2, 3.5, 4.2), (0.0, 0.79, 1.0)), ((-3.2, 3.5, 3.6), (0.15, 0.35, 1.0))):
             bpy.ops.object.light_add(type="AREA", location=loc)
             o = obj_active()
-            o.data.energy = 500
-            o.data.size = 2
+            o.data.energy = 380
+            o.data.size = 3
             o.data.color = col
             d = Vector((0, 0, 2.2)) - Vector(loc)
             o.rotation_euler = d.to_track_quat("-Z", "Y").to_euler()
@@ -437,7 +445,7 @@ class World3D:
 
     def outfit(self, white):
         kind = self.look["outfit"]
-        acc = mat_plastic("outfit", PINK, rough=0.25, coat=0.8)
+        acc = mat_plastic("outfit", PINK, rough=0.65, coat=0.0)
         if kind == "headphones":
             bpy.ops.mesh.primitive_torus_add(major_radius=0.82, minor_radius=0.05, location=(0, 0, 0.45),
                                              rotation=(math.radians(90), 0, 0))
@@ -465,9 +473,10 @@ class World3D:
             rounded_box("tail", (0.16, 0.06, 0.45), 0.05, acc, segs=2, parent=self.rig, loc=(0.18, -0.38, 0.85))
 
     def robot(self):
-        white = mat_plastic("white", WHITE, rough=0.22, coat=0.8)
-        grey = mat_plastic("grey", (0.25, 0.27, 0.38, 1), rough=0.35, metal=0.6)
-        purple = mat_plastic("purple", VIOLET, rough=0.2, metal=0.3)
+        # satin finish (Sandeep 2026-12-23): roughness 0.65, no clearcoat, so no blown-out spot on the head
+        white = mat_plastic("white", WHITE, rough=0.65, coat=0.0)
+        grey = mat_plastic("grey", (0.25, 0.27, 0.38, 1), rough=0.65, coat=0.0, metal=0.3)
+        purple = mat_plastic("purple", VIOLET, rough=0.65, coat=0.0, metal=0.1)
         cyan = mat_emit("cyan", CYAN, 9)
         pink = mat_emit("pink", PINK, 10)
         self.rig = empty("rig", (self.rx, 0, 0.9))
@@ -549,13 +558,13 @@ class World3D:
     def cards(self):
         self.card_objs = []
         # high contrast (channel rule): dark navy panels, cyan rim, white / yellow / cyan text
-        cardm = mat_card("card", (0.010, 0.014, 0.034), (0.004, 0.006, 0.016))
+        cardm = mat_flat("card", NAVY_LIN)  # #0B0F19, unlit
         rim = mat_emit("rim", (0.0, 0.79, 1.0, 1), 5)
-        txt = mat_emit("txt", (1, 1, 1, 1), 4.0)
+        txt = mat_emit("txt", (1, 1, 1, 1), 3.2)
         txt_cyan = mat_emit("txtc", (0.0, 0.79, 1.0, 1), 4)
-        txt_yel = mat_emit("txty", (1.0, 0.67, 0.003, 1), 4)
-        badge = mat_plastic("badge", (*self.th["badge"], 1), rough=0.15, coat=1.0)
-        red = mat_plastic("red", (0.85, 0.03, 0.08, 1), rough=0.2, coat=1.0)
+        txt_yel = mat_emit("txty", (1.0, 0.67, 0.003, 1), 2.2)
+        badge = mat_flat("badge", (0.0, 0.79, 1.0, 1), 1.0)
+        red = mat_flat("red", (0.85, 0.03, 0.08, 1), 1.0)
         pinkm = cardm
         for seg in self.tl["segs"]:
             vis = (seg.get("point") or {}).get("visual")
@@ -585,7 +594,7 @@ class World3D:
                 text3d("c2", b, 0.68, txt_cyan, parent=root, loc=(0, 0, 0.15), font=self.font)
                 rounded_box("btn", (3.0, 0.3, 0.85), 0.42, red, segs=8, parent=root, loc=(0, 0, -0.9))
                 kw = self.tl.get("keyword")
-                lab = f"COMMENT {kw.upper()}"[:16] if kw else "SUBSCRIBE"
+                lab = "GET THE PROMPT" if kw else "FOLLOW"
                 text3d("c3", lab, 0.45 if len(lab) <= 10 else 0.34, txt, parent=root, loc=(0, -0.2, -0.92), font=self.font)
             self.card_objs.append((seg, root))
 
@@ -594,6 +603,7 @@ class World3D:
         self.tgt, self.tgt_base = tgt, tuple(tgt.location)
         cd = bpy.data.cameras.new("cam")
         cd.lens = 50 if self.wide else 35
+        self.lens0 = cd.lens
         cd.sensor_fit = "VERTICAL"
         cd.sensor_height = 36
         cd.dof.use_dof = False
@@ -712,7 +722,7 @@ class World3D:
         tgt = self.tgt_base
         vis = ((seg or {}).get("point") or {}).get("visual")
         if vis == "closeup":  # hard cut to Nexo's face, slow push
-            x, y, z = self.rx + math.sin(t * 0.6) * 0.25, -6.6 + ease(lt / 2.5) * 0.6, 2.6
+            x, y, z = self.rx + math.sin(t * 0.6) * 0.25, -7.8 + ease(lt / 2.5) * 0.6, 2.6
             tgt = (self.rx, 0, 2.55)
         elif vis == "wide":  # pull back: whole set, card on top
             x, y, z = math.sin(t * 0.3) * 1.2, -13.8 + push * 0.5, 4.4
@@ -725,8 +735,22 @@ class World3D:
         elif vis in ("demo", "compare", "overlay"):  # Nexo small in the lower half, panel above
             x, y, z = self.rx * 0.5 + math.sin(t * 0.4) * 0.4, -12.5, 4.6
             tgt = (self.rx * 0.5, 0, 4.3)
+        if not self.wide and vis != "nexo":
+            # Shorts: aim the camera lower so Nexo sits in the upper-middle of the frame and the word-by-word
+            # captions (lower safe zone, ~78% height) fall on the floor in front of him, never on his face or chest
+            dz = {"closeup": 0.8, "demo": 0.9, "compare": 0.9, "overlay": 0.9}.get(vis, 1.15)
+            tgt = (tgt[0], tgt[1], tgt[2] - dz)
+            if vis in ("demo", "compare", "overlay"):
+                y -= 1.5
         self.tgt.location = tgt
         self.cam.location = (x + (0 if (self.wide or vis) else self.rx * 0.5), y, z)
+        # zoom cut on every slide change: alternate 1.0x / 1.12x with a very quick ease, so the frame keeps moving
+        if not self.wide:
+            k = tl["segs"].index(seg) if seg in tl["segs"] else 0
+            prev = 1.12 if (k - 1) % 2 else 1.0
+            now = 1.12 if k % 2 else 1.0
+            z = prev + (now - prev) * ease(lt / 0.12) if k else now
+            self.cam.data.lens = self.lens0 * z
 
     def render(self, outdir, only=None):
         os.makedirs(outdir, exist_ok=True)
