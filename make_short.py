@@ -71,7 +71,7 @@ def voice_and_timeline(script, work, mode, look=None):
     else:
         lines = [("hook", script["hook"], None)] + [("point", p["say"], p) for p in script["points"]] + \
                 [("cta", script["cta"], None)]
-    t, segs, clips = 1.0, [], []  # 1 s for the robot to fly in
+    t, segs, clips = float(script.get("lead_in", 1.0)), [], []  # 1 s for the robot to fly in
     for i, (kind, line, p) in enumerate(lines):
         wp = tts(line, os.path.join(work, f"v{i}.wav"), mode)
         env, dur = E.wav_env(wp, fps=30)
@@ -86,7 +86,7 @@ def voice_and_timeline(script, work, mode, look=None):
         i0 = int(s["t0"] * 30)
         e = s["env"][: len(env) - i0]
         env[i0:i0 + len(e)] = np.maximum(env[i0:i0 + len(e)], e)
-    tl = {"look": look, "aspect": script.get("aspect", "portrait"), "fps": FPS, "total": total, "title": script["title"], "cta": script.get("cta_card", ["FOLLOW FOR", "DAILY AI TIPS"]), "keyword": script.get("comment_keyword"),
+    tl = {"look": look, "scene": script.get("scene"), "aspect": script.get("aspect", "portrait"), "fps": FPS, "total": total, "title": script["title"], "cta": script.get("cta_card", ["FOLLOW FOR", "DAILY AI TIPS"]), "keyword": script.get("comment_keyword"),
           "segs": [{k: v for k, v in s.items() if k in ("kind", "t0", "t1", "t_next", "point")} for s in segs],
           "env": [round(float(x), 3) for x in env]}
     with open(os.path.join(work, "timeline.json"), "w", encoding="utf-8") as f:

@@ -515,13 +515,10 @@ def captions(c, words, t, y, max_w=None, cx=None):
         c.text_path(g[0].upper())
         c.set_source_rgb(0.05, 0.03, 0.12)
         c.set_line_width(10)
-        c.stroke_preserve()
-        if active:
-            c.new_path()
-            c.move_to(-wd / 2, 0)
-            c.text_path(g[0].upper())
+        if active:  # dark letters on the yellow box, no outline (it turned the word into a smudge)
             c.set_source_rgb(0.043, 0.059, 0.098)
         else:
+            c.stroke_preserve()
             c.set_source_rgb(1, 1, 1)
         c.fill()
         c.restore()
