@@ -72,12 +72,12 @@ def main():
     now = dt.datetime.now(UTC)
     made = []
     for v in hist.get("videos", []):
-        if v.get("youtube_id") and v.get("publish_at"):
+        if (v.get("youtube_id") or v.get("qa_failed")) and v.get("publish_at"):
             try:
                 made.append((parse(v["publish_at"]), v))
             except ValueError:
                 pass
-    live = statuses([v["youtube_id"] for t, v in made if now - dt.timedelta(days=1) <= t <= now + dt.timedelta(hours=12)])
+    live = statuses([v["youtube_id"] for t, v in made if v.get("youtube_id") and now - dt.timedelta(days=1) <= t <= now + dt.timedelta(hours=12)])
     lines, problems, alerts = [], 0, 0
     window = [(i, t) for i, t in slots(cfg, now) if now - dt.timedelta(hours=24) <= t <= now + dt.timedelta(hours=9)]
     next_done = False
@@ -93,6 +93,10 @@ def main():
                     lines.append(f"❌ {fmt(t)}: missed")
                     alerts += 1
                 problems += 1
+            elif v.get("qa_failed"):
+                lines.append(f"⛔ {fmt(t)}: skipped by the QA gate: {'; '.join(v.get('qa_errors', [])[:2])}")
+                problems += 1
+                alerts += 1
             else:
                 st = live.get(v["youtube_id"])
                 mark = "✅ live" if st == "public" else (f"⚠️ still {st}" if st else "✅ uploaded")
@@ -112,7 +116,7 @@ def main():
             lines.append(f"⏱ Next Short in {left(t - now)} ({fmt(t)}): {state}")
     # long video days (Mon/Wed/Fri 6:30 PM IST) and Sunday weekly
     et = now.astimezone(ZoneInfo(cfg["upload"].get("publish_tz", "America/New_York")))  # local publish time zone
-    if et.isoweekday() in (1, 3, 5, 7):
+    if et.isoweekday() in (1, 3, 5):
         today = et.date().isoformat()
         lv = [v for v in hist.get("videos", []) if v.get("long") and v.get("date") == today and v.get("youtube_id")]
         hh, mm = (int(x) for x in cfg.get("tutorial", {}).get("publish_time", "11:00").split(":"))

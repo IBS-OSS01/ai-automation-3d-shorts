@@ -282,6 +282,29 @@ def main():
             desc += ("\n\nScreens shown are example mock-ups. Nexo is an animated AI host; script, voice and "
                      "visuals are made with AI tools.")
         tags = list(dict.fromkeys(raw.get("tags", []) + ["AI tutorial", "AI automation"]))[:15]
+        # pre-publish QA gate (Sandeep 2026-12-23): one automatic fix, else skip and log why
+        from tools.qa_gate import gate
+        asset = raw.get("asset") or {}
+        spoken, shown = [], []
+        for ch in raw.get("chapters", []):
+            for b in ch.get("beats", []):
+                spoken.append(b.get("say", ""))
+                shown += [str(b.get(k, "")) for k in ("text", "on_screen_text", "headline") if b.get(k)]
+        texts = {"title": title, "description": desc[:4900], "tags": "\n".join(tags), "script": "\n".join(spoken),
+                 "captions": "\n".join(shown), "asset": asset.get("text", ""),
+                 "comment_question": raw.get("comment_question", "")}
+        ok, video, texts, qa = gate("long", video, texts, JOB, f"Long video: {title}")
+        if not ok:
+            entry.update(qa_failed=True, qa_errors=qa[:8])
+            hist["videos"].append(entry)
+            json.dump(hist, open(os.path.join(ROOT, "history.json"), "w", encoding="utf-8"), indent=2,
+                      ensure_ascii=False)
+            print("done: skipped by the QA gate (see failed_qa/)")
+            return
+        title, desc, tags = texts["title"], texts["description"], [t for t in texts["tags"].split("\n") if t]
+        if asset.get("text"):
+            raw["asset"] = dict(asset, text=texts["asset"])
+        entry["title"] = title
         vid, privacy = upload(video, title, desc[:4900], tags, ucfg, "en", 0)
         set_thumbnail(vid, thumb)
         entry.update(youtube_id=vid, privacy=privacy, asset=raw.get("asset"),

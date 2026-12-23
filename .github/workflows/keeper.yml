@@ -51,7 +51,8 @@ jobs:
             DOW=$(date -u +%u); HR=$(date -u +%H); TODAY=$(date -u +%F)
             # Mon/Wed/Fri: the 10-15 minute video once its script writer exists, else the shorter tutorial
             if grep -q "def write_long_package" agent/writer.py; then MWF=longform; else MWF=tutorial; fi
-            for WF in weekly $MWF; do
+            # the Sunday weekly video is retired: Sandeep's 2026-12-23 plan is 3 long videos (10-16 min) + 1 daily vertical
+            for WF in $MWF; do
               { [ "$WF" = weekly ] && [ "$DOW" = 7 ]; } || { [ "$WF" = "$MWF" ] && case "$DOW" in 1|3|5) true ;; *) false ;; esac; } || continue
               # a long video takes up to ~3 h, and goes public at 6:30 PM IST (13:00 UTC): start 05:00-08:30 UTC
               MIN=$((10#$(date -u +%H%M)))

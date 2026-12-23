@@ -146,7 +146,7 @@ jobs:
         run: |
           git config user.name "nexo-bot"
           git config user.email "nexo-bot@users.noreply.github.com"
-          python3 tools/commit_state.py "Add long video for $(date -u +%F)" history.json queue
+          python3 tools/commit_state.py "Add long video for $(date -u +%F)" history.json queue failed_qa
       - name: Queue the trailer Short (next Short slot, links back to the long video)
         if: steps.make.outputs.trailer != ''
         env:
