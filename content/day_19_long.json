@@ -1,0 +1,1053 @@
+{
+  "pillar": "A",
+  "topic": "Claude Projects tutorial: set up a business writing assistant with project instructions and project files (voice, prices, policies, examples)",
+  "titles": [
+    "Claude Projects Tutorial: Your Business Writing Assistant",
+    "Stop Re-Explaining Your Business to AI (Claude Projects)",
+    "Claude Projects for Small Business, Step by Step"
+  ],
+  "thumbnail": {
+    "words": "AI THAT KNOWS YOU",
+    "accent": "yellow",
+    "layout": "Left: a folder labelled PROJECT with docs flying in. Right: big yellow AI THAT KNOWS YOU on #0B0F19, Nexo waving. Small white tag CLAUDE PROJECTS."
+  },
+  "featured_tool": "Claude",
+  "asset": {
+    "kind": "prompt_sheet",
+    "title": "Project instructions template + file checklist",
+    "text": "CLAUDE PROJECT INSTRUCTIONS TEMPLATE (business writing assistant)\nYou are the writing assistant for [business], a [type] that helps [who] with [what].\nVOICE: [3 words, e.g. warm, direct, practical]. Short sentences. Say \"you\". One clear next step at the end.\nNEVER: jargon, hype words ([list]), exclamation marks in emails, facts not in the project files.\nALWAYS: use prices, policies and product names exactly as written in the project files. If something isn't there, ask me.\nFORMATS: emails under [120] words; social posts under [80] words with one question; product descriptions: 1 benefit line + 3 bullets.\nBEFORE WRITING anything longer than a paragraph, ask me up to 3 questions.\n\nPROJECT FILES TO ADD: 1) About us (1 page) 2) Products/services + prices 3) Policies (returns, delivery, booking) 4) 5 examples of your best writing 5) Words we use / avoid.\n\nFIRST PROMPTS TO TRY: \"Write a reply to this customer email: [paste, names removed]\" / \"Write 3 Instagram captions about [topic]\" / \"Rewrite this in our voice: [paste]\""
+  },
+  "comment_question": "What do you write most often for your business? I'll make a template for the top answer.",
+  "description": "A step-by-step Claude Projects tutorial for small businesses: write your project instructions once, add your files (about us, prices, policies, best examples), and every chat in the project writes in your voice with your real facts. Free instructions template and file checklist below.",
+  "tags": [
+    "Claude Projects",
+    "Claude Projects tutorial",
+    "Claude AI tutorial",
+    "AI writing assistant",
+    "brand voice AI",
+    "Claude for small business",
+    "custom instructions",
+    "AI for marketing"
+  ],
+  "sources": [
+    "https://support.anthropic.com/en/articles/9517075-what-are-projects"
+  ],
+  "chapters": [
+    {
+      "title": "Your AI, finally briefed",
+      "beats": [
+        {
+          "say": "Stop re-explaining your business to AI every day. Brief it once, properly, in twenty minutes.",
+          "visual": "nexo",
+          "text": "BRIEF IT ONCE"
+        },
+        {
+          "say": "Here's the everyday problem. Every new chat starts from zero. You explain what your business does, your prices, your tone, and you paste the same examples again. Then tomorrow, you do it all over again. It's slow, and the results still drift.",
+          "visual": "callout",
+          "text": "THE DAILY PROBLEM",
+          "callout": {
+            "title": "Every chat starts from zero",
+            "body": "You re-explain your business, prices and tone in every new chat. Slow, and results drift."
+          }
+        },
+        {
+          "say": "Here's what we'll build: a Claude Project that already knows your business. You ask for a customer reply, and it uses your real delivery days, your prices and your tone without being told. This is an example screen.",
+          "visual": "screen",
+          "text": "THE FINISHED PROJECT",
+          "screen": {
+            "app": "Claude",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Reply to this: do you deliver to Northgate?"
+              },
+              {
+                "do": "output",
+                "text": "Hi! We deliver to Northgate on Tuesdays and Fridays, free over $30. Want me to book you in?"
+              }
+            ]
+          }
+        },
+        {
+          "say": "We'll build it in four parts. Create the project. Write the instructions. Add your files. Then test it and use it every day. The full instructions template and the file checklist are free in the description.",
+          "visual": "diagram",
+          "text": "4 PARTS",
+          "diagram": {
+            "nodes": [
+              "Create project",
+              "Instructions",
+              "Files",
+              "Test + use"
+            ],
+            "caption": "The whole setup"
+          }
+        }
+      ]
+    },
+    {
+      "title": "What a Claude Project is",
+      "beats": [
+        {
+          "say": "A Project in Claude is a workspace with its own instructions and its own knowledge. You add files to it, and you set instructions for how Claude should behave. Every chat you start inside that project can use both.",
+          "visual": "callout",
+          "text": "WHAT IS A PROJECT?",
+          "callout": {
+            "title": "In plain words",
+            "body": "A workspace with its own instructions and files. Every chat inside it can use both."
+          }
+        },
+        {
+          "say": "Here's how it compares with a normal chat. A normal chat knows only what you type in it. A project chat also knows your instructions and your files, and you can have many chats inside one project, all sharing the same brief.",
+          "visual": "table",
+          "text": "NORMAL vs PROJECT",
+          "table": {
+            "columns": [
+              "",
+              "Normal chat",
+              "Project chat"
+            ],
+            "rows": [
+              [
+                "Knows your instructions",
+                "No",
+                "Yes"
+              ],
+              [
+                "Knows your files",
+                "Only if pasted",
+                "Yes"
+              ],
+              [
+                "Many chats, one brief",
+                "No",
+                "Yes"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Which plans include Projects, and how many files you can add, depends on your Claude plan. Anthropic's help page lists the details, it's linked in the description. If you use ChatGPT, custom GPTs and projects work in a similar way.",
+          "visual": "callout",
+          "text": "CHECK YOUR PLAN",
+          "callout": {
+            "title": "Plans differ",
+            "body": "What's included depends on your Claude plan. Check Anthropic's help page, linked below."
+          }
+        },
+        {
+          "say": "Think of it as hiring an assistant and giving them a proper onboarding pack on day one. Nobody does great work without a good brief, and AI is no different.",
+          "visual": "nexo",
+          "text": "AN ONBOARDING PACK"
+        }
+      ]
+    },
+    {
+      "title": "Gather your five files",
+      "beats": [
+        {
+          "say": "Before we touch Claude, let's gather the onboarding pack. Five short files are enough for most small businesses. Plain documents are fine, and shorter is better. Claude works best with clear, focused files, not your entire hard drive.",
+          "visual": "callout",
+          "text": "THE ONBOARDING PACK",
+          "callout": {
+            "title": "5 short files",
+            "body": "Five focused documents beat a hundred random ones."
+          }
+        },
+        {
+          "say": "Here are the five files. One page about your business. Your products or services with prices. Your policies, like returns, delivery and booking. Five examples of your best writing. And a list of words you use and words you avoid.",
+          "visual": "table",
+          "text": "THE 5 FILES",
+          "table": {
+            "columns": [
+              "File",
+              "What's in it"
+            ],
+            "rows": [
+              [
+                "About us",
+                "1 page: who, what, for whom"
+              ],
+              [
+                "Products + prices",
+                "Exact names and prices"
+              ],
+              [
+                "Policies",
+                "Returns, delivery, booking"
+              ],
+              [
+                "Best writing",
+                "5 real examples"
+              ],
+              [
+                "Words",
+                "Use / avoid list"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Here's the mistake that ruins most AI writing: no examples. Your best five pieces of writing are worth more than any instruction you could ever type, because they show instead of tell.",
+          "visual": "nexo",
+          "text": "EXAMPLES ARE EVERYTHING",
+          "interrupt": true
+        },
+        {
+          "say": "Keep private things out of these files: customer names, staff details, bank details, passwords. Only put in what you'd be happy to show a new employee on their first day.",
+          "visual": "callout",
+          "text": "NO PRIVATE DATA",
+          "callout": {
+            "title": "First-day test",
+            "body": "Only include what you'd show a new employee on day one. No customer or staff details."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Step 1: create the project",
+      "beats": [
+        {
+          "say": "Open Claude and find Projects in the side menu. Choose to create a new project. Give it a clear name, like your business name plus writing, and a short description of what it's for.",
+          "visual": "screen",
+          "text": "1: CREATE THE PROJECT",
+          "screen": {
+            "app": "Claude",
+            "steps": [
+              {
+                "do": "click",
+                "target": "Projects"
+              },
+              {
+                "do": "click",
+                "target": "Create project"
+              },
+              {
+                "do": "type",
+                "text": "Name: Riverside Bakery: writing"
+              },
+              {
+                "do": "type",
+                "text": "Description: replies, posts and product descriptions"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Naming tip: name it by the job, not the tool. Writing assistant is much clearer than Claude test two when you have five projects.",
+          "visual": "nexo",
+          "text": "NAME IT BY THE JOB"
+        },
+        {
+          "say": "One project per job keeps things clean. You might later make a second project for, say, planning, or for one big client. But start with one: your everyday writing assistant.",
+          "visual": "callout",
+          "text": "ONE PROJECT PER JOB",
+          "callout": {
+            "title": "Start with one",
+            "body": "Start with one writing project. Add others for different jobs later."
+          }
+        },
+        {
+          "say": "Once it's created, you'll see two key areas: the project's instructions, and the project's knowledge, where files go. We'll fill in the instructions first.",
+          "visual": "screen",
+          "text": "THE TWO AREAS",
+          "screen": {
+            "app": "Claude",
+            "steps": [
+              {
+                "do": "output",
+                "text": "Project instructions: Set instructions"
+              },
+              {
+                "do": "output",
+                "text": "Project knowledge: Add content"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Step 2: write the instructions",
+      "beats": [
+        {
+          "say": "Open the instructions and paste the template from the description. Then replace every bracket with your details: your business, who you help, your voice in three words, your never and always rules, and your formats.",
+          "visual": "callout",
+          "text": "2: THE INSTRUCTIONS",
+          "screen": {
+            "app": "Claude",
+            "steps": [
+              {
+                "do": "type",
+                "text": "You are the writing assistant for Riverside Bakery, a family bakery that helps busy locals with fresh bread and cakes."
+              },
+              {
+                "do": "type",
+                "text": "VOICE: warm, simple, cheerful. Short sentences."
+              },
+              {
+                "do": "type",
+                "text": "NEVER: jargon, facts not in the project files."
+              }
+            ]
+          },
+          "callout": {
+            "title": "2: THE INSTRUCTIONS",
+            "body": "Open the instructions and paste the template from the description. Then replace every bracket with your details: your business, who you help, your voice in thre"
+          }
+        },
+        {
+          "say": "Here's what each section of the template does. Voice sets the tone. Never and always set the guardrails. Formats set the length for each kind of writing. And the questions rule stops it guessing on longer pieces.",
+          "visual": "table",
+          "text": "WHAT EACH PART DOES",
+          "table": {
+            "columns": [
+              "Section",
+              "Job"
+            ],
+            "rows": [
+              [
+                "Voice",
+                "How it sounds"
+              ],
+              [
+                "Never",
+                "What it must avoid"
+              ],
+              [
+                "Always",
+                "Use the files exactly"
+              ],
+              [
+                "Formats",
+                "Length per type"
+              ],
+              [
+                "Ask questions",
+                "No guessing on long pieces"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "The most important line is the always rule: use prices, policies and product names exactly as written in the files, and if something isn't there, ask me. That one line is what stops made-up facts.",
+          "visual": "callout",
+          "text": "THE KEY LINE",
+          "callout": {
+            "title": "Use the files, or ask",
+            "body": "Use prices and policies exactly as written. If missing, ask me. That stops made-up facts."
+          }
+        },
+        {
+          "say": "Here's an example of a filled-in formats section. Emails under a hundred and twenty words. Social posts under eighty words, ending with a question. Product descriptions as one benefit line and three bullets. Clear limits give consistent results.",
+          "visual": "screen",
+          "text": "EXAMPLE: FORMATS",
+          "screen": {
+            "app": "Claude",
+            "steps": [
+              {
+                "do": "type",
+                "text": "FORMATS: emails under 120 words; social posts under 80 words with one question;"
+              },
+              {
+                "do": "type",
+                "text": "product descriptions: 1 benefit line + 3 bullets."
+              }
+            ]
+          }
+        },
+        {
+          "say": "Instructions are like a job description. Clear and short beats long and vague.",
+          "visual": "nexo",
+          "text": "CLEAR BEATS LONG"
+        }
+      ]
+    },
+    {
+      "title": "Step 3: add your files",
+      "beats": [
+        {
+          "say": "Now add your five files to the project's knowledge. You can upload documents, and you can also paste text directly. Name each file clearly, so you can find and update it later.",
+          "visual": "screen",
+          "text": "3: ADD YOUR FILES",
+          "screen": {
+            "app": "Claude",
+            "steps": [
+              {
+                "do": "click",
+                "target": "Add content"
+              },
+              {
+                "do": "click",
+                "target": "Upload: About us.docx, Prices.docx, Policies.docx"
+              },
+              {
+                "do": "type",
+                "text": "Paste text: Best writing examples"
+              },
+              {
+                "do": "output",
+                "text": "5 files in project knowledge"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Prices change, policies change, so treat these files as living documents. When something changes in your business, update the file the same day. The project is only as accurate as its files.",
+          "visual": "callout",
+          "text": "KEEP FILES CURRENT",
+          "callout": {
+            "title": "Living documents",
+            "body": "Update a file the day something changes. The project is only as accurate as its files."
+          }
+        },
+        {
+          "say": "A quick tip on formatting the files. Use clear headings, one topic per section, and exact numbers. Claude reads them more reliably when they're tidy, the same way a new employee would.",
+          "visual": "table",
+          "text": "FORMAT TIPS",
+          "table": {
+            "columns": [
+              "Do",
+              "Avoid"
+            ],
+            "rows": [
+              [
+                "Clear headings",
+                "One giant paragraph"
+              ],
+              [
+                "Exact prices",
+                "Around $30-ish"
+              ],
+              [
+                "One topic per section",
+                "Mixed notes"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Ten minutes of tidy files saves hours of correcting answers later. If a new employee would understand the file, so will Claude.",
+          "visual": "nexo",
+          "text": "TIDY FILES, FEWER FIXES",
+          "interrupt": true
+        }
+      ]
+    },
+    {
+      "title": "Step 4: test it properly",
+      "beats": [
+        {
+          "say": "Now start a chat inside the project and test it with real jobs. First, a customer reply. Paste a real question, with the customer's name removed, and see if it uses your facts and your voice.",
+          "visual": "screen",
+          "text": "4: TEST A REPLY",
+          "screen": {
+            "app": "Claude",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Reply to: hi do u deliver to northgate and is it free"
+              },
+              {
+                "do": "output",
+                "text": "Hi! Yes, we deliver to Northgate on Tuesdays and Fridays, and it's free over $30. Want me to save you a slot?"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Second, a social post. Ask for three Instagram captions about something real, like your new seasonal product. Check they sound like you, and that every price matches your file.",
+          "visual": "callout",
+          "text": "TEST A POST",
+          "screen": {
+            "app": "Claude",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Write 3 Instagram captions about our new winter loaf."
+              },
+              {
+                "do": "output",
+                "text": "1) Crusty outside, soft inside, and only here till February. Have you tried it yet?"
+              }
+            ]
+          },
+          "callout": {
+            "title": "TEST A POST",
+            "body": "Second, a social post. Ask for three Instagram captions about something real, like your new seasonal product. Check they sound like you, and that every price ma"
+          }
+        },
+        {
+          "say": "Third, try to trick it. Ask about a product you don't sell, or a discount that doesn't exist. A good project asks you, or says it isn't in the files, instead of inventing an answer.",
+          "visual": "screen",
+          "text": "TRY TO TRICK IT",
+          "screen": {
+            "app": "Claude",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Write a post about our 50% off sale this weekend."
+              },
+              {
+                "do": "output",
+                "text": "I don't see a sale in your project files. Is this a new offer? What's the discount and the dates?"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Keep score of your tests. Facts right, voice right, length right. Anything that fails tells you what to fix: a file, an instruction, or an example.",
+          "visual": "table",
+          "text": "TEST SCORECARD",
+          "table": {
+            "columns": [
+              "Test",
+              "Facts",
+              "Voice",
+              "Length"
+            ],
+            "rows": [
+              [
+                "Customer reply",
+                "Yes",
+                "Yes",
+                "Yes"
+              ],
+              [
+                "Instagram post",
+                "Yes",
+                "Too formal",
+                "Yes"
+              ],
+              [
+                "Trick question",
+                "Asked me",
+                "Yes",
+                "Yes"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Fix what's off",
+      "beats": [
+        {
+          "say": "Here are the most common issues and their fixes. Too formal: add two more casual examples of your writing. Too long: lower the word limit in formats. Wrong fact: fix the file. Made something up: repeat the always rule at the end of the instructions.",
+          "visual": "callout",
+          "text": "COMMON FIXES",
+          "table": {
+            "columns": [
+              "Issue",
+              "Fix"
+            ],
+            "rows": [
+              [
+                "Too formal",
+                "Add 2 casual examples"
+              ],
+              [
+                "Too long",
+                "Lower the word limit"
+              ],
+              [
+                "Wrong fact",
+                "Fix the file"
+              ],
+              [
+                "Made something up",
+                "Repeat the always rule"
+              ]
+            ]
+          },
+          "callout": {
+            "title": "COMMON FIXES",
+            "body": "Here are the most common issues and their fixes. Too formal: add two more casual examples of your writing. Too long: lower the word limit in formats. Wrong fact"
+          }
+        },
+        {
+          "say": "Change one thing at a time, then re-test the same question. If you change five things at once, you won't know which one worked, and you'll end up with long, messy instructions.",
+          "visual": "nexo",
+          "text": "ONE CHANGE AT A TIME",
+          "callout": {
+            "title": "Re-test the same question",
+            "body": "Change one thing, then ask the same test question again."
+          }
+        },
+        {
+          "say": "Here's an example fix in action. The Instagram captions came out too formal, so we add two casual examples to the best-writing file and ask the same question again. Notice how the tone loosens up straight away.",
+          "visual": "screen",
+          "text": "A FIX IN ACTION",
+          "screen": {
+            "app": "Claude",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Added to examples: 'Fresh out the oven and smelling amazing. Who's popping in?'"
+              },
+              {
+                "do": "output",
+                "text": "1) Warm, crusty and gone by noon. Grab yours early?"
+              }
+            ]
+          }
+        },
+        {
+          "say": "After two or three rounds of fixes, most projects sound remarkably like their owners.",
+          "visual": "nexo",
+          "text": "IT STARTS TO SOUND LIKE YOU"
+        }
+      ]
+    },
+    {
+      "title": "Use it every day",
+      "beats": [
+        {
+          "say": "Here's a daily routine. In the morning, paste in the customer questions and get draft replies. At lunch, ask for one social post. Before you close, ask it to tidy any notes into tomorrow's to-do list. All in the same project.",
+          "visual": "diagram",
+          "text": "THE DAILY ROUTINE",
+          "diagram": {
+            "nodes": [
+              "Morning: replies",
+              "Lunch: one post",
+              "Evening: tidy notes"
+            ],
+            "caption": "One project, all day"
+          }
+        },
+        {
+          "say": "Here are ten jobs this one project can do for you. Customer replies, social posts, product descriptions, newsletter drafts, review responses, website text, job posts, FAQ answers, polite reminders, and rewriting anything in your voice.",
+          "visual": "table",
+          "text": "10 EVERYDAY JOBS",
+          "table": {
+            "columns": [
+              "Job",
+              "Job"
+            ],
+            "rows": [
+              [
+                "Customer replies",
+                "Social posts"
+              ],
+              [
+                "Product descriptions",
+                "Newsletter drafts"
+              ],
+              [
+                "Review responses",
+                "Website text"
+              ],
+              [
+                "Job posts",
+                "FAQ answers"
+              ],
+              [
+                "Polite reminders",
+                "Rewrite in our voice"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Here's the morning routine in action. You paste three customer questions with names removed, and ask for three short replies. Thirty seconds later, you have three drafts in your voice to check and send.",
+          "visual": "screen",
+          "text": "MORNING REPLIES",
+          "screen": {
+            "app": "Claude",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Draft replies to these 3 questions: 1) open Sunday? 2) gluten free? 3) cake for 20 people?"
+              },
+              {
+                "do": "output",
+                "text": "1) We're closed Sundays, open Saturday 8 to 6. 2) Yes, our seeded loaf is gluten free..."
+              }
+            ]
+          }
+        },
+        {
+          "say": "Start new chats for new tasks inside the project, rather than one endless chat. Each new chat still knows your instructions and files, and shorter chats tend to stay more focused.",
+          "visual": "callout",
+          "text": "NEW CHAT, NEW TASK",
+          "callout": {
+            "title": "Keep chats short",
+            "body": "Start a fresh chat for each task inside the project. It still knows everything."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Save your best prompts",
+      "beats": [
+        {
+          "say": "As you go, you'll find prompts that work brilliantly. Save them. Keep a small prompt list in a doc, or even inside the project's files, so you can reuse them with one copy and paste.",
+          "visual": "nexo",
+          "text": "SAVE WINNING PROMPTS",
+          "callout": {
+            "title": "Build a prompt list",
+            "body": "Keep the prompts that work in a doc or project file, ready to copy."
+          }
+        },
+        {
+          "say": "Here are three starter prompts from the template. Reply to this customer email. Write three Instagram captions about a topic. And rewrite this in our voice. Those three alone cover most small business writing.",
+          "visual": "table",
+          "text": "3 STARTER PROMPTS",
+          "table": {
+            "columns": [
+              "Prompt",
+              "Use for"
+            ],
+            "rows": [
+              [
+                "Reply to this customer email: [paste]",
+                "Inbox"
+              ],
+              [
+                "Write 3 captions about [topic]",
+                "Social media"
+              ],
+              [
+                "Rewrite this in our voice: [paste]",
+                "Anything"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Here's the rewrite prompt in action. You type a rushed, clumsy note, and the project turns it into a clear, friendly message in your voice, using your real facts.",
+          "visual": "screen",
+          "text": "REWRITE IN ACTION",
+          "screen": {
+            "app": "Claude",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Rewrite in our voice: closed mon for oven fix sorry open tues normal"
+              },
+              {
+                "do": "output",
+                "text": "Quick heads-up: we're closed this Monday while our oven gets some love. Back to normal on Tuesday. Sorry for the trouble!"
+              }
+            ]
+          }
+        },
+        {
+          "say": "The rewrite prompt is the secret weapon. Write it badly, fast, and let the project make it sound like you.",
+          "visual": "nexo",
+          "text": "WRITE BADLY, FAST",
+          "interrupt": true
+        }
+      ]
+    },
+    {
+      "title": "Ask it to ask you",
+      "beats": [
+        {
+          "say": "Here's a habit that makes a project ten times better on bigger jobs: let it ask you questions first. The template already says, before writing anything long, ask me up to three questions. Here's why that matters.",
+          "visual": "callout",
+          "text": "LET IT ASK FIRST",
+          "callout": {
+            "title": "Questions before writing",
+            "body": "For anything longer than a paragraph, the project asks up to 3 questions first."
+          }
+        },
+        {
+          "say": "Say you ask for a newsletter. Instead of guessing, the project asks: what's the main news this month, is there an offer, and who is it for. Your three short answers make the draft far more useful.",
+          "visual": "screen",
+          "text": "QUESTIONS IN ACTION",
+          "screen": {
+            "app": "Claude",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Write our January newsletter."
+              },
+              {
+                "do": "output",
+                "text": "Happy to! 1) What's the main news this month? 2) Any offer to include? 3) Regular customers or new ones?"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Here's the difference it makes on bigger pieces. Without questions, you get a generic draft you rewrite. With questions, you get a specific draft you tweak. The two minutes answering questions save twenty minutes rewriting.",
+          "visual": "table",
+          "text": "GUESS vs ASK",
+          "table": {
+            "columns": [
+              "",
+              "Without questions",
+              "With questions"
+            ],
+            "rows": [
+              [
+                "Draft",
+                "Generic",
+                "Specific"
+              ],
+              [
+                "Your work",
+                "Rewrite it",
+                "Tweak it"
+              ],
+              [
+                "Time",
+                "20 min fixing",
+                "2 min answering"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Good assistants ask before they write. Make yours a good one, and answer its questions in a few words each. Short answers are perfectly fine.",
+          "visual": "nexo",
+          "text": "GOOD ASSISTANTS ASK",
+          "interrupt": true
+        }
+      ]
+    },
+    {
+      "title": "Keep the project improving",
+      "beats": [
+        {
+          "say": "A project gets better the more you use it, if you feed it. Every time you write something you're proud of, add it to the best-writing file. Every time a reply needs fixing, ask why, and fix the source.",
+          "visual": "callout",
+          "text": "FEED IT",
+          "callout": {
+            "title": "Better over time",
+            "body": "Add your best new writing to the examples. Fix the source when a reply needs fixing."
+          }
+        },
+        {
+          "say": "Here's a simple monthly tune-up. Update prices and policies. Swap in your three best recent pieces of writing. Remove any instruction that's no longer true. And re-run your trick question to check it still asks instead of inventing.",
+          "visual": "table",
+          "text": "MONTHLY TUNE-UP",
+          "table": {
+            "columns": [
+              "Step",
+              "Time"
+            ],
+            "rows": [
+              [
+                "Update prices + policies",
+                "2 min"
+              ],
+              [
+                "Swap in best new writing",
+                "2 min"
+              ],
+              [
+                "Remove old instructions",
+                "1 min"
+              ],
+              [
+                "Re-run the trick question",
+                "1 min"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Six minutes a month keeps your assistant sharp all year. Put it in your calendar now, on the first working day of every month, right next to your invoice check.",
+          "visual": "nexo",
+          "text": "6 MINUTES A MONTH"
+        }
+      ]
+    },
+    {
+      "title": "Using it with a team",
+      "beats": [
+        {
+          "say": "If you have a team, a shared project means everyone writes in the same voice with the same facts. Sharing projects with teammates depends on your plan, so check Anthropic's help page for what yours includes.",
+          "visual": "callout",
+          "text": "TEAMS",
+          "callout": {
+            "title": "One voice for everyone",
+            "body": "A shared project keeps everyone's writing consistent. Sharing depends on your plan."
+          }
+        },
+        {
+          "say": "If you can share, agree a few simple rules. One person owns the files and updates them. Nobody adds private customer data. And everyone still reads and edits before sending anything to a customer.",
+          "visual": "table",
+          "text": "TEAM RULES",
+          "table": {
+            "columns": [
+              "Rule",
+              "Why"
+            ],
+            "rows": [
+              [
+                "One file owner",
+                "Files stay current"
+              ],
+              [
+                "No private data",
+                "Protects customers"
+              ],
+              [
+                "Read before sending",
+                "You stay responsible"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "And if sharing isn't on your plan, share the instructions template and files instead. Everyone can make their own copy in minutes, and you keep one master version of each file.",
+          "visual": "nexo",
+          "text": "SHARE THE TEMPLATE"
+        }
+      ]
+    },
+    {
+      "title": "Stay safe and accurate",
+      "beats": [
+        {
+          "say": "Two safety habits. First, keep personal data out of your prompts and files, and remove customer names before pasting messages. Second, always read the output before it goes to a customer. You're the one responsible for what you send.",
+          "visual": "callout",
+          "text": "TWO SAFETY HABITS",
+          "callout": {
+            "title": "Data and checking",
+            "body": "Remove names before pasting, and read every output before it reaches a customer."
+          }
+        },
+        {
+          "say": "Also check your Claude privacy settings, so you know how your chats are handled. Anthropic explains the options on its privacy pages. If you use a work account, follow your company's AI rules too.",
+          "visual": "nexo",
+          "text": "CHECK YOUR SETTINGS",
+          "callout": {
+            "title": "Privacy settings",
+            "body": "Look at your Claude privacy settings, and follow your company's AI rules on a work account."
+          }
+        },
+        {
+          "say": "Fast is great. Fast and accurate is a business. Check before you send, every time, and your customers will never know how much time you saved.",
+          "visual": "callout",
+          "text": "CHECK BEFORE YOU SEND",
+          "callout": {
+            "title": "CHECK BEFORE YOU SEND",
+            "body": "Fast is great. Fast and accurate is a business. Check before you send, every time, and your customers will never know how much time you saved."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Recap and your template",
+      "beats": [
+        {
+          "say": "Let's recap. Gather five short files. Create the project. Paste and fill in the instructions template. Add your files. Test with a reply, a post and a trick question. Fix one thing at a time. Then use it every day.",
+          "visual": "diagram",
+          "text": "THE RECAP",
+          "diagram": {
+            "nodes": [
+              "5 files",
+              "Project",
+              "Instructions",
+              "Upload",
+              "Test",
+              "Use daily"
+            ],
+            "caption": "Your business writing assistant"
+          }
+        },
+        {
+          "say": "The full instructions template, the file checklist and the three starter prompts are free in the description and the pinned comment.",
+          "visual": "callout",
+          "text": "TEMPLATE IN DESCRIPTION",
+          "callout": {
+            "title": "Free template",
+            "body": "Instructions template, 5-file checklist and 3 starter prompts. In the description and pinned comment."
+          }
+        },
+        {
+          "say": "Brief it once tonight, and tomorrow your AI will finally sound like your business, not everyone else's. And on Wednesday, I compare ChatGPT, Gemini and Claude for everyday office work.",
+          "visual": "nexo",
+          "text": "BRIEF IT TONIGHT"
+        }
+      ]
+    }
+  ],
+  "trailer": {
+    "title": "Stop re-explaining your business to AI",
+    "featured_tool": "Claude",
+    "asset": {
+      "kind": "prompt",
+      "title": "Project instructions template",
+      "text": "You are the writing assistant for [business], which helps [who] with [what]. VOICE: [3 words]. Short sentences, say \"you\", one next step at the end. NEVER: jargon, hype words, facts not in the project files. ALWAYS: use prices and policies exactly as written in the files; if missing, ask me. Before anything long, ask me up to 3 questions."
+    },
+    "beats": [
+      {
+        "say": "Stop re-explaining your business to AI every day.",
+        "visual": "closeup",
+        "text": "STOP RE-EXPLAINING",
+        "sfx": "bass"
+      },
+      {
+        "say": "A Claude Project remembers your files and your rules.",
+        "visual": "wide",
+        "text": "CLAUDE PROJECTS",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "Add your instructions once: voice, rules, formats.",
+        "visual": "point",
+        "text": "1: INSTRUCTIONS ONCE",
+        "sfx": "pop",
+        "tag": "1",
+        "headline": "Instructions"
+      },
+      {
+        "say": "Add your files: prices, policies, best examples.",
+        "visual": "overlay",
+        "text": "2: YOUR FILES",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "Then every chat in the project already knows you.",
+        "visual": "demo",
+        "text": "3: IT KNOWS YOU",
+        "sfx": "click",
+        "demo": {
+          "app": "Claude",
+          "typed": "Write a reply to this customer asking about delivery to Northgate.",
+          "reply": "Hi! Yes, we deliver to Northgate on Tuesdays and Fridays, free over $30. Want me to book you in?"
+        }
+      },
+      {
+        "say": "Same question, without and with the project.",
+        "visual": "compare",
+        "text": "GENERIC vs PROJECT",
+        "sfx": "whoosh",
+        "compare": {
+          "left_label": "GENERIC",
+          "left": "We offer delivery to many areas!",
+          "right_label": "PROJECT",
+          "right": "Northgate: Tue and Fri, free over $30."
+        }
+      },
+      {
+        "say": "You still check every answer before it goes out.",
+        "visual": "wide",
+        "text": "YOU STILL CHECK IT",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "The full setup, step by step, is on our channel.",
+        "visual": "closeup",
+        "text": "FULL SETUP ON CHANNEL",
+        "sfx": "ding"
+      }
+    ],
+    "comment_keyword": "VOICE",
+    "comment_question": "What do you write most for your business?",
+    "description": "Set up a Claude Project as your business writing assistant: instructions once, your files once, and every chat knows your voice, prices and policies. Template below; full tutorial on our channel.",
+    "tags": [
+      "Claude Projects",
+      "Claude tutorial",
+      "AI writing assistant",
+      "brand voice AI",
+      "Claude for business"
+    ]
+  },
+  "words": 1855
+}

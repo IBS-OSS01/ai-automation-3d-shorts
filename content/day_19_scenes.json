@@ -1,0 +1,588 @@
+{
+ "long": [
+  {
+   "chapter": "Your AI, finally briefed",
+   "start_sec": 0.0,
+   "end_sec": 5.3,
+   "visual_type": "nexo",
+   "on_screen_text": "BRIEF IT ONCE",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Your AI, finally briefed",
+   "start_sec": 5.3,
+   "end_sec": 19.3,
+   "visual_type": "callout",
+   "on_screen_text": "THE DAILY PROBLEM",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your AI, finally briefed",
+   "start_sec": 19.3,
+   "end_sec": 32.0,
+   "visual_type": "screen",
+   "on_screen_text": "THE FINISHED PROJECT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your AI, finally briefed",
+   "start_sec": 32.0,
+   "end_sec": 44.1,
+   "visual_type": "diagram",
+   "on_screen_text": "4 PARTS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What a Claude Project is",
+   "start_sec": 44.1,
+   "end_sec": 57.1,
+   "visual_type": "callout",
+   "on_screen_text": "WHAT IS A PROJECT?",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "What a Claude Project is",
+   "start_sec": 57.1,
+   "end_sec": 71.2,
+   "visual_type": "table",
+   "on_screen_text": "NORMAL vs PROJECT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What a Claude Project is",
+   "start_sec": 71.2,
+   "end_sec": 84.5,
+   "visual_type": "callout",
+   "on_screen_text": "CHECK YOUR PLAN",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What a Claude Project is",
+   "start_sec": 84.5,
+   "end_sec": 94.7,
+   "visual_type": "nexo",
+   "on_screen_text": "AN ONBOARDING PACK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Gather your five files",
+   "start_sec": 94.7,
+   "end_sec": 107.4,
+   "visual_type": "callout",
+   "on_screen_text": "THE ONBOARDING PACK",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Gather your five files",
+   "start_sec": 107.4,
+   "end_sec": 120.8,
+   "visual_type": "table",
+   "on_screen_text": "THE 5 FILES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Gather your five files",
+   "start_sec": 120.8,
+   "end_sec": 131.5,
+   "visual_type": "nexo",
+   "on_screen_text": "EXAMPLES ARE EVERYTHING",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Gather your five files",
+   "start_sec": 131.5,
+   "end_sec": 141.7,
+   "visual_type": "callout",
+   "on_screen_text": "NO PRIVATE DATA",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 1: create the project",
+   "start_sec": 141.7,
+   "end_sec": 153.1,
+   "visual_type": "screen",
+   "on_screen_text": "1: CREATE THE PROJECT",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 1: create the project",
+   "start_sec": 153.1,
+   "end_sec": 161.3,
+   "visual_type": "nexo",
+   "on_screen_text": "NAME IT BY THE JOB",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 1: create the project",
+   "start_sec": 161.3,
+   "end_sec": 171.4,
+   "visual_type": "callout",
+   "on_screen_text": "ONE PROJECT PER JOB",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 1: create the project",
+   "start_sec": 171.4,
+   "end_sec": 179.6,
+   "visual_type": "screen",
+   "on_screen_text": "THE TWO AREAS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: write the instructions",
+   "start_sec": 179.6,
+   "end_sec": 191.3,
+   "visual_type": "callout",
+   "on_screen_text": "2: THE INSTRUCTIONS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 2: write the instructions",
+   "start_sec": 191.3,
+   "end_sec": 203.7,
+   "visual_type": "table",
+   "on_screen_text": "WHAT EACH PART DOES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: write the instructions",
+   "start_sec": 203.7,
+   "end_sec": 215.5,
+   "visual_type": "callout",
+   "on_screen_text": "THE KEY LINE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: write the instructions",
+   "start_sec": 215.5,
+   "end_sec": 228.2,
+   "visual_type": "screen",
+   "on_screen_text": "EXAMPLE: FORMATS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: write the instructions",
+   "start_sec": 228.2,
+   "end_sec": 232.8,
+   "visual_type": "nexo",
+   "on_screen_text": "CLEAR BEATS LONG",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 3: add your files",
+   "start_sec": 232.8,
+   "end_sec": 243.6,
+   "visual_type": "screen",
+   "on_screen_text": "3: ADD YOUR FILES",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 3: add your files",
+   "start_sec": 243.6,
+   "end_sec": 254.4,
+   "visual_type": "callout",
+   "on_screen_text": "KEEP FILES CURRENT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 3: add your files",
+   "start_sec": 254.4,
+   "end_sec": 265.2,
+   "visual_type": "table",
+   "on_screen_text": "FORMAT TIPS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 3: add your files",
+   "start_sec": 265.2,
+   "end_sec": 272.7,
+   "visual_type": "nexo",
+   "on_screen_text": "TIDY FILES, FEWER FIXES",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Step 4: test it properly",
+   "start_sec": 272.7,
+   "end_sec": 284.8,
+   "visual_type": "screen",
+   "on_screen_text": "4: TEST A REPLY",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 4: test it properly",
+   "start_sec": 284.8,
+   "end_sec": 294.6,
+   "visual_type": "callout",
+   "on_screen_text": "TEST A POST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 4: test it properly",
+   "start_sec": 294.6,
+   "end_sec": 306.3,
+   "visual_type": "screen",
+   "on_screen_text": "TRY TO TRICK IT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 4: test it properly",
+   "start_sec": 306.3,
+   "end_sec": 315.2,
+   "visual_type": "table",
+   "on_screen_text": "TEST SCORECARD",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Fix what's off",
+   "start_sec": 315.2,
+   "end_sec": 330.2,
+   "visual_type": "callout",
+   "on_screen_text": "COMMON FIXES",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Fix what's off",
+   "start_sec": 330.2,
+   "end_sec": 340.9,
+   "visual_type": "nexo",
+   "on_screen_text": "ONE CHANGE AT A TIME",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Fix what's off",
+   "start_sec": 340.9,
+   "end_sec": 353.3,
+   "visual_type": "screen",
+   "on_screen_text": "A FIX IN ACTION",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Fix what's off",
+   "start_sec": 353.3,
+   "end_sec": 358.3,
+   "visual_type": "nexo",
+   "on_screen_text": "IT STARTS TO SOUND LIKE YOU",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Use it every day",
+   "start_sec": 358.3,
+   "end_sec": 372.0,
+   "visual_type": "diagram",
+   "on_screen_text": "THE DAILY ROUTINE",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Use it every day",
+   "start_sec": 372.0,
+   "end_sec": 383.7,
+   "visual_type": "table",
+   "on_screen_text": "10 EVERYDAY JOBS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Use it every day",
+   "start_sec": 383.7,
+   "end_sec": 395.2,
+   "visual_type": "screen",
+   "on_screen_text": "MORNING REPLIES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Use it every day",
+   "start_sec": 395.2,
+   "end_sec": 405.6,
+   "visual_type": "callout",
+   "on_screen_text": "NEW CHAT, NEW TASK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Save your best prompts",
+   "start_sec": 405.6,
+   "end_sec": 417.4,
+   "visual_type": "nexo",
+   "on_screen_text": "SAVE WINNING PROMPTS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Save your best prompts",
+   "start_sec": 417.4,
+   "end_sec": 428.8,
+   "visual_type": "table",
+   "on_screen_text": "3 STARTER PROMPTS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Save your best prompts",
+   "start_sec": 428.8,
+   "end_sec": 438.6,
+   "visual_type": "screen",
+   "on_screen_text": "REWRITE IN ACTION",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Save your best prompts",
+   "start_sec": 438.6,
+   "end_sec": 445.5,
+   "visual_type": "nexo",
+   "on_screen_text": "WRITE BADLY, FAST",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Ask it to ask you",
+   "start_sec": 445.5,
+   "end_sec": 457.9,
+   "visual_type": "callout",
+   "on_screen_text": "LET IT ASK FIRST",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Ask it to ask you",
+   "start_sec": 457.9,
+   "end_sec": 470.3,
+   "visual_type": "screen",
+   "on_screen_text": "QUESTIONS IN ACTION",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Ask it to ask you",
+   "start_sec": 470.3,
+   "end_sec": 482.0,
+   "visual_type": "table",
+   "on_screen_text": "GUESS vs ASK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Ask it to ask you",
+   "start_sec": 482.0,
+   "end_sec": 490.5,
+   "visual_type": "nexo",
+   "on_screen_text": "GOOD ASSISTANTS ASK",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Keep the project improving",
+   "start_sec": 490.5,
+   "end_sec": 503.6,
+   "visual_type": "callout",
+   "on_screen_text": "FEED IT",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Keep the project improving",
+   "start_sec": 503.6,
+   "end_sec": 516.3,
+   "visual_type": "table",
+   "on_screen_text": "MONTHLY TUNE-UP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Keep the project improving",
+   "start_sec": 516.3,
+   "end_sec": 526.4,
+   "visual_type": "nexo",
+   "on_screen_text": "6 MINUTES A MONTH",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Using it with a team",
+   "start_sec": 526.4,
+   "end_sec": 538.5,
+   "visual_type": "callout",
+   "on_screen_text": "TEAMS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Using it with a team",
+   "start_sec": 538.5,
+   "end_sec": 549.9,
+   "visual_type": "table",
+   "on_screen_text": "TEAM RULES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Using it with a team",
+   "start_sec": 549.9,
+   "end_sec": 560.4,
+   "visual_type": "nexo",
+   "on_screen_text": "SHARE THE TEMPLATE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Stay safe and accurate",
+   "start_sec": 560.4,
+   "end_sec": 573.4,
+   "visual_type": "callout",
+   "on_screen_text": "TWO SAFETY HABITS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Stay safe and accurate",
+   "start_sec": 573.4,
+   "end_sec": 584.9,
+   "visual_type": "nexo",
+   "on_screen_text": "CHECK YOUR SETTINGS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Stay safe and accurate",
+   "start_sec": 584.9,
+   "end_sec": 593.7,
+   "visual_type": "callout",
+   "on_screen_text": "CHECK BEFORE YOU SEND",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Recap and your template",
+   "start_sec": 593.7,
+   "end_sec": 607.1,
+   "visual_type": "diagram",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Recap and your template",
+   "start_sec": 607.1,
+   "end_sec": 614.3,
+   "visual_type": "callout",
+   "on_screen_text": "TEMPLATE IN DESCRIPTION",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Recap and your template",
+   "start_sec": 614.3,
+   "end_sec": 624.4,
+   "visual_type": "nexo",
+   "on_screen_text": "BRIEF IT TONIGHT",
+   "sfx_cue": "none"
+  }
+ ],
+ "short": [
+  {
+   "beat": 1,
+   "start_sec": 0.0,
+   "end_sec": 2.8,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "STOP RE-EXPLAINING",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/bass.wav"
+  },
+  {
+   "beat": 2,
+   "start_sec": 2.8,
+   "end_sec": 6.0,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "CLAUDE PROJECTS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 3,
+   "start_sec": 6.0,
+   "end_sec": 8.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "1: INSTRUCTIONS ONCE",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 4,
+   "start_sec": 8.5,
+   "end_sec": 11.1,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "text_overlay",
+   "on_screen_text": "2: YOUR FILES",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 5,
+   "start_sec": 11.1,
+   "end_sec": 14.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "screen_mockup",
+   "on_screen_text": "3: IT KNOWS YOU",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/click.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 14.2,
+   "end_sec": 16.7,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "side_by_side",
+   "on_screen_text": "GENERIC vs PROJECT",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 7,
+   "start_sec": 16.7,
+   "end_sec": 19.9,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "YOU STILL CHECK IT",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 8,
+   "start_sec": 19.9,
+   "end_sec": 23.4,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "FULL SETUP ON CHANNEL",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/ding.wav"
+  },
+  {
+   "beat": 9,
+   "start_sec": 23.4,
+   "end_sec": 26.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "comment_keyword_card",
+   "on_screen_text": "COMMENT \"VOICE\"",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/ding.wav"
+  }
+ ]
+}
