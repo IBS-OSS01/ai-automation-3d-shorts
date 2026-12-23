@@ -118,7 +118,8 @@ def main():
         hh, mm = (int(x) for x in cfg.get("tutorial", {}).get("publish_time", "11:00").split(":"))
         pub = et.replace(hour=hh, minute=mm, second=0, microsecond=0)
         if lv:
-            lines.append(f"🎬 Long video today: {lv[-1].get('title', '')} ({lv[-1].get('privacy', '')})")
+            st = statuses([lv[-1]["youtube_id"]]).get(lv[-1]["youtube_id"]) or lv[-1].get("privacy", "")
+            lines.append(f"🎬 Long video today: {lv[-1].get('title', '')} ({lv[-1]['youtube_id']}: {st})")
         elif busy("longform.yml") or busy("weekly.yml") or busy("tutorial.yml"):
             lines.append("🎬 Long video today: being made right now")
         elif not (json.load(open("long_plan.json")) if os.path.exists("long_plan.json") else {}).get(
