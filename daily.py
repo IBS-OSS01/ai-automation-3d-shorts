@@ -43,6 +43,9 @@ def main():
     if a.stage in ("all", "prep"):
         if a.script:
             sc = json.load(open(a.script, encoding="utf-8"))
+            if sc.get("beats") and not sc["beats"][-1].get("end"):  # planned Shorts: add the keyword ending
+                from agent.writer import _beats
+                sc = _beats(sc)
         else:
             from agent import learn, trends
             sc = write_script(cfg, [v["title"] for v in hist["videos"]], recent=hist["videos"],

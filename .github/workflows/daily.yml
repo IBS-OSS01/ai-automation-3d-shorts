@@ -78,7 +78,21 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           ARGS="--stage prep --slot ${{ steps.due.outputs.slot }}"
-          if [ -n "${{ inputs.script }}" ]; then ARGS="$ARGS --script ${{ inputs.script }}"; fi
+          SCRIPT="${{ inputs.script }}"
+          # short_plan.json pins a ready-written Short to a day: {"2026-12-24": "content/day_01_short.json"}
+          # (keyed by the India date it goes public). Used only if that file exists and was not used before.
+          if [ -z "$SCRIPT" ] && [ -f short_plan.json ] && [ -n "${{ steps.due.outputs.publish_at }}" ]; then
+            SCRIPT=$(python3 -c "
+          import json, sys, datetime as dt, os
+          from zoneinfo import ZoneInfo
+          day = dt.datetime.fromisoformat(sys.argv[1].replace('Z', '+00:00')).astimezone(ZoneInfo('Asia/Kolkata')).date().isoformat()
+          p = json.load(open('short_plan.json')).get(day, '')
+          used = {v.get('title', '').lower() for v in json.load(open('history.json')).get('videos', [])}
+          ok = p and os.path.exists(p) and json.load(open(p)).get('title', '').lower() not in used
+          print(p if ok else '')" "${{ steps.due.outputs.publish_at }}" || true)
+            [ -n "$SCRIPT" ] && echo "planned Short for this day: $SCRIPT"
+          fi
+          if [ -n "$SCRIPT" ]; then ARGS="$ARGS --script $SCRIPT"; fi
           python daily.py $ARGS
       - uses: actions/upload-artifact@v4
         if: steps.due.outputs.skip != 'true'
