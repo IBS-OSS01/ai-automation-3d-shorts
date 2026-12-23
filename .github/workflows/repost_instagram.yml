@@ -1,0 +1,54 @@
+name: Re-post a Short to Instagram
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Daily 3D AI Short run id (the long number in its URL)"
+        required: true
+      youtube_id:
+        description: "YouTube id of that Short"
+        required: true
+      not_before:
+        description: "Optional UTC time to wait for, e.g. 2026-12-22T21:00:00Z (blank = its YouTube release time)"
+        required: false
+        default: ""
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  repost:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install requests
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: short-*
+          path: sent
+          merge-multiple: true
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: Show the video's format
+        run: ffprobe -v error -show_entries stream=codec_name,profile,width,height,r_frame_rate,avg_frame_rate,pix_fmt,sample_rate,channels:format=duration,size,bit_rate sent/nexo_short.mp4
+      - name: Post to Instagram
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python repost_instagram.py sent/nexo_short.mp4 sent/script.json "${{ inputs.youtube_id }}" --not-before "${{ inputs.not_before }}"
+      - name: Save the Instagram link (avoids duplicates)
+        run: |
+          git config user.name "nexo-bot"
+          git config user.email "nexo-bot@users.noreply.github.com"
+          git add history.json
+          git commit -m "Instagram re-post for ${{ inputs.youtube_id }}" || echo "nothing to save"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 7; done
