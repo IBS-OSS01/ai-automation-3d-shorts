@@ -1,0 +1,98 @@
+{
+ "day": 1,
+ "date": "2026-12-24",
+ "weekday": "Thu",
+ "short": {
+  "title": "Your first AI agent needs only 3 things",
+  "featured_tool": "Gemini",
+  "asset": {
+   "kind": "prompt",
+   "title": "Agent setup template",
+   "text": "ROLE: You are the friendly [job title, e.g. customer helper] for [business name].\nKNOWLEDGE: Answer only from the attached [FAQ / price list / policies].\nRULES:\n1) If the answer isn't in the file, say \"Let me check with the team\" and ask for their email.\n2) Never promise refunds, discounts or delivery dates.\n3) Keep replies under [60] words.\nTONE: [warm, simple, no jargon]."
+  },
+  "beats": [
+   {
+    "say": "Every useful AI agent has three parts. Most skip one.",
+    "visual": "closeup",
+    "text": "3 PARTS. MOST SKIP ONE.",
+    "sfx": "bass"
+   },
+   {
+    "say": "An AI agent isn't magic. It's a role, knowledge and clear rules.",
+    "visual": "wide",
+    "text": "ROLE + KNOWLEDGE + RULES",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Part one: a job title. Customer helper for my bakery.",
+    "visual": "point",
+    "text": "1: GIVE IT A JOB",
+    "sfx": "pop",
+    "tag": "1",
+    "headline": "The role"
+   },
+   {
+    "say": "Part two: knowledge. Your real prices, hours and FAQs.",
+    "visual": "overlay",
+    "text": "2: YOUR REAL FACTS",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Part three: rules. What it must never do.",
+    "visual": "point",
+    "text": "3: THE RULES",
+    "sfx": "pop",
+    "tag": "3",
+    "headline": "The rules"
+   },
+   {
+    "say": "Skip the rules and it guesses. Add them, and it's safe.",
+    "visual": "compare",
+    "text": "NO RULES vs RULES",
+    "sfx": "whoosh",
+    "compare": {
+     "left_label": "WEAK",
+     "left": "You are a helpful assistant.",
+     "right_label": "STRONG",
+     "right": "Only answer from my FAQ. If unsure, say: I'll ask the owner."
+    }
+   },
+   {
+    "say": "Paste this template into any custom assistant tool.",
+    "visual": "demo",
+    "text": "PASTE THIS TEMPLATE",
+    "sfx": "click",
+    "demo": {
+     "app": "Gemini",
+     "typed": "Role: friendly helper for [business]. Use only the attached FAQ. Never promise refunds or discounts.",
+     "reply": "Hi! We're open 8 to 6, Monday to Saturday. Want our gluten-free list?"
+    }
+   },
+   {
+    "say": "Role, knowledge, rules. That's a real agent, not a chatbot.",
+    "visual": "closeup",
+    "text": "A REAL AGENT",
+    "sfx": "ding"
+   },
+   {
+    "say": "Friday, I'll build one with you, start to finish.",
+    "visual": "wide",
+    "text": "FULL BUILD: FRIDAY",
+    "sfx": "whoosh"
+   }
+  ],
+  "comment_keyword": "AGENT",
+  "comment_question": "What job would you give your first AI agent?",
+  "description": "Every useful AI agent has three parts: a role, real knowledge and clear rules. Copy this agent setup template into a custom assistant such as a Gemini Gem or a custom GPT.",
+  "tags": [
+   "AI agent",
+   "what is an AI agent",
+   "no code AI agent",
+   "Gemini Gems",
+   "custom GPT",
+   "AI for small business",
+   "AI agent template"
+  ]
+ },
+ "fb_hook": "Small business owners: this is how to set up an AI helper that sticks to your real facts."
+}
