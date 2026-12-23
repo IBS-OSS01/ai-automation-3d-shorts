@@ -1,0 +1,84 @@
+{
+  "title": "Late invoices, chased automatically",
+  "featured_tool": "Make",
+  "asset": {
+    "kind": "workflow",
+    "title": "Invoice reminder kit",
+    "text": "1) Google Sheet: Invoice | Client | Email | Amount | Due | Paid? | Last reminder\n2) Make: run daily at 9:00\n3) Search rows where Paid? = No\n4) Router: day 3 friendly, day 10 firmer, day 21 final\n5) Gmail: send the matching template\n6) Update row: Last reminder\nTest with your own email first."
+  },
+  "beats": [
+    {
+      "say": "Late invoices, chased automatically. Politely.",
+      "visual": "closeup",
+      "text": "INVOICES CHASED FOR YOU",
+      "sfx": "bass"
+    },
+    {
+      "say": "One Google Sheet, one Make scenario, three polite emails.",
+      "visual": "wide",
+      "text": "SHEET + MAKE + EMAIL",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Every morning, Make checks which invoices are unpaid.",
+      "visual": "point",
+      "text": "1: DAILY CHECK",
+      "sfx": "pop",
+      "tag": "1",
+      "headline": "Daily check"
+    },
+    {
+      "say": "Three days late? A friendly reminder goes out.",
+      "visual": "overlay",
+      "text": "DAY 3: FRIENDLY",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Ten days? Firmer. Twenty-one? It asks for a date.",
+      "visual": "point",
+      "text": "2: DAY 10 + DAY 21",
+      "sfx": "pop",
+      "tag": "2",
+      "headline": "Escalates politely"
+    },
+    {
+      "say": "Then it marks the sheet, so nobody gets it twice.",
+      "visual": "demo",
+      "text": "3: MARKS THE SHEET",
+      "sfx": "click",
+      "demo": {
+        "app": "Google Sheets",
+        "typed": "Invoice 104 | Ana | $850 | Due Jan 2 | Paid? No | Last reminder: 10",
+        "reply": "Updated: Last reminder = 10. Next check tomorrow 9:00."
+      }
+    },
+    {
+      "say": "You stop being the bad guy. The system does it.",
+      "visual": "compare",
+      "text": "YOU vs SYSTEM",
+      "sfx": "whoosh",
+      "compare": {
+        "left_label": "YOU",
+        "left": "You, awkwardly, every week",
+        "right_label": "SYSTEM",
+        "right": "A polite system, every morning"
+      }
+    },
+    {
+      "say": "Full build, with all three templates, on our channel.",
+      "visual": "wide",
+      "text": "FULL BUILD ON CHANNEL",
+      "sfx": "ding"
+    }
+  ],
+  "comment_keyword": "PAID",
+  "comment_question": "How many unpaid invoices do you have right now?",
+  "description": "Automate polite invoice reminders with Make, Google Sheets and Gmail: friendly on day 3, firmer on day 10, a final ask on day 21. Kit below; full build on our channel.",
+  "tags": [
+    "invoice reminder automation",
+    "Make.com tutorial",
+    "late payment reminder",
+    "automation for freelancers",
+    "get paid faster"
+  ]
+}

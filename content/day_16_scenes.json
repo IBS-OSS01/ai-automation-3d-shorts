@@ -1,0 +1,564 @@
+{
+ "long": [
+  {
+   "chapter": "The money you're leaving waiting",
+   "start_sec": 0.0,
+   "end_sec": 4.9,
+   "visual_type": "nexo",
+   "on_screen_text": "INVOICES ON AUTOPILOT",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "The money you're leaving waiting",
+   "start_sec": 4.9,
+   "end_sec": 19.3,
+   "visual_type": "callout",
+   "on_screen_text": "THE REAL PROBLEM",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The money you're leaving waiting",
+   "start_sec": 19.3,
+   "end_sec": 34.3,
+   "visual_type": "screen",
+   "on_screen_text": "WHAT WE'LL BUILD",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The money you're leaving waiting",
+   "start_sec": 34.3,
+   "end_sec": 45.1,
+   "visual_type": "diagram",
+   "on_screen_text": "3 PARTS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The three reminder stages",
+   "start_sec": 45.1,
+   "end_sec": 59.4,
+   "visual_type": "table",
+   "on_screen_text": "THE 3 STAGES",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "The three reminder stages",
+   "start_sec": 59.4,
+   "end_sec": 69.9,
+   "visual_type": "callout",
+   "on_screen_text": "NEVER ESCALATE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The three reminder stages",
+   "start_sec": 69.9,
+   "end_sec": 77.7,
+   "visual_type": "nexo",
+   "on_screen_text": "STAGES BEAT SPAM",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "The three reminder stages",
+   "start_sec": 77.7,
+   "end_sec": 89.5,
+   "visual_type": "callout",
+   "on_screen_text": "YOUR OWN DAYS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 1: the invoice sheet",
+   "start_sec": 89.5,
+   "end_sec": 101.5,
+   "visual_type": "screen",
+   "on_screen_text": "1: THE SHEET",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 1: the invoice sheet",
+   "start_sec": 101.5,
+   "end_sec": 113.3,
+   "visual_type": "table",
+   "on_screen_text": "WHY EACH COLUMN",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 1: the invoice sheet",
+   "start_sec": 113.3,
+   "end_sec": 126.0,
+   "visual_type": "callout",
+   "on_screen_text": "CLEAN DATA",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 1: the invoice sheet",
+   "start_sec": 126.0,
+   "end_sec": 137.1,
+   "visual_type": "nexo",
+   "on_screen_text": "YOUR ONLY JOB: YES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: create the Make scenario",
+   "start_sec": 137.1,
+   "end_sec": 150.5,
+   "visual_type": "screen",
+   "on_screen_text": "2: SEARCH UNPAID",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 2: create the Make scenario",
+   "start_sec": 150.5,
+   "end_sec": 165.5,
+   "visual_type": "callout",
+   "on_screen_text": "ABOUT THE LINK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: create the Make scenario",
+   "start_sec": 165.5,
+   "end_sec": 178.9,
+   "visual_type": "screen",
+   "on_screen_text": "COUNT DAYS LATE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: create the Make scenario",
+   "start_sec": 178.9,
+   "end_sec": 191.9,
+   "visual_type": "callout",
+   "on_screen_text": "EASIER TRICK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 3: the router and filters",
+   "start_sec": 191.9,
+   "end_sec": 204.0,
+   "visual_type": "screen",
+   "on_screen_text": "3: THE ROUTER",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 3: the router and filters",
+   "start_sec": 204.0,
+   "end_sec": 218.0,
+   "visual_type": "table",
+   "on_screen_text": "THE 3 FILTERS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 3: the router and filters",
+   "start_sec": 218.0,
+   "end_sec": 231.4,
+   "visual_type": "callout",
+   "on_screen_text": "EXACTLY ONCE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 4: the emails",
+   "start_sec": 231.4,
+   "end_sec": 245.1,
+   "visual_type": "screen",
+   "on_screen_text": "4: SEND THE EMAIL",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 4: the emails",
+   "start_sec": 245.1,
+   "end_sec": 255.5,
+   "visual_type": "callout",
+   "on_screen_text": "WHAT THE CLIENT SEES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 4: the emails",
+   "start_sec": 255.5,
+   "end_sec": 265.3,
+   "visual_type": "table",
+   "on_screen_text": "THE 3 TEMPLATES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 4: the emails",
+   "start_sec": 265.3,
+   "end_sec": 277.4,
+   "visual_type": "nexo",
+   "on_screen_text": "TURN SILENCE INTO TALK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 5: update the sheet",
+   "start_sec": 277.4,
+   "end_sec": 287.9,
+   "visual_type": "screen",
+   "on_screen_text": "5: UPDATE THE ROW",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 5: update the sheet",
+   "start_sec": 287.9,
+   "end_sec": 300.9,
+   "visual_type": "callout",
+   "on_screen_text": "KEEP A HISTORY",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 5: update the sheet",
+   "start_sec": 300.9,
+   "end_sec": 307.5,
+   "visual_type": "nexo",
+   "on_screen_text": "YOUR MINI DASHBOARD",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 6: test it safely",
+   "start_sec": 307.5,
+   "end_sec": 313.4,
+   "visual_type": "callout",
+   "on_screen_text": "TEST FIRST. ALWAYS.",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 6: test it safely",
+   "start_sec": 313.4,
+   "end_sec": 324.2,
+   "visual_type": "screen",
+   "on_screen_text": "TEST WITH YOURSELF",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 6: test it safely",
+   "start_sec": 324.2,
+   "end_sec": 335.6,
+   "visual_type": "table",
+   "on_screen_text": "WHAT TO CHECK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 6: test it safely",
+   "start_sec": 335.6,
+   "end_sec": 347.7,
+   "visual_type": "callout",
+   "on_screen_text": "IF IT REPEATS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 7: schedule it",
+   "start_sec": 347.7,
+   "end_sec": 360.4,
+   "visual_type": "screen",
+   "on_screen_text": "7: SCHEDULE IT",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 7: schedule it",
+   "start_sec": 360.4,
+   "end_sec": 372.5,
+   "visual_type": "callout",
+   "on_screen_text": "TIMING MATTERS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 7: schedule it",
+   "start_sec": 372.5,
+   "end_sec": 382.6,
+   "visual_type": "nexo",
+   "on_screen_text": "THEY CHASE THEMSELVES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Make paying effortless",
+   "start_sec": 382.6,
+   "end_sec": 397.0,
+   "visual_type": "callout",
+   "on_screen_text": "ONE-CLICK PAYING",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Make paying effortless",
+   "start_sec": 397.0,
+   "end_sec": 411.0,
+   "visual_type": "table",
+   "on_screen_text": "WHAT TO INCLUDE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Make paying effortless",
+   "start_sec": 411.0,
+   "end_sec": 421.8,
+   "visual_type": "screen",
+   "on_screen_text": "PAY ON THE PHONE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Make paying effortless",
+   "start_sec": 421.8,
+   "end_sec": 426.4,
+   "visual_type": "nexo",
+   "on_screen_text": "REMOVE EVERY STEP",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Common errors and quick fixes",
+   "start_sec": 426.4,
+   "end_sec": 441.7,
+   "visual_type": "table",
+   "on_screen_text": "COMMON ERRORS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Common errors and quick fixes",
+   "start_sec": 441.7,
+   "end_sec": 453.4,
+   "visual_type": "callout",
+   "on_screen_text": "USE THE HISTORY",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Common errors and quick fixes",
+   "start_sec": 453.4,
+   "end_sec": 466.2,
+   "visual_type": "nexo",
+   "on_screen_text": "ADD AN ERROR ALERT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Bonus: a weekly cash summary",
+   "start_sec": 466.2,
+   "end_sec": 478.6,
+   "visual_type": "callout",
+   "on_screen_text": "BONUS: MONDAY SUMMARY",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Bonus: a weekly cash summary",
+   "start_sec": 478.6,
+   "end_sec": 489.0,
+   "visual_type": "screen",
+   "on_screen_text": "THE MONDAY EMAIL",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Bonus: a weekly cash summary",
+   "start_sec": 489.0,
+   "end_sec": 501.4,
+   "visual_type": "table",
+   "on_screen_text": "OPTIONAL AI NOTE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Bonus: a weekly cash summary",
+   "start_sec": 501.4,
+   "end_sec": 509.3,
+   "visual_type": "nexo",
+   "on_screen_text": "KNOW WHERE YOUR MONEY IS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Keep the human touch",
+   "start_sec": 509.3,
+   "end_sec": 522.3,
+   "visual_type": "callout",
+   "on_screen_text": "KNOW WHEN TO STOP",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Keep the human touch",
+   "start_sec": 522.3,
+   "end_sec": 534.7,
+   "visual_type": "table",
+   "on_screen_text": "THE HOLD COLUMN",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Keep the human touch",
+   "start_sec": 534.7,
+   "end_sec": 542.9,
+   "visual_type": "nexo",
+   "on_screen_text": "ROUTINE vs RELATIONSHIPS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The time and money maths",
+   "start_sec": 542.9,
+   "end_sec": 556.0,
+   "visual_type": "table",
+   "on_screen_text": "TIME SAVED",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "The time and money maths",
+   "start_sec": 556.0,
+   "end_sec": 568.4,
+   "visual_type": "callout",
+   "on_screen_text": "CASH FLOW",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The time and money maths",
+   "start_sec": 568.4,
+   "end_sec": 578.5,
+   "visual_type": "nexo",
+   "on_screen_text": "PAID SOONER",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Recap and your kit",
+   "start_sec": 578.5,
+   "end_sec": 590.9,
+   "visual_type": "diagram",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Recap and your kit",
+   "start_sec": 590.9,
+   "end_sec": 602.0,
+   "visual_type": "callout",
+   "on_screen_text": "KIT IN DESCRIPTION",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Recap and your kit",
+   "start_sec": 602.0,
+   "end_sec": 615.0,
+   "visual_type": "table",
+   "on_screen_text": "YOUR WEEK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Recap and your kit",
+   "start_sec": 615.0,
+   "end_sec": 621.6,
+   "visual_type": "nexo",
+   "on_screen_text": "NEVER CHASE AGAIN",
+   "sfx_cue": "none"
+  }
+ ],
+ "short": [
+  {
+   "beat": 1,
+   "start_sec": 0.0,
+   "end_sec": 1.9,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "INVOICES CHASED FOR YOU",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/bass.wav"
+  },
+  {
+   "beat": 2,
+   "start_sec": 1.9,
+   "end_sec": 5.0,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "SHEET + MAKE + EMAIL",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 3,
+   "start_sec": 5.0,
+   "end_sec": 7.9,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "1: DAILY CHECK",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 4,
+   "start_sec": 7.9,
+   "end_sec": 10.7,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "text_overlay",
+   "on_screen_text": "DAY 3: FRIENDLY",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 5,
+   "start_sec": 10.7,
+   "end_sec": 13.9,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "2: DAY 10 + DAY 21",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 13.9,
+   "end_sec": 17.4,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "screen_mockup",
+   "on_screen_text": "3: MARKS THE SHEET",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/click.wav"
+  },
+  {
+   "beat": 7,
+   "start_sec": 17.4,
+   "end_sec": 20.9,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "side_by_side",
+   "on_screen_text": "YOU vs SYSTEM",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 8,
+   "start_sec": 20.9,
+   "end_sec": 24.1,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "FULL BUILD ON CHANNEL",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/ding.wav"
+  },
+  {
+   "beat": 9,
+   "start_sec": 24.1,
+   "end_sec": 27.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "comment_keyword_card",
+   "on_screen_text": "COMMENT \"PAID\"",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/ding.wav"
+  }
+ ]
+}

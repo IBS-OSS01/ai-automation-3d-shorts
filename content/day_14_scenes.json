@@ -1,0 +1,556 @@
+{
+ "long": [
+  {
+   "chapter": "Three tools, one question",
+   "start_sec": 0.0,
+   "end_sec": 4.9,
+   "visual_type": "nexo",
+   "on_screen_text": "WHICH ONE IS YOURS?",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Three tools, one question",
+   "start_sec": 4.9,
+   "end_sec": 20.3,
+   "visual_type": "callout",
+   "on_screen_text": "SAME JOB",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Three tools, one question",
+   "start_sec": 20.3,
+   "end_sec": 33.6,
+   "visual_type": "nexo",
+   "on_screen_text": "HOW I COMPARED",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Three tools, one question",
+   "start_sec": 33.6,
+   "end_sec": 46.4,
+   "visual_type": "callout",
+   "on_screen_text": "FULL DISCLOSURE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The quick answer",
+   "start_sec": 46.4,
+   "end_sec": 63.6,
+   "visual_type": "table",
+   "on_screen_text": "THE QUICK ANSWER",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "The quick answer",
+   "start_sec": 63.6,
+   "end_sec": 76.3,
+   "visual_type": "callout",
+   "on_screen_text": "LIKE CHOOSING A CAR",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The quick answer",
+   "start_sec": 76.3,
+   "end_sec": 83.6,
+   "visual_type": "nexo",
+   "on_screen_text": "NOW THE REAL ANSWER",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "The quick answer",
+   "start_sec": 83.6,
+   "end_sec": 97.6,
+   "visual_type": "diagram",
+   "on_screen_text": "6 DECIDERS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Decider 1: setup speed",
+   "start_sec": 97.6,
+   "end_sec": 112.2,
+   "visual_type": "screen",
+   "on_screen_text": "ZAPIER: STEP LIST",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Decider 1: setup speed",
+   "start_sec": 112.2,
+   "end_sec": 126.3,
+   "visual_type": "callout",
+   "on_screen_text": "MAKE: VISUAL CANVAS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Decider 1: setup speed",
+   "start_sec": 126.3,
+   "end_sec": 139.0,
+   "visual_type": "screen",
+   "on_screen_text": "n8n: NODE CANVAS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Decider 1: setup speed",
+   "start_sec": 139.0,
+   "end_sec": 151.4,
+   "visual_type": "table",
+   "on_screen_text": "SETUP SPEED",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Decider 2: your apps",
+   "start_sec": 151.4,
+   "end_sec": 163.8,
+   "visual_type": "callout",
+   "on_screen_text": "YOUR APPS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Decider 2: your apps",
+   "start_sec": 163.8,
+   "end_sec": 178.1,
+   "visual_type": "table",
+   "on_screen_text": "APP LISTS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Decider 2: your apps",
+   "start_sec": 178.1,
+   "end_sec": 188.6,
+   "visual_type": "screen",
+   "on_screen_text": "THE 2-MINUTE CHECK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Decider 2: your apps",
+   "start_sec": 188.6,
+   "end_sec": 194.8,
+   "visual_type": "nexo",
+   "on_screen_text": "MISSING APP = OUT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Decider 3: logic and complexity",
+   "start_sec": 194.8,
+   "end_sec": 207.6,
+   "visual_type": "callout",
+   "on_screen_text": "LOGIC",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Decider 3: logic and complexity",
+   "start_sec": 207.6,
+   "end_sec": 221.6,
+   "visual_type": "table",
+   "on_screen_text": "BRANCHING",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Decider 3: logic and complexity",
+   "start_sec": 221.6,
+   "end_sec": 235.3,
+   "visual_type": "diagram",
+   "on_screen_text": "A BRANCHING EXAMPLE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Decider 3: logic and complexity",
+   "start_sec": 235.3,
+   "end_sec": 241.5,
+   "visual_type": "nexo",
+   "on_screen_text": "SIMPLE IS A FEATURE",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Decider 4: control over your data",
+   "start_sec": 241.5,
+   "end_sec": 255.2,
+   "visual_type": "callout",
+   "on_screen_text": "DATA CONTROL",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Decider 4: control over your data",
+   "start_sec": 255.2,
+   "end_sec": 267.3,
+   "visual_type": "table",
+   "on_screen_text": "SELF-HOSTING TRADE-OFF",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Decider 4: control over your data",
+   "start_sec": 267.3,
+   "end_sec": 277.7,
+   "visual_type": "callout",
+   "on_screen_text": "SAME GOOD HABITS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Decider 5: what it really costs",
+   "start_sec": 277.7,
+   "end_sec": 292.7,
+   "visual_type": "nexo",
+   "on_screen_text": "REAL COST",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Decider 5: what it really costs",
+   "start_sec": 292.7,
+   "end_sec": 307.4,
+   "visual_type": "table",
+   "on_screen_text": "HOW USAGE IS COUNTED",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Decider 5: what it really costs",
+   "start_sec": 307.4,
+   "end_sec": 320.8,
+   "visual_type": "screen",
+   "on_screen_text": "DO YOUR MATHS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Decider 5: what it really costs",
+   "start_sec": 320.8,
+   "end_sec": 329.6,
+   "visual_type": "nexo",
+   "on_screen_text": "CHECK THE LATEST PAGE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Decider 6: help and learning",
+   "start_sec": 329.6,
+   "end_sec": 344.0,
+   "visual_type": "table",
+   "on_screen_text": "HELP AND LEARNING",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Decider 6: help and learning",
+   "start_sec": 344.0,
+   "end_sec": 355.7,
+   "visual_type": "callout",
+   "on_screen_text": "START FROM A TEMPLATE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Decider 6: help and learning",
+   "start_sec": 355.7,
+   "end_sec": 365.2,
+   "visual_type": "nexo",
+   "on_screen_text": "THE SEARCH TEST",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "AI features in each tool",
+   "start_sec": 365.2,
+   "end_sec": 382.1,
+   "visual_type": "callout",
+   "on_screen_text": "AI IN ALL THREE",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "AI features in each tool",
+   "start_sec": 382.1,
+   "end_sec": 395.8,
+   "visual_type": "table",
+   "on_screen_text": "AI FEATURES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "AI features in each tool",
+   "start_sec": 395.8,
+   "end_sec": 406.9,
+   "visual_type": "callout",
+   "on_screen_text": "AI ISN'T THE DECIDER",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Three example businesses",
+   "start_sec": 406.9,
+   "end_sec": 419.7,
+   "visual_type": "table",
+   "on_screen_text": "3 EXAMPLE BUSINESSES",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Three example businesses",
+   "start_sec": 419.7,
+   "end_sec": 433.0,
+   "visual_type": "callout",
+   "on_screen_text": "WHERE THEY'D START",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Three example businesses",
+   "start_sec": 433.0,
+   "end_sec": 444.5,
+   "visual_type": "nexo",
+   "on_screen_text": "NO BEST, ONLY BEST FOR YOU",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Run a fair test yourself",
+   "start_sec": 444.5,
+   "end_sec": 456.5,
+   "visual_type": "callout",
+   "on_screen_text": "TEST IT YOURSELF",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Run a fair test yourself",
+   "start_sec": 456.5,
+   "end_sec": 468.6,
+   "visual_type": "diagram",
+   "on_screen_text": "THE FAIR TEST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Run a fair test yourself",
+   "start_sec": 468.6,
+   "end_sec": 480.4,
+   "visual_type": "table",
+   "on_screen_text": "SCORE YOUR TEST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Using more than one tool",
+   "start_sec": 480.4,
+   "end_sec": 495.4,
+   "visual_type": "callout",
+   "on_screen_text": "MORE THAN ONE?",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Using more than one tool",
+   "start_sec": 495.4,
+   "end_sec": 507.4,
+   "visual_type": "table",
+   "on_screen_text": "KEEP A LIST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Using more than one tool",
+   "start_sec": 507.4,
+   "end_sec": 512.7,
+   "visual_type": "nexo",
+   "on_screen_text": "LIST YOUR AUTOMATIONS",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Using more than one tool",
+   "start_sec": 512.7,
+   "end_sec": 523.8,
+   "visual_type": "callout",
+   "on_screen_text": "NAME THEM CLEARLY",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "If you need to switch later",
+   "start_sec": 523.8,
+   "end_sec": 535.5,
+   "visual_type": "nexo",
+   "on_screen_text": "SWITCHING LATER",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "If you need to switch later",
+   "start_sec": 535.5,
+   "end_sec": 548.9,
+   "visual_type": "table",
+   "on_screen_text": "SAFE SWITCH PLAN",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "If you need to switch later",
+   "start_sec": 548.9,
+   "end_sec": 555.5,
+   "visual_type": "nexo",
+   "on_screen_text": "ONE AT A TIME",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "If you need to switch later",
+   "start_sec": 555.5,
+   "end_sec": 565.3,
+   "visual_type": "callout",
+   "on_screen_text": "WRITE IT DOWN",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Mistakes when choosing",
+   "start_sec": 565.3,
+   "end_sec": 576.4,
+   "visual_type": "table",
+   "on_screen_text": "3 CHOOSING MISTAKES",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Mistakes when choosing",
+   "start_sec": 576.4,
+   "end_sec": 587.8,
+   "visual_type": "callout",
+   "on_screen_text": "NOT LOCKED IN",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Mistakes when choosing",
+   "start_sec": 587.8,
+   "end_sec": 593.4,
+   "visual_type": "nexo",
+   "on_screen_text": "RUNNING BY FRIDAY",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Recap and your decision sheet",
+   "start_sec": 593.4,
+   "end_sec": 605.5,
+   "visual_type": "table",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Recap and your decision sheet",
+   "start_sec": 605.5,
+   "end_sec": 614.6,
+   "visual_type": "callout",
+   "on_screen_text": "DECISION SHEET BELOW",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Recap and your decision sheet",
+   "start_sec": 614.6,
+   "end_sec": 624.4,
+   "visual_type": "nexo",
+   "on_screen_text": "PICK ONE, BUILD ONE",
+   "sfx_cue": "none"
+  }
+ ],
+ "short": [
+  {
+   "beat": 1,
+   "start_sec": 0.0,
+   "end_sec": 2.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "ONE QUESTION DECIDES",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/bass.wav"
+  },
+  {
+   "beat": 2,
+   "start_sec": 2.5,
+   "end_sec": 6.7,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "ZAPIER vs MAKE vs n8n",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 3,
+   "start_sec": 6.7,
+   "end_sec": 9.8,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "1: SIMPLE: ZAPIER",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 4,
+   "start_sec": 9.8,
+   "end_sec": 12.4,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "text_overlay",
+   "on_screen_text": "2: VISUAL: MAKE",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 5,
+   "start_sec": 12.4,
+   "end_sec": 15.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "3: SELF-HOST: n8n",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 15.5,
+   "end_sec": 19.0,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "side_by_side",
+   "on_screen_text": "HEADLINE vs REAL",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 7,
+   "start_sec": 19.0,
+   "end_sec": 22.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "TEST YOUR TOP TWO",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 8,
+   "start_sec": 22.2,
+   "end_sec": 25.4,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "FULL COMPARISON ON CHANNEL",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/ding.wav"
+  },
+  {
+   "beat": 9,
+   "start_sec": 25.4,
+   "end_sec": 28.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "comment_keyword_card",
+   "on_screen_text": "COMMENT \"PICK\"",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/ding.wav"
+  }
+ ]
+}
