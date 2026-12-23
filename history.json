@@ -367,6 +367,48 @@
       "facebook_state": "scheduled for 2026-12-23T13:00:00Z UTC",
       "instagram_id": "17996664992861216",
       "instagram_url": "https://www.instagram.com/reel/DhR-fLxJE3z/"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": 3,
+      "title": "This machine untangles 10,000 parcels an hour",
+      "topic": "how a parcel singulator works",
+      "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+      "look": {
+        "seed": 93938662,
+        "env": "city_night",
+        "theme": "neon",
+        "set": "rings",
+        "bits": "sphere",
+        "outfit": "cap",
+        "body": [
+          0.98,
+          0.86,
+          0.7
+        ],
+        "floor": "lines",
+        "camera": "drift",
+        "chords": 4,
+        "beat": 0.575,
+        "robot_x": 0.0
+      },
+      "hook": null,
+      "asset": {
+        "kind": "prompt",
+        "title": "Singulator buyer's checklist prompt",
+        "text": "Act as a parcel hub engineer. Help me decide if I need a singulator and what to ask suppliers.\nMy site: peak [parcels per hour], [number] people placing parcels by hand today, line speed [m/s], smallest parcel [L x W x H cm], largest [L x W x H cm], share of soft bags [%], share that arrive stacked [%], next machine [sorter type].\n1) Work out the front-to-front spacing I need: line speed x 3600 / parcels per hour. Then subtract my average parcel length to get the real gap, and tell me if it is too small.\n2) Tell me if I need 2D singulation only, or 3D as well because parcels arrive stacked.\n3) Compare placing by hand with a singulator for my numbers, in a table.\n4) Write a 10-point acceptance test: rate, doubles, missed soft bags, jams, black parcels, noise.\nShow every calculation and mark every number you assumed."
+      },
+      "featured_tool": null,
+      "comment_keyword": "GAP",
+      "youtube_id": "CQQMzfIqVRo",
+      "privacy": "public at 2026-12-23T21:00:00Z UTC",
+      "comment_question": "What would jam this machine first?",
+      "series": "Quick AI Tips",
+      "publish_at": "2026-12-23T21:00:00Z",
+      "facebook_id": "1189393013488094",
+      "facebook_state": "scheduled for 2026-12-23T21:00:00Z UTC",
+      "instagram_id": "18133881760883692",
+      "instagram_url": "https://www.instagram.com/reel/DhSR4hBsBRJ/"
     }
   ]
 }
