@@ -1,11 +1,12 @@
-"""Original 3D parcel sorter (cross-belt type) for "How machines work" Shorts.
+"""Original 3D linear belt sorter for "How machines work" Shorts.
 
 A script with `"scene": "sorter"` renders here instead of the normal studio. Each beat picks a camera with `"shot"`:
 hero | cell | scan | track | divert | slide | back | nexo | panel. `visual` still picks the 2D overlay (agent/overlays.py).
 
 The machine is our own generic design: no maker's logo, footage or exact product is copied.
-How it moves: cells travel along +Y at a constant speed. Each cell is a small belt that runs sideways (X). When a cell
-reaches its parcel's chute, only that belt runs and the parcel slides off while the line keeps moving.
+How it moves: a straight line of narrow belts travels along +Y at a constant speed (1.5 m/s is the most this type does;
+2.4 scene units are 1 metre). Each belt can also run sideways (X). A parcel sits on several belts, more for a longer
+parcel. At its chute only the belts under it run, and it slides off while the line keeps moving.
 """
 import math
 import random
@@ -15,11 +16,13 @@ from mathutils import Vector
 
 import scene3d as S
 
-PITCH = 1.2                 # distance between cells
-N = 36                      # cells on the line
+PITCH = 1.2                 # distance between parcels: 0.5 m
+N = 36                      # parcel places on the line
+GROUP = 4                   # narrow belts per parcel place
+BP = PITCH / GROUP          # distance between belts
 Y0 = -11.0                  # where the line starts (inside the infeed hood)
 LEN = PITCH * N
-SPEED = 3.0                 # scene units per second
+SPEED = 3.6                 # scene units per second: 1.5 m/s
 BELT_W = 2.0                # belt width across the line
 TOP = 1.6                   # height of the belt surface
 CHUTE_Y, CHUTE_GAP, CHUTES = 5.0, 2.7, 9
@@ -27,8 +30,8 @@ HERO = 7                    # the highlighted parcel always goes to chute 7
 LEAD = 1.0                  # the belt fires this far before the chute centre
 EDGE, END, Z_END = 1.1, 3.7, 0.5
 # shot: (hero position when the shot starts, simulation speed)
-SHOTS = {"hero": (8.4, 1.0), "cell": (-8.0, 0.8), "scan": (-2.6, 0.75), "track": (6.4, 0.85), "divert": (10.2, 0.5),
-         "slide": (11.7, 0.42), "back": (3.0, 1.0), "nexo": (-6.0, 1.0), "panel": (-2.0, 1.0)}
+SHOTS = {"hero": (8.4, 0.84), "cell": (-8.0, 0.66), "scan": (-2.6, 0.62), "track": (6.4, 0.7), "divert": (10.4, 0.42),
+         "slide": (11.9, 0.36), "back": (3.0, 0.84), "nexo": (-6.0, 0.84), "panel": (-2.0, 0.84)}
 NEXO = (-3.1, -5.0)         # Nexo hovers beside the line, before the chutes start
 
 
@@ -180,20 +183,30 @@ class SorterWorld(S.World3D):
                      loc=(side * 5.0, y + 0.93, 2.28), font=self.font)
 
     def make_cells(self):
+        """Groups of narrow belts. Each belt: steel slat, belt, two light marks that show it running sideways."""
         self.cells = []
         for k in range(N):
             root = S.empty(f"cell{k}")
-            if k == 0:
-                self.box("carrier", (BELT_W, PITCH - 0.06, 0.16), (0, 0, TOP - 0.2), self.steel, parent=root)
-                self.box("beltbody", (BELT_W - 0.06, PITCH - 0.22, 0.12), (0, 0, TOP - 0.06), self.belt, 0.05, parent=root)
-                st = [self.box(f"st{i}", (0.05, PITCH - 0.24, 0.012), (0, 0, TOP + 0.002), self.stripe, 0.004, parent=root)
-                      for i in range(6)]
-                self.proto = [c for c in root.children if c not in st]
-            else:  # share the meshes so 36 cells cost little memory
-                for p in self.proto:
-                    self.copy(p, root)
-                st = [self.copy(s, root) for s in self.cells[0][1]]
-            self.cells.append((root, st))
+            belts = []
+            for g in range(GROUP):
+                y = (g - (GROUP - 1) / 2) * BP
+                if k == 0 and g == 0:
+                    proto = [self.box("slat", (BELT_W, BP - 0.02, 0.14), (0, y, TOP - 0.2), self.steel, 0.02, parent=root),
+                             self.box("belt", (BELT_W - 0.06, BP - 0.07, 0.13), (0, y, TOP - 0.065), self.belt, 0.05,
+                                      parent=root)]
+                    marks = [self.box(f"mk{i}", (0.07, BP - 0.13, 0.012), (0, y, TOP + 0.002), self.stripe, 0.004,
+                                      parent=root) for i in range(2)]
+                    self.proto = proto + marks
+                else:
+                    objs = [self.copy(o, root) for o in self.proto]
+                    for o in objs:
+                        o.location.y = y
+                    marks = objs[2:]
+                belts.append((y, marks))
+            self.cells.append((root, belts))
+        # belts under the highlighted parcel light up while they are its team
+        self.team = [self.box(f"team{g}", (BELT_W - 0.1, BP - 0.09, 0.012), (0, y, TOP + 0.002), self.cy, 0.004,
+                              parent=self.cells[0][0]) for g, (y, _) in enumerate(self.cells[0][1])]
 
     @staticmethod
     def copy(o, parent):
@@ -228,7 +241,7 @@ class SorterWorld(S.World3D):
             for i in range(5):  # barcode
                 self.box(f"bc{k}{i}", (0.016 + 0.012 * (i % 2), 0.15, 0.008), (0.03 + i * 0.052, -0.14, sz + 0.011), ink,
                          0.001, parent=root)
-            self.parcels.append((root, rng.uniform(-0.25, 0.25) if k else 0.0, sz))
+            self.parcels.append((root, rng.uniform(-0.12, 0.12) if k else 0.0, sy / 2))
         # floating tag over the tracked parcel
         self.tag = S.empty("tag")
         self.box("tagp", (1.75, 0.08, 0.56), (0, 0, 0), self.dark, 0.08, parent=self.tag)
@@ -249,13 +262,13 @@ class SorterWorld(S.World3D):
         """Put every cell and parcel where it is at simulation time ts. Returns the hero parcel's position."""
         hero = Vector((0, 0, TOP))
         flash = 0.0
-        for k, (root, stripes) in enumerate(self.cells):
+        for k, (root, belts) in enumerate(self.cells):
             d = k * PITCH + SPEED * ts - Y0  # the hero (cell 0) is at y = 0 when ts = 0
             lap, y = math.floor(d / LEN), Y0 + d % LEN
             root.location = (0, y, 0)
-            off = 0.0
+            off, half = 0.0, 0.0
             if self.parcels[k]:
-                p, turn, _ = self.parcels[k]
+                p, turn, half = self.parcels[k]
                 side, cy = chute_pos(self.dest(k, lap))
                 tau = (y - (cy - LEAD)) / SPEED
                 x = sideways(tau)
@@ -277,9 +290,11 @@ class SorterWorld(S.World3D):
                     hero = p.location.copy()
                 if abs(y) < 0.45 and tau <= 0:
                     flash = max(flash, 1 - abs(y) / 0.45)
-            w = BELT_W - 0.12
-            for i, s in enumerate(stripes):
-                s.location.x = ((i * w / 6 + off) % w) - w / 2
+            w = BELT_W - 0.16
+            for g, (gy, marks) in enumerate(belts):
+                run = off if abs(gy) < half + 0.1 else 0.0  # only the belts under the parcel run
+                for i, m in enumerate(marks):
+                    m.location.x = ((0.35 * w + i * w / 2 + run) % w) - w / 2
         self.laser.data.materials[0].node_tree.nodes["mix"].inputs[0].default_value = 0.06 + 0.4 * flash
         return hero
 
@@ -307,6 +322,8 @@ class SorterWorld(S.World3D):
         tagged = shot in ("track", "divert") and h.x < 1.0
         for o in self.tag.children_recursive:
             o.hide_render = not tagged
+        for o in self.team:
+            o.hide_render = shot not in ("track", "divert", "slide")
         self.tag.location = (h.x, h.y, h.z + 1.75)
         lens = 35
         if shot == "hero":  # high over the line, racing forward

@@ -1,0 +1,101 @@
+{
+  "title": "This belt sorts up to 10,800 parcels an hour",
+  "topic": "how a linear belt parcel sorter works",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "sorter",
+  "comment_keyword": "SORTER",
+  "beats": [
+    {
+      "say": "This linear belt sorter can top ten thousand parcels an hour.",
+      "visual": "closeup",
+      "shot": "hero",
+      "text": "Up to 10,800 an hour",
+      "sfx": "bass"
+    },
+    {
+      "say": "It's one straight line of narrow belts.",
+      "visual": "closeup",
+      "shot": "cell",
+      "text": "One line, narrow belts",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "A scanner reads the label and picks a chute.",
+      "visual": "closeup",
+      "shot": "scan",
+      "text": "Scan the label",
+      "sfx": "ding"
+    },
+    {
+      "say": "Longer parcel? More belts team up to carry it.",
+      "visual": "closeup",
+      "shot": "track",
+      "text": "Belts team up",
+      "sfx": "pop"
+    },
+    {
+      "say": "At chute seven, only those belts run sideways.",
+      "visual": "closeup",
+      "shot": "divert",
+      "text": "Belts run sideways",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "The parcel slides off. The line never stops.",
+      "visual": "closeup",
+      "shot": "slide",
+      "text": "The line never stops",
+      "sfx": "bass"
+    },
+    {
+      "say": "The formula: line speed, divided by parcel spacing, times thirty-six hundred.",
+      "visual": "overlay",
+      "shot": "panel",
+      "text": "Speed ÷ spacing × 3600",
+      "sfx": "ding"
+    },
+    {
+      "say": "One point five metres a second, a parcel every half metre: ten thousand eight hundred.",
+      "visual": "compare",
+      "shot": "panel",
+      "text": "10,800 an hour",
+      "sfx": "click",
+      "compare": {
+        "left_label": "Inputs",
+        "left": "1.5 m/s top line speed, 0.5 m from parcel to parcel",
+        "right_label": "Maximum",
+        "right": "1.5 ÷ 0.5 × 3600 = 10,800 parcels an hour"
+      }
+    },
+    {
+      "say": "Real sites run lower, because of gaps and missed scans.",
+      "visual": "closeup",
+      "shot": "back",
+      "text": "Real life: lower",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Copy the sizing prompt in the description. Comment SORTER for the next machine.",
+      "visual": "closeup",
+      "shot": "nexo",
+      "text": "Comment SORTER",
+      "sfx": "ding"
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Sorter sizing prompt",
+    "text": "Act as a warehouse automation engineer. Help me size a parcel sorter.\nMy numbers: [parcels per day], [working hours per day], peak hour is [x] times the average, largest parcel [L x W x H cm], heaviest [kg], share of soft bags [%], destinations [number].\n1) Work out the peak parcels per hour I need.\n2) Work out the theoretical top speed with: line speed (m/s) / parcel spacing (m) x 3600. Use 1.5 m/s for a linear belt sorter unless I give another speed. Then show it at 70%, 80% and 90% of places filled.\n3) Compare a linear belt sorter, a loop cross-belt sorter and a sliding shoe sorter for my parcel mix, in a table.\n4) List 8 questions I must ask a supplier before buying.\nShow every calculation and tell me which numbers you assumed."
+  },
+  "comment_question": "Which machine should I explain next?",
+  "description": "How a linear belt sorter works, step by step in 3D: scan, team up the belts, slide the parcel off. Plus the simple formula for its maximum at 1.5 m/s. The animation is an original, simplified model and not any maker's product.",
+  "tags": [
+    "linear belt sorter",
+    "narrow belt sorter",
+    "parcel sorting machine",
+    "warehouse automation",
+    "sortation system",
+    "logistics automation"
+  ],
+  "lead_in": 0.3
+}
