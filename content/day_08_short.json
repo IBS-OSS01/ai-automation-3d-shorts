@@ -75,13 +75,6 @@
       "visual": "wide",
       "text": "HAPPY NEW YEAR",
       "sfx": "ding"
-    },
-    {
-      "say": "Prompt's in the description. Comment REVIEW for more.",
-      "visual": "overlay",
-      "text": "COMMENT \"REVIEW\"",
-      "sfx": "ding",
-      "end": true
     }
   ],
   "comment_keyword": "REVIEW",
@@ -93,53 +86,5 @@
     "Gemini prompt",
     "New Year planning",
     "productivity review"
-  ],
-  "hook": "Your calendar already knows your best month.",
-  "cta": "Prompt's in the description. Comment REVIEW for more.",
-  "cta_card": [
-    "COMMENT \"REVIEW\"",
-    "PROMPT BELOW"
-  ],
-  "points": [
-    {
-      "tag": "",
-      "headline": "LOOK BACK FIRST",
-      "say": "Before you plan next year, look back for two minutes."
-    },
-    {
-      "tag": "1",
-      "headline": "Gather facts",
-      "say": "Copy your calendar highlights and finished projects."
-    },
-    {
-      "tag": "",
-      "headline": "PASTE + PROMPT",
-      "say": "Paste them with this prompt. No memory needed."
-    },
-    {
-      "tag": "",
-      "headline": "WHAT DRAINED YOU",
-      "say": "Then it shows what drained your time for nothing."
-    },
-    {
-      "tag": "",
-      "headline": "FEELING vs FACTS",
-      "say": "Gut feeling versus what your year really shows."
-    },
-    {
-      "tag": "3",
-      "headline": "Keep and drop",
-      "say": "End with one habit to keep and one to drop."
-    },
-    {
-      "tag": "",
-      "headline": "ONLY YOUR FACTS",
-      "say": "Use only facts you paste in, so it can't invent wins."
-    },
-    {
-      "tag": "",
-      "headline": "HAPPY NEW YEAR",
-      "say": "Best two minutes you'll spend this New Year's Eve."
-    }
   ]
 }

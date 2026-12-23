@@ -62,7 +62,7 @@ NOTES:
 What's the messiest note on your phone right now?
 ```
 
-**Instagram caption:**
+**Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
 Your messy notes are hiding a to-do list.

@@ -52,7 +52,7 @@ Here is my list of what happened this year: [paste calendar highlights, finished
 What was your biggest win this year?
 ```
 
-**Instagram caption:**
+**Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
 Your calendar already knows your best month.

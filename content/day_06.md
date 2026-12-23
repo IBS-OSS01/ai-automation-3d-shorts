@@ -64,7 +64,7 @@ Check these in each app (names can change, so search the help page if a menu mov
 Did you know this setting was on?
 ```
 
-**Instagram caption:**
+**Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
 Your AI chats may be training the next model.

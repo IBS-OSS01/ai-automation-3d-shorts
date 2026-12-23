@@ -83,13 +83,6 @@
       "visual": "closeup",
       "text": "MESSY IN, PLAN OUT",
       "sfx": "ding"
-    },
-    {
-      "say": "Prompt's in the description. Comment TODO for more.",
-      "visual": "overlay",
-      "text": "COMMENT \"TODO\"",
-      "sfx": "ding",
-      "end": true
     }
   ],
   "comment_keyword": "TODO",
@@ -101,58 +94,5 @@
     "organise notes with AI",
     "AI productivity",
     "meeting notes to tasks"
-  ],
-  "hook": "Your messy notes are hiding a to-do list.",
-  "cta": "Prompt's in the description. Comment TODO for more.",
-  "cta_card": [
-    "COMMENT \"TODO\"",
-    "PROMPT BELOW"
-  ],
-  "points": [
-    {
-      "tag": "",
-      "headline": "SOUND FAMILIAR?",
-      "say": "Bullet scraps, half sentences, arrows everywhere. Sound familiar?"
-    },
-    {
-      "tag": "",
-      "headline": "SUMMARY vs TASKS",
-      "say": "Asking AI to summarise gives you a shorter mess."
-    },
-    {
-      "tag": "",
-      "headline": "PASTE + DUMP NOTES",
-      "say": "Paste this prompt, then dump your notes underneath."
-    },
-    {
-      "tag": "1",
-      "headline": "Verbs first",
-      "say": "Every task starts with a verb. Instantly doable."
-    },
-    {
-      "tag": "",
-      "headline": "OWNERS + DATES",
-      "say": "Owners and dates get pulled out for you."
-    },
-    {
-      "tag": "3",
-      "headline": "No guessing",
-      "say": "Unclear bits become questions, not guesses."
-    },
-    {
-      "tag": "",
-      "headline": "ANY AI ASSISTANT",
-      "say": "Works in ChatGPT, Gemini or Claude. Same prompt."
-    },
-    {
-      "tag": "4",
-      "headline": "Use it",
-      "say": "Paste the result into your notes app or task manager."
-    },
-    {
-      "tag": "",
-      "headline": "MESSY IN, PLAN OUT",
-      "say": "Messy in, clear plan out. Every single time."
-    }
   ]
 }

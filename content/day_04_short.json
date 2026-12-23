@@ -75,13 +75,6 @@
       "visual": "wide",
       "text": "START MONDAY",
       "sfx": "ding"
-    },
-    {
-      "say": "Prompt's in the description. Comment GOALS for more.",
-      "visual": "overlay",
-      "text": "COMMENT \"GOALS\"",
-      "sfx": "ding",
-      "end": true
     }
   ],
   "comment_keyword": "GOALS",
@@ -93,53 +86,5 @@
     "ChatGPT goal planning",
     "AI planner prompt",
     "goal setting with AI"
-  ],
-  "hook": "One prompt turns vague goals into a weekly plan.",
-  "cta": "Prompt's in the description. Comment GOALS for more.",
-  "cta_card": [
-    "COMMENT \"GOALS\"",
-    "PROMPT BELOW"
-  ],
-  "points": [
-    {
-      "tag": "",
-      "headline": "WISHES, NOT PLANS",
-      "say": "Most New Year goals fail. They're wishes, not plans."
-    },
-    {
-      "tag": "",
-      "headline": "WISH vs PLAN",
-      "say": "Here's the difference between a wish and a plan."
-    },
-    {
-      "tag": "",
-      "headline": "GOAL + REAL HOURS",
-      "say": "Tell AI your goal and your real weekly hours."
-    },
-    {
-      "tag": "1",
-      "headline": "Questions first",
-      "say": "It asks you questions first. Better plan, less guessing."
-    },
-    {
-      "tag": "",
-      "headline": "MILESTONES + ACTIONS",
-      "say": "Then you get milestones and four small weekly actions."
-    },
-    {
-      "tag": "3",
-      "headline": "Plan to not quit",
-      "say": "Plus the reason you'd quit, and a fix for it."
-    },
-    {
-      "tag": "",
-      "headline": "BOOK THEM IN",
-      "say": "Put the four weekly actions straight into your calendar."
-    },
-    {
-      "tag": "",
-      "headline": "START MONDAY",
-      "say": "Copy it tonight. Start the first action on Monday."
-    }
   ]
 }

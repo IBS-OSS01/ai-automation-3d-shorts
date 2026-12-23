@@ -70,7 +70,7 @@ Idea to start: new form entry > AI summary > email to me.
 What's one boring task you'd hand to an automation?
 ```
 
-**Instagram caption:**
+**Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
 This tool connects your apps without writing code.

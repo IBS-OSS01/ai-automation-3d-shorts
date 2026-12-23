@@ -52,7 +52,7 @@ My goal for 2027: [goal]. I have about [hours] hours a week. Turn it into: 1) on
 What's your one big goal for 2027?
 ```
 
-**Instagram caption:**
+**Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
 One prompt turns vague goals into a weekly plan.

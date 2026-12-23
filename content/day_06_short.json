@@ -40,7 +40,7 @@
     },
     {
       "say": "Claude has a model training switch in Privacy settings.",
-      "visual": "closeup",
+      "visual": "point",
       "text": "3: CLAUDE PRIVACY",
       "sfx": "pop",
       "tag": "3",
@@ -75,13 +75,6 @@
       "visual": "closeup",
       "text": "20 SECONDS EACH",
       "sfx": "ding"
-    },
-    {
-      "say": "Steps are in the description. Comment PRIVATE for more.",
-      "visual": "overlay",
-      "text": "COMMENT \"PRIVATE\"",
-      "sfx": "ding",
-      "end": true
     }
   ],
   "comment_keyword": "PRIVATE",
@@ -93,53 +86,5 @@
     "Gemini privacy settings",
     "Claude privacy",
     "AI privacy tips"
-  ],
-  "hook": "Your AI chats may be training the next model.",
-  "cta": "Steps are in the description. Comment PRIVATE for more.",
-  "cta_card": [
-    "COMMENT \"PRIVATE\"",
-    "STEPS BELOW"
-  ],
-  "points": [
-    {
-      "tag": "",
-      "headline": "IT'S OFTEN ON BY DEFAULT",
-      "say": "Many AI apps can use your chats to improve models."
-    },
-    {
-      "tag": "",
-      "headline": "CHATGPT: DATA CONTROLS",
-      "say": "In ChatGPT, open Data controls in Settings."
-    },
-    {
-      "tag": "2",
-      "headline": "Gemini",
-      "say": "Gemini keeps this under your Gemini Apps activity."
-    },
-    {
-      "tag": "3",
-      "headline": "Claude",
-      "say": "Claude has a model training switch in Privacy settings."
-    },
-    {
-      "tag": "",
-      "headline": "BEFORE vs AFTER",
-      "say": "Turning it off doesn't break anything you use daily."
-    },
-    {
-      "tag": "",
-      "headline": "WORK ACCOUNT? ASK IT",
-      "say": "On a work account? Your admin may already control it."
-    },
-    {
-      "tag": "",
-      "headline": "NEVER PASTE PASSWORDS",
-      "say": "Still never paste passwords or card numbers into any chat."
-    },
-    {
-      "tag": "",
-      "headline": "20 SECONDS EACH",
-      "say": "Twenty seconds per app. Do all three tonight."
-    }
   ]
 }

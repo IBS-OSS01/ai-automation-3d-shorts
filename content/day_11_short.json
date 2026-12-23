@@ -75,13 +75,6 @@
       "visual": "closeup",
       "text": "FULL BUILD TOMORROW",
       "sfx": "ding"
-    },
-    {
-      "say": "Steps are in the description. Comment FLOW for more.",
-      "visual": "overlay",
-      "text": "COMMENT \"FLOW\"",
-      "sfx": "ding",
-      "end": true
     }
   ],
   "comment_keyword": "FLOW",
@@ -93,53 +86,5 @@
     "what is n8n",
     "no code automation",
     "AI automation for beginners"
-  ],
-  "hook": "This tool connects your apps without writing code.",
-  "cta": "Steps are in the description. Comment FLOW for more.",
-  "cta_card": [
-    "COMMENT \"FLOW\"",
-    "STEPS BELOW"
-  ],
-  "points": [
-    {
-      "tag": "",
-      "headline": "WHEN THIS, DO THAT",
-      "say": "It's called n8n. Think: when this happens, do that."
-    },
-    {
-      "tag": "1",
-      "headline": "Trigger",
-      "say": "A trigger starts it. Like a new form entry."
-    },
-    {
-      "tag": "",
-      "headline": "2: THE ACTIONS",
-      "say": "Then actions run: send an email, add a sheet row."
-    },
-    {
-      "tag": "3",
-      "headline": "AI step",
-      "say": "Add an AI step in the middle to summarise or sort."
-    },
-    {
-      "tag": "",
-      "headline": "STARTER IDEA",
-      "say": "Here's a starter idea you can build in an evening."
-    },
-    {
-      "tag": "",
-      "headline": "CLOUD vs SELF-HOSTED",
-      "say": "You can use n8n's cloud, or host it yourself."
-    },
-    {
-      "tag": "",
-      "headline": "START TINY",
-      "say": "Start tiny: one trigger, one action. Then grow it."
-    },
-    {
-      "tag": "",
-      "headline": "FULL BUILD TOMORROW",
-      "say": "Tomorrow, I build this whole workflow with you."
-    }
   ]
 }

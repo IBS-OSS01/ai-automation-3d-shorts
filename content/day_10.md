@@ -59,7 +59,7 @@ My task: [what you want help with]
 What would you use the interview trick for first?
 ```
 
-**Instagram caption:**
+**Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
 Bad AI answers start with your first prompt.

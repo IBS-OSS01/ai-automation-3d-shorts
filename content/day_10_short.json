@@ -81,13 +81,6 @@
       "visual": "closeup",
       "text": "5 QUESTIONS > 5 REWRITES",
       "sfx": "ding"
-    },
-    {
-      "say": "Prompt's in the description. Comment ASK for more.",
-      "visual": "overlay",
-      "text": "COMMENT \"ASK\"",
-      "sfx": "ding",
-      "end": true
     }
   ],
   "comment_keyword": "ASK",
@@ -99,58 +92,5 @@
     "Claude prompt",
     "prompt engineering for beginners",
     "reverse prompting"
-  ],
-  "hook": "Bad AI answers start with your first prompt.",
-  "cta": "Prompt's in the description. Comment ASK for more.",
-  "cta_card": [
-    "COMMENT \"ASK\"",
-    "PROMPT BELOW"
-  ],
-  "points": [
-    {
-      "tag": "",
-      "headline": "AI GUESSES THE GAPS",
-      "say": "You know the details. The AI doesn't. So it guesses."
-    },
-    {
-      "tag": "",
-      "headline": "ONE-SHOT vs INTERVIEW",
-      "say": "Here's the fix: flip who asks the questions."
-    },
-    {
-      "tag": "",
-      "headline": "SAY THIS FIRST",
-      "say": "Start with this line before any big task."
-    },
-    {
-      "tag": "1",
-      "headline": "Goal and audience",
-      "say": "It asks about your goal and your audience."
-    },
-    {
-      "tag": "",
-      "headline": "YOUR REAL LIMITS",
-      "say": "Then your limits: budget, length, tone, deadline."
-    },
-    {
-      "tag": "3",
-      "headline": "Then it writes",
-      "say": "Only then does it write. Built on your answers."
-    },
-    {
-      "tag": "",
-      "headline": "WORKS FOR ANYTHING",
-      "say": "Use it for emails, websites, plans, even job posts."
-    },
-    {
-      "tag": "",
-      "headline": "SHORT ANSWERS ARE FINE",
-      "say": "Answer in a few words each. It adapts as you go."
-    },
-    {
-      "tag": "",
-      "headline": "5 QUESTIONS > 5 REWRITES",
-      "say": "Five questions now beat five rewrites later."
-    }
   ]
 }
