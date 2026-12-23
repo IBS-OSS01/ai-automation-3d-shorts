@@ -15,11 +15,12 @@
     "moment": 0.6,
     "layout": "Yellow parcel on the sorter with its CHUTE 7 tag on the left, 10,000 AN HOUR in yellow and white on the right"
   },
+  "voice_rate": "-2%",
   "featured_tool": null,
   "asset": {
     "kind": "prompt_sheet",
     "title": "Parcel line calculator prompt",
-    "text": "Act as a parcel hub engineer. Find the slowest step in my line and tell me what to fix first.\n\nMy numbers\n- Parcels in my busiest hour: [number]\n- Unloading: [number] doors, [number] parcels an hour per door\n- Separating: [singulator or by hand], [number] an hour\n- Measuring, weighing, scanning: [number] an hour, read rate [%]\n- Sorting: line speed [m/s], spacing between parcels [m], places filled [%]\n- Loading: [number] chutes, [number] doors\n- What stops most often: [machine], [minutes a day]\n\nDo this\n1) Work out the maximum of each step. For the sorter use: speed / spacing x 3600.\n2) Take 80 percent of each maximum as the realistic figure, unless I give a measured one.\n3) Show a table: step, maximum, realistic figure, my peak, spare capacity in percent.\n4) Name the slowest step. It sets the speed of the whole line.\n5) Show what happens to the line if one door, one scanner or one full line stops.\n6) Work out how many parcels an hour will not be read, from the read rate.\n7) List the 3 cheapest changes that raise the slowest step, before any new sorter.\n8) List 8 questions I must ask a supplier, including a test with my own parcels.\n\nShow every calculation, and mark every number you assumed."
+    "text": "Act as a parcel hub engineer. Find the slowest step in my line and tell me what to fix first.\n\nMy numbers\n- Parcels in my busiest hour: (number)\n- Unloading: (number) doors, (number) parcels an hour per door\n- Separating: (singulator or by hand), (number) an hour\n- Measuring, weighing, scanning: (number) an hour, read rate (%)\n- Sorting: line speed (m/s), spacing between parcels (m), places filled (%)\n- Loading: (number) chutes, (number) doors\n- What stops most often: (machine), (minutes a day)\n\nDo this\n1) Work out the maximum of each step. For the sorter use: speed / spacing x 3600.\n2) Take 80 percent of each maximum as the realistic figure, unless I give a measured one.\n3) Show a table: step, maximum, realistic figure, my peak, spare capacity in percent.\n4) Name the slowest step. It sets the speed of the whole line.\n5) Show what happens to the line if one door, one scanner or one full line stops.\n6) Work out how many parcels an hour will not be read, from the read rate.\n7) List the 3 cheapest changes that raise the slowest step, before any new sorter.\n8) List 8 questions I must ask a supplier, including a test with my own parcels.\n\nShow every calculation, and mark every number you assumed."
   },
   "chapters": [
     {
@@ -309,6 +310,12 @@
           }
         },
         {
+          "say": "How many belts does it need? A small box needs only a few, and a long one needs more. The size was measured two machines ago, so the control system has already picked the team before the parcel arrives.",
+          "visual": "machine",
+          "shot": "hero",
+          "text": "How many belts?"
+        },
+        {
           "say": "Now. Only the belts under this parcel run sideways, and it slides off. The parcels in front and behind don't even notice.",
           "visual": "machine",
           "shot": "divert",
@@ -471,6 +478,13 @@
             ],
             "caption": "250 ÷ 1,000 spare an hour = 15 minutes"
           }
+        },
+        {
+          "say": "There's a quick way to find the slowest machine without any maths. Walk the line in the busiest hour and look for the queue. The machine right after the queue is the one holding everybody back.",
+          "visual": "machine",
+          "shot": "merge",
+          "text": "Find the queue",
+          "at": 5.0
         },
         {
           "say": "That's why spare capacity matters so much. It isn't there to look good in a brochure. It decides how fast you recover, and whether the last truck leaves on time.",
@@ -792,6 +806,31 @@
           }
         },
         {
+          "say": "And fix them in order. If unloading is slowest, add a door. If it's the measuring station, add a second one. Only if it's the sorter do you need a faster sorter. Then calculate again, because a different machine may now be the slowest.",
+          "visual": "table",
+          "text": "What to fix first",
+          "table": {
+            "columns": [
+              "Slowest step",
+              "First fix"
+            ],
+            "rows": [
+              [
+                "Unloading",
+                "Add a door"
+              ],
+              [
+                "Measuring",
+                "Add a second station"
+              ],
+              [
+                "Sorting",
+                "Then buy a faster sorter"
+              ]
+            ]
+          }
+        },
+        {
           "say": "Or let AI do the maths. Paste this prompt with your own numbers. It finds the slowest step, shows what happens when one machine stops, and tells you what to fix first. The full text is free in the description.",
           "visual": "screen",
           "text": "Free line calculator",
@@ -960,7 +999,7 @@
         }
       },
       {
-        "say": "Free calculator below. Comment HUB for more.",
+        "say": "Free calculator below. Comment HUB.",
         "visual": "closeup",
         "shot": "nexo_sort",
         "text": "Comment HUB",
@@ -971,7 +1010,7 @@
     "asset": {
       "kind": "prompt",
       "title": "Parcel line calculator prompt",
-      "text": "Act as a parcel hub engineer. Find the slowest step in my line and tell me what to fix first.\n\nMy numbers\n- Parcels in my busiest hour: [number]\n- Unloading: [number] doors, [number] parcels an hour per door\n- Separating: [singulator or by hand], [number] an hour\n- Measuring, weighing, scanning: [number] an hour, read rate [%]\n- Sorting: line speed [m/s], spacing between parcels [m], places filled [%]\n- Loading: [number] chutes, [number] doors\n- What stops most often: [machine], [minutes a day]\n\nDo this\n1) Work out the maximum of each step. For the sorter use: speed / spacing x 3600.\n2) Take 80 percent of each maximum as the realistic figure, unless I give a measured one.\n3) Show a table: step, maximum, realistic figure, my peak, spare capacity in percent.\n4) Name the slowest step. It sets the speed of the whole line.\n5) Show what happens to the line if one door, one scanner or one full line stops.\n6) Work out how many parcels an hour will not be read, from the read rate.\n7) List the 3 cheapest changes that raise the slowest step, before any new sorter.\n8) List 8 questions I must ask a supplier, including a test with my own parcels.\n\nShow every calculation, and mark every number you assumed."
+      "text": "Act as a parcel hub engineer. Find the slowest step in my line and tell me what to fix first.\n\nMy numbers\n- Parcels in my busiest hour: (number)\n- Unloading: (number) doors, (number) parcels an hour per door\n- Separating: (singulator or by hand), (number) an hour\n- Measuring, weighing, scanning: (number) an hour, read rate (%)\n- Sorting: line speed (m/s), spacing between parcels (m), places filled (%)\n- Loading: (number) chutes, (number) doors\n- What stops most often: (machine), (minutes a day)\n\nDo this\n1) Work out the maximum of each step. For the sorter use: speed / spacing x 3600.\n2) Take 80 percent of each maximum as the realistic figure, unless I give a measured one.\n3) Show a table: step, maximum, realistic figure, my peak, spare capacity in percent.\n4) Name the slowest step. It sets the speed of the whole line.\n5) Show what happens to the line if one door, one scanner or one full line stops.\n6) Work out how many parcels an hour will not be read, from the read rate.\n7) List the 3 cheapest changes that raise the slowest step, before any new sorter.\n8) List 8 questions I must ask a supplier, including a test with my own parcels.\n\nShow every calculation, and mark every number you assumed."
     },
     "comment_question": "Which machine should I take apart next?",
     "description": "A 3D look at how the machines in a parcel sorting warehouse connect, and why the sorter is usually not the slowest one. Original, simplified model with makers' published maximum figures.",

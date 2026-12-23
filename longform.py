@@ -114,7 +114,9 @@ def composite(work, out_path):
     c = cairo.Context(surf)
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", "1920x1080", "-r",
            str(FPS), "-i", "-", "-i", os.path.join(work, "mix.wav"), "-c:v", "libx264", "-preset", "veryfast",
-           "-crf", "21", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart",
+           "-crf", "21", "-pix_fmt", "yuv420p",
+           "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-ar", "48000",  # YouTube turns loud videos down, not quiet ones up
+           "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart",
            out_path]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     segs = tl["segs"]
@@ -243,6 +245,8 @@ def main():
         seed = abs(hash((dt.date.today().isoformat(), "longform", sc["title"]))) % 10**8
         look = pick_look(seed, [v.get("look", {}) for v in hist["videos"]])
         sc["look"] = look
+        if raw.get("voice_rate"):  # a package can ask for a calmer voice than the Shorts
+            os.environ["VOICE_RATE"] = raw["voice_rate"]
         tl = prep(sc, JOB, a.tts, look)
         # only Nexo cutaways (and the fly-in) go through Blender
         frames = set()

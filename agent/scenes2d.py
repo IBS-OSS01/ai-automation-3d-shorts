@@ -30,6 +30,23 @@ def say(c, s, x, y, size, col, a=1.0, bold=True, align="left"):
     return w
 
 
+def _widest(c, text, size):
+    c.select_font_face(E.FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    c.set_font_size(size)
+    return max((c.text_extents(w).x_advance for w in text.split()), default=0)
+
+
+def _fit(c, s, size, width, low=26):
+    """Largest font size up to `size` that keeps the text inside `width`."""
+    c.select_font_face(E.FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    while size > low:
+        c.set_font_size(size)
+        if c.text_extents(s).x_advance <= width:
+            break
+        size -= 2
+    return size
+
+
 def box(c, x, y, w, h, r, fill, a=1.0, edge=None, lw=3):
     E.rrect(c, x, y, w, h, r)
     c.set_source_rgba(*fill, a)
@@ -195,9 +212,13 @@ def diagram(c, d, lt, dur, a):
     if not nodes:
         return
     n = len(nodes)
-    bw = min(300, (W - 260 - (n - 1) * 70) / n)
+    # as big as the frame allows: most people watch on a phone
+    bw = min(480, (W - 200 - (n - 1) * 80) / n)
     gap = (W - 200 - n * bw) / max(1, n - 1) if n > 1 else 0
-    y, bh = 430, 190
+    y, bh = 330, 330
+    size = 54
+    while size > 28 and any(len(_wrap(c, nm, size, bw - 44)) > 3 or _widest(c, nm, size) > bw - 44 for nm in nodes):
+        size -= 2
     each = max(0.5, (dur - 1.0) / (n + 1))  # one slot more than boxes, so the caption can be read
     for i, name in enumerate(nodes):
         x = 100 + i * (bw + gap)
@@ -227,17 +248,17 @@ def diagram(c, d, lt, dur, a):
         s = 0.7 + 0.3 * p
         c.scale(s, s)
         box(c, -bw / 2, -bh / 2, bw, bh, 26, CHARCOAL, a * p, CYAN if i % 2 == 0 else YELLOW, 4)
-        box(c, -bw / 2 + 20, -bh / 2 + 20, 56, 56, 14, CYAN if i % 2 == 0 else YELLOW, a * p)
-        say(c, str(i + 1), -bw / 2 + 48, -bh / 2 + 60, 34, NAVY, a * p, align="center")
-        lines = _wrap(c, name, 34, bw - 40)[:3]
-        size, step = (34, 42) if len(lines) < 3 else (29, 35)  # three lines must stay inside the box
+        box(c, -bw / 2 + 24, -bh / 2 + 24, 72, 72, 16, CYAN if i % 2 == 0 else YELLOW, a * p)
+        say(c, str(i + 1), -bw / 2 + 60, -bh / 2 + 75, 44, NAVY, a * p, align="center")
+        lines = _wrap(c, name, size, bw - 44)[:3]
+        step = size * 1.2
         for j, ln in enumerate(lines):
-            say(c, ln, 0, 12 + j * step, size, WHITE, a * p, align="center")
+            say(c, ln, 0, 50 + size * 0.35 + (j - (len(lines) - 1) / 2) * step, size, WHITE, a * p, align="center")
         c.restore()
     if d.get("caption"):
         p = ez((lt - 0.3 - n * each) / 0.4)
-        for j, ln in enumerate(_wrap(c, d["caption"], 40, W - 400)[:2]):
-            say(c, ln, W / 2, 760 + j * 52, 40, YELLOW, a * p, align="center")
+        for j, ln in enumerate(_wrap(c, d["caption"], 52, W - 300)[:2]):
+            say(c, ln, W / 2, 780 + j * 64, 52, YELLOW, a * p, align="center")
 
 
 # ---------------------------------------------------------------- table
@@ -247,13 +268,13 @@ def table(c, d, lt, dur, a):
     if not cols:
         return
     nc = len(cols)
-    X, Y, WW = 180, 170, W - 360
-    cw = [WW * 0.34] + [WW * 0.66 / max(1, nc - 1)] * (nc - 1) if nc > 1 else [WW]
-    rh = min(100, (720 - 90) / max(1, len(rows)))
-    box(c, X, Y, WW, 90, 18, (0.0, 0.3, 0.37), a)
+    X, Y, WW = 110, 150, W - 220
+    cw = [WW * 0.36] + [WW * 0.64 / max(1, nc - 1)] * (nc - 1) if nc > 1 else [WW]
+    rh = min(145, 630 / max(1, len(rows)))  # the captions start at y = 900
+    box(c, X, Y, WW, 100, 18, (0.0, 0.3, 0.37), a)
     x = X
     for j, h in enumerate(cols):
-        say(c, h[:22], x + (30 if j == 0 else cw[j] / 2), Y + 58, 36, CYAN if j else WHITE, a,
+        say(c, h[:22], x + (30 if j == 0 else cw[j] / 2), Y + 66, _fit(c, h[:22], 48, cw[j] - 40), CYAN if j else WHITE, a,
             align="left" if j == 0 else "center")
         x += cw[j]
     each = max(0.4, (dur - 1.0) / max(1, len(rows)))
@@ -261,15 +282,15 @@ def table(c, d, lt, dur, a):
         p = ez((lt - 0.4 - i * each) / 0.3)
         if p <= 0:
             continue
-        y = Y + 100 + i * rh
+        y = Y + 112 + i * rh
         box(c, X - (1 - p) * 40, y, WW, rh - 10, 14, CHARCOAL if i % 2 == 0 else (0.08, 0.11, 0.18), a * p)
         x = X
         for j, cell in enumerate(r):
             s = str(cell)
             low = s.strip().lower()
             col = GREEN if low in ("yes", "free", "best", "✓") else RED if low in ("no", "paid", "✗") else WHITE
-            size = 32 if len(s) < 26 else 26
-            say(c, s[:34], x + (30 if j == 0 else cw[j] / 2), y + rh / 2 + 6, size, col if j else WHITE, a * p,
+            size = _fit(c, s[:34], min(52, rh * 0.48), cw[j] - 50)
+            say(c, s[:34], x + (30 if j == 0 else cw[j] / 2), y + (rh - 10) / 2 + size * 0.35, size, col if j else WHITE, a * p,
                 bold=j == 0, align="left" if j == 0 else "center")
             x += cw[j] if j < len(cw) else 0
 
@@ -288,8 +309,8 @@ def callout(c, d, lt, dur, a):
     c.fill()
     say(c, "!", -w / 2 + 110, -h / 2 + 132, 70, NAVY, a * k, align="center")
     say(c, (d.get("title") or "").upper()[:34], -w / 2 + 200, -h / 2 + 130, 54, YELLOW, a * k)
-    for j, ln in enumerate(_wrap(c, d.get("body") or "", 44, w - 160, bold=False)[:5]):
-        say(c, ln, -w / 2 + 80, -h / 2 + 250 + j * 62, 44, WHITE, a * k, bold=False)
+    for j, ln in enumerate(_wrap(c, d.get("body") or "", 54, w - 160, bold=False)[:4]):
+        say(c, ln, -w / 2 + 80, -h / 2 + 250 + j * 74, 54, WHITE, a * k, bold=False)
     c.restore()
 
 
