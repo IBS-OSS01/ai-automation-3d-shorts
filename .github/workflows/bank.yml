@@ -1,0 +1,34 @@
+name: Fill the long-video script bank
+
+# Keeps 2 ready, unused long-video packages in samples/long_bank/ so a Gemini outage on a video day
+# never blocks the 9:30 PM IST video. Started once a day by keeper.yml (01:00-04:00 UTC, quiet hours).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "41 2 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bank
+
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -q requests google-api-python-client google-auth
+      - name: Write packages until the bank has 2
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python tools/bank_long.py
+      - name: Save them
+        run: |
+          git config user.name "nexo-bot"
+          git config user.email "nexo-bot@users.noreply.github.com"
+          python3 tools/commit_state.py "Fill long-video script bank $(date -u +%F)" samples/long_bank
