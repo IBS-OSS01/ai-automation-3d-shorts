@@ -137,13 +137,18 @@ Return ONLY JSON: {{"beats": [{{"say": "...", "visual": "...", "text": "..."}}]}
 
 
 def _fix_beat(b):
-    v = b.get("visual") if b.get("visual") in LONG_VISUALS else "callout"
+    v = b.get("visual")
+    if isinstance(v, dict):  # Gemini sometimes nests the visual's object here, e.g. {"type": "screen", ...}
+        v = v.get("type") or v.get("kind")
+    v = v if isinstance(v, str) and v in LONG_VISUALS else "callout"
     if v == "screen":
-        steps = [s for s in (b.get("screen") or {}).get("steps", []) if s.get("do") in STEP_KINDS]
+        scr = b.get("screen") if isinstance(b.get("screen"), dict) else {}
+        steps = [s for s in (scr.get("steps") or []) if isinstance(s, dict) and isinstance(s.get("do"), str)
+                 and s["do"] in STEP_KINDS]
         if not steps:
             v = "callout"
         else:
-            b["screen"] = {"app": (b.get("screen") or {}).get("app") or "AI assistant", "steps": steps[:5]}
+            b["screen"] = {"app": scr.get("app") or "AI assistant", "steps": steps[:5]}
     if v == "diagram" and not 2 <= len((b.get("diagram") or {}).get("nodes", [])) <= 6:
         v = "callout"
     if v == "table" and not (b.get("table") or {}).get("rows"):
