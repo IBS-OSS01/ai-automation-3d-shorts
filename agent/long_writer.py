@@ -203,9 +203,10 @@ def validate(pkg, min_words=1850, max_words=2700):  # ~10 to 14.5 min at 185 wor
 def pick_next_video(recent, growth_cfg, topic=""):
     """An existing video or playlist to hand off to, so the voiceover never points at something that isn't there."""
     from agent.writer import _words
-    # real, named long videos only: placeholder titles like "(first tutorial, restored)" must never be spoken
-    longs = [v for v in recent if v.get("long") and v.get("youtube_id") and str(v.get("title", "")).strip()
-             and not str(v["title"]).strip().startswith(("(", "["))]
+    longs = [v for v in recent if v.get("long") and v.get("youtube_id")
+             and str(v.get("privacy", "")).startswith("public")  # never point viewers at a private test
+             and str(v.get("title", "")).strip()
+             and not str(v["title"]).strip().startswith(("(", "["))]  # nor say a placeholder title aloud
     if longs:
         mine = _words(topic)
         best = max(longs, key=lambda v: len(mine & _words(v.get("title", "") + " " + str(v.get("topic", "")))))
