@@ -285,6 +285,44 @@
       "publish_at": "2026-12-22T21:00:00Z",
       "facebook_id": "1533116215670067",
       "facebook_state": "scheduled for 2026-12-22T21:00:00Z UTC"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": 1,
+      "title": "Keep your data safe with AI tools",
+      "topic": "data_safety.json",
+      "format": "builtin",
+      "look": {
+        "seed": 52439489,
+        "env": "studio",
+        "theme": "matrix",
+        "set": "orbits",
+        "bits": "torus",
+        "outfit": "scarf",
+        "body": [
+          0.75,
+          0.88,
+          1.0
+        ],
+        "floor": "dots",
+        "camera": "orbit_right",
+        "chords": 3,
+        "beat": 0.581,
+        "robot_x": 0.0
+      },
+      "hook": "Using AI at work? Do these three things so you never leak private data.",
+      "asset": null,
+      "featured_tool": null,
+      "comment_keyword": null,
+      "youtube_id": "qKCvrSesygY",
+      "privacy": "public at 2026-12-23T05:00:00Z UTC",
+      "comment_question": null,
+      "series": "Quick AI Tips",
+      "publish_at": "2026-12-23T05:00:00Z",
+      "facebook_id": "2313562526252962",
+      "facebook_state": "scheduled for 2026-12-23T05:00:00Z UTC",
+      "instagram_id": "18130337818996679",
+      "instagram_url": "https://www.instagram.com/reel/DhRWCfzK0tu/"
     }
   ]
 }
