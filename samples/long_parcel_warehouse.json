@@ -1,0 +1,987 @@
+{
+  "pillar": "C",
+  "scene": "hub",
+  "lead_in": 0.4,
+  "topic": "How the machines in a parcel sorting warehouse connect, and which one limits the line",
+  "titles": [
+    "How a Parcel Warehouse Sorts 10,000 Parcels an Hour",
+    "Inside a Parcel Sorting Warehouse: Every Machine in 3D",
+    "The Slowest Machine in a 10,000 Parcel Warehouse"
+  ],
+  "thumbnail": {
+    "words": "10,000 AN HOUR",
+    "accent": "yellow",
+    "shot": "track",
+    "moment": 0.6,
+    "layout": "Yellow parcel on the sorter with its CHUTE 7 tag on the left, 10,000 AN HOUR in yellow and white on the right"
+  },
+  "featured_tool": null,
+  "asset": {
+    "kind": "prompt_sheet",
+    "title": "Parcel line calculator prompt",
+    "text": "Act as a parcel hub engineer. Find the slowest step in my line and tell me what to fix first.\n\nMy numbers\n- Parcels in my busiest hour: [number]\n- Unloading: [number] doors, [number] parcels an hour per door\n- Separating: [singulator or by hand], [number] an hour\n- Measuring, weighing, scanning: [number] an hour, read rate [%]\n- Sorting: line speed [m/s], spacing between parcels [m], places filled [%]\n- Loading: [number] chutes, [number] doors\n- What stops most often: [machine], [minutes a day]\n\nDo this\n1) Work out the maximum of each step. For the sorter use: speed / spacing x 3600.\n2) Take 80 percent of each maximum as the realistic figure, unless I give a measured one.\n3) Show a table: step, maximum, realistic figure, my peak, spare capacity in percent.\n4) Name the slowest step. It sets the speed of the whole line.\n5) Show what happens to the line if one door, one scanner or one full line stops.\n6) Work out how many parcels an hour will not be read, from the read rate.\n7) List the 3 cheapest changes that raise the slowest step, before any new sorter.\n8) List 8 questions I must ask a supplier, including a test with my own parcels.\n\nShow every calculation, and mark every number you assumed."
+  },
+  "chapters": [
+    {
+      "title": "10,000 parcels an hour",
+      "beats": [
+        {
+          "say": "Ten thousand parcels an hour. And the slowest machine decides everything.",
+          "visual": "machine",
+          "shot": "hero",
+          "text": "10,000 an hour"
+        },
+        {
+          "say": "This is one of them. It came off a truck a few minutes ago. It has been separated, measured, weighed and scanned, and now it's being pushed into the right chute.",
+          "visual": "machine",
+          "shot": "divert",
+          "text": "Truck to truck",
+          "stat": {
+            "big": "7",
+            "small": "its chute"
+          }
+        },
+        {
+          "say": "You'll learn three things. How the machines connect, how to find the one that holds the others back, and how to size a line yourself. At the end you get a free calculator prompt, so you don't have to build the maths from scratch.",
+          "visual": "diagram",
+          "text": "What you'll learn",
+          "diagram": {
+            "nodes": [
+              "Follow one parcel",
+              "Find the slowest machine",
+              "Size your own line"
+            ],
+            "caption": "Free line calculator at the end"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The whole warehouse in one view",
+      "beats": [
+        {
+          "say": "Here's the whole building from above. Trucks arrive on the left and leave on the right. In between there are two identical lines, and each one handles five thousand parcels an hour.",
+          "visual": "machine",
+          "shot": "map",
+          "text": "2 lines × 5,000 an hour"
+        },
+        {
+          "say": "Every parcel takes the same five steps. Unload, separate, measure, sort, load. Miss one step, and the next machine can't do its job.",
+          "visual": "diagram",
+          "text": "Five steps",
+          "diagram": {
+            "nodes": [
+              "Unload",
+              "Separate",
+              "Measure",
+              "Sort",
+              "Load"
+            ],
+            "caption": "Every parcel takes the same path"
+          }
+        },
+        {
+          "say": "Ten thousand an hour is almost three parcels every second. Nobody can read labels that fast, so the building has to do it.",
+          "visual": "machine",
+          "shot": "two",
+          "text": "Almost 3 every second",
+          "stat": {
+            "big": "2.8",
+            "small": "parcels a second"
+          }
+        },
+        {
+          "say": "One honest note. This is a model I built for this video. The figures come from makers' published pages, but it isn't a copy of a real site.",
+          "visual": "callout",
+          "text": "This is a model",
+          "callout": {
+            "title": "This is a model",
+            "body": "An original 3D model with typical makers' figures. It is not a real site or one maker's product."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Step 1: unloading the trucks",
+      "beats": [
+        {
+          "say": "Most parcels travel loose, stacked from floor to roof. That fits more into each truck. But it also means somebody has to take every single one out again.",
+          "visual": "machine",
+          "shot": "stack",
+          "text": "Loose, not on pallets"
+        },
+        {
+          "say": "So the conveyor goes to the parcels. It slides out in sections, like a telescope, right into the truck. As the wall of boxes gets shorter, the conveyor follows it.",
+          "visual": "machine",
+          "shot": "truck",
+          "text": "Telescopic conveyor"
+        },
+        {
+          "say": "In most sites, a person still lifts each parcel onto the belt. I've left the people out of this model, but this is hard work, and it's the part that is slowest to automate.",
+          "visual": "machine",
+          "shot": "boom",
+          "text": "One person, one belt"
+        },
+        {
+          "say": "One supplier lists up to twelve hundred pieces an hour for each conveyor. Each line has five doors, so that's six thousand an hour, if nobody ever stops.",
+          "visual": "machine",
+          "shot": "doors",
+          "text": "Five doors per line",
+          "stat": {
+            "big": "1,200",
+            "small": "an hour, per door, at most"
+          }
+        },
+        {
+          "say": "The five streams then meet on a collector belt. And look at what comes out. Parcels side by side, at odd angles, some almost touching. A scanner would hate this.",
+          "visual": "machine",
+          "shot": "merge",
+          "text": "Five streams become one"
+        },
+        {
+          "say": "Six thousand an hour. Remember that number, because it comes back later, and it surprises almost everybody.",
+          "visual": "nexo",
+          "shot": "nexo_dock",
+          "text": "Remember this number"
+        }
+      ]
+    },
+    {
+      "title": "Step 2: one parcel at a time",
+      "beats": [
+        {
+          "say": "This is the singulator. Its whole job is to turn that messy crowd into a single line with space between the parcels.",
+          "visual": "machine",
+          "shot": "pile",
+          "text": "The singulator"
+        },
+        {
+          "say": "Cameras above the belt find every box and every bag, and work out where each one is and how it's turned. This is where machine vision really earns its place.",
+          "visual": "machine",
+          "shot": "eyes",
+          "text": "Cameras find each parcel"
+        },
+        {
+          "say": "Below them, the floor is a grid of small belts, and each one has its own motor. So two parcels lying side by side can be driven at two different speeds.",
+          "visual": "machine",
+          "shot": "matrix",
+          "text": "Every belt, own speed"
+        },
+        {
+          "say": "Watch the yellow parcel. Its belts slow down while the others run ahead. A moment later, it leaves on its own, with a clean space in front of it.",
+          "visual": "machine",
+          "shot": "race",
+          "text": "One goes, one waits"
+        },
+        {
+          "say": "Then the angled rollers push everything to the middle. Nothing here is clever. The rollers are simply mounted at an angle, so parcels drift inwards as they move.",
+          "visual": "machine",
+          "shot": "rollers",
+          "text": "Angled rollers"
+        },
+        {
+          "say": "One maker quotes up to ten thousand small parcels an hour, on a line running at two metres a second. For large parcels, the same maker says about seven thousand.",
+          "visual": "machine",
+          "shot": "line",
+          "text": "Up to 10,000 an hour",
+          "stat": {
+            "big": "10,000",
+            "small": "small parcels an hour, at most"
+          }
+        },
+        {
+          "say": "Now, here's the mistake that's easy to miss. If two parcels leave stuck together, every machine after this sees just one. So stacked parcels need a 3D singulator, or a person who pulls them apart.",
+          "visual": "callout",
+          "text": "Two parcels, one gap",
+          "callout": {
+            "title": "Two parcels, one gap",
+            "body": "If two parcels leave together, the next machine sees one. That one goes to the wrong place, or to nowhere."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Step 3: size, weight, code",
+      "beats": [
+        {
+          "say": "Next is a station called DWS. That stands for dimensioning, weighing and scanning. The parcel doesn't stop. All three happen while it's moving.",
+          "visual": "machine",
+          "shot": "dws",
+          "text": "Three jobs, one station"
+        },
+        {
+          "say": "First, a short belt that is also a scale. It only works if exactly one parcel is on it. That's why the singulator had to come first.",
+          "visual": "machine",
+          "shot": "scale",
+          "text": "A scale inside the belt"
+        },
+        {
+          "say": "Then the light curtain and the cameras. One maker quotes ten millimetres for size and fifty grams for weight. That's close enough to plan a truck, and to charge the right price.",
+          "visual": "machine",
+          "shot": "tunnel",
+          "text": "±10 mm and ±50 grams"
+        },
+        {
+          "say": "Each reading has a use. Size tells the building if it fits. Weight sets the price and warns people about heavy ones. The code decides the chute. And the photo helps if a customer makes a claim.",
+          "visual": "table",
+          "text": "What each reading is for",
+          "table": {
+            "columns": [
+              "Reading",
+              "Used for"
+            ],
+            "rows": [
+              [
+                "Size",
+                "Fits chute and truck"
+              ],
+              [
+                "Weight",
+                "Price and safe lifting"
+              ],
+              [
+                "Code",
+                "Which chute it goes to"
+              ],
+              [
+                "Photo",
+                "Proof if there's a claim"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "And the limit? The same maker lists seventy-two hundred parcels an hour for this station. That's lower than the singulator before it, and lower than the sorter after it.",
+          "visual": "machine",
+          "shot": "dwsback",
+          "text": "Up to 7,200 an hour",
+          "stat": {
+            "big": "7,200",
+            "small": "an hour, at most"
+          }
+        },
+        {
+          "say": "So what happens when the code is torn, wet, or stuck to the wrong side? This happens every hour, even in very good warehouses.",
+          "visual": "nexo",
+          "shot": "nexo_dws",
+          "text": "What if the code can't be read?"
+        },
+        {
+          "say": "One scan tunnel maker quotes better than ninety-nine point five percent. That sounds perfect, but it can still mean fifty misses in every ten thousand. So software tries to read the printed address. If that fails, a person checks it and puts it back on the line.",
+          "visual": "diagram",
+          "text": "When the scan fails",
+          "diagram": {
+            "nodes": [
+              "No code found",
+              "AI reads the address",
+              "Still nothing?",
+              "A person checks",
+              "Back on the line"
+            ],
+            "caption": "99.5% read still means 50 misses in 10,000"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Step 4: the sorter",
+      "beats": [
+        {
+          "say": "Now the part everybody comes to see. This is a linear belt sorter. It's a straight line of narrow belts, and each belt can also run sideways.",
+          "visual": "machine",
+          "shot": "cell",
+          "text": "The linear belt sorter"
+        },
+        {
+          "say": "The parcel is scanned once more as it gets on. From here, the sorter doesn't look for it again. It knows the speed, so it knows exactly where that parcel is, every moment.",
+          "visual": "machine",
+          "shot": "scan",
+          "text": "Which parcel is where?"
+        },
+        {
+          "say": "Our yellow parcel is going to chute seven. The belts under it are its team. They travel with it, and they wait for one signal.",
+          "visual": "machine",
+          "shot": "track",
+          "text": "Chute 7",
+          "stat": {
+            "big": "1.5 m/s",
+            "small": "line speed"
+          }
+        },
+        {
+          "say": "Now. Only the belts under this parcel run sideways, and it slides off. The parcels in front and behind don't even notice.",
+          "visual": "machine",
+          "shot": "divert",
+          "text": "Now"
+        },
+        {
+          "say": "It slides down the chute into its cage. No arm, no push, no drop from a height. That's why this kind of sorter is gentle with small boxes and soft bags.",
+          "visual": "machine",
+          "shot": "slide",
+          "text": "Down the chute"
+        },
+        {
+          "say": "Here's how fast it can go. One and a half metres a second, divided by half a metre between parcels, times thirty-six hundred seconds. That's ten thousand eight hundred an hour.",
+          "visual": "diagram",
+          "text": "The sorter's maximum",
+          "diagram": {
+            "nodes": [
+              "1.5 metres a second",
+              "÷ 0.5 metres apart",
+              "× 3,600 seconds",
+              "= 10,800 an hour"
+            ],
+            "caption": "Speed ÷ spacing × 3,600"
+          }
+        },
+        {
+          "say": "Each line only needs five thousand. So the sorter runs less than half full. That isn't waste. That's space for the busy minutes, because parcels never arrive evenly.",
+          "visual": "machine",
+          "shot": "back",
+          "text": "Half empty on purpose",
+          "stat": {
+            "big": "46%",
+            "small": "of places used"
+          }
+        },
+        {
+          "say": "Bigger hubs often use a loop instead. It runs faster, and a parcel that misses its chute simply goes round again. One maker quotes up to forty-five thousand an hour. But it needs far more floor, and a much bigger budget.",
+          "visual": "table",
+          "text": "Linear or loop?",
+          "table": {
+            "columns": [
+              "",
+              "Linear belt",
+              "Loop cross-belt"
+            ],
+            "rows": [
+              [
+                "Shape",
+                "Straight line",
+                "Closed loop"
+              ],
+              [
+                "Top speed",
+                "1.5 m/s",
+                "2.5 m/s"
+              ],
+              [
+                "Maker's maximum",
+                "10,800 an hour",
+                "45,000 an hour"
+              ],
+              [
+                "Missed its chute?",
+                "Needs a return belt",
+                "Goes round again"
+              ],
+              [
+                "Best for",
+                "Smaller sites",
+                "Large hubs"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Step 5: out of the door",
+      "beats": [
+        {
+          "say": "Each chute fills a roll cage, and each cage belongs to one route. When it's full, it's closed, labelled, and moved to its door.",
+          "visual": "machine",
+          "shot": "cages",
+          "text": "One cage, one route"
+        },
+        {
+          "say": "Here, flat robots carry the cages. In many warehouses, people push them. Either way, the order matters. The last stop goes in first, so the first stop is at the door.",
+          "visual": "machine",
+          "shot": "load",
+          "text": "Into the truck"
+        },
+        {
+          "say": "And then our parcel is gone. In this building it never went to a shelf. A sorting warehouse doesn't store anything. If parcels are standing still, something is wrong.",
+          "visual": "machine",
+          "shot": "intruck",
+          "text": "Gone again"
+        },
+        {
+          "say": "Behind all of this is one control system. It takes the scan, looks up the route, picks the chute, fires the belts, and updates the tracking page. And it does that almost three times every second.",
+          "visual": "diagram",
+          "text": "The brain behind it",
+          "diagram": {
+            "nodes": [
+              "Scan",
+              "Look up the route",
+              "Choose the chute",
+              "Fire the belts",
+              "Tell the customer"
+            ],
+            "caption": "This happens for every parcel, about 3 times a second"
+          }
+        }
+      ]
+    },
+    {
+      "title": "What a busy hour looks like",
+      "beats": [
+        {
+          "say": "Parcels don't arrive evenly. Shops hand them over in the evening, so many trucks reach the building at almost the same time. For a few hours everything is full, and then it goes quiet again.",
+          "visual": "machine",
+          "shot": "truck",
+          "text": "Trucks come in waves",
+          "at": 14.0
+        },
+        {
+          "say": "Let's put numbers on that. Say parcels come in at seven thousand an hour for just fifteen minutes. This line can take six thousand. So after a quarter of an hour, two hundred and fifty parcels are waiting.",
+          "visual": "diagram",
+          "text": "A 15-minute rush",
+          "diagram": {
+            "nodes": [
+              "7,000 an hour arrive",
+              "Line takes 6,000",
+              "15 minutes pass",
+              "250 parcels wait"
+            ],
+            "caption": "(7,000 − 6,000) ÷ 4 = 250"
+          }
+        },
+        {
+          "say": "They wait in the trucks and on this collector belt. And they don't disappear when the rush ends. The line first has to catch up.",
+          "visual": "machine",
+          "shot": "merge",
+          "text": "The queue",
+          "at": 9.0,
+          "stat": {
+            "big": "250",
+            "small": "parcels waiting"
+          }
+        },
+        {
+          "say": "When the flow drops back to five thousand, the line has one thousand an hour to spare. Two hundred and fifty parcels, at a thousand an hour, takes another fifteen minutes. So a short rush costs you double.",
+          "visual": "diagram",
+          "text": "Catching up",
+          "diagram": {
+            "nodes": [
+              "Rush ends",
+              "5,000 an hour arrive",
+              "Line takes 6,000",
+              "15 more minutes"
+            ],
+            "caption": "250 ÷ 1,000 spare an hour = 15 minutes"
+          }
+        },
+        {
+          "say": "That's why spare capacity matters so much. It isn't there to look good in a brochure. It decides how fast you recover, and whether the last truck leaves on time.",
+          "visual": "nexo",
+          "shot": "nexo_dock",
+          "text": "Spare capacity is time"
+        }
+      ]
+    },
+    {
+      "title": "What goes wrong, and the fix",
+      "beats": [
+        {
+          "say": "Real days aren't this tidy. Long parcels turn sideways. Straps and loose tape catch on edges. Most jams start here, at the front, where parcels still touch each other.",
+          "visual": "machine",
+          "shot": "pile",
+          "text": "Jams start here",
+          "at": -3.0
+        },
+        {
+          "say": "So every line has a plan for its problems. Too long or too heavy, it leaves before the sorter. Two stuck together, somebody separates them. No code, it goes to a checking desk. And if a chute is full, the parcel runs on to the end and comes back later.",
+          "visual": "table",
+          "text": "Four everyday problems",
+          "table": {
+            "columns": [
+              "Problem",
+              "What the line does"
+            ],
+            "rows": [
+              [
+                "Too long or too heavy",
+                "Leaves before the sorter"
+              ],
+              [
+                "Two parcels together",
+                "Separated by hand"
+              ],
+              [
+                "Code can't be read",
+                "Goes to a checking desk"
+              ],
+              [
+                "Chute is full",
+                "Runs on to the end"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "That last one is easy to forget. The sorter can be perfect, but if nobody swaps a full cage, the chute backs up. Then good parcels start going round for a second time.",
+          "visual": "machine",
+          "shot": "slide",
+          "text": "The full cage problem",
+          "at": 3.5
+        },
+        {
+          "say": "So here's a tip you can use tomorrow. Count how many parcels get scanned twice. Every second trip takes a place on the sorter that a new parcel could have used.",
+          "visual": "callout",
+          "text": "Look for the second trip",
+          "callout": {
+            "title": "Look for the second trip",
+            "body": "Count how many parcels pass the scanner twice. Every second trip uses up a place on the sorter."
+          }
+        }
+      ]
+    },
+    {
+      "title": "The slowest machine decides",
+      "beats": [
+        {
+          "say": "Now the question from the start. Which machine decides how fast this line really is? Take a guess before you see the table. Most people say the sorter.",
+          "visual": "nexo",
+          "shot": "nexo_sort",
+          "text": "Which one is slowest?"
+        },
+        {
+          "say": "It's the unloading. Five doors give six thousand an hour. The singulator can do ten thousand, the DWS seventy-two hundred, and the sorter ten thousand eight hundred. So the whole line can never do more than six thousand.",
+          "visual": "table",
+          "text": "One line, four limits",
+          "table": {
+            "columns": [
+              "Machine",
+              "Maximum an hour",
+              "We need"
+            ],
+            "rows": [
+              [
+                "5 unloading doors",
+                "6,000",
+                "5,000"
+              ],
+              [
+                "Singulator",
+                "10,000",
+                "5,000"
+              ],
+              [
+                "DWS station",
+                "7,200",
+                "5,000"
+              ],
+              [
+                "Linear belt sorter",
+                "10,800",
+                "5,000"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "The most exciting machine in the building isn't the limit. The limit is a person, a belt, and a truck full of boxes.",
+          "visual": "machine",
+          "shot": "doors",
+          "text": "The slowest link",
+          "at": 30.0,
+          "stat": {
+            "big": "6,000",
+            "small": "is the line's real maximum"
+          }
+        },
+        {
+          "say": "This is the expensive mistake. If you buy a sorter that's four times faster, this line gets exactly zero parcels faster. You've only bought a bigger empty space.",
+          "visual": "callout",
+          "text": "The expensive mistake",
+          "callout": {
+            "title": "The expensive mistake",
+            "body": "A faster sorter adds zero parcels when the trucks can't be emptied any faster."
+          }
+        },
+        {
+          "say": "And it gets worse. If one door stops, four doors give only forty-eight hundred. That's already less than the five thousand we need. So the cheapest upgrade isn't a new sorter. It's a sixth door.",
+          "visual": "table",
+          "text": "One door stops",
+          "table": {
+            "columns": [
+              "Doors working",
+              "Maximum an hour",
+              "Enough?"
+            ],
+            "rows": [
+              [
+                "6 doors",
+                "7,200",
+                "Yes"
+              ],
+              [
+                "5 doors",
+                "6,000",
+                "Yes"
+              ],
+              [
+                "4 doors",
+                "4,800",
+                "No"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "It's also why there are two lines. If one stops completely, the other can still move up to six thousand an hour. One huge line would give you nothing.",
+          "visual": "machine",
+          "shot": "two",
+          "text": "Why two lines",
+          "at": 20.0,
+          "stat": {
+            "big": "60%",
+            "small": "still moving on one line"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Can a robot unload the truck?",
+      "beats": [
+        {
+          "say": "So why not give the slowest step to a robot? People are working on exactly that. The hard part is that every wall of boxes is different, and one wrong pull brings the whole wall down.",
+          "visual": "machine",
+          "shot": "stack",
+          "text": "The hardest job",
+          "at": 10.0
+        },
+        {
+          "say": "There's a step in between. One maker sells an unloading machine with an operator, and lists up to three thousand parcels an hour. Fully robotic unloaders exist as well, but ask for a test with your own parcels before you believe any number.",
+          "visual": "table",
+          "text": "Three ways to empty a truck",
+          "table": {
+            "columns": [
+              "Method",
+              "Parcels an hour"
+            ],
+            "rows": [
+              [
+                "Person + conveyor",
+                "Up to 1,200"
+              ],
+              [
+                "Machine with an operator",
+                "Up to 3,000"
+              ],
+              [
+                "Fully robotic",
+                "Ask for a test"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "In our building, two of those machines would do the work of five doors. Same sorter, same scanner, same floor. That's what happens when you fix the right step.",
+          "visual": "machine",
+          "shot": "boom",
+          "text": "What it would change",
+          "at": 11.0,
+          "stat": {
+            "big": "2 × 3,000",
+            "small": "= the same 6,000 an hour"
+          }
+        }
+      ]
+    },
+    {
+      "title": "How real warehouses compare",
+      "beats": [
+        {
+          "say": "So is ten thousand an hour realistic? Yes. DPD's new depot in Kaiserslautern lists fifty-five hundred. A PostNord terminal in Sweden lists eleven thousand two hundred and fifty. DPD in Hamm says thirty thousand. And a Hermes hub in the UK, more than sixty thousand.",
+          "visual": "table",
+          "text": "Published capacity",
+          "table": {
+            "columns": [
+              "Site",
+              "Parcels an hour"
+            ],
+            "rows": [
+              [
+                "DPD Kaiserslautern",
+                "5,500"
+              ],
+              [
+                "PostNord terminal, Sweden",
+                "11,250"
+              ],
+              [
+                "DPD Hamm, Germany",
+                "30,000"
+              ],
+              [
+                "Hermes hub, UK",
+                "60,000+"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "The big ones aren't magic. They use the same five steps, with more doors, more lines, and usually loop sorters. These are published maximums though, not what happens on a quiet Tuesday.",
+          "visual": "machine",
+          "shot": "fly",
+          "text": "Same steps, more lines"
+        }
+      ]
+    },
+    {
+      "title": "Size your own line",
+      "beats": [
+        {
+          "say": "Now let's use this for your own building. You need four numbers, and you can collect them all in one afternoon.",
+          "visual": "nexo",
+          "shot": "nexo_load",
+          "text": "Now do it yourself"
+        },
+        {
+          "say": "First, parcels in your busiest hour, not the average. Second, how many doors you can empty at once. Third, the maximum of each machine. And fourth, which one stops most often.",
+          "visual": "diagram",
+          "text": "Four numbers",
+          "diagram": {
+            "nodes": [
+              "Parcels in your busiest hour",
+              "Doors and people unloading",
+              "Maximum of each machine",
+              "What stops most often"
+            ],
+            "caption": "Use the busiest hour, not the average"
+          }
+        },
+        {
+          "say": "Write down each machine's maximum. Take about eighty percent of it, because no machine runs perfectly all day. Then find the smallest number. That's your real line speed, whatever the brochure says.",
+          "visual": "diagram",
+          "text": "The calculation",
+          "diagram": {
+            "nodes": [
+              "Write each maximum",
+              "Take 80 percent",
+              "Find the smallest",
+              "Compare with your peak"
+            ],
+            "caption": "The smallest number is your line"
+          }
+        },
+        {
+          "say": "Try it on our own building. Eighty percent of six thousand is forty-eight hundred. We need five thousand. So on paper this line was fine, but on a real day it needs that sixth door.",
+          "visual": "table",
+          "text": "Our building fails",
+          "table": {
+            "columns": [
+              "Unloading doors",
+              "80% of maximum",
+              "Peak: 5,000"
+            ],
+            "rows": [
+              [
+                "5 doors",
+                "4,800",
+                "No"
+              ],
+              [
+                "6 doors",
+                "5,760",
+                "Yes"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Or let AI do the maths. Paste this prompt with your own numbers. It finds the slowest step, shows what happens when one machine stops, and tells you what to fix first. The full text is free in the description.",
+          "visual": "screen",
+          "text": "Free line calculator",
+          "screen": {
+            "app": "AI assistant",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Act as a parcel hub engineer. Find the slowest step in my line. Busiest hour: 5,000 parcels. 5 doors at 1,200 an hour..."
+              },
+              {
+                "do": "output",
+                "text": "Slowest step: unloading. Maximum 5 x 1,200 = 6,000 an hour. Realistic: 4,800."
+              },
+              {
+                "do": "output",
+                "text": "Your busiest hour is 5,000, so you are 200 an hour short."
+              },
+              {
+                "do": "output",
+                "text": "Fix first: a sixth door gives 5,760 an hour. Do this before you change the sorter."
+              }
+            ]
+          }
+        },
+        {
+          "say": "One rule though. Always make it show every calculation, and always check the maximums with your supplier, using your own parcels. Soft bags and odd shapes change everything.",
+          "visual": "callout",
+          "text": "Always check the answer",
+          "callout": {
+            "title": "Always check the answer",
+            "body": "AI can get sums wrong. Ask it to show each calculation, and confirm every maximum with the supplier."
+          }
+        }
+      ]
+    },
+    {
+      "title": "What to watch next",
+      "beats": [
+        {
+          "say": "So that's the whole journey. Unload, separate, measure, sort, load. Five steps, one building, and one slowest machine that sets the speed for all the others.",
+          "visual": "machine",
+          "shot": "map",
+          "text": "Truck to truck",
+          "at": 12.0
+        },
+        {
+          "say": "Now that you know how the machines connect, watch the sorter up close. My short video on this exact belt is linked in the description, and it shows how it reaches ten thousand eight hundred an hour.",
+          "visual": "machine",
+          "shot": "track",
+          "text": "The sorter, up close"
+        },
+        {
+          "say": "And tell me in the comments. Which machine in this building should I take apart next?",
+          "visual": "nexo",
+          "shot": "nexo_sing",
+          "text": "Which machine next?"
+        }
+      ]
+    }
+  ],
+  "next_video_hint": {
+    "title": "This belt sorts up to 10,800 parcels an hour",
+    "youtube_id": "BgGYdrpH3kE",
+    "playlist": null
+  },
+  "description": "Follow one parcel through a sorting warehouse in 3D: telescopic conveyors, a singulator, a DWS station that measures, weighs and scans, a linear belt sorter, and the cages that go back into the trucks. Then find out which machine really limits the line, and size your own with a free calculator prompt. The warehouse is an original, simplified model and not a real site or any maker's product. Figures are makers' published maximums.",
+  "tags": [
+    "parcel sorting warehouse",
+    "warehouse automation",
+    "parcel sorting machine",
+    "linear belt sorter",
+    "parcel singulator",
+    "DWS system",
+    "telescopic conveyor",
+    "cross belt sorter",
+    "logistics automation",
+    "how parcel sorting works"
+  ],
+  "comment_question": "Which machine in this building should I take apart next?",
+  "sources": [
+    "https://hoj.net/pages/telescopic-conveyor",
+    "https://www.koerber.com/en/insights-and-events/supply-chain-insights/truck-unloader-types",
+    "https://www.wayzim.com/en/product/overview/DWS",
+    "https://www.wayzim.com/en/product/overview/5-sided-Barcode-Scanning-Tunnel",
+    "https://www.wayzim.com/en/product/overview/Cross-Belt-Sorter",
+    "https://www.beumergroup.com/app/uploads/2019/03/BEUMER-PostNord-Case-Study.pdf",
+    "https://www.beumergroup.com/app/uploads/2021/06/Automation-solutions-for-cep-hubs-and-distribution-centres.pdf",
+    "https://www.parcelandpostaltechnologyinternational.com/news/construction-development/dpd-germany-opens-parcel-sorting-center-in-kaiserslautern.html",
+    "https://www.parcelandpostaltechnologyinternational.com/news/construction-development/operations-begin-at-dpds-largest-parcel-sorting-center-in-germany.html"
+  ],
+  "trailer": {
+    "title": "This warehouse sorts 10,000 parcels an hour",
+    "topic": "how the machines in a parcel warehouse connect",
+    "scene": "hub",
+    "lead_in": 0.3,
+    "comment_keyword": "HUB",
+    "beats": [
+      {
+        "say": "Stop blaming the sorter. It's almost never the slowest machine.",
+        "visual": "closeup",
+        "shot": "divert",
+        "text": "Not the slowest",
+        "sfx": "bass"
+      },
+      {
+        "say": "This model warehouse moves ten thousand parcels an hour.",
+        "visual": "closeup",
+        "shot": "hero",
+        "text": "10,000 an hour",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "Telescopic conveyors reach right into the trucks.",
+        "visual": "closeup",
+        "shot": "boom",
+        "text": "1. Unload",
+        "sfx": "pop"
+      },
+      {
+        "say": "A grid of small belts pulls the pile apart.",
+        "visual": "closeup",
+        "shot": "matrix",
+        "text": "2. Separate",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "One station measures, weighs and scans.",
+        "visual": "closeup",
+        "shot": "dws",
+        "text": "3. Measure",
+        "sfx": "ding"
+      },
+      {
+        "say": "Then the sorter sends each parcel to its chute.",
+        "visual": "closeup",
+        "shot": "track",
+        "text": "4. Sort",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "And cages roll into the next truck.",
+        "visual": "closeup",
+        "shot": "load",
+        "text": "5. Load",
+        "sfx": "pop"
+      },
+      {
+        "say": "The slowest? Unloading. Twelve hundred an hour per door.",
+        "visual": "overlay",
+        "shot": "stack",
+        "text": "1,200 per door",
+        "sfx": "bass"
+      },
+      {
+        "say": "So a faster sorter adds nothing. A sixth door does.",
+        "visual": "compare",
+        "shot": "nexo_dock",
+        "text": "Fix the slowest",
+        "sfx": "whoosh",
+        "compare": {
+          "left_label": "Faster sorter",
+          "left": "Still 6,000 an hour",
+          "right_label": "Sixth door",
+          "right": "7,200 an hour"
+        }
+      },
+      {
+        "say": "Copy the free line calculator in the description. Comment HUB for the next machine.",
+        "visual": "closeup",
+        "shot": "nexo_sort",
+        "text": "Comment HUB",
+        "sfx": "ding",
+        "end": true
+      }
+    ],
+    "asset": {
+      "kind": "prompt",
+      "title": "Parcel line calculator prompt",
+      "text": "Act as a parcel hub engineer. Find the slowest step in my line and tell me what to fix first.\n\nMy numbers\n- Parcels in my busiest hour: [number]\n- Unloading: [number] doors, [number] parcels an hour per door\n- Separating: [singulator or by hand], [number] an hour\n- Measuring, weighing, scanning: [number] an hour, read rate [%]\n- Sorting: line speed [m/s], spacing between parcels [m], places filled [%]\n- Loading: [number] chutes, [number] doors\n- What stops most often: [machine], [minutes a day]\n\nDo this\n1) Work out the maximum of each step. For the sorter use: speed / spacing x 3600.\n2) Take 80 percent of each maximum as the realistic figure, unless I give a measured one.\n3) Show a table: step, maximum, realistic figure, my peak, spare capacity in percent.\n4) Name the slowest step. It sets the speed of the whole line.\n5) Show what happens to the line if one door, one scanner or one full line stops.\n6) Work out how many parcels an hour will not be read, from the read rate.\n7) List the 3 cheapest changes that raise the slowest step, before any new sorter.\n8) List 8 questions I must ask a supplier, including a test with my own parcels.\n\nShow every calculation, and mark every number you assumed."
+    },
+    "comment_question": "Which machine should I take apart next?",
+    "description": "A 3D look at how the machines in a parcel sorting warehouse connect, and why the sorter is usually not the slowest one. Original, simplified model with makers' published maximum figures.",
+    "tags": [
+      "parcel sorting",
+      "warehouse automation",
+      "logistics automation",
+      "sorting machine",
+      "singulator",
+      "conveyor system"
+    ]
+  }
+}

@@ -12,6 +12,7 @@ from agent import engine as E
 from agent.overlays import CHARCOAL, CYAN, GREEN, NAVY, RED, WHITE, YELLOW, _wrap
 
 W, H = 1920, 1080
+VISUALS_3D = ("nexo", "machine")  # drawn on top of a Blender frame, everything else is fully 2D
 SUB = (0.62, 0.68, 0.78)
 
 
@@ -197,7 +198,7 @@ def diagram(c, d, lt, dur, a):
     bw = min(300, (W - 260 - (n - 1) * 70) / n)
     gap = (W - 200 - n * bw) / max(1, n - 1) if n > 1 else 0
     y, bh = 430, 190
-    each = max(0.5, (dur - 1.0) / n)
+    each = max(0.5, (dur - 1.0) / (n + 1))  # one slot more than boxes, so the caption can be read
     for i, name in enumerate(nodes):
         x = 100 + i * (bw + gap)
         p = ez((lt - 0.3 - i * each) / 0.35)
@@ -229,8 +230,9 @@ def diagram(c, d, lt, dur, a):
         box(c, -bw / 2 + 20, -bh / 2 + 20, 56, 56, 14, CYAN if i % 2 == 0 else YELLOW, a * p)
         say(c, str(i + 1), -bw / 2 + 48, -bh / 2 + 60, 34, NAVY, a * p, align="center")
         lines = _wrap(c, name, 34, bw - 40)[:3]
+        size, step = (34, 42) if len(lines) < 3 else (29, 35)  # three lines must stay inside the box
         for j, ln in enumerate(lines):
-            say(c, ln, 0, 10 + j * 42, 34, WHITE, a * p, align="center")
+            say(c, ln, 0, 12 + j * step, size, WHITE, a * p, align="center")
         c.restore()
     if d.get("caption"):
         p = ez((lt - 0.3 - n * each) / 0.4)
@@ -308,6 +310,31 @@ def nexo_label(c, text, lt, a):
     c.restore()
 
 
+def machine(c, b, lt, a):
+    """Over a full-screen 3D machine: the beat's text top left and, if given, one big number with its unit."""
+    if b.get("text"):
+        k = ez(lt / 0.3)
+        c.select_font_face(E.FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+        c.set_font_size(50)
+        w = c.text_extents(b["text"].upper()).x_advance
+        x = 80 - (1 - k) * 60
+        box(c, x, 56, w + 80, 92, 20, NAVY, 0.88 * a * k, YELLOW, 4)
+        say(c, b["text"].upper(), x + 40, 120, 50, WHITE, a * k)
+    st = b.get("stat") or {}
+    if st.get("big"):
+        k = ez((lt - 0.5) / 0.35)
+        c.select_font_face(E.FONT, cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+        c.set_font_size(120)
+        w = max(c.text_extents(st["big"]).x_advance, len(st.get("small") or "") * 21) + 90
+        c.save()
+        c.translate(1840 - w / 2, 300)
+        c.scale(1.2 - 0.2 * k, 1.2 - 0.2 * k)
+        box(c, -w / 2, -120, w, 240, 28, NAVY, 0.9 * a * k, CYAN, 5)
+        say(c, st["big"], 0, 18, 120, YELLOW, a * k, align="center")
+        say(c, st.get("small") or "", 0, 84, 38, WHITE, a * k, align="center")
+        c.restore()
+
+
 def chapter_card(c, n, title, lt, a):
     """Lower-third at the start of each chapter."""
     if lt > 3.2:
@@ -329,6 +356,9 @@ def draw(c, seg, t):
     a = 1.0
     if vis == "nexo":
         nexo_label(c, b.get("text"), lt, a)
+        return False
+    if vis == "machine":
+        machine(c, b, lt, a)
         return False
     background(c, t, YELLOW if vis in ("callout", "table") else CYAN)
     if vis == "screen":

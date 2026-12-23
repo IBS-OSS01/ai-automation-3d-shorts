@@ -12,6 +12,10 @@ on:
         description: "Optional ready-made package (chapters of beats), e.g. samples/long_package_example.json"
         required: false
         default: ""
+      review:
+        description: "Review copy only: no YouTube, no history entry. The video goes into a draft release (only repo members see it)"
+        type: boolean
+        default: false
       privacy:
         description: "Optional: private, public or scheduled (blank = scheduled for 11 AM ET)"
         required: false
@@ -109,14 +113,25 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_PRIVACY: ${{ inputs.privacy || vars.YT_PRIVACY }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ !inputs.review && secrets.TELEGRAM_BOT_TOKEN || '' }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           ARGS="--stage finish"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.upload }}" = "false" ]; then
             ARGS="$ARGS --no-upload"
           fi
+          if [ "${{ inputs.review }}" = "true" ]; then ARGS="$ARGS --no-upload"; fi
           python longform.py $ARGS
+      - name: Review copy into a draft release
+        if: inputs.review
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ffmpeg -y -loglevel error -i output/nexo_longform.mp4 -vf scale=1280:720 -c:v libx264 -preset medium -crf 27 \
+            -c:a aac -b:a 128k -movflags +faststart output/review_720p.mp4
+          gh release create "review-${{ github.run_id }}" --draft --title "Review copy ${{ github.run_id }}" \
+            --notes "Not published. Delete after review." --repo "${{ github.repository }}" \
+            output/review_720p.mp4 output/thumbnail.png output/longform/timeline.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -127,6 +142,7 @@ jobs:
             output/thumbnail.png
           retention-days: 7
       - name: Remember what was made (avoids repeats)
+        if: ${{ !inputs.review }}
         run: |
           git config user.name "nexo-bot"
           git config user.email "nexo-bot@users.noreply.github.com"

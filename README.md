@@ -100,3 +100,9 @@ maker's logo or footage. To post `samples/sorter_linear_belt.json`, run "Daily 3
 that each run at their own speed, angled rollers and a single-file exit. Shots: pile, infeed, eyes, matrix, race, rollers,
 line, nexo, panel. Script: `samples/singulator.json`. A new machine subclasses `SorterWorld` and sets `shots`, `nexo`,
 `sim_time`, `run` and `view`.
+
+`"scene": "hub"` (`agent/hub3d.py`) joins the machines into one parcel warehouse with two lines: trucks, telescopic conveyors,
+singulator, DWS station, linear belt sorter, roll cages, trucks. It is made for long videos (`samples/long_parcel_warehouse.json`):
+beats with `"visual": "machine"` show a machine full screen, with an optional big number (`"stat": {"big", "small"}`). Shots are
+listed in `SHOTS`; `"at"` and `"rate"` on a beat move or slow the simulation. To make a copy for checking, run "Long video" by
+hand with the script and `review` switched on: nothing is uploaded, and the video goes into a draft release.
