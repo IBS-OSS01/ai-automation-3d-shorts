@@ -1,0 +1,917 @@
+{
+  "pillar": "B",
+  "topic": "ChatGPT vs Gemini vs Claude for everyday office work: emails, documents, spreadsheets, summaries, research and app connections, from documented features only, plus a same-prompt test",
+  "titles": [
+    "ChatGPT vs Gemini vs Claude for Everyday Office Work",
+    "Which AI Assistant Is Best for Your Job? (Honest Guide)",
+    "ChatGPT, Gemini or Claude? Pick the Right One for Work"
+  ],
+  "thumbnail": {
+    "words": "WHICH AI FOR WORK?",
+    "accent": "yellow",
+    "layout": "Three chat bubbles labelled CHATGPT, GEMINI, CLAUDE on #0B0F19 around Nexo holding a laptop. Big yellow WHICH AI FOR WORK?"
+  },
+  "featured_tool": "ChatGPT",
+  "asset": {
+    "kind": "checklist",
+    "title": "Same-prompt test sheet",
+    "text": "SAME-PROMPT TEST SHEET (run each prompt in ChatGPT, Gemini and Claude, score 1-5)\n1) EMAIL: \"Reply to this customer email in under 100 words, warm and clear: [paste, names removed]\"\n2) DOCUMENT: \"Turn these notes into a one-page proposal with headings: [paste notes]\"\n3) SPREADSHEET: upload a small sample sheet (no private data): \"What are the 3 biggest changes month to month? Show the numbers.\"\n4) SUMMARY: upload a 10-page PDF: \"Summarise in 5 bullets, then list 3 questions I should ask.\"\n5) RESEARCH: \"What should a small [business type] know about [topic]? Give sources.\" (then check the sources)\n6) YOUR OWN TASK: the job you do most every week.\n\nSCORE: Accuracy / Tone / Format / Speed to a usable answer. Also note: does it connect to the apps you use (Google Workspace, Microsoft 365), and which plan you'd need."
+  },
+  "comment_question": "Which AI assistant do you use most at work, and for what?",
+  "description": "ChatGPT vs Gemini vs Claude for everyday office work, compared honestly using each company's own feature pages: emails, documents, spreadsheets, PDFs, research, and how each connects to Google Workspace or Microsoft 365. No made-up benchmark scores, just a clear way to choose, plus a free same-prompt test sheet so you can decide with your own tasks.",
+  "tags": [
+    "ChatGPT vs Gemini",
+    "ChatGPT vs Claude",
+    "Gemini vs Claude",
+    "best AI assistant for work",
+    "AI for office work",
+    "AI productivity",
+    "Gemini in Google Workspace",
+    "Claude vs ChatGPT 2027"
+  ],
+  "sources": [
+    "https://openai.com/chatgpt/pricing/",
+    "https://gemini.google/subscriptions/",
+    "https://www.anthropic.com/pricing"
+  ],
+  "chapters": [
+    {
+      "title": "Three assistants, three strengths",
+      "beats": [
+        {
+          "say": "Three AI assistants, each built for different work. Let's find yours.",
+          "visual": "nexo",
+          "text": "WHICH ONE FOR YOU?"
+        },
+        {
+          "say": "ChatGPT, Gemini and Claude can all write emails, summarise documents, analyse data and answer questions. For simple tasks, any of them will do a good job. The real differences are in what they connect to, how they organise your work, and how they feel to use every day.",
+          "visual": "callout",
+          "text": "SAME BASICS",
+          "callout": {
+            "title": "Where they differ",
+            "body": "All three write, summarise and analyse. They differ in connections, organisation and feel."
+          }
+        },
+        {
+          "say": "How I compared them: using each company's own feature and pricing pages as of this video, plus a test you can run yourself. No invented benchmark scores. These tools update constantly, so check the official pages linked in the description before you pay.",
+          "visual": "nexo",
+          "text": "HOW I COMPARED",
+          "callout": {
+            "title": "Official pages only",
+            "body": "Each company's own pages, plus a test you run yourself. No invented scores."
+          }
+        },
+        {
+          "say": "We'll compare six everyday jobs: emails, documents, spreadsheets, long PDFs, research, and how each fits into the office apps you already use. Then I'll give you a ten-minute test to settle it with your own work.",
+          "visual": "diagram",
+          "text": "6 EVERYDAY JOBS",
+          "diagram": {
+            "nodes": [
+              "Emails",
+              "Documents",
+              "Spreadsheets",
+              "Long PDFs",
+              "Research",
+              "Your apps"
+            ],
+            "caption": "What we compare"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The quick answer",
+      "beats": [
+        {
+          "say": "Here's the quick answer. If your work lives in Gmail, Docs and Sheets, Gemini is built into Google Workspace on supported plans. If you want the biggest ecosystem of add-ons and custom GPTs, ChatGPT. If you work with long documents and careful writing, many people like Claude.",
+          "visual": "table",
+          "text": "THE QUICK ANSWER",
+          "table": {
+            "columns": [
+              "If you...",
+              "Look at"
+            ],
+            "rows": [
+              [
+                "Live in Google Workspace",
+                "Gemini"
+              ],
+              [
+                "Want add-ons, custom GPTs",
+                "ChatGPT"
+              ],
+              [
+                "Work with long docs, careful writing",
+                "Claude"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "But that's a generalisation, and your work isn't general. So let's go job by job.",
+          "visual": "nexo",
+          "text": "NOW JOB BY JOB",
+          "interrupt": true
+        },
+        {
+          "say": "One thing they all share: on free plans you get limited use of the best models, and paid plans give you more. Work and business plans add admin controls and different data settings, which matters if you handle customer information.",
+          "visual": "callout",
+          "text": "FREE vs PAID vs BUSINESS",
+          "callout": {
+            "title": "All three",
+            "body": "Free plans are limited, paid plans give more, business plans add admin and data controls."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Job 1: emails",
+      "beats": [
+        {
+          "say": "Job one: emails. All three can draft, shorten and rewrite emails well. The difference is where the email lives. If you write in Gmail, Gemini can help right inside Gmail on supported Workspace and Google One plans, so you don't copy and paste.",
+          "visual": "nexo",
+          "text": "JOB 1: EMAILS",
+          "callout": {
+            "title": "Where your email lives",
+            "body": "All three draft emails well. Gemini can work inside Gmail on supported plans."
+          }
+        },
+        {
+          "say": "With ChatGPT or Claude, you typically paste the message in and copy the reply back out, or use a connection to your email if your plan and settings offer one. Here's an example of the same reply request in a chat.",
+          "visual": "screen",
+          "text": "EMAIL IN A CHAT",
+          "screen": {
+            "app": "ChatGPT",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Reply in under 100 words, warm and clear: customer asks if we can deliver on Saturday."
+              },
+              {
+                "do": "output",
+                "text": "Hi! Yes, we can deliver this Saturday between 9 and 12. Shall I book you in?"
+              }
+            ]
+          }
+        },
+        {
+          "say": "So for emails: the quality of drafts is close for everyday messages. The deciding factor is convenience. Inside your inbox beats copy and paste, if you write a lot of emails.",
+          "visual": "table",
+          "text": "EMAILS: VERDICT",
+          "table": {
+            "columns": [
+              "Assistant",
+              "Email convenience"
+            ],
+            "rows": [
+              [
+                "Gemini",
+                "Inside Gmail (supported plans)"
+              ],
+              [
+                "ChatGPT",
+                "Chat, or connections"
+              ],
+              [
+                "Claude",
+                "Chat, or connections"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Whatever you use, remove customer names before pasting. The draft is just as good without them, and you put the name back in yourself when you send it.",
+          "visual": "nexo",
+          "text": "REMOVE NAMES FIRST"
+        }
+      ]
+    },
+    {
+      "title": "Job 2: documents",
+      "beats": [
+        {
+          "say": "Job two: documents, like proposals, reports and policies. All three can turn notes into a structured document. ChatGPT has a canvas mode for editing a document side by side. Claude can create documents and other outputs in a side panel. Gemini works inside Google Docs on supported plans.",
+          "visual": "callout",
+          "text": "JOB 2: DOCUMENTS",
+          "callout": {
+            "title": "Side-by-side editing",
+            "body": "ChatGPT canvas, Claude's side panel, Gemini inside Google Docs (supported plans)."
+          }
+        },
+        {
+          "say": "Here's the test prompt from the sheet: turn these notes into a one-page proposal with headings. Run it in each one. Look at the structure, the tone, and whether it added anything you didn't say.",
+          "visual": "screen",
+          "text": "THE PROPOSAL TEST",
+          "screen": {
+            "app": "Claude",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Turn these notes into a one-page proposal with headings: [notes]"
+              },
+              {
+                "do": "output",
+                "text": "PROPOSAL: Website refresh for Riverside Bakery. 1. The goal. 2. What we'll do. 3. Timeline. 4. Price."
+              }
+            ]
+          }
+        },
+        {
+          "say": "Microsoft 365 users, there's news here too. Microsoft's own Copilot is built into its apps, and Anthropic has announced Claude for Microsoft 365 for Word, Excel and PowerPoint on some plans. Check what your company's plan includes.",
+          "visual": "table",
+          "text": "MICROSOFT 365 USERS",
+          "table": {
+            "columns": [
+              "If you use",
+              "Check"
+            ],
+            "rows": [
+              [
+                "Word, Excel, PowerPoint",
+                "Copilot in your plan"
+              ],
+              [
+                "Claude",
+                "Claude for Microsoft 365"
+              ],
+              [
+                "Google Docs",
+                "Gemini in Workspace"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "The best document assistant is often the one that lives where your documents already live. Every copy and paste you skip is time back and one less chance to make a mistake.",
+          "visual": "nexo",
+          "text": "WORK WHERE YOUR DOCS LIVE",
+          "interrupt": true
+        }
+      ]
+    },
+    {
+      "title": "Job 3: spreadsheets",
+      "beats": [
+        {
+          "say": "Job three: spreadsheets. All three can read an uploaded spreadsheet and answer questions about it, like what changed, what's highest, or what's unusual. ChatGPT can run analysis on uploaded files. Claude can analyse uploaded data too. Gemini can help inside Google Sheets on supported plans.",
+          "visual": "callout",
+          "text": "JOB 3: SPREADSHEETS",
+          "callout": {
+            "title": "Ask your data questions",
+            "body": "All three can analyse an uploaded sheet. Gemini also works inside Google Sheets (supported plans)."
+          }
+        },
+        {
+          "say": "Here's the test. Upload a small sample sheet, with no private data, and ask: what are the three biggest changes month to month, show the numbers. Then check the numbers yourself against the sheet.",
+          "visual": "screen",
+          "text": "THE SPREADSHEET TEST",
+          "screen": {
+            "app": "ChatGPT",
+            "steps": [
+              {
+                "do": "type",
+                "text": "[sales_sample.xlsx] What are the 3 biggest changes month to month? Show the numbers."
+              },
+              {
+                "do": "output",
+                "text": "1) March sales +32% (from $4,100 to $5,410). 2) Returns doubled in May (12 to 24)."
+              }
+            ]
+          }
+        },
+        {
+          "say": "Here's the rule with numbers: always check them. AI can misread a column or round something oddly. Verify before you put it in a report.",
+          "visual": "nexo",
+          "text": "ALWAYS CHECK NUMBERS",
+          "interrupt": true
+        },
+        {
+          "say": "Here's what asking for the working looks like. You ask how it got the thirty-two percent, and it shows the two cells and the calculation. Now checking takes five seconds instead of five minutes.",
+          "visual": "screen",
+          "text": "SHOW THE WORKING",
+          "screen": {
+            "app": "ChatGPT",
+            "steps": [
+              {
+                "do": "type",
+                "text": "How did you get +32% for March?"
+              },
+              {
+                "do": "output",
+                "text": "March $5,410 (cell C4) vs February $4,100 (cell C3): (5,410 - 4,100) / 4,100 = 32%"
+              }
+            ]
+          }
+        },
+        {
+          "say": "For serious spreadsheet work, the winner is the one whose numbers you can verify fastest. Ask it to show the exact cells or the calculation it used. Then you can check it in seconds.",
+          "visual": "callout",
+          "text": "ASK FOR THE WORKING",
+          "callout": {
+            "title": "Verify fast",
+            "body": "Ask it to show the cells or calculation it used, so you can check in seconds."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Job 4: long PDFs",
+      "beats": [
+        {
+          "say": "Job four: long documents. Contracts, reports, manuals, the forty-page PDF nobody wants to read. All three can take uploaded files, and how much they can read at once depends on the model and your plan, so check each help page for file limits.",
+          "visual": "nexo",
+          "text": "JOB 4: LONG PDFs",
+          "callout": {
+            "title": "Upload and ask",
+            "body": "All three read uploaded PDFs. How much at once depends on the model and plan."
+          }
+        },
+        {
+          "say": "The test: upload a ten-page PDF and ask for five bullets, then three questions you should ask. The questions are the clever part. They show whether the assistant really understood the document.",
+          "visual": "screen",
+          "text": "THE PDF TEST",
+          "screen": {
+            "app": "Claude",
+            "steps": [
+              {
+                "do": "type",
+                "text": "[supplier_terms.pdf] Summarise in 5 bullets, then 3 questions I should ask."
+              },
+              {
+                "do": "output",
+                "text": "Questions: 1) Who pays return shipping? 2) What happens after the 12-month term? 3) Can prices change mid-contract?"
+              }
+            ]
+          }
+        },
+        {
+          "say": "For contracts and anything legal, use the summary to know what to look at, then read those parts yourself or ask a professional. An AI summary is a map, not a lawyer.",
+          "visual": "callout",
+          "text": "A MAP, NOT A LAWYER",
+          "callout": {
+            "title": "Contracts",
+            "body": "Use AI to find what matters, then read it yourself or ask a professional."
+          }
+        },
+        {
+          "say": "And remember, Google's NotebookLM is another free option built just for asking questions about your documents, with answers that point to the exact passage. I'll cover it next week.",
+          "visual": "nexo",
+          "text": "NOTEBOOKLM: NEXT WEEK"
+        }
+      ]
+    },
+    {
+      "title": "Job 5: research",
+      "beats": [
+        {
+          "say": "Job five: research. All three can search the web and give answers with sources, and each has a deeper research mode that reads many pages and writes a report. Names and limits differ by plan, so check the feature pages.",
+          "visual": "callout",
+          "text": "JOB 5: RESEARCH",
+          "callout": {
+            "title": "Web + deep research",
+            "body": "All three can search with sources, and each has a deeper research mode on some plans."
+          }
+        },
+        {
+          "say": "The test: ask what a small business in your field should know about a topic, and ask for sources. Then click two of the sources. Do they exist, and do they say what the answer claims?",
+          "visual": "screen",
+          "text": "THE RESEARCH TEST",
+          "screen": {
+            "app": "Gemini",
+            "steps": [
+              {
+                "do": "type",
+                "text": "What should a small bakery know about food labelling rules in the UK? Give sources."
+              },
+              {
+                "do": "output",
+                "text": "Key points: allergen labelling, ingredients list... Sources: [links to official guidance]"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Score research on three things: are the sources real and official, does the answer match the sources, and is it up to date. The best research assistant is the one you can verify, not the one that sounds most confident.",
+          "visual": "table",
+          "text": "SCORE RESEARCH",
+          "table": {
+            "columns": [
+              "Check",
+              "Good sign"
+            ],
+            "rows": [
+              [
+                "Sources real?",
+                "Official sites, working links"
+              ],
+              [
+                "Matches sources?",
+                "Same facts"
+              ],
+              [
+                "Up to date?",
+                "Recent dates"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "For anything legal, medical or financial, treat AI research as a starting point, and check with the official source or a professional.",
+          "visual": "nexo",
+          "text": "STARTING POINT ONLY",
+          "interrupt": true
+        }
+      ]
+    },
+    {
+      "title": "Job 6: fitting into your apps",
+      "beats": [
+        {
+          "say": "Job six might be the real decider: how each one fits into the apps you already use. An assistant that lives inside your tools gets used. One that lives in a separate tab gets forgotten.",
+          "visual": "callout",
+          "text": "JOB 6: YOUR APPS",
+          "callout": {
+            "title": "Used beats better",
+            "body": "An assistant inside your tools gets used. A separate tab gets forgotten."
+          }
+        },
+        {
+          "say": "Here's the broad picture from each company's pages. Gemini is woven into Google Workspace on supported plans. ChatGPT offers connections to many apps and its own custom GPTs. Claude offers connectors and integrations, including Microsoft 365 on some plans.",
+          "visual": "table",
+          "text": "APP CONNECTIONS",
+          "table": {
+            "columns": [
+              "Assistant",
+              "Fits best with"
+            ],
+            "rows": [
+              [
+                "Gemini",
+                "Gmail, Docs, Sheets, Drive"
+              ],
+              [
+                "ChatGPT",
+                "Connections + custom GPTs"
+              ],
+              [
+                "Claude",
+                "Connectors, Microsoft 365 (some plans)"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Here's an example of what fitting in looks like. In Google Docs, on a supported plan, you open the Gemini side panel and ask it to summarise the document you're already in. No uploading, no switching tabs.",
+          "visual": "screen",
+          "text": "INSIDE YOUR APP",
+          "screen": {
+            "app": "Google Docs",
+            "steps": [
+              {
+                "do": "click",
+                "target": "Ask Gemini"
+              },
+              {
+                "do": "type",
+                "text": "Summarise this doc in 5 bullets for my manager."
+              },
+              {
+                "do": "output",
+                "text": "1) Q1 sales up 12%. 2) Two new suppliers..."
+              }
+            ]
+          }
+        },
+        {
+          "say": "Before you connect any assistant to your email or files, check what access it asks for, and only connect what you need. If it's a work account, ask whoever manages your IT what's allowed.",
+          "visual": "callout",
+          "text": "CONNECT CAREFULLY",
+          "callout": {
+            "title": "Minimal access",
+            "body": "Check what access it asks for, connect only what you need, and follow your IT rules."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Organising your work",
+      "beats": [
+        {
+          "say": "Here's a difference people overlook: how each one organises your work. All three let you set custom instructions. ChatGPT has projects and custom GPTs. Gemini has Gems. Claude has Projects. They all solve the same problem: not re-explaining yourself every day.",
+          "visual": "nexo",
+          "text": "ORGANISING WORK",
+          "callout": {
+            "title": "Brief it once",
+            "body": "ChatGPT projects and GPTs, Gemini Gems, Claude Projects. All save you re-explaining."
+          }
+        },
+        {
+          "say": "Here's a quick map. If you want a reusable assistant with fixed instructions, use a custom GPT, a Gem, or a Claude Project. If you want a folder of related chats and files, use projects in ChatGPT or Claude.",
+          "visual": "table",
+          "text": "THE MAP",
+          "table": {
+            "columns": [
+              "Want",
+              "ChatGPT",
+              "Gemini",
+              "Claude"
+            ],
+            "rows": [
+              [
+                "Reusable assistant",
+                "Custom GPT",
+                "Gem",
+                "Project"
+              ],
+              [
+                "Folder of chats + files",
+                "Projects",
+                "-",
+                "Projects"
+              ],
+              [
+                "Always-on preferences",
+                "Custom instructions",
+                "Saved info",
+                "Preferences"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "I've made full tutorials on Gems and Claude Projects. They're on our channel if you want to set one up today.",
+          "visual": "nexo",
+          "text": "TUTORIALS ON CHANNEL"
+        }
+      ]
+    },
+    {
+      "title": "Privacy and work accounts",
+      "beats": [
+        {
+          "say": "A quick but important point. All three have settings for chat history and whether your chats can be used to improve models, and business plans usually have different defaults. If you use AI for work, the right account matters as much as the right assistant.",
+          "visual": "callout",
+          "text": "PRIVACY MATTERS",
+          "callout": {
+            "title": "Right account",
+            "body": "Check history and training settings. For work, use a business account where possible."
+          }
+        },
+        {
+          "say": "Here's where to look. ChatGPT: Data controls in settings. Gemini: your Gemini Apps activity setting. Claude: Privacy settings. And on any work account, your company's admin may already control these for you.",
+          "visual": "table",
+          "text": "WHERE TO LOOK",
+          "table": {
+            "columns": [
+              "Assistant",
+              "Setting"
+            ],
+            "rows": [
+              [
+                "ChatGPT",
+                "Settings > Data controls"
+              ],
+              [
+                "Gemini",
+                "Gemini Apps activity"
+              ],
+              [
+                "Claude",
+                "Settings > Privacy"
+              ],
+              [
+                "Work account",
+                "Your admin's rules"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "My full video on five AI privacy mistakes covers this in detail. Worth ten minutes before you put work data into any of them.",
+          "visual": "nexo",
+          "text": "SEE THE PRIVACY VIDEO",
+          "interrupt": true
+        }
+      ]
+    },
+    {
+      "title": "What none of them should do alone",
+      "beats": [
+        {
+          "say": "Whichever you choose, some jobs shouldn't be handed to any AI on its own. Final decisions about people, like hiring or firing. Anything with legal or financial consequences. And sending messages to customers without a human reading them first.",
+          "visual": "callout",
+          "text": "NOT ALONE",
+          "callout": {
+            "title": "Keep a human in charge",
+            "body": "Decisions about people, legal or money matters, and unread messages to customers."
+          }
+        },
+        {
+          "say": "Here's a simple rule for each kind of task. Drafting: let AI go fast. Deciding: you decide. Sending: you read first. Numbers and facts: you verify. That rule works the same in all three assistants.",
+          "visual": "table",
+          "text": "THE SIMPLE RULE",
+          "table": {
+            "columns": [
+              "Task",
+              "Who does it"
+            ],
+            "rows": [
+              [
+                "Drafting",
+                "AI goes fast"
+              ],
+              [
+                "Deciding",
+                "You decide"
+              ],
+              [
+                "Sending",
+                "You read first"
+              ],
+              [
+                "Numbers and facts",
+                "You verify"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "AI makes you faster. It doesn't make you responsible for less. Keep that in mind, and any of these three will serve you well.",
+          "visual": "nexo",
+          "text": "FASTER, STILL RESPONSIBLE",
+          "interrupt": true
+        },
+        {
+          "say": "If you lead a team, write that rule down and share it. It takes two minutes, and it stops the most common and most embarrassing AI mistakes at work before they happen.",
+          "visual": "callout",
+          "text": "SHARE THE RULE",
+          "callout": {
+            "title": "Two-minute team rule",
+            "body": "Write the draft, decide, send, verify rule down and share it with your team."
+          }
+        }
+      ]
+    },
+    {
+      "title": "The ten-minute test",
+      "beats": [
+        {
+          "say": "Now the most useful part. Instead of trusting anyone's ranking, including mine, run the same-prompt test. It takes about ten minutes, and it tells you which assistant is best for your work, not someone else's.",
+          "visual": "nexo",
+          "text": "THE 10-MINUTE TEST",
+          "callout": {
+            "title": "Your work, your answer",
+            "body": "Run the same prompts in all three and score them yourself. Ten minutes."
+          }
+        },
+        {
+          "say": "Here's how it works. Open all three in separate tabs. Paste the same prompt into each. Score the answers. Repeat for the five prompts on the sheet, plus the one task you do most every week.",
+          "visual": "diagram",
+          "text": "HOW TO RUN IT",
+          "diagram": {
+            "nodes": [
+              "Open 3 tabs",
+              "Same prompt",
+              "Score answers",
+              "Repeat x6"
+            ],
+            "caption": "Fair and fast"
+          }
+        },
+        {
+          "say": "Score each answer from one to five on four things. Accuracy: is it right? Tone: does it sound right? Format: is it usable as is? Speed: how quickly did you get a usable answer? Add them up.",
+          "visual": "table",
+          "text": "THE SCORECARD",
+          "table": {
+            "columns": [
+              "",
+              "ChatGPT",
+              "Gemini",
+              "Claude"
+            ],
+            "rows": [
+              [
+                "Accuracy",
+                "",
+                "",
+                ""
+              ],
+              [
+                "Tone",
+                "",
+                "",
+                ""
+              ],
+              [
+                "Format",
+                "",
+                "",
+                ""
+              ],
+              [
+                "Speed to usable",
+                "",
+                "",
+                ""
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Your sixth prompt, the task you do most, counts double. That's the one you'll do a hundred times this year, so it matters far more than any clever demo you'll ever see online.",
+          "visual": "nexo",
+          "text": "YOUR TASK COUNTS DOUBLE"
+        }
+      ]
+    },
+    {
+      "title": "Should you pay for more than one?",
+      "beats": [
+        {
+          "say": "A common question: should I pay for all three? For most people, no. Pick one paid plan that wins your test and fits your apps, and use the free versions of the others for second opinions on important work.",
+          "visual": "callout",
+          "text": "PAY FOR ALL THREE?",
+          "callout": {
+            "title": "Usually not",
+            "body": "Pay for one that wins your test. Use free versions of the others for second opinions."
+          }
+        },
+        {
+          "say": "Here's a simple way to decide. If two are close, choose the one that fits your apps. If one wins your most common task clearly, choose that one. And review your choice every few months, because these tools change fast.",
+          "visual": "table",
+          "text": "HOW TO DECIDE",
+          "table": {
+            "columns": [
+              "If...",
+              "Then"
+            ],
+            "rows": [
+              [
+                "Two are close",
+                "Pick the one that fits your apps"
+              ],
+              [
+                "One wins your main task",
+                "Pick that one"
+              ],
+              [
+                "Every few months",
+                "Re-run the test"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "And watch out for paying twice by accident. If your company already pays for one through Google Workspace or Microsoft 365, check what's included before buying a personal plan. You might already have it.",
+          "visual": "callout",
+          "text": "YOU MIGHT HAVE IT",
+          "callout": {
+            "title": "Check before buying",
+            "body": "Your work plan may already include Gemini, Copilot or another assistant. Check first."
+          }
+        },
+        {
+          "say": "The best assistant is the one you actually open every morning. Pick it, learn its shortcuts, and use it for a month before you judge it.",
+          "visual": "nexo",
+          "text": "THE ONE YOU OPEN"
+        }
+      ]
+    },
+    {
+      "title": "Recap and your test sheet",
+      "beats": [
+        {
+          "say": "Let's recap. Emails: convenience wins, and Gemini lives in Gmail on supported plans. Documents: work where your docs live. Spreadsheets: always verify the numbers. PDFs: a map, not a lawyer. Research: check the sources. Apps: the one inside your tools gets used.",
+          "visual": "table",
+          "text": "THE RECAP",
+          "table": {
+            "columns": [
+              "Job",
+              "Remember"
+            ],
+            "rows": [
+              [
+                "Emails",
+                "Convenience wins"
+              ],
+              [
+                "Documents",
+                "Work where docs live"
+              ],
+              [
+                "Spreadsheets",
+                "Verify numbers"
+              ],
+              [
+                "PDFs",
+                "A map, not a lawyer"
+              ],
+              [
+                "Research",
+                "Check sources"
+              ],
+              [
+                "Apps",
+                "Inside your tools"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "The same-prompt test sheet, with all five test prompts and the scorecard, is free in the description and the pinned comment. Run it this week, and tell me in the comments which one won for you.",
+          "visual": "callout",
+          "text": "TEST SHEET BELOW",
+          "callout": {
+            "title": "Free test sheet",
+            "body": "Five test prompts and the scorecard. In the description and the pinned comment."
+          }
+        },
+        {
+          "say": "No best AI, just the best AI for your work. Ten minutes of testing will tell you which one that is, and on Friday, I'll show you how to answer customer emails faster with an automation.",
+          "visual": "nexo",
+          "text": "BEST FOR YOUR WORK"
+        }
+      ]
+    }
+  ],
+  "trailer": {
+    "title": "ChatGPT, Gemini or Claude for office work?",
+    "featured_tool": "ChatGPT",
+    "asset": {
+      "kind": "workflow",
+      "title": "Same-prompt test sheet",
+      "text": "Run the same 5 prompts in ChatGPT, Gemini and Claude:\n1) Reply to a customer email\n2) Turn notes into a 1-page proposal\n3) Find 3 changes in a sample spreadsheet\n4) Summarise a 10-page PDF in 5 bullets\n5) Your most common weekly task\nScore accuracy, tone, format and speed 1-5. Note which apps it connects to."
+    },
+    "beats": [
+      {
+        "say": "Three AI assistants. Each is built around different work.",
+        "visual": "closeup",
+        "text": "3 AIs, DIFFERENT STRENGTHS",
+        "sfx": "bass"
+      },
+      {
+        "say": "ChatGPT, Gemini and Claude all write, summarise and analyse.",
+        "visual": "wide",
+        "text": "SAME BASICS",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "Live in Google Workspace? Gemini is built into it.",
+        "visual": "point",
+        "text": "1: GOOGLE? GEMINI",
+        "sfx": "pop",
+        "tag": "1",
+        "headline": "Google users"
+      },
+      {
+        "say": "Want projects, custom GPTs and lots of add-ons? ChatGPT.",
+        "visual": "overlay",
+        "text": "2: ADD-ONS: CHATGPT",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "Long documents and careful writing? Many pick Claude.",
+        "visual": "point",
+        "text": "3: LONG DOCS: CLAUDE",
+        "sfx": "pop",
+        "tag": "3",
+        "headline": "Long docs"
+      },
+      {
+        "say": "Don't trust rankings. Run the same prompt in all three.",
+        "visual": "compare",
+        "text": "RANKINGS vs YOUR TEST",
+        "sfx": "whoosh",
+        "compare": {
+          "left_label": "RANKINGS",
+          "left": "Someone's top-10 list",
+          "right_label": "YOUR TEST",
+          "right": "Your 5 real tasks, scored by you"
+        }
+      },
+      {
+        "say": "The free test sheet gives you five ready prompts.",
+        "visual": "wide",
+        "text": "5 READY TEST PROMPTS",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "The full comparison, task by task, is on our channel.",
+        "visual": "closeup",
+        "text": "FULL COMPARISON ON CHANNEL",
+        "sfx": "ding"
+      }
+    ],
+    "comment_keyword": "OFFICE",
+    "comment_question": "Which AI assistant do you use most at work?",
+    "description": "ChatGPT vs Gemini vs Claude for everyday office work, compared on documented features, plus a same-prompt test sheet so you can decide with your own tasks.",
+    "tags": [
+      "ChatGPT vs Gemini",
+      "ChatGPT vs Claude",
+      "Gemini vs Claude",
+      "best AI assistant",
+      "AI for office work"
+    ]
+  },
+  "words": 1852
+}
