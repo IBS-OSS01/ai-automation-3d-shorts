@@ -149,9 +149,13 @@ def _fix_beat(b):
             v = "callout"
         else:
             b["screen"] = {"app": scr.get("app") or "AI assistant", "steps": steps[:5]}
-    if v == "diagram" and not 2 <= len((b.get("diagram") or {}).get("nodes", [])) <= 6:
+    for k in ("diagram", "table", "callout"):  # Gemini sometimes sends a string or list here
+        if not isinstance(b.get(k), dict):
+            b.pop(k, None)
+    if v == "diagram" and not (isinstance(b.get("diagram", {}).get("nodes"), list)
+                               and 2 <= len(b["diagram"]["nodes"]) <= 6):
         v = "callout"
-    if v == "table" and not (b.get("table") or {}).get("rows"):
+    if v == "table" and not (isinstance(b.get("table", {}).get("rows"), list) and b["table"]["rows"]):
         v = "callout"
     if v == "callout":
         c = b.get("callout") or {}
@@ -199,7 +203,9 @@ def validate(pkg, min_words=1850, max_words=2700):  # ~10 to 14.5 min at 185 wor
 def pick_next_video(recent, growth_cfg, topic=""):
     """An existing video or playlist to hand off to, so the voiceover never points at something that isn't there."""
     from agent.writer import _words
-    longs = [v for v in recent if v.get("long") and v.get("youtube_id")]
+    # real, named long videos only: placeholder titles like "(first tutorial, restored)" must never be spoken
+    longs = [v for v in recent if v.get("long") and v.get("youtube_id") and str(v.get("title", "")).strip()
+             and not str(v["title"]).strip().startswith(("(", "["))]
     if longs:
         mine = _words(topic)
         best = max(longs, key=lambda v: len(mine & _words(v.get("title", "") + " " + str(v.get("topic", "")))))

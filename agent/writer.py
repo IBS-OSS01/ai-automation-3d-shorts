@@ -432,7 +432,46 @@ def write_long_package(cfg, hist, rng=random, topic=None, pillar=None):
     why = "given"
     if not topic:
         topic, why = long_writer.pick_topic(cfg, pillar, past, heads, rng)
-    pkg = long_writer.write_long_package(cfg, past, topic, pillar, rng, recent=vids, headlines=heads)
-    pkg["topic_why"] = why
-    return pkg
+    import time
+    t0 = time.time()
+    for attempt in range(2):  # Gemini 503s come in waves: one more full try after a pause, inside prep's 45 min
+        try:
+            pkg = long_writer.write_long_package(cfg, past, topic, pillar, rng, recent=vids, headlines=heads)
+            pkg["topic_why"] = why
+            return pkg
+        except Exception as e:
+            err = e
+            print(f"long package attempt {attempt + 1} failed: {str(e)[:200]}")
+            if time.time() - t0 > 15 * 60:
+                break
+            time.sleep(240)
+    pkg = banked_long_package(vids)
+    if pkg:
+        print(f"Gemini is down: using banked package '{pkg['topic']}'")
+        return pkg
+    raise err
+
+
+def banked_long_package(vids, folder=None):
+    """A ready package from samples/long_bank/ whose topic has never been published (never a repeat)."""
+    import glob
+    from agent import growth, long_writer
+    folder = folder or os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "samples", "long_bank")
+    done = {str(v.get("topic", "")).lower() for v in vids if v.get("longform")}
+    done |= {str(v.get("title", "")).lower() for v in vids if v.get("longform")}
+    for path in sorted(glob.glob(os.path.join(folder, "*.json"))):
+        try:
+            pkg = json.load(open(path, encoding="utf-8"))
+            if pkg.get("topic", "").lower() in done or (pkg.get("titles") or [""])[0].lower() in done:
+                continue
+            for c in pkg.get("chapters", []):  # fresh hand-off: the banked one may point at an old video
+                c["beats"] = [b for b in c.get("beats", []) if not b.get("handoff")]
+            long_writer.validate(pkg)
+            pkg["next_video_hint"] = long_writer.pick_next_video(vids, growth.load(), pkg.get("topic", ""))
+            long_writer.add_endings(pkg)
+            pkg["topic_why"] = f"banked package ({os.path.basename(path)})"
+            return pkg
+        except Exception as e:
+            print(f"  banked package {path} unusable: {str(e)[:160]}")
+    return None
 

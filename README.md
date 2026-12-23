@@ -78,10 +78,14 @@ Short is public; pin it by hand). Affiliate lines appear only for tools listed i
 ## Long videos, 10 to 15 minutes (Sandeep's rules L1-L6, `agent/long_writer.py`)
 `writer.write_long_package(cfg, hist)` rotates pillars (A tutorial, B comparison, C business ROI workflow), picks a
 niche + trending topic from today's headlines, writes an outline and then each chapter as beats (nexo / screen /
-diagram / table / callout), checks length (1,500 to 2,200 words), the 15-word opening and visual changes, adds the
+diagram / table / callout), checks length (1,850 to 2,700 words, about 10 to 14.5 min), the 16-word opening and visual changes, adds the
 hand-off to an existing video or playlist, and writes a trailer Short. Affiliate mentions appear only for real links
 in `growth.json`. `long_writer.description()` and `pinned_comment()` build the text; `samples/long_package_example.json`
-is a full example (Gemini routines, about 11 minutes).
+is a full example (Gemini routines, about 10 minutes; already published, so never reused).
+
+If Gemini fails, the writer tries once more after 4 minutes, then uses an unused package from `samples/long_bank/`
+(fresh hand-off added, a topic or title already published is never reused). `python tools/bank_long.py` tops the bank
+up to 2 spare packages while Gemini is up.
 
 ## Machine explainers (`agent/sorter3d.py`)
 A script with `"scene": "sorter"` renders in a 3D warehouse with a working linear belt sorter instead of the studio. Each
