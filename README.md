@@ -88,3 +88,8 @@ A script with `"scene": "sorter"` renders in a 3D warehouse with a working linea
 beat picks a camera with `"shot"` (hero, cell, scan, track, divert, slide, back, nexo, panel); `visual` still picks the
 2D overlay, and `"lead_in"` sets the seconds before the first word. The machine is our own generic design: never add a
 maker's logo or footage. To post `samples/sorter_linear_belt.json`, run "Daily 3D AI Short" by hand with it as the script.
+
+`"scene": "singulator"` (`agent/singulator3d.py`) is the parcel singulator: bulk infeed, camera bridge, a grid of small belts
+that each run at their own speed, angled rollers and a single-file exit. Shots: pile, infeed, eyes, matrix, race, rollers,
+line, nexo, panel. Script: `samples/singulator.json`. A new machine subclasses `SorterWorld` and sets `shots`, `nexo`,
+`sim_time`, `run` and `view`.
