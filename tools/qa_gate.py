@@ -174,6 +174,13 @@ def render_errors(work_dir):
 
 # ---------------------------------------------------------------- the gate
 def check(kind, video, texts, work_dir=None):
+    try:
+        return _check(kind, video, texts, work_dir)
+    except Exception as e:  # a crash in the gate never lets a video through
+        return [f"QA gate could not run: {type(e).__name__}: {str(e)[:150]}"]
+
+
+def _check(kind, video, texts, work_dir=None):
     errs = text_errors(texts)
     av, dur = av_errors(kind, video)
     errs += av
