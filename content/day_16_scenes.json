@@ -401,33 +401,73 @@
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your kit",
+   "chapter": "Your questions, then the recap",
    "start_sec": 578.5,
-   "end_sec": 590.9,
-   "visual_type": "diagram",
-   "on_screen_text": "THE RECAP",
+   "end_sec": 591.9,
+   "visual_type": "callout",
+   "on_screen_text": "WILL IT ANNOY CLIENTS?",
    "sfx_cue": "whoosh"
   },
   {
-   "chapter": "Recap and your kit",
-   "start_sec": 590.9,
-   "end_sec": 602.0,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 591.9,
+   "end_sec": 602.6,
+   "visual_type": "nexo",
+   "on_screen_text": "MARK IT PAID SAME DAY",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 602.6,
+   "end_sec": 614.7,
+   "visual_type": "callout",
+   "on_screen_text": "YOUR ACCOUNTING APP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 614.7,
+   "end_sec": 625.2,
+   "visual_type": "nexo",
+   "on_screen_text": "LATE? PICK UP THE PHONE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 625.2,
+   "end_sec": 648.3,
+   "visual_type": "callout",
+   "on_screen_text": "REMIND BEFORE IT'S LATE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 648.3,
+   "end_sec": 660.7,
+   "visual_type": "diagram",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 660.7,
+   "end_sec": 671.8,
    "visual_type": "callout",
    "on_screen_text": "KIT IN DESCRIPTION",
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your kit",
-   "start_sec": 602.0,
-   "end_sec": 615.0,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 671.8,
+   "end_sec": 684.8,
    "visual_type": "table",
    "on_screen_text": "YOUR WEEK",
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your kit",
-   "start_sec": 615.0,
-   "end_sec": 621.6,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 684.8,
+   "end_sec": 691.4,
    "visual_type": "nexo",
    "on_screen_text": "NEVER CHASE AGAIN",
    "sfx_cue": "none"

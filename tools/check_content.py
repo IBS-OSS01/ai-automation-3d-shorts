@@ -44,7 +44,7 @@ def check(path, g):
         chapters = "\n".join(f"{a} {b}" for a, b in rows)
         ldesc = long_writer.description(pkg, chapters, g)
         posted += [pkg, ldesc, long_writer.pinned_comment(pkg, g)]
-        if not 600 <= total <= 960:
+        if not 630 <= total <= 960:  # 10:00 floor plus ~30 s margin (real renders ~186 wpm)
             errs.append(f"long video about {total / 60:.1f} min")
         if rows[0][0] != "0:00":
             errs.append("chapters don't start at 0:00")

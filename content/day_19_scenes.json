@@ -433,25 +433,65 @@
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your template",
+   "chapter": "Your questions, then the recap",
    "start_sec": 593.7,
-   "end_sec": 607.1,
-   "visual_type": "diagram",
-   "on_screen_text": "THE RECAP",
+   "end_sec": 604.5,
+   "visual_type": "nexo",
+   "on_screen_text": "WHICH PLANS?",
    "sfx_cue": "whoosh"
   },
   {
-   "chapter": "Recap and your template",
-   "start_sec": 607.1,
-   "end_sec": 614.3,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 604.5,
+   "end_sec": 615.9,
+   "visual_type": "callout",
+   "on_screen_text": "WHAT TO ADD",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 615.9,
+   "end_sec": 626.4,
+   "visual_type": "nexo",
+   "on_screen_text": "SHARE WITH YOUR TEAM",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 626.4,
+   "end_sec": 637.1,
+   "visual_type": "callout",
+   "on_screen_text": "GENERIC? ADD EXAMPLES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 637.1,
+   "end_sec": 661.2,
+   "visual_type": "nexo",
+   "on_screen_text": "KEEP A CHANGELOG",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 661.2,
+   "end_sec": 674.6,
+   "visual_type": "diagram",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 674.6,
+   "end_sec": 681.8,
    "visual_type": "callout",
    "on_screen_text": "TEMPLATE IN DESCRIPTION",
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your template",
-   "start_sec": 614.3,
-   "end_sec": 624.4,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 681.8,
+   "end_sec": 691.9,
    "visual_type": "nexo",
    "on_screen_text": "BRIEF IT TONIGHT",
    "sfx_cue": "none"

@@ -1,6 +1,6 @@
 # Day 19: Mon 2027-01-11
 
-## YouTube long video (about 10.4 min, 1855 words, pillar A)
+## YouTube long video (about 11.5 min, 2057 words, pillar A)
 
 **Title options:**
 
@@ -27,7 +27,7 @@
 8:11 Keep the project improving
 8:46 Using it with a team
 9:20 Stay safe and accurate
-9:54 Recap and your template
+9:54 Your questions, then the recap
 ```
 
 The hand-off beat to the next video is added automatically on the day, pointing only at a public video or playlist.
@@ -238,15 +238,30 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: CALLOUT: CHECK BEFORE YOU SEND: Fast is great. Fast and accurate is a business. Check before you send, every time, and your customers will never know how much time you saved.]  
   [ON-SCREEN TEXT] CHECK BEFORE YOU SEND
 
-#### Recap and your template
+#### Your questions, then the recap
 
-- **[9:54]** [VOICEOVER] Let's recap. Gather five short files. Create the project. Paste and fill in the instructions template. Add your files. Test with a reply, a post and a trick question. Fix one thing at a time. Then use it every day.  
+- **[9:54]** [VOICEOVER] Quick questions about Claude Projects. First: which plans have Projects? Projects have been part of Claude's paid plans, but features change, so check Anthropic's help pages for what your plan includes today.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] WHICH PLANS?
+- **[10:04]** [VOICEOVER] Second: what should go in the project knowledge? Your style guide, a few of your best real examples, product facts and policies. Leave out anything private you wouldn't want the whole team to see.  
+  [VISUAL: CALLOUT: WHAT TO ADD: Second: what should go in the project knowledge? Your style guide, a few of your best real examples, product facts and policies. Leave out anything private you ]  
+  [ON-SCREEN TEXT] WHAT TO ADD
+- **[10:16]** [VOICEOVER] Third: can my team share one project? On team plans, projects can be shared with colleagues, so everyone writes with the same voice and facts. Check your plan's sharing options first.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] SHARE WITH YOUR TEAM
+- **[10:26]** [VOICEOVER] Fourth: why does it still sometimes sound generic? Usually because the examples are thin. Add two or three more real examples of writing you love, and tell it exactly what to avoid.  
+  [VISUAL: CALLOUT: GENERIC? ADD EXAMPLES: Fourth: why does it still sometimes sound generic? Usually because the examples are thin. Add two or three more real examples of writing you love, and tell it e]  
+  [ON-SCREEN TEXT] GENERIC? ADD EXAMPLES
+- **[10:37]** [VOICEOVER] And a final tip: keep a short changelog at the top of your instructions. When you change a rule, write the date and why. When the team asks why it writes a certain way, the answer is right there. And every few weeks, read back ten recent drafts. If they all start the same way, add a rule to vary the openings. Small tweaks like that keep the writing sounding fresh and human.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] KEEP A CHANGELOG
+- **[11:01]** [VOICEOVER] Let's recap. Gather five short files. Create the project. Paste and fill in the instructions template. Add your files. Test with a reply, a post and a trick question. Fix one thing at a time. Then use it every day.  
   [VISUAL: DIAGRAM: 5 files > Project > Instructions > Upload > Test > Use daily]  
   [ON-SCREEN TEXT] THE RECAP
-- **[10:07]** [VOICEOVER] The full instructions template, the file checklist and the three starter prompts are free in the description and the pinned comment.  
+- **[11:15]** [VOICEOVER] The full instructions template, the file checklist and the three starter prompts are free in the description and the pinned comment.  
   [VISUAL: CALLOUT: Free template: Instructions template, 5-file checklist and 3 starter prompts. In the description and pinned comment.]  
   [ON-SCREEN TEXT] TEMPLATE IN DESCRIPTION
-- **[10:14]** [VOICEOVER] Brief it once tonight, and tomorrow your AI will finally sound like your business, not everyone else's. And on Wednesday, I compare ChatGPT, Gemini and Claude for everyday office work.  
+- **[11:22]** [VOICEOVER] Brief it once tonight, and tomorrow your AI will finally sound like your business, not everyone else's. And on Wednesday, I compare ChatGPT, Gemini and Claude for everyday office work.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] BRIEF IT TONIGHT
 
@@ -283,7 +298,7 @@ Chapters:
 8:11 Keep the project improving
 8:46 Using it with a team
 9:20 Stay safe and accurate
-9:54 Recap and your template
+9:54 Your questions, then the recap
 
 New AI and automation videos every week: https://www.youtube.com/@AInAutomate?sub_confirmation=1
 

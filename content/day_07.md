@@ -1,6 +1,6 @@
 # Day 7: Wed 2026-12-30
 
-## YouTube long video (about 10.5 min, 1877 words, pillar A)
+## YouTube long video (about 11.5 min, 2059 words, pillar A)
 
 **Title options:**
 
@@ -26,7 +26,7 @@
 7:54 Files, screenshots and voice
 8:36 If you already made a mistake
 9:22 Your safe AI routine
-9:56 Recap and your checklist
+9:56 Your questions, then the recap
 ```
 
 The hand-off beat to the next video is added automatically on the day, pointing only at a public video or playlist.
@@ -219,15 +219,30 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] FIRST MONDAY, 5 MIN
 
-#### Recap and your checklist
+#### Your questions, then the recap
 
-- **[9:56]** [VOICEOVER] Here's the recap. Anonymise before you paste. Check your training and history settings. Manage your shared links. Limit connected apps. And follow your company's rules, or write them if you're the boss.  
+- **[9:56]** [VOICEOVER] Quick questions people ask about AI privacy. First: is it safe to use AI at work at all? It can be, when you follow your company's policy, use the tools it approves, and keep sensitive data out unless the tool is approved for it.  
+  [VISUAL: CALLOUT: With the right setup: Follow your company's policy, use approved tools, and keep sensitive data out.]  
+  [ON-SCREEN TEXT] IS AI SAFE AT WORK?
+- **[10:11]** [VOICEOVER] Second: what counts as sensitive? A good rule: anything you wouldn't put in an email to a stranger. Customer details, staff records, passwords, financial data and anything marked confidential.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] THE STRANGER TEST
+- **[10:21]** [VOICEOVER] Third: if I already pasted something I shouldn't have, what now? Delete that chat from your history, check the tool's help page for how deleted chats are handled, and tell your manager or IT if it was customer or staff data. Telling early is always better.  
+  [VISUAL: CALLOUT: Delete and tell: Delete the chat, check how the tool handles deletion, and report customer or staff data early.]  
+  [ON-SCREEN TEXT] ALREADY PASTED IT?
+- **[10:36]** [VOICEOVER] Fourth: are business versions of AI tools different? Often, yes. Business and enterprise plans usually offer stronger data controls. Check the tool's own business privacy page, not a blog post.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] BUSINESS PLANS DIFFER
+- **[10:46]** [VOICEOVER] And one habit that fixes most mistakes: pause for two seconds before you press enter and ask, would I be fine if my boss saw this? If not, remove the sensitive parts first.  
+  [VISUAL: CALLOUT: Ask before you paste: Before you press enter: would you be fine if your boss saw this?]  
+  [ON-SCREEN TEXT] THE TWO-SECOND PAUSE
+- **[10:57]** [VOICEOVER] Here's the recap. Anonymise before you paste. Check your training and history settings. Manage your shared links. Limit connected apps. And follow your company's rules, or write them if you're the boss.  
   [VISUAL: TABLE: Mistake | Fix / Real customer details | Anonymise first; Unchecked settings | Check training + history; Shared links | Review and delete; Too much access | Connect only what's needed; No rules | One-page policy]  
   [ON-SCREEN TEXT] THE RECAP
-- **[10:07]** [VOICEOVER] The full checklist and the anonymise prompt are free in the description and the pinned comment. Share it with your team, it's the fastest way to get everyone on the same page.  
+- **[11:08]** [VOICEOVER] The full checklist and the anonymise prompt are free in the description and the pinned comment. Share it with your team, it's the fastest way to get everyone on the same page.  
   [VISUAL: CALLOUT: Free checklist: All five fixes plus the anonymise prompt. In the description and the pinned comment.]  
   [ON-SCREEN TEXT] CHECKLIST IN DESCRIPTION
-- **[10:18]** [VOICEOVER] Use AI boldly, just use it wisely. Five small habits, one monthly check, and a one-page policy, and you're ahead of most people at work. Tell me in the comments which fix you're doing first.  
+- **[11:19]** [VOICEOVER] Use AI boldly, just use it wisely. Five small habits, one monthly check, and a one-page policy, and you're ahead of most people at work. Tell me in the comments which fix you're doing first.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] BOLD AND WISE
 
@@ -261,7 +276,7 @@ Chapters:
 7:54 Files, screenshots and voice
 8:36 If you already made a mistake
 9:22 Your safe AI routine
-9:56 Recap and your checklist
+9:56 Your questions, then the recap
 
 New AI and automation videos every week: https://www.youtube.com/@AInAutomate?sub_confirmation=1
 

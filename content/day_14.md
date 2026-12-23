@@ -1,6 +1,6 @@
 # Day 14: Wed 2027-01-06
 
-## YouTube long video (about 10.4 min, 1860 words, pillar B)
+## YouTube long video (about 11.5 min, 2052 words, pillar B)
 
 **Title options:**
 
@@ -27,7 +27,7 @@
 8:00 Using more than one tool
 8:44 If you need to switch later
 9:25 Mistakes when choosing
-9:53 Recap and your decision sheet
+9:53 Your questions, then the recap
 ```
 
 The hand-off beat to the next video is added automatically on the day, pointing only at a public video or playlist.
@@ -226,15 +226,30 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] RUNNING BY FRIDAY
 
-#### Recap and your decision sheet
+#### Your questions, then the recap
 
-- **[9:53]** [VOICEOVER] Let's recap the deciders. Setup speed: Zapier is often simplest. Apps: check every one. Logic: Make and n8n give the most visual control. Data: n8n can self-host. Cost: price your real volume. Help: start from templates.  
+- **[9:53]** [VOICEOVER] Quick questions about choosing. First: can I switch later? Yes, but rebuilding automations takes time. So start with your most important workflow in one tool, and only switch if it really doesn't fit.  
+  [VISUAL: CALLOUT: Yes, but it costs time: Start with your key workflow in one tool, and switch only if it truly doesn't fit.]  
+  [ON-SCREEN TEXT] CAN I SWITCH LATER?
+- **[10:05]** [VOICEOVER] Second: is the free plan enough? For learning and one or two small automations, often yes. Check each tool's current plan page, because limits on runs, steps and users change.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] FREE PLANS FOR LEARNING
+- **[10:15]** [VOICEOVER] Third: which one is best for AI? All three can call AI models in their workflows. The difference is more about how you like to build and how you pay, than about the AI itself.  
+  [VISUAL: CALLOUT: All three can: All three can call AI models. Pick on building style and pricing.]  
+  [ON-SCREEN TEXT] WHICH IS BEST FOR AI?
+- **[10:26]** [VOICEOVER] Fourth: what about my data? Check where each tool stores data and what its business plans offer. If you need full control, self-hosted n8n is the option to look at.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] DATA CONTROL? LOOK AT N8N
+- **[10:37]** [VOICEOVER] And my honest tip: build the same small automation in two of them over a weekend. You'll know within an hour which one feels right for you, and that matters more than any comparison chart. Whichever you choose, write down why you chose it. When your needs change in a year, you'll know exactly what to re-check before deciding whether to stay or move.  
+  [VISUAL: CALLOUT: One hour each: Build one small automation in two tools. You'll feel which one fits.]  
+  [ON-SCREEN TEXT] TRY TWO THIS WEEKEND
+- **[10:58]** [VOICEOVER] Let's recap the deciders. Setup speed: Zapier is often simplest. Apps: check every one. Logic: Make and n8n give the most visual control. Data: n8n can self-host. Cost: price your real volume. Help: start from templates.  
   [VISUAL: TABLE: Decider | Remember / Setup | Zapier often simplest; Apps | Check each one; Logic | Make, n8n most visual; Data | n8n can self-host; Cost | Your real volume; Help | Start from templates]  
   [ON-SCREEN TEXT] THE RECAP
-- **[10:05]** [VOICEOVER] The decision sheet, with the scoring questions and the fair test plan, is free in the description and the pinned comment. Score your top two this week.  
+- **[11:10]** [VOICEOVER] The decision sheet, with the scoring questions and the fair test plan, is free in the description and the pinned comment. Score your top two this week.  
   [VISUAL: CALLOUT: Free decision sheet: Six scoring questions and the fair test plan. In the description and the pinned comment.]  
   [ON-SCREEN TEXT] DECISION SHEET BELOW
-- **[10:15]** [VOICEOVER] Pick one, build one automation, and let it run. That first one changes how you see your whole week. Friday, I'll show a real business workflow you can copy.  
+- **[11:19]** [VOICEOVER] Pick one, build one automation, and let it run. That first one changes how you see your whole week. Friday, I'll show a real business workflow you can copy.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] PICK ONE, BUILD ONE
 
@@ -270,7 +285,7 @@ Chapters:
 8:00 Using more than one tool
 8:44 If you need to switch later
 9:25 Mistakes when choosing
-9:53 Recap and your decision sheet
+9:53 Your questions, then the recap
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 

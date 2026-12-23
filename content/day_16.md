@@ -1,6 +1,6 @@
 # Day 16: Fri 2027-01-08
 
-## YouTube long video (about 10.4 min, 1850 words, pillar C)
+## YouTube long video (about 11.5 min, 2059 words, pillar C)
 
 **Title options:**
 
@@ -27,7 +27,7 @@
 7:46 Bonus: a weekly cash summary
 8:29 Keep the human touch
 9:03 The time and money maths
-9:38 Recap and your kit
+9:38 Your questions, then the recap
 ```
 
 The hand-off beat to the next video is added automatically on the day, pointing only at a public video or playlist.
@@ -226,18 +226,33 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] PAID SOONER
 
-#### Recap and your kit
+#### Your questions, then the recap
 
-- **[9:38]** [VOICEOVER] Let's recap. A Google Sheet with invoices. A Make scenario that searches unpaid rows, works out days late, and routes to three stages. Gmail sends the email. The sheet is updated. Tested, scheduled for nine every morning.  
+- **[9:38]** [VOICEOVER] Quick questions about invoice reminders. First: won't automatic reminders annoy my clients? Not when they're polite, well timed and correct. Most clients appreciate a friendly nudge. What annoys people is a wrong reminder, which is why the paid check matters.  
+  [VISUAL: CALLOUT: Not if it's polite and right: Polite, well-timed, correct reminders rarely annoy. Wrong ones do, so check paid status first.]  
+  [ON-SCREEN TEXT] WILL IT ANNOY CLIENTS?
+- **[9:52]** [VOICEOVER] Second: what if a client has already paid? That's exactly why the scenario checks the Paid column before every reminder. Update it the day money arrives, and no paid client gets chased.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] MARK IT PAID SAME DAY
+- **[10:03]** [VOICEOVER] Third: can it work with my accounting software? Make connects with many accounting and invoicing apps, so you may be able to read invoices directly instead of using a sheet. Check Make's app list for yours.  
+  [VISUAL: CALLOUT: Check Make's app list: Make connects to many invoicing apps. Check whether yours is on the list.]  
+  [ON-SCREEN TEXT] YOUR ACCOUNTING APP
+- **[10:15]** [VOICEOVER] Fourth: when should I call instead? If an invoice is more than a few weeks late after the reminders, pick up the phone. Automation handles the routine, you handle the relationships.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] LATE? PICK UP THE PHONE
+- **[10:25]** [VOICEOVER] And a final tip: send the first reminder a few days before the due date, not after. A friendly heads-up that payment is coming due gets many invoices paid on time without ever feeling like chasing. And keep the tone warm in every message. A reminder that says thanks for your business, here's a quick note that the invoice is due soon, protects the relationship while it gets you paid.  
+  [VISUAL: CALLOUT: A friendly heads-up: A reminder before the due date often gets paid on time, with no chasing.]  
+  [ON-SCREEN TEXT] REMIND BEFORE IT'S LATE
+- **[10:48]** [VOICEOVER] Let's recap. A Google Sheet with invoices. A Make scenario that searches unpaid rows, works out days late, and routes to three stages. Gmail sends the email. The sheet is updated. Tested, scheduled for nine every morning.  
   [VISUAL: DIAGRAM: Sheet > Search unpaid > Router > Gmail > Update row > Daily 9 AM]  
   [ON-SCREEN TEXT] THE RECAP
-- **[9:51]** [VOICEOVER] The full kit is free in the description and the pinned comment: the sheet columns, every scenario step and all three email templates. Copy it, change the brackets, and build it this week.  
+- **[11:01]** [VOICEOVER] The full kit is free in the description and the pinned comment: the sheet columns, every scenario step and all three email templates. Copy it, change the brackets, and build it this week.  
   [VISUAL: CALLOUT: Free kit: Sheet layout, scenario steps and 3 templates. In the description and the pinned comment.]  
   [ON-SCREEN TEXT] KIT IN DESCRIPTION
-- **[10:02]** [VOICEOVER] Here's your plan for this week. Today, set up the sheet and add your open invoices. Tomorrow, build the scenario and test it with your own email. Then schedule it, and next Monday, set up the weekly cash summary.  
+- **[11:12]** [VOICEOVER] Here's your plan for this week. Today, set up the sheet and add your open invoices. Tomorrow, build the scenario and test it with your own email. Then schedule it, and next Monday, set up the weekly cash summary.  
   [VISUAL: TABLE: When | Do this / Today | Sheet + open invoices; Tomorrow | Build and test the scenario; Then | Schedule for 9 AM; Next Monday | Add the cash summary]  
   [ON-SCREEN TEXT] YOUR WEEK
-- **[10:15]** [VOICEOVER] Build it once, and you'll never write an awkward chase email again. Your future self will say thank you.  
+- **[11:25]** [VOICEOVER] Build it once, and you'll never write an awkward chase email again. Your future self will say thank you.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] NEVER CHASE AGAIN
 
@@ -280,7 +295,7 @@ Chapters:
 7:46 Bonus: a weekly cash summary
 8:29 Keep the human touch
 9:03 The time and money maths
-9:38 Recap and your kit
+9:38 Your questions, then the recap
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 

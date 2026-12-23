@@ -842,8 +842,53 @@
       ]
     },
     {
-      "title": "Recap and your free sheet",
+      "title": "Your questions, then the recap",
       "beats": [
+        {
+          "say": "Quick questions about the content system. First: will platforms punish AI-written posts? What platforms dislike is spammy, repetitive or misleading content. Posts you review, adapt and fill with your real examples are just good content.",
+          "visual": "nexo",
+          "text": "WILL I BE PUNISHED?",
+          "callout": {
+            "title": "Not for real, reviewed posts",
+            "body": "Platforms dislike spammy, repetitive content. Reviewed posts with real examples are fine."
+          }
+        },
+        {
+          "say": "Second: should I tell people I use AI? Being open is a good habit, and some platforms have their own rules on labelling AI content. Check each platform's current policy, especially for images and video.",
+          "visual": "callout",
+          "text": "BE OPEN ABOUT AI",
+          "callout": {
+            "title": "BE OPEN ABOUT AI",
+            "body": "Second: should I tell people I use AI? Being open is a good habit, and some platforms have their own rules on labelling AI content. Check each platform's curren"
+          }
+        },
+        {
+          "say": "Third: how many ideas do I need? One a week is enough to start. If you have more, keep them in the idea bank. A full bank means you'll never panic on a Sunday.",
+          "visual": "nexo",
+          "text": "HOW MANY IDEAS?",
+          "callout": {
+            "title": "One a week",
+            "body": "One idea a week is enough. Keep extras in the idea bank."
+          }
+        },
+        {
+          "say": "Fourth: which AI is best for this? Any good assistant works with the master prompt. Pick the one you like writing with, and stick with it so your drafts stay consistent.",
+          "visual": "callout",
+          "text": "PICK ONE, STICK WITH IT",
+          "callout": {
+            "title": "PICK ONE, STICK WITH IT",
+            "body": "Fourth: which AI is best for this? Any good assistant works with the master prompt. Pick the one you like writing with, and stick with it so your drafts stay co"
+          }
+        },
+        {
+          "say": "And a final tip: batch your reviews. Review the whole week's posts in one sitting, with a coffee, instead of a little every day. It's faster, and the posts sound more consistent. Then spend the rest of the week replying to comments instead of writing posts. Conversations with real people grow an account far faster than one extra post ever will.",
+          "visual": "nexo",
+          "text": "BATCH YOUR REVIEWS",
+          "callout": {
+            "title": "One sitting",
+            "body": "Review the whole week in one sitting. Faster and more consistent."
+          }
+        },
         {
           "say": "Let's recap. Find one real idea with an example. Put it in the sheet. Run the master prompt. Review with the checklist. Schedule the week. Measure once a month. And automate with Make only when it's proven.",
           "visual": "diagram",
@@ -968,5 +1013,5 @@
       "Make automation"
     ]
   },
-  "words": 1855
+  "words": 2051
 }

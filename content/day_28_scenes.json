@@ -417,25 +417,65 @@
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap",
+   "chapter": "Your questions, then the recap",
    "start_sec": 592.9,
    "end_sec": 605.6,
-   "visual_type": "diagram",
-   "on_screen_text": "THE RECAP",
+   "visual_type": "callout",
+   "on_screen_text": "USE BOTH?",
    "sfx_cue": "whoosh"
   },
   {
-   "chapter": "Recap",
+   "chapter": "Your questions, then the recap",
    "start_sec": 605.6,
-   "end_sec": 615.1,
+   "end_sec": 617.7,
+   "visual_type": "nexo",
+   "on_screen_text": "TELL PEOPLE FIRST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 617.7,
+   "end_sec": 628.8,
+   "visual_type": "callout",
+   "on_screen_text": "OLD NOTES?",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 628.8,
+   "end_sec": 638.6,
+   "visual_type": "nexo",
+   "on_screen_text": "ROTATE THE NOTE-TAKER",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 638.6,
+   "end_sec": 658.5,
+   "visual_type": "callout",
+   "on_screen_text": "READ ACTIONS ALOUD",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 658.5,
+   "end_sec": 671.2,
+   "visual_type": "diagram",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 671.2,
+   "end_sec": 680.7,
    "visual_type": "callout",
    "on_screen_text": "NEXT: MEETING NOTES",
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap",
-   "start_sec": 615.1,
-   "end_sec": 623.9,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 680.7,
+   "end_sec": 689.5,
    "visual_type": "nexo",
    "on_screen_text": "DECISIONS STOP DISAPPEARING",
    "sfx_cue": "none"

@@ -1,6 +1,6 @@
 # Day 26: Mon 2027-01-18
 
-## YouTube long video (about 10.4 min, 1854 words, pillar A)
+## YouTube long video (about 11.5 min, 2056 words, pillar A)
 
 **Title options:**
 
@@ -27,7 +27,7 @@
 7:59 Sharing and keeping it current
 8:30 Five mistakes to avoid
 9:17 A real example, start to finish
-9:57 Recap and your question pack
+9:57 Your questions, then the recap
 ```
 
 The hand-off beat to the next video is added automatically on the day, pointing only at a public video or playlist.
@@ -244,15 +244,30 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] PREPARED IN ONE EVENING
 
-#### Recap and your question pack
+#### Your questions, then the recap
 
-- **[9:57]** [VOICEOVER] Let's recap. Create one notebook per topic. Add only documents you're allowed to share. Ask plain questions. Click the citations. Then create briefings, audio overviews and quizzes, and keep the sources current.  
+- **[9:57]** [VOICEOVER] Quick questions about NotebookLM. First: is it really free? It's available with a Google account, and some paid Google plans add higher limits and extra features. Check Google's NotebookLM help page for the current details.  
+  [VISUAL: CALLOUT: Free to start: Free with a Google account; paid plans add limits and features. Check the help page.]  
+  [ON-SCREEN TEXT] IS IT FREE?
+- **[10:09]** [VOICEOVER] Second: can it get things wrong? Yes, like any AI. That's why the citations matter so much. For anything important, click the number and read the original passage yourself.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] YES: CLICK THE CITATIONS
+- **[10:19]** [VOICEOVER] Third: how many documents can I add? There's a limit per notebook, and it depends on your plan. For most business notebooks, a focused set of documents on one topic works better than dumping everything in.  
+  [VISUAL: CALLOUT: Focused beats huge: There's a per-notebook limit by plan. A focused set works better anyway.]  
+  [ON-SCREEN TEXT] HOW MANY SOURCES?
+- **[10:31]** [VOICEOVER] Fourth: does it work in other languages? NotebookLM supports many languages for sources and answers. Check the help page for the current list if your documents aren't in English.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] OTHER LANGUAGES
+- **[10:41]** [VOICEOVER] And a final tip: save your best questions as notes inside the notebook. Next time a colleague asks, you'll have the answer and the source ready in seconds. Over a few months, that notebook becomes your team's go-to answer book, with every answer linked to the document it came from, so nobody has to dig through folders again. Share the notebook link in your team chat so everyone knows where to ask first.  
+  [VISUAL: CALLOUT: Ready for next time: Save great answers as notes, with their sources, for the next time someone asks.]  
+  [ON-SCREEN TEXT] SAVE YOUR BEST ANSWERS
+- **[11:05]** [VOICEOVER] Let's recap. Create one notebook per topic. Add only documents you're allowed to share. Ask plain questions. Click the citations. Then create briefings, audio overviews and quizzes, and keep the sources current.  
   [VISUAL: DIAGRAM: Notebook > Sources > Ask > Check > Create > Update]  
   [ON-SCREEN TEXT] THE RECAP
-- **[10:08]** [VOICEOVER] The full question pack, with prompts to understand, find, decide, create and check, is free in the description and the pinned comment. Paste them into your first notebook today.  
+- **[11:15]** [VOICEOVER] The full question pack, with prompts to understand, find, decide, create and check, is free in the description and the pinned comment. Paste them into your first notebook today.  
   [VISUAL: CALLOUT: Free question pack: Prompts to understand, find, decide, create and check. In the description and pinned comment.]  
   [ON-SCREEN TEXT] QUESTION PACK BELOW
-- **[10:18]** [VOICEOVER] Pick the document you've been avoiding, add it tonight, and ask it three questions. You'll never read the same way again.  
+- **[11:25]** [VOICEOVER] Pick the document you've been avoiding, add it tonight, and ask it three questions. You'll never read the same way again.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] START TONIGHT
 
@@ -286,7 +301,7 @@ Chapters:
 7:59 Sharing and keeping it current
 8:30 Five mistakes to avoid
 9:17 A real example, start to finish
-9:57 Recap and your question pack
+9:57 Your questions, then the recap
 
 New AI and automation videos every week: https://www.youtube.com/@AInAutomate?sub_confirmation=1
 

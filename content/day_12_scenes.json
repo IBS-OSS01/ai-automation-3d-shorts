@@ -393,25 +393,65 @@
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your next step",
+   "chapter": "Your questions, then the recap",
    "start_sec": 588.5,
-   "end_sec": 600.9,
-   "visual_type": "diagram",
-   "on_screen_text": "THE RECAP",
+   "end_sec": 600.2,
+   "visual_type": "callout",
+   "on_screen_text": "DO I NEED TO CODE?",
    "sfx_cue": "whoosh"
   },
   {
-   "chapter": "Recap and your next step",
-   "start_sec": 600.9,
-   "end_sec": 614.2,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 600.2,
+   "end_sec": 610.0,
+   "visual_type": "nexo",
+   "on_screen_text": "START WITH CLOUD",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 610.0,
+   "end_sec": 622.4,
+   "visual_type": "callout",
+   "on_screen_text": "WHEN IT FAILS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 622.4,
+   "end_sec": 633.5,
+   "visual_type": "nexo",
+   "on_screen_text": "NEXT: ONE BORING TASK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 633.5,
+   "end_sec": 654.4,
+   "visual_type": "callout",
+   "on_screen_text": "NAME YOUR NODES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 654.4,
+   "end_sec": 666.8,
+   "visual_type": "diagram",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 666.8,
+   "end_sec": 680.1,
    "visual_type": "callout",
    "on_screen_text": "CHECKLIST IN DESCRIPTION",
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your next step",
-   "start_sec": 614.2,
-   "end_sec": 626.0,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 680.1,
+   "end_sec": 691.9,
    "visual_type": "nexo",
    "on_screen_text": "BUILD IT THIS WEEKEND",
    "sfx_cue": "none"

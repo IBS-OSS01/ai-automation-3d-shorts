@@ -874,8 +874,45 @@
       ]
     },
     {
-      "title": "Recap and your checklist",
+      "title": "Your questions, then the recap",
       "beats": [
+        {
+          "say": "Quick questions people ask about AI privacy. First: is it safe to use AI at work at all? It can be, when you follow your company's policy, use the tools it approves, and keep sensitive data out unless the tool is approved for it.",
+          "visual": "callout",
+          "text": "IS AI SAFE AT WORK?",
+          "callout": {
+            "title": "With the right setup",
+            "body": "Follow your company's policy, use approved tools, and keep sensitive data out."
+          }
+        },
+        {
+          "say": "Second: what counts as sensitive? A good rule: anything you wouldn't put in an email to a stranger. Customer details, staff records, passwords, financial data and anything marked confidential.",
+          "visual": "nexo",
+          "text": "THE STRANGER TEST"
+        },
+        {
+          "say": "Third: if I already pasted something I shouldn't have, what now? Delete that chat from your history, check the tool's help page for how deleted chats are handled, and tell your manager or IT if it was customer or staff data. Telling early is always better.",
+          "visual": "callout",
+          "text": "ALREADY PASTED IT?",
+          "callout": {
+            "title": "Delete and tell",
+            "body": "Delete the chat, check how the tool handles deletion, and report customer or staff data early."
+          }
+        },
+        {
+          "say": "Fourth: are business versions of AI tools different? Often, yes. Business and enterprise plans usually offer stronger data controls. Check the tool's own business privacy page, not a blog post.",
+          "visual": "nexo",
+          "text": "BUSINESS PLANS DIFFER"
+        },
+        {
+          "say": "And one habit that fixes most mistakes: pause for two seconds before you press enter and ask, would I be fine if my boss saw this? If not, remove the sensitive parts first.",
+          "visual": "callout",
+          "text": "THE TWO-SECOND PAUSE",
+          "callout": {
+            "title": "Ask before you paste",
+            "body": "Before you press enter: would you be fine if your boss saw this?"
+          }
+        },
         {
           "say": "Here's the recap. Anonymise before you paste. Check your training and history settings. Manage your shared links. Limit connected apps. And follow your company's rules, or write them if you're the boss.",
           "visual": "table",
@@ -1007,5 +1044,5 @@
       "protect customer data"
     ]
   },
-  "words": 1877
+  "words": 2059
 }

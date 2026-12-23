@@ -873,8 +873,45 @@
       ]
     },
     {
-      "title": "Recap and your question pack",
+      "title": "Your questions, then the recap",
       "beats": [
+        {
+          "say": "Quick questions about NotebookLM. First: is it really free? It's available with a Google account, and some paid Google plans add higher limits and extra features. Check Google's NotebookLM help page for the current details.",
+          "visual": "callout",
+          "text": "IS IT FREE?",
+          "callout": {
+            "title": "Free to start",
+            "body": "Free with a Google account; paid plans add limits and features. Check the help page."
+          }
+        },
+        {
+          "say": "Second: can it get things wrong? Yes, like any AI. That's why the citations matter so much. For anything important, click the number and read the original passage yourself.",
+          "visual": "nexo",
+          "text": "YES: CLICK THE CITATIONS"
+        },
+        {
+          "say": "Third: how many documents can I add? There's a limit per notebook, and it depends on your plan. For most business notebooks, a focused set of documents on one topic works better than dumping everything in.",
+          "visual": "callout",
+          "text": "HOW MANY SOURCES?",
+          "callout": {
+            "title": "Focused beats huge",
+            "body": "There's a per-notebook limit by plan. A focused set works better anyway."
+          }
+        },
+        {
+          "say": "Fourth: does it work in other languages? NotebookLM supports many languages for sources and answers. Check the help page for the current list if your documents aren't in English.",
+          "visual": "nexo",
+          "text": "OTHER LANGUAGES"
+        },
+        {
+          "say": "And a final tip: save your best questions as notes inside the notebook. Next time a colleague asks, you'll have the answer and the source ready in seconds. Over a few months, that notebook becomes your team's go-to answer book, with every answer linked to the document it came from, so nobody has to dig through folders again. Share the notebook link in your team chat so everyone knows where to ask first.",
+          "visual": "callout",
+          "text": "SAVE YOUR BEST ANSWERS",
+          "callout": {
+            "title": "Ready for next time",
+            "body": "Save great answers as notes, with their sources, for the next time someone asks."
+          }
+        },
         {
           "say": "Let's recap. Create one notebook per topic. Add only documents you're allowed to share. Ask plain questions. Click the citations. Then create briefings, audio overviews and quizzes, and keep the sources current.",
           "visual": "diagram",
@@ -992,5 +1029,5 @@
       "AI research assistant"
     ]
   },
-  "words": 1854
+  "words": 2056
 }

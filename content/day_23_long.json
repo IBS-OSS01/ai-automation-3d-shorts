@@ -959,8 +959,45 @@
       ]
     },
     {
-      "title": "Recap and your kit",
+      "title": "Your questions, then the recap",
       "beats": [
+        {
+          "say": "Quick questions about AI email drafts. First: can customers tell it's AI? Not if you review and personalise each draft. That's the point of this setup: AI does the first draft, you add the human touch and press send.",
+          "visual": "callout",
+          "text": "CAN THEY TELL?",
+          "callout": {
+            "title": "Not after your review",
+            "body": "Review and personalise every draft. AI drafts, you add the human touch."
+          }
+        },
+        {
+          "say": "Second: what if a draft is wrong? Then you fix it or delete it. Nothing goes out without you. And add the correct answer to your FAQ, so the next draft gets it right.",
+          "visual": "nexo",
+          "text": "WRONG DRAFT? FIX THE FAQ"
+        },
+        {
+          "say": "Third: does it work with Outlook as well as Gmail? Make connects to several email services, including Microsoft 365 email, so the same idea works. The module names are just slightly different.",
+          "visual": "callout",
+          "text": "OUTLOOK TOO?",
+          "callout": {
+            "title": "Same idea",
+            "body": "Make connects to several email services. The same scenario idea works."
+          }
+        },
+        {
+          "say": "Fourth: what about complaints or angry emails? Filter them out, or label them for you to answer personally. Upset customers deserve a real person from the very first reply.",
+          "visual": "nexo",
+          "text": "COMPLAINTS: YOU REPLY"
+        },
+        {
+          "say": "And a final tip: check the drafts folder twice a day at fixed times, say ten and four. Customers get fast replies, and you're not checking email every five minutes. Outside those times, turn notifications off. Your customers still get replies within hours, and you get long stretches of focused work back, which is worth as much as the time saved.",
+          "visual": "callout",
+          "text": "TWICE A DAY",
+          "callout": {
+            "title": "Fixed times",
+            "body": "Review drafts at two fixed times a day. Fast replies, fewer interruptions."
+          }
+        },
         {
           "say": "Let's recap. A Customers label in Gmail. Make watches it. AI sorts and drafts from your FAQ. A router splits urgent and normal. Gmail saves a draft and a label. Urgent ones alert you. You approve every reply.",
           "visual": "diagram",
@@ -1103,5 +1140,5 @@
       "Gmail AI drafts"
     ]
   },
-  "words": 1878
+  "words": 2073
 }

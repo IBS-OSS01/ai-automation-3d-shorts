@@ -877,8 +877,45 @@
       ]
     },
     {
-      "title": "Recap and your decision sheet",
+      "title": "Your questions, then the recap",
       "beats": [
+        {
+          "say": "Quick questions about choosing. First: can I switch later? Yes, but rebuilding automations takes time. So start with your most important workflow in one tool, and only switch if it really doesn't fit.",
+          "visual": "callout",
+          "text": "CAN I SWITCH LATER?",
+          "callout": {
+            "title": "Yes, but it costs time",
+            "body": "Start with your key workflow in one tool, and switch only if it truly doesn't fit."
+          }
+        },
+        {
+          "say": "Second: is the free plan enough? For learning and one or two small automations, often yes. Check each tool's current plan page, because limits on runs, steps and users change.",
+          "visual": "nexo",
+          "text": "FREE PLANS FOR LEARNING"
+        },
+        {
+          "say": "Third: which one is best for AI? All three can call AI models in their workflows. The difference is more about how you like to build and how you pay, than about the AI itself.",
+          "visual": "callout",
+          "text": "WHICH IS BEST FOR AI?",
+          "callout": {
+            "title": "All three can",
+            "body": "All three can call AI models. Pick on building style and pricing."
+          }
+        },
+        {
+          "say": "Fourth: what about my data? Check where each tool stores data and what its business plans offer. If you need full control, self-hosted n8n is the option to look at.",
+          "visual": "nexo",
+          "text": "DATA CONTROL? LOOK AT N8N"
+        },
+        {
+          "say": "And my honest tip: build the same small automation in two of them over a weekend. You'll know within an hour which one feels right for you, and that matters more than any comparison chart. Whichever you choose, write down why you chose it. When your needs change in a year, you'll know exactly what to re-check before deciding whether to stay or move.",
+          "visual": "callout",
+          "text": "TRY TWO THIS WEEKEND",
+          "callout": {
+            "title": "One hour each",
+            "body": "Build one small automation in two tools. You'll feel which one fits."
+          }
+        },
         {
           "say": "Let's recap the deciders. Setup speed: Zapier is often simplest. Apps: check every one. Logic: Make and n8n give the most visual control. Data: n8n can self-host. Cost: price your real volume. Help: start from templates.",
           "visual": "table",
@@ -1012,5 +1049,5 @@
       "no code automation"
     ]
   },
-  "words": 1860
+  "words": 2052
 }

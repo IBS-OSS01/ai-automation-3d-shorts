@@ -1,6 +1,6 @@
 # Day 21: Wed 2027-01-13
 
-## YouTube long video (about 10.4 min, 1852 words, pillar B)
+## YouTube long video (about 11.5 min, 2055 words, pillar B)
 
 **Title options:**
 
@@ -26,7 +26,7 @@
 7:26 What none of them should do alone
 8:10 The ten-minute test
 8:57 Should you pay for more than one?
-9:44 Recap and your test sheet
+9:44 Your questions, then the recap
 ```
 
 The hand-off beat to the next video is added automatically on the day, pointing only at a public video or playlist.
@@ -222,15 +222,30 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] THE ONE YOU OPEN
 
-#### Recap and your test sheet
+#### Your questions, then the recap
 
-- **[9:44]** [VOICEOVER] Let's recap. Emails: convenience wins, and Gemini lives in Gmail on supported plans. Documents: work where your docs live. Spreadsheets: always verify the numbers. PDFs: a map, not a lawyer. Research: check the sources. Apps: the one inside your tools gets used.  
+- **[9:44]** [VOICEOVER] Quick questions about choosing an assistant. First: should I pay for all three? For most people, no. Try the free versions on your real tasks, then pay for the one you actually use most.  
+  [VISUAL: CALLOUT: Usually not: Try the free versions on real tasks, then pay for the one you use most.]  
+  [ON-SCREEN TEXT] PAY FOR ALL THREE?
+- **[9:55]** [VOICEOVER] Second: which is most accurate? All three can make mistakes, and results change with every update. For facts, numbers and anything you'll send, always check the answer yourself.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] ALL CAN MAKE MISTAKES
+- **[10:05]** [VOICEOVER] Third: what about work data? Check which assistant your company approves, and whether there's a business version with stronger data controls. That decision often matters more than which one writes best.  
+  [VISUAL: CALLOUT: Use the approved one: Your company's approved tool and its data controls matter more than writing style.]  
+  [ON-SCREEN TEXT] WORK DATA FIRST
+- **[10:15]** [VOICEOVER] Fourth: do I need to learn special prompts for each? Not really. Clear instructions, your context and an example work well in all three. The test sheet uses the same prompts on purpose.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] SAME PROMPTS WORK
+- **[10:26]** [VOICEOVER] And my honest tip: run the test sheet again every few months. These tools update often, and the one that suits you best today might not be the best fit next year. Keep your notes from each round in the sheet, so you can see how the answers changed over time and spot which assistant improved most on the tasks you care about. If one is clearly ahead on your most common task, that's your daily driver.  
+  [VISUAL: CALLOUT: They keep changing: Run the test sheet again every few months, because the tools keep changing.]  
+  [ON-SCREEN TEXT] RETEST EVERY FEW MONTHS
+- **[10:52]** [VOICEOVER] Let's recap. Emails: convenience wins, and Gemini lives in Gmail on supported plans. Documents: work where your docs live. Spreadsheets: always verify the numbers. PDFs: a map, not a lawyer. Research: check the sources. Apps: the one inside your tools gets used.  
   [VISUAL: TABLE: Job | Remember / Emails | Convenience wins; Documents | Work where docs live; Spreadsheets | Verify numbers; PDFs | A map, not a lawyer; Research | Check sources; Apps | Inside your tools]  
   [ON-SCREEN TEXT] THE RECAP
-- **[9:58]** [VOICEOVER] The same-prompt test sheet, with all five test prompts and the scorecard, is free in the description and the pinned comment. Run it this week, and tell me in the comments which one won for you.  
+- **[11:06]** [VOICEOVER] The same-prompt test sheet, with all five test prompts and the scorecard, is free in the description and the pinned comment. Run it this week, and tell me in the comments which one won for you.  
   [VISUAL: CALLOUT: Free test sheet: Five test prompts and the scorecard. In the description and the pinned comment.]  
   [ON-SCREEN TEXT] TEST SHEET BELOW
-- **[10:10]** [VOICEOVER] No best AI, just the best AI for your work. Ten minutes of testing will tell you which one that is, and on Friday, I'll show you how to answer customer emails faster with an automation.  
+- **[11:18]** [VOICEOVER] No best AI, just the best AI for your work. Ten minutes of testing will tell you which one that is, and on Friday, I'll show you how to answer customer emails faster with an automation.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] BEST FOR YOUR WORK
 
@@ -264,7 +279,7 @@ Chapters:
 7:26 What none of them should do alone
 8:10 The ten-minute test
 8:57 Should you pay for more than one?
-9:44 Recap and your test sheet
+9:44 Your questions, then the recap
 
 New AI and automation videos every week: https://www.youtube.com/@AInAutomate?sub_confirmation=1
 

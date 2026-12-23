@@ -1,6 +1,6 @@
 # Day 23: Fri 2027-01-15
 
-## YouTube long video (about 10.5 min, 1878 words, pillar C)
+## YouTube long video (about 11.6 min, 2073 words, pillar C)
 
 **Title options:**
 
@@ -27,7 +27,7 @@
 7:42 Your new inbox routine
 8:27 Make the drafts better every week
 9:13 Keep it safe and accurate
-9:47 Recap and your kit
+9:47 Your questions, then the recap
 ```
 
 The hand-off beat to the next video is added automatically on the day, pointing only at a public video or playlist.
@@ -238,18 +238,33 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] FASTER AND KINDER
 
-#### Recap and your kit
+#### Your questions, then the recap
 
-- **[9:47]** [VOICEOVER] Let's recap. A Customers label in Gmail. Make watches it. AI sorts and drafts from your FAQ. A router splits urgent and normal. Gmail saves a draft and a label. Urgent ones alert you. You approve every reply.  
+- **[9:47]** [VOICEOVER] Quick questions about AI email drafts. First: can customers tell it's AI? Not if you review and personalise each draft. That's the point of this setup: AI does the first draft, you add the human touch and press send.  
+  [VISUAL: CALLOUT: Not after your review: Review and personalise every draft. AI drafts, you add the human touch.]  
+  [ON-SCREEN TEXT] CAN THEY TELL?
+- **[10:00]** [VOICEOVER] Second: what if a draft is wrong? Then you fix it or delete it. Nothing goes out without you. And add the correct answer to your FAQ, so the next draft gets it right.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] WRONG DRAFT? FIX THE FAQ
+- **[10:11]** [VOICEOVER] Third: does it work with Outlook as well as Gmail? Make connects to several email services, including Microsoft 365 email, so the same idea works. The module names are just slightly different.  
+  [VISUAL: CALLOUT: Same idea: Make connects to several email services. The same scenario idea works.]  
+  [ON-SCREEN TEXT] OUTLOOK TOO?
+- **[10:22]** [VOICEOVER] Fourth: what about complaints or angry emails? Filter them out, or label them for you to answer personally. Upset customers deserve a real person from the very first reply.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] COMPLAINTS: YOU REPLY
+- **[10:32]** [VOICEOVER] And a final tip: check the drafts folder twice a day at fixed times, say ten and four. Customers get fast replies, and you're not checking email every five minutes. Outside those times, turn notifications off. Your customers still get replies within hours, and you get long stretches of focused work back, which is worth as much as the time saved.  
+  [VISUAL: CALLOUT: Fixed times: Review drafts at two fixed times a day. Fast replies, fewer interruptions.]  
+  [ON-SCREEN TEXT] TWICE A DAY
+- **[10:52]** [VOICEOVER] Let's recap. A Customers label in Gmail. Make watches it. AI sorts and drafts from your FAQ. A router splits urgent and normal. Gmail saves a draft and a label. Urgent ones alert you. You approve every reply.  
   [VISUAL: DIAGRAM: Label > Watch > AI drafts > Router > Draft + label > You send]  
   [ON-SCREEN TEXT] THE RECAP
-- **[10:00]** [VOICEOVER] The full kit is free in the description and the pinned comment: every scenario step, the AI prompt with the safety rules, and the five test emails. Build it this weekend.  
+- **[11:05]** [VOICEOVER] The full kit is free in the description and the pinned comment: every scenario step, the AI prompt with the safety rules, and the five test emails. Build it this weekend.  
   [VISUAL: CALLOUT: Free kit: Scenario steps, the AI prompt and the test plan. In the description and pinned comment.]  
   [ON-SCREEN TEXT] KIT IN DESCRIPTION
-- **[10:10]** [VOICEOVER] Your plan for this week: today, write the FAQ and the Customers filter. Tomorrow, build and test the scenario with five fake emails. Then switch it on for working hours and review the drafts daily.  
+- **[11:15]** [VOICEOVER] Your plan for this week: today, write the FAQ and the Customers filter. Tomorrow, build and test the scenario with five fake emails. Then switch it on for working hours and review the drafts daily.  
   [VISUAL: TABLE: When | Do this / Today | FAQ + Customers filter; Tomorrow | Build + 5 test emails; Then | Go live, review daily]  
   [ON-SCREEN TEXT] YOUR WEEK
-- **[10:22]** [VOICEOVER] Faster replies, happier customers, and your evenings back. And you still press send on every one. Next week, I'll show you how to make your own documents answer questions with NotebookLM.  
+- **[11:27]** [VOICEOVER] Faster replies, happier customers, and your evenings back. And you still press send on every one. Next week, I'll show you how to make your own documents answer questions with NotebookLM.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] YOU STILL PRESS SEND
 
@@ -283,7 +298,7 @@ Chapters:
 7:42 Your new inbox routine
 8:27 Make the drafts better every week
 9:13 Keep it safe and accurate
-9:47 Recap and your kit
+9:47 Your questions, then the recap
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 

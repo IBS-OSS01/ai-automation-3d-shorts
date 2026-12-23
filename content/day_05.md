@@ -1,6 +1,6 @@
 # Day 5: Mon 2026-12-28
 
-## YouTube long video (about 10.4 min, 1863 words, pillar C)
+## YouTube long video (about 11.5 min, 2052 words, pillar C)
 
 **Title options:**
 
@@ -26,7 +26,7 @@
 7:45 One prompt, every kind of meeting
 8:31 Roll it out to your team
 9:11 Common mistakes and fixes
-9:48 Recap and your next step
+9:48 Your questions, then the recap
 ```
 
 The hand-off beat to the next video is added automatically on the day, pointing only at a public video or playlist.
@@ -222,18 +222,33 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] START WITH ACTIONS
 
-#### Recap and your next step
+#### Your questions, then the recap
 
-- **[9:48]** [VOICEOVER] Let's recap. Paste notes with the meeting-to-action prompt. Run the check-up. Send the follow-up email yourself. Track the actions in one place. And when you're ready, automate it with Make.  
+- **[9:48]** [VOICEOVER] A few quick questions people ask about this workflow. First: can I use it with notes from a recording? Yes, if your meeting tool gives you a transcript, paste that in instead of typed notes. Just check you have permission to record and share it.  
+  [VISUAL: CALLOUT: With permission: Paste a meeting transcript instead of notes, if you're allowed to record and share it.]  
+  [ON-SCREEN TEXT] TRANSCRIPTS WORK TOO
+- **[10:03]** [VOICEOVER] Second: what if the AI gets an owner or a date wrong? Fix it before you send anything. That's why the prompt asks it to flag missing owners instead of guessing, and why you always review the follow-up email.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] WRONG OWNER? FIX IT FIRST
+- **[10:16]** [VOICEOVER] Third: which AI tool should I use? Any good assistant handles this, such as Gemini, ChatGPT or Claude. Pick the one your company allows for work data, and use the same prompt every time so your notes look consistent.  
+  [VISUAL: CALLOUT: The one you're allowed: Gemini, ChatGPT or Claude all work. Use the one your company allows for work data.]  
+  [ON-SCREEN TEXT] WHICH TOOL?
+- **[10:29]** [VOICEOVER] Fourth: should I automate it with Make straight away? Only after a couple of weeks of doing it by hand. Once the prompt gives you great results every time, then it's worth automating.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] MANUAL FIRST, THEN MAKE
+- **[10:40]** [VOICEOVER] And a final tip: send the follow-up within an hour of the meeting. People remember what they agreed while it's fresh, and a quick, clear email makes you look organised every single time.  
+  [VISUAL: CALLOUT: While it's fresh: A clear follow-up within an hour gets far more actions done.]  
+  [ON-SCREEN TEXT] SEND IT WITHIN AN HOUR
+- **[10:52]** [VOICEOVER] Let's recap. Paste notes with the meeting-to-action prompt. Run the check-up. Send the follow-up email yourself. Track the actions in one place. And when you're ready, automate it with Make.  
   [VISUAL: DIAGRAM: Prompt > Check-up > Email > Tracker > Automate]  
   [ON-SCREEN TEXT] THE RECAP
-- **[9:58]** [VOICEOVER] The full prompt sheet, with the meeting prompt, the check-up prompt and the weekly reminder prompt, is free in the description and the pinned comment.  
+- **[11:02]** [VOICEOVER] The full prompt sheet, with the meeting prompt, the check-up prompt and the weekly reminder prompt, is free in the description and the pinned comment.  
   [VISUAL: CALLOUT: Free prompt sheet: Meeting-to-action, check-up and weekly reminder prompts. In the description and pinned comment.]  
   [ON-SCREEN TEXT] PROMPTS IN DESCRIPTION
-- **[10:07]** [VOICEOVER] Here's your plan for this week. Today, save the prompt sheet. At your next meeting, use the shorthand. Right after, run the prompt and the check-up, and send the email. By Friday, set up the tracker sheet.  
+- **[11:10]** [VOICEOVER] Here's your plan for this week. Today, save the prompt sheet. At your next meeting, use the shorthand. Right after, run the prompt and the check-up, and send the email. By Friday, set up the tracker sheet.  
   [VISUAL: TABLE: When | Do this / Today | Save the prompt sheet; Next meeting | Use the shorthand; Right after | Prompt, check-up, send; By Friday | Set up the tracker]  
   [ON-SCREEN TEXT] YOUR WEEK
-- **[10:19]** [VOICEOVER] Try it on your very next meeting. Five minutes after it ends, send the plan, and watch what happens.  
+- **[11:23]** [VOICEOVER] Try it on your very next meeting. Five minutes after it ends, send the plan, and watch what happens.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] TRY IT NEXT MEETING
 
@@ -271,7 +286,7 @@ Chapters:
 7:45 One prompt, every kind of meeting
 8:31 Roll it out to your team
 9:11 Common mistakes and fixes
-9:48 Recap and your next step
+9:48 Your questions, then the recap
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 

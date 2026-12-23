@@ -401,25 +401,65 @@
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your decision sheet",
+   "chapter": "Your questions, then the recap",
    "start_sec": 593.4,
-   "end_sec": 605.5,
-   "visual_type": "table",
-   "on_screen_text": "THE RECAP",
+   "end_sec": 604.5,
+   "visual_type": "callout",
+   "on_screen_text": "CAN I SWITCH LATER?",
    "sfx_cue": "whoosh"
   },
   {
-   "chapter": "Recap and your decision sheet",
-   "start_sec": 605.5,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 604.5,
    "end_sec": 614.6,
+   "visual_type": "nexo",
+   "on_screen_text": "FREE PLANS FOR LEARNING",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 614.6,
+   "end_sec": 626.4,
+   "visual_type": "callout",
+   "on_screen_text": "WHICH IS BEST FOR AI?",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 626.4,
+   "end_sec": 636.5,
+   "visual_type": "nexo",
+   "on_screen_text": "DATA CONTROL? LOOK AT N8N",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 636.5,
+   "end_sec": 657.7,
+   "visual_type": "callout",
+   "on_screen_text": "TRY TWO THIS WEEKEND",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 657.7,
+   "end_sec": 669.8,
+   "visual_type": "table",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 669.8,
+   "end_sec": 678.9,
    "visual_type": "callout",
    "on_screen_text": "DECISION SHEET BELOW",
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your decision sheet",
-   "start_sec": 614.6,
-   "end_sec": 624.4,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 678.9,
+   "end_sec": 688.7,
    "visual_type": "nexo",
    "on_screen_text": "PICK ONE, BUILD ONE",
    "sfx_cue": "none"

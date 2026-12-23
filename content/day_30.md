@@ -1,6 +1,6 @@
 # Day 30: Fri 2027-01-22
 
-## YouTube long video (about 10.4 min, 1855 words, pillar C)
+## YouTube long video (about 11.5 min, 2051 words, pillar C)
 
 **Title options:**
 
@@ -27,7 +27,7 @@
 7:39 The honest time maths
 8:33 Mistakes to avoid
 9:04 Measure and improve
-9:48 Recap and your free sheet
+9:48 Your questions, then the recap
 ```
 
 The hand-off beat to the next video is added automatically on the day, pointing only at a public video or playlist.
@@ -235,18 +235,33 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: CALLOUT: Teach it your voice: Keep your 10 best posts in the sheet and paste one into the prompt as a voice example.]  
   [ON-SCREEN TEXT] YOUR SWIPE FILE
 
-#### Recap and your free sheet
+#### Your questions, then the recap
 
-- **[9:48]** [VOICEOVER] Let's recap. Find one real idea with an example. Put it in the sheet. Run the master prompt. Review with the checklist. Schedule the week. Measure once a month. And automate with Make only when it's proven.  
+- **[9:48]** [VOICEOVER] Quick questions about the content system. First: will platforms punish AI-written posts? What platforms dislike is spammy, repetitive or misleading content. Posts you review, adapt and fill with your real examples are just good content.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] WILL I BE PUNISHED?
+- **[10:00]** [VOICEOVER] Second: should I tell people I use AI? Being open is a good habit, and some platforms have their own rules on labelling AI content. Check each platform's current policy, especially for images and video.  
+  [VISUAL: CALLOUT: BE OPEN ABOUT AI: Second: should I tell people I use AI? Being open is a good habit, and some platforms have their own rules on labelling AI content. Check each platform's curren]  
+  [ON-SCREEN TEXT] BE OPEN ABOUT AI
+- **[10:11]** [VOICEOVER] Third: how many ideas do I need? One a week is enough to start. If you have more, keep them in the idea bank. A full bank means you'll never panic on a Sunday.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] HOW MANY IDEAS?
+- **[10:23]** [VOICEOVER] Fourth: which AI is best for this? Any good assistant works with the master prompt. Pick the one you like writing with, and stick with it so your drafts stay consistent.  
+  [VISUAL: CALLOUT: PICK ONE, STICK WITH IT: Fourth: which AI is best for this? Any good assistant works with the master prompt. Pick the one you like writing with, and stick with it so your drafts stay co]  
+  [ON-SCREEN TEXT] PICK ONE, STICK WITH IT
+- **[10:33]** [VOICEOVER] And a final tip: batch your reviews. Review the whole week's posts in one sitting, with a coffee, instead of a little every day. It's faster, and the posts sound more consistent. Then spend the rest of the week replying to comments instead of writing posts. Conversations with real people grow an account far faster than one extra post ever will.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] BATCH YOUR REVIEWS
+- **[10:53]** [VOICEOVER] Let's recap. Find one real idea with an example. Put it in the sheet. Run the master prompt. Review with the checklist. Schedule the week. Measure once a month. And automate with Make only when it's proven.  
   [VISUAL: DIAGRAM: Real idea > Sheet > Prompt > Review > Schedule > Measure]  
   [ON-SCREEN TEXT] THE RECAP
-- **[10:00]** [VOICEOVER] The full sheet layout, master prompt and review checklist are free in the description and the pinned comment. Copy them and run your first idea this Sunday.  
+- **[11:06]** [VOICEOVER] The full sheet layout, master prompt and review checklist are free in the description and the pinned comment. Copy them and run your first idea this Sunday.  
   [VISUAL: CALLOUT: Sheet + prompt + checklist: Free in the description and pinned comment.]  
   [ON-SCREEN TEXT] FREE SHEET BELOW
-- **[10:09]** [VOICEOVER] If you want to automate other parts of your business next, we have tutorials on email replies and meeting notes on our channel too.  
+- **[11:15]** [VOICEOVER] If you want to automate other parts of your business next, we have tutorials on email replies and meeting notes on our channel too.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] MORE AUTOMATIONS
-- **[10:18]** [VOICEOVER] One idea, one prompt, one review. Do it this Sunday, and next week you won't face a single blank page.  
+- **[11:23]** [VOICEOVER] One idea, one prompt, one review. Do it this Sunday, and next week you won't face a single blank page.  
   [VISUAL: CALLOUT: NO MORE BLANK PAGES: One idea, one prompt, one review. Do it this Sunday, and next week you won't face a single blank page.]  
   [ON-SCREEN TEXT] NO MORE BLANK PAGES
 
@@ -282,7 +297,7 @@ Chapters:
 7:39 The honest time maths
 8:33 Mistakes to avoid
 9:04 Measure and improve
-9:48 Recap and your free sheet
+9:48 Your questions, then the recap
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 

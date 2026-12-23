@@ -401,25 +401,65 @@
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your test sheet",
+   "chapter": "Your questions, then the recap",
    "start_sec": 583.7,
-   "end_sec": 597.7,
-   "visual_type": "table",
-   "on_screen_text": "THE RECAP",
+   "end_sec": 595.1,
+   "visual_type": "callout",
+   "on_screen_text": "PAY FOR ALL THREE?",
    "sfx_cue": "whoosh"
   },
   {
-   "chapter": "Recap and your test sheet",
-   "start_sec": 597.7,
-   "end_sec": 609.8,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 595.1,
+   "end_sec": 604.6,
+   "visual_type": "nexo",
+   "on_screen_text": "ALL CAN MAKE MISTAKES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 604.6,
+   "end_sec": 615.0,
+   "visual_type": "callout",
+   "on_screen_text": "WORK DATA FIRST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 615.0,
+   "end_sec": 626.1,
+   "visual_type": "nexo",
+   "on_screen_text": "SAME PROMPTS WORK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 626.1,
+   "end_sec": 651.5,
+   "visual_type": "callout",
+   "on_screen_text": "RETEST EVERY FEW MONTHS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 651.5,
+   "end_sec": 665.5,
+   "visual_type": "table",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 665.5,
+   "end_sec": 677.6,
    "visual_type": "callout",
    "on_screen_text": "TEST SHEET BELOW",
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your test sheet",
-   "start_sec": 609.8,
-   "end_sec": 621.8,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 677.6,
+   "end_sec": 689.7,
    "visual_type": "nexo",
    "on_screen_text": "BEST FOR YOUR WORK",
    "sfx_cue": "none"

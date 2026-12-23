@@ -433,33 +433,73 @@
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your kit",
+   "chapter": "Your questions, then the recap",
    "start_sec": 586.9,
-   "end_sec": 599.6,
-   "visual_type": "diagram",
-   "on_screen_text": "THE RECAP",
+   "end_sec": 599.9,
+   "visual_type": "callout",
+   "on_screen_text": "CAN THEY TELL?",
    "sfx_cue": "whoosh"
   },
   {
-   "chapter": "Recap and your kit",
-   "start_sec": 599.6,
-   "end_sec": 610.1,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 599.9,
+   "end_sec": 611.4,
+   "visual_type": "nexo",
+   "on_screen_text": "WRONG DRAFT? FIX THE FAQ",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 611.4,
+   "end_sec": 622.2,
+   "visual_type": "callout",
+   "on_screen_text": "OUTLOOK TOO?",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 622.2,
+   "end_sec": 632.0,
+   "visual_type": "nexo",
+   "on_screen_text": "COMPLAINTS: YOU REPLY",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 632.0,
+   "end_sec": 652.1,
+   "visual_type": "callout",
+   "on_screen_text": "TWICE A DAY",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 652.1,
+   "end_sec": 664.9,
+   "visual_type": "diagram",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 664.9,
+   "end_sec": 675.3,
    "visual_type": "callout",
    "on_screen_text": "KIT IN DESCRIPTION",
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your kit",
-   "start_sec": 610.1,
-   "end_sec": 621.8,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 675.3,
+   "end_sec": 687.1,
    "visual_type": "table",
    "on_screen_text": "YOUR WEEK",
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your kit",
-   "start_sec": 621.8,
-   "end_sec": 632.3,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 687.1,
+   "end_sec": 697.5,
    "visual_type": "nexo",
    "on_screen_text": "YOU STILL PRESS SEND",
    "sfx_cue": "none"

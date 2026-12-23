@@ -449,25 +449,65 @@
    "sfx_cue": "pop"
   },
   {
-   "chapter": "Recap and your question pack",
+   "chapter": "Your questions, then the recap",
    "start_sec": 597.1,
-   "end_sec": 607.9,
-   "visual_type": "diagram",
-   "on_screen_text": "THE RECAP",
+   "end_sec": 608.9,
+   "visual_type": "callout",
+   "on_screen_text": "IS IT FREE?",
    "sfx_cue": "whoosh"
   },
   {
-   "chapter": "Recap and your question pack",
-   "start_sec": 607.9,
-   "end_sec": 617.7,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 608.9,
+   "end_sec": 618.7,
+   "visual_type": "nexo",
+   "on_screen_text": "YES: CLICK THE CITATIONS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 618.7,
+   "end_sec": 630.7,
+   "visual_type": "callout",
+   "on_screen_text": "HOW MANY SOURCES?",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 630.7,
+   "end_sec": 640.5,
+   "visual_type": "nexo",
+   "on_screen_text": "OTHER LANGUAGES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 640.5,
+   "end_sec": 664.6,
+   "visual_type": "callout",
+   "on_screen_text": "SAVE YOUR BEST ANSWERS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 664.6,
+   "end_sec": 675.4,
+   "visual_type": "diagram",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 675.4,
+   "end_sec": 685.2,
    "visual_type": "callout",
    "on_screen_text": "QUESTION PACK BELOW",
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your question pack",
-   "start_sec": 617.7,
-   "end_sec": 624.9,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 685.2,
+   "end_sec": 692.4,
    "visual_type": "nexo",
    "on_screen_text": "START TONIGHT",
    "sfx_cue": "none"

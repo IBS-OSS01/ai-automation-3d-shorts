@@ -449,33 +449,73 @@
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your next step",
+   "chapter": "Your questions, then the recap",
    "start_sec": 609.8,
-   "end_sec": 619.6,
-   "visual_type": "diagram",
-   "on_screen_text": "THE RECAP",
+   "end_sec": 625.1,
+   "visual_type": "callout",
+   "on_screen_text": "DO I NEED TO PAY?",
    "sfx_cue": "whoosh"
   },
   {
-   "chapter": "Recap and your next step",
-   "start_sec": 619.6,
-   "end_sec": 634.2,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 625.1,
+   "end_sec": 636.8,
+   "visual_type": "nexo",
+   "on_screen_text": "IT DRAFTS, YOU SEND",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 636.8,
+   "end_sec": 650.5,
+   "visual_type": "callout",
+   "on_screen_text": "NOT IN THE FAQ?",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 650.5,
+   "end_sec": 662.3,
+   "visual_type": "nexo",
+   "on_screen_text": "UPDATE IT THE SAME DAY",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 662.3,
+   "end_sec": 674.0,
+   "visual_type": "callout",
+   "on_screen_text": "THE WEEKLY FIX LIST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 674.0,
+   "end_sec": 683.8,
+   "visual_type": "diagram",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 683.8,
+   "end_sec": 698.5,
    "visual_type": "table",
    "on_screen_text": "YOUR WEEK 1 PLAN",
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your next step",
-   "start_sec": 634.2,
-   "end_sec": 642.4,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 698.5,
+   "end_sec": 706.7,
    "visual_type": "callout",
    "on_screen_text": "TEMPLATE IN DESCRIPTION",
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your next step",
-   "start_sec": 642.4,
-   "end_sec": 655.5,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 706.7,
+   "end_sec": 719.7,
    "visual_type": "nexo",
    "on_screen_text": "BUILD IT TONIGHT",
    "sfx_cue": "none"

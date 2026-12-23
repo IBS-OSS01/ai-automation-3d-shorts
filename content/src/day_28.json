@@ -838,8 +838,45 @@
     ]
    },
    {
-    "title": "Recap",
+    "title": "Your questions, then the recap",
     "beats": [
+     {
+      "say": "Quick questions about AI notes. First: can I use both tools? You can, but notes split across two places get lost. Pick one home for team notes, and use the other only if your work really needs it.",
+      "visual": "callout",
+      "text": "USE BOTH?",
+      "callout": {
+       "title": "Pick one home",
+       "body": "Notes split across two places get lost. Choose one home for team notes."
+      }
+     },
+     {
+      "say": "Second: can the AI join my meetings for me? Some plans offer meeting note features, like Gemini in Google Meet or Notion's AI meeting notes. Always tell people when a meeting is being recorded or transcribed.",
+      "visual": "nexo",
+      "text": "TELL PEOPLE FIRST"
+     },
+     {
+      "say": "Third: what about old notes? You don't have to move everything. Start the template from today, and only move old notes that people still look up. Most old notes are never opened again.",
+      "visual": "callout",
+      "text": "OLD NOTES?",
+      "callout": {
+       "title": "Start from today",
+       "body": "Use the template from today. Only move old notes people still need."
+      }
+     },
+     {
+      "say": "Fourth: who should write the notes? Rotate it. One person each meeting writes rough notes, and the AI tidies them up. Nobody gets stuck being the team's permanent note-taker.",
+      "visual": "nexo",
+      "text": "ROTATE THE NOTE-TAKER"
+     },
+     {
+      "say": "And a final tip: end every meeting by reading the actions out loud, with owners and dates. It takes one minute, and the AI summary then matches what everyone actually agreed. If anything sounds different from what was agreed, fix it there and then, while everyone is still in the room. That one minute saves a week of confused emails.",
+      "visual": "callout",
+      "text": "READ ACTIONS ALOUD",
+      "callout": {
+       "title": "One minute",
+       "body": "Read actions, owners and dates aloud at the end. The summary then matches reality."
+      }
+     },
      {
       "say": "Let's recap. Both tools summarise meetings well. Notion wins on structured tasks and databases. Gemini wins for teams living in Docs, Drive, Gmail and Meet. Check privacy and plan pages. And use one good template, whichever you choose.",
       "visual": "diagram",

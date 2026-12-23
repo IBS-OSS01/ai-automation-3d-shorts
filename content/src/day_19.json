@@ -1002,8 +1002,45 @@
     ]
    },
    {
-    "title": "Recap and your template",
+    "title": "Your questions, then the recap",
     "beats": [
+     {
+      "say": "Quick questions about Claude Projects. First: which plans have Projects? Projects have been part of Claude's paid plans, but features change, so check Anthropic's help pages for what your plan includes today.",
+      "visual": "callout",
+      "text": "WHICH PLANS?",
+      "callout": {
+       "title": "Check the help pages",
+       "body": "Projects have been on paid plans. Check Anthropic's help pages for your plan."
+      }
+     },
+     {
+      "say": "Second: what should go in the project knowledge? Your style guide, a few of your best real examples, product facts and policies. Leave out anything private you wouldn't want the whole team to see.",
+      "visual": "nexo",
+      "text": "WHAT TO ADD"
+     },
+     {
+      "say": "Third: can my team share one project? On team plans, projects can be shared with colleagues, so everyone writes with the same voice and facts. Check your plan's sharing options first.",
+      "visual": "callout",
+      "text": "SHARE WITH YOUR TEAM",
+      "callout": {
+       "title": "Same voice for everyone",
+       "body": "On team plans, a shared project gives everyone the same voice and facts."
+      }
+     },
+     {
+      "say": "Fourth: why does it still sometimes sound generic? Usually because the examples are thin. Add two or three more real examples of writing you love, and tell it exactly what to avoid.",
+      "visual": "nexo",
+      "text": "GENERIC? ADD EXAMPLES"
+     },
+     {
+      "say": "And a final tip: keep a short changelog at the top of your instructions. When you change a rule, write the date and why. When the team asks why it writes a certain way, the answer is right there. And every few weeks, read back ten recent drafts. If they all start the same way, add a rule to vary the openings. Small tweaks like that keep the writing sounding fresh and human.",
+      "visual": "callout",
+      "text": "KEEP A CHANGELOG",
+      "callout": {
+       "title": "Date and reason",
+       "body": "Note each instruction change with a date and reason."
+      }
+     },
      {
       "say": "Let's recap. Gather five short files. Create the project. Paste and fill in the instructions template. Add your files. Test with a reply, a post and a trick question. Fix one thing at a time. Then use it every day.",
       "visual": "diagram",

@@ -393,25 +393,65 @@
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your checklist",
+   "chapter": "Your questions, then the recap",
    "start_sec": 596.2,
-   "end_sec": 607.0,
-   "visual_type": "table",
-   "on_screen_text": "THE RECAP",
+   "end_sec": 610.9,
+   "visual_type": "callout",
+   "on_screen_text": "IS AI SAFE AT WORK?",
    "sfx_cue": "whoosh"
   },
   {
-   "chapter": "Recap and your checklist",
-   "start_sec": 607.0,
-   "end_sec": 617.8,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 610.9,
+   "end_sec": 620.7,
+   "visual_type": "nexo",
+   "on_screen_text": "THE STRANGER TEST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 620.7,
+   "end_sec": 636.0,
+   "visual_type": "callout",
+   "on_screen_text": "ALREADY PASTED IT?",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 636.0,
+   "end_sec": 646.2,
+   "visual_type": "nexo",
+   "on_screen_text": "BUSINESS PLANS DIFFER",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 646.2,
+   "end_sec": 657.3,
+   "visual_type": "callout",
+   "on_screen_text": "THE TWO-SECOND PAUSE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 657.3,
+   "end_sec": 668.1,
+   "visual_type": "table",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 668.1,
+   "end_sec": 678.8,
    "visual_type": "callout",
    "on_screen_text": "CHECKLIST IN DESCRIPTION",
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your checklist",
-   "start_sec": 617.8,
-   "end_sec": 629.6,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 678.8,
+   "end_sec": 690.6,
    "visual_type": "nexo",
    "on_screen_text": "BOLD AND WISE",
    "sfx_cue": "none"

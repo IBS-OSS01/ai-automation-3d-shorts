@@ -1,6 +1,6 @@
 # Day 2: Fri 2026-12-25
 
-## YouTube long video (about 10.9 min, 1947 words, pillar A)
+## YouTube long video (about 12.0 min, 2139 words, pillar A)
 
 **Title options:**
 
@@ -27,7 +27,7 @@
 8:33 Use it every day in two minutes
 9:10 Keep it fresh every month
 9:41 Stay safe with your agent
-10:10 Recap and your next step
+10:10 Your questions, then the recap
 ```
 
 The hand-off beat to the next video is added automatically on the day, pointing only at a public video or playlist.
@@ -244,18 +244,33 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] ASK FIRST AT WORK
 
-#### Recap and your next step
+#### Your questions, then the recap
 
-- **[10:10]** [VOICEOVER] Let's recap. Write your real facts. Create a Gem. Paste the rules template. Attach the FAQ. Test it like a customer, fix the source, and send every reply yourself.  
+- **[10:10]** [VOICEOVER] Quick questions I get about this. First: do I need a paid Gemini plan? Custom Gems have been available to many Gemini users, but features and limits change and differ by country and plan, so check Google's Gemini help page for what your account includes today.  
+  [VISUAL: CALLOUT: Check your plan: Gem availability and limits depend on your plan and country. Check Google's Gemini help page.]  
+  [ON-SCREEN TEXT] DO I NEED TO PAY?
+- **[10:25]** [VOICEOVER] Second: can the Gem send replies to customers by itself? Not in this setup, and that's on purpose. It drafts, you read, you send. That keeps you in control of every word a customer sees.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] IT DRAFTS, YOU SEND
+- **[10:37]** [VOICEOVER] Third: what if a customer asks something that isn't in my FAQ? That's exactly why the instructions tell it to say it doesn't know and suggest you check. Add the new answer to your FAQ sheet, and next time it's covered.  
+  [VISUAL: CALLOUT: It says so: The Gem should say it doesn't know. Add the answer to your FAQ so it's covered next time.]  
+  [ON-SCREEN TEXT] NOT IN THE FAQ?
+- **[10:51]** [VOICEOVER] And fourth: how often should I update it? Any time a price, policy or opening time changes, update the FAQ the same day. An agent is only as good as the facts you give it.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] UPDATE IT THE SAME DAY
+- **[11:02]** [VOICEOVER] One last tip: keep a short list of the questions it got wrong. Once a week, add or fix those answers in your FAQ. After a month, you'll be surprised how rarely it needs correcting.  
+  [VISUAL: CALLOUT: Ten minutes a week: List what it got wrong, fix the FAQ weekly, and it keeps getting better.]  
+  [ON-SCREEN TEXT] THE WEEKLY FIX LIST
+- **[11:14]** [VOICEOVER] Let's recap. Write your real facts. Create a Gem. Paste the rules template. Attach the FAQ. Test it like a customer, fix the source, and send every reply yourself.  
   [VISUAL: DIAGRAM: Facts > Gem > Rules > FAQ file > Test > You send]  
   [ON-SCREEN TEXT] THE RECAP
-- **[10:20]** [VOICEOVER] And here's your plan for this week, so it actually happens. Tonight, write the FAQ. Tomorrow, build and test the Gem. For the rest of the week, use it on every real message and note what it gets wrong. On Sunday, fix the file.  
+- **[11:24]** [VOICEOVER] And here's your plan for this week, so it actually happens. Tonight, write the FAQ. Tomorrow, build and test the Gem. For the rest of the week, use it on every real message and note what it gets wrong. On Sunday, fix the file.  
   [VISUAL: TABLE: Day | Do this / Tonight | Write the FAQ file; Tomorrow | Build and test the Gem; Rest of week | Use it, note mistakes; Sunday | Fix the FAQ file]  
   [ON-SCREEN TEXT] YOUR WEEK 1 PLAN
-- **[10:34]** [VOICEOVER] The full instructions template and the FAQ sheet are free in the description and the pinned comment. Replace the brackets and you're done tonight.  
+- **[11:38]** [VOICEOVER] The full instructions template and the FAQ sheet are free in the description and the pinned comment. Replace the brackets and you're done tonight.  
   [VISUAL: CALLOUT: Free template: Instructions template + FAQ sheet + 4 test questions. In the description and pinned comment.]  
   [ON-SCREEN TEXT] TEMPLATE IN DESCRIPTION
-- **[10:42]** [VOICEOVER] Your first agent is the hardest one. The second takes five minutes, because you already have the template, the FAQ habit and the test list. Build it tonight, and tell me in the comments which job you gave it.  
+- **[11:47]** [VOICEOVER] Your first agent is the hardest one. The second takes five minutes, because you already have the template, the FAQ habit and the test list. Build it tonight, and tell me in the comments which job you gave it.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] BUILD IT TONIGHT
 
@@ -300,7 +315,7 @@ Chapters:
 8:33 Use it every day in two minutes
 9:10 Keep it fresh every month
 9:41 Stay safe with your agent
-10:10 Recap and your next step
+10:10 Your questions, then the recap
 
 New AI and automation videos every week: https://www.youtube.com/@AInAutomate?sub_confirmation=1
 

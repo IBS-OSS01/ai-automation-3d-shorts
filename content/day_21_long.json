@@ -778,8 +778,45 @@
       ]
     },
     {
-      "title": "Recap and your test sheet",
+      "title": "Your questions, then the recap",
       "beats": [
+        {
+          "say": "Quick questions about choosing an assistant. First: should I pay for all three? For most people, no. Try the free versions on your real tasks, then pay for the one you actually use most.",
+          "visual": "callout",
+          "text": "PAY FOR ALL THREE?",
+          "callout": {
+            "title": "Usually not",
+            "body": "Try the free versions on real tasks, then pay for the one you use most."
+          }
+        },
+        {
+          "say": "Second: which is most accurate? All three can make mistakes, and results change with every update. For facts, numbers and anything you'll send, always check the answer yourself.",
+          "visual": "nexo",
+          "text": "ALL CAN MAKE MISTAKES"
+        },
+        {
+          "say": "Third: what about work data? Check which assistant your company approves, and whether there's a business version with stronger data controls. That decision often matters more than which one writes best.",
+          "visual": "callout",
+          "text": "WORK DATA FIRST",
+          "callout": {
+            "title": "Use the approved one",
+            "body": "Your company's approved tool and its data controls matter more than writing style."
+          }
+        },
+        {
+          "say": "Fourth: do I need to learn special prompts for each? Not really. Clear instructions, your context and an example work well in all three. The test sheet uses the same prompts on purpose.",
+          "visual": "nexo",
+          "text": "SAME PROMPTS WORK"
+        },
+        {
+          "say": "And my honest tip: run the test sheet again every few months. These tools update often, and the one that suits you best today might not be the best fit next year. Keep your notes from each round in the sheet, so you can see how the answers changed over time and spot which assistant improved most on the tasks you care about. If one is clearly ahead on your most common task, that's your daily driver.",
+          "visual": "callout",
+          "text": "RETEST EVERY FEW MONTHS",
+          "callout": {
+            "title": "They keep changing",
+            "body": "Run the test sheet again every few months, because the tools keep changing."
+          }
+        },
         {
           "say": "Let's recap. Emails: convenience wins, and Gemini lives in Gmail on supported plans. Documents: work where your docs live. Spreadsheets: always verify the numbers. PDFs: a map, not a lawyer. Research: check the sources. Apps: the one inside your tools gets used.",
           "visual": "table",
@@ -913,5 +950,5 @@
       "AI for office work"
     ]
   },
-  "words": 1852
+  "words": 2055
 }

@@ -979,8 +979,45 @@
       ]
     },
     {
-      "title": "Recap and your next step",
+      "title": "Your questions, then the recap",
       "beats": [
+        {
+          "say": "Quick questions I get about this. First: do I need a paid Gemini plan? Custom Gems have been available to many Gemini users, but features and limits change and differ by country and plan, so check Google's Gemini help page for what your account includes today.",
+          "visual": "callout",
+          "text": "DO I NEED TO PAY?",
+          "callout": {
+            "title": "Check your plan",
+            "body": "Gem availability and limits depend on your plan and country. Check Google's Gemini help page."
+          }
+        },
+        {
+          "say": "Second: can the Gem send replies to customers by itself? Not in this setup, and that's on purpose. It drafts, you read, you send. That keeps you in control of every word a customer sees.",
+          "visual": "nexo",
+          "text": "IT DRAFTS, YOU SEND"
+        },
+        {
+          "say": "Third: what if a customer asks something that isn't in my FAQ? That's exactly why the instructions tell it to say it doesn't know and suggest you check. Add the new answer to your FAQ sheet, and next time it's covered.",
+          "visual": "callout",
+          "text": "NOT IN THE FAQ?",
+          "callout": {
+            "title": "It says so",
+            "body": "The Gem should say it doesn't know. Add the answer to your FAQ so it's covered next time."
+          }
+        },
+        {
+          "say": "And fourth: how often should I update it? Any time a price, policy or opening time changes, update the FAQ the same day. An agent is only as good as the facts you give it.",
+          "visual": "nexo",
+          "text": "UPDATE IT THE SAME DAY"
+        },
+        {
+          "say": "One last tip: keep a short list of the questions it got wrong. Once a week, add or fix those answers in your FAQ. After a month, you'll be surprised how rarely it needs correcting.",
+          "visual": "callout",
+          "text": "THE WEEKLY FIX LIST",
+          "callout": {
+            "title": "Ten minutes a week",
+            "body": "List what it got wrong, fix the FAQ weekly, and it keeps getting better."
+          }
+        },
         {
           "say": "Let's recap. Write your real facts. Create a Gem. Paste the rules template. Attach the FAQ. Test it like a customer, fix the source, and send every reply yourself.",
           "visual": "diagram",
@@ -1127,5 +1164,5 @@
       "build an AI agent"
     ]
   },
-  "words": 1947
+  "words": 2139
 }

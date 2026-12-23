@@ -963,8 +963,45 @@
     ]
    },
    {
-    "title": "Recap and your next step",
+    "title": "Your questions, then the recap",
     "beats": [
+     {
+      "say": "A few quick questions people ask about this workflow. First: can I use it with notes from a recording? Yes, if your meeting tool gives you a transcript, paste that in instead of typed notes. Just check you have permission to record and share it.",
+      "visual": "callout",
+      "text": "TRANSCRIPTS WORK TOO",
+      "callout": {
+       "title": "With permission",
+       "body": "Paste a meeting transcript instead of notes, if you're allowed to record and share it."
+      }
+     },
+     {
+      "say": "Second: what if the AI gets an owner or a date wrong? Fix it before you send anything. That's why the prompt asks it to flag missing owners instead of guessing, and why you always review the follow-up email.",
+      "visual": "nexo",
+      "text": "WRONG OWNER? FIX IT FIRST"
+     },
+     {
+      "say": "Third: which AI tool should I use? Any good assistant handles this, such as Gemini, ChatGPT or Claude. Pick the one your company allows for work data, and use the same prompt every time so your notes look consistent.",
+      "visual": "callout",
+      "text": "WHICH TOOL?",
+      "callout": {
+       "title": "The one you're allowed",
+       "body": "Gemini, ChatGPT or Claude all work. Use the one your company allows for work data."
+      }
+     },
+     {
+      "say": "Fourth: should I automate it with Make straight away? Only after a couple of weeks of doing it by hand. Once the prompt gives you great results every time, then it's worth automating.",
+      "visual": "nexo",
+      "text": "MANUAL FIRST, THEN MAKE"
+     },
+     {
+      "say": "And a final tip: send the follow-up within an hour of the meeting. People remember what they agreed while it's fresh, and a quick, clear email makes you look organised every single time.",
+      "visual": "callout",
+      "text": "SEND IT WITHIN AN HOUR",
+      "callout": {
+       "title": "While it's fresh",
+       "body": "A clear follow-up within an hour gets far more actions done."
+      }
+     },
      {
       "say": "Let's recap. Paste notes with the meeting-to-action prompt. Run the check-up. Send the follow-up email yourself. Track the actions in one place. And when you're ready, automate it with Make.",
       "visual": "diagram",

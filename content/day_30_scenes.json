@@ -425,33 +425,73 @@
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your free sheet",
+   "chapter": "Your questions, then the recap",
    "start_sec": 587.8,
-   "end_sec": 600.2,
-   "visual_type": "diagram",
-   "on_screen_text": "THE RECAP",
+   "end_sec": 599.5,
+   "visual_type": "nexo",
+   "on_screen_text": "WILL I BE PUNISHED?",
    "sfx_cue": "whoosh"
   },
   {
-   "chapter": "Recap and your free sheet",
-   "start_sec": 600.2,
-   "end_sec": 609.4,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 599.5,
+   "end_sec": 611.3,
+   "visual_type": "callout",
+   "on_screen_text": "BE OPEN ABOUT AI",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 611.3,
+   "end_sec": 622.7,
+   "visual_type": "nexo",
+   "on_screen_text": "HOW MANY IDEAS?",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 622.7,
+   "end_sec": 633.2,
+   "visual_type": "callout",
+   "on_screen_text": "PICK ONE, STICK WITH IT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 633.2,
+   "end_sec": 653.4,
+   "visual_type": "nexo",
+   "on_screen_text": "BATCH YOUR REVIEWS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 653.4,
+   "end_sec": 665.8,
+   "visual_type": "diagram",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 665.8,
+   "end_sec": 674.9,
    "visual_type": "callout",
    "on_screen_text": "FREE SHEET BELOW",
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your free sheet",
-   "start_sec": 609.4,
-   "end_sec": 617.5,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 674.9,
+   "end_sec": 683.1,
    "visual_type": "nexo",
    "on_screen_text": "MORE AUTOMATIONS",
    "sfx_cue": "none"
   },
   {
-   "chapter": "Recap and your free sheet",
-   "start_sec": 617.5,
-   "end_sec": 624.4,
+   "chapter": "Your questions, then the recap",
+   "start_sec": 683.1,
+   "end_sec": 690.0,
    "visual_type": "callout",
    "on_screen_text": "NO MORE BLANK PAGES",
    "sfx_cue": "none"

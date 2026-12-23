@@ -947,8 +947,45 @@
     ]
    },
    {
-    "title": "Recap and your kit",
+    "title": "Your questions, then the recap",
     "beats": [
+     {
+      "say": "Quick questions about invoice reminders. First: won't automatic reminders annoy my clients? Not when they're polite, well timed and correct. Most clients appreciate a friendly nudge. What annoys people is a wrong reminder, which is why the paid check matters.",
+      "visual": "callout",
+      "text": "WILL IT ANNOY CLIENTS?",
+      "callout": {
+       "title": "Not if it's polite and right",
+       "body": "Polite, well-timed, correct reminders rarely annoy. Wrong ones do, so check paid status first."
+      }
+     },
+     {
+      "say": "Second: what if a client has already paid? That's exactly why the scenario checks the Paid column before every reminder. Update it the day money arrives, and no paid client gets chased.",
+      "visual": "nexo",
+      "text": "MARK IT PAID SAME DAY"
+     },
+     {
+      "say": "Third: can it work with my accounting software? Make connects with many accounting and invoicing apps, so you may be able to read invoices directly instead of using a sheet. Check Make's app list for yours.",
+      "visual": "callout",
+      "text": "YOUR ACCOUNTING APP",
+      "callout": {
+       "title": "Check Make's app list",
+       "body": "Make connects to many invoicing apps. Check whether yours is on the list."
+      }
+     },
+     {
+      "say": "Fourth: when should I call instead? If an invoice is more than a few weeks late after the reminders, pick up the phone. Automation handles the routine, you handle the relationships.",
+      "visual": "nexo",
+      "text": "LATE? PICK UP THE PHONE"
+     },
+     {
+      "say": "And a final tip: send the first reminder a few days before the due date, not after. A friendly heads-up that payment is coming due gets many invoices paid on time without ever feeling like chasing. And keep the tone warm in every message. A reminder that says thanks for your business, here's a quick note that the invoice is due soon, protects the relationship while it gets you paid.",
+      "visual": "callout",
+      "text": "REMIND BEFORE IT'S LATE",
+      "callout": {
+       "title": "A friendly heads-up",
+       "body": "A reminder before the due date often gets paid on time, with no chasing."
+      }
+     },
      {
       "say": "Let's recap. A Google Sheet with invoices. A Make scenario that searches unpaid rows, works out days late, and routes to three stages. Gmail sends the email. The sheet is updated. Tested, scheduled for nine every morning.",
       "visual": "diagram",

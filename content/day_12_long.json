@@ -923,8 +923,45 @@
       ]
     },
     {
-      "title": "Recap and your next step",
+      "title": "Your questions, then the recap",
       "beats": [
+        {
+          "say": "Quick questions about n8n. First: do I need to be a programmer? No. Everything in this video uses the visual editor. You drag nodes, connect them, and fill in fields. Code is optional, for later.",
+          "visual": "callout",
+          "text": "DO I NEED TO CODE?",
+          "callout": {
+            "title": "No",
+            "body": "Everything here uses the visual editor. Code is optional, for later."
+          }
+        },
+        {
+          "say": "Second: cloud or self-hosted? Beginners should start with n8n's cloud version. Self-hosting is powerful and can save money later, but you have to look after updates and security yourself.",
+          "visual": "nexo",
+          "text": "START WITH CLOUD"
+        },
+        {
+          "say": "Third: what if a workflow fails? n8n keeps a list of executions, so you can open a failed run and see exactly which node broke and why. Usually it's a changed field name or an expired login.",
+          "visual": "callout",
+          "text": "WHEN IT FAILS",
+          "callout": {
+            "title": "Check the executions",
+            "body": "Open the failed run, find the node that broke, and fix the field or the login."
+          }
+        },
+        {
+          "say": "Fourth: what should I build next? Pick one boring task you do every week, like copying form answers into a sheet, and automate just that. Small wins teach you faster than big projects.",
+          "visual": "nexo",
+          "text": "NEXT: ONE BORING TASK"
+        },
+        {
+          "say": "And a final tip: name every node clearly, like Get new form answers or Summarise with AI. In three months, you'll open this workflow again, and clear names make it obvious what each step does. Clear names also help a colleague take over the workflow if you're away, without needing you to explain anything, and they make error messages much easier to understand.",
+          "visual": "callout",
+          "text": "NAME YOUR NODES",
+          "callout": {
+            "title": "Future you says thanks",
+            "body": "Clear node names make old workflows easy to understand and fix."
+          }
+        },
         {
           "say": "Let's recap. Create a workflow. Add the form trigger. Connect your AI with credentials. Paste the prompt and drag in the fields. Add Gmail. Test with three fake leads. Switch it on, and share the production link.",
           "visual": "diagram",
@@ -1042,5 +1079,5 @@
       "no code workflow"
     ]
   },
-  "words": 1866
+  "words": 2063
 }

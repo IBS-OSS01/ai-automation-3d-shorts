@@ -1,6 +1,6 @@
 # Day 12: Mon 2027-01-04
 
-## YouTube long video (about 10.4 min, 1866 words, pillar A)
+## YouTube long video (about 11.5 min, 2063 words, pillar A)
 
 **Title options:**
 
@@ -27,7 +27,7 @@
 7:54 Make it better in week two
 8:32 Reuse the pattern everywhere
 9:15 What it costs and saves
-9:48 Recap and your next step
+9:48 Your questions, then the recap
 ```
 
 The hand-off beat to the next video is added automatically on the day, pointing only at a public video or playlist.
@@ -223,15 +223,30 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] FASTER = MORE JOBS
 
-#### Recap and your next step
+#### Your questions, then the recap
 
-- **[9:48]** [VOICEOVER] Let's recap. Create a workflow. Add the form trigger. Connect your AI with credentials. Paste the prompt and drag in the fields. Add Gmail. Test with three fake leads. Switch it on, and share the production link.  
+- **[9:48]** [VOICEOVER] Quick questions about n8n. First: do I need to be a programmer? No. Everything in this video uses the visual editor. You drag nodes, connect them, and fill in fields. Code is optional, for later.  
+  [VISUAL: CALLOUT: No: Everything here uses the visual editor. Code is optional, for later.]  
+  [ON-SCREEN TEXT] DO I NEED TO CODE?
+- **[10:00]** [VOICEOVER] Second: cloud or self-hosted? Beginners should start with n8n's cloud version. Self-hosting is powerful and can save money later, but you have to look after updates and security yourself.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] START WITH CLOUD
+- **[10:10]** [VOICEOVER] Third: what if a workflow fails? n8n keeps a list of executions, so you can open a failed run and see exactly which node broke and why. Usually it's a changed field name or an expired login.  
+  [VISUAL: CALLOUT: Check the executions: Open the failed run, find the node that broke, and fix the field or the login.]  
+  [ON-SCREEN TEXT] WHEN IT FAILS
+- **[10:22]** [VOICEOVER] Fourth: what should I build next? Pick one boring task you do every week, like copying form answers into a sheet, and automate just that. Small wins teach you faster than big projects.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] NEXT: ONE BORING TASK
+- **[10:34]** [VOICEOVER] And a final tip: name every node clearly, like Get new form answers or Summarise with AI. In three months, you'll open this workflow again, and clear names make it obvious what each step does. Clear names also help a colleague take over the workflow if you're away, without needing you to explain anything, and they make error messages much easier to understand.  
+  [VISUAL: CALLOUT: Future you says thanks: Clear node names make old workflows easy to understand and fix.]  
+  [ON-SCREEN TEXT] NAME YOUR NODES
+- **[10:54]** [VOICEOVER] Let's recap. Create a workflow. Add the form trigger. Connect your AI with credentials. Paste the prompt and drag in the fields. Add Gmail. Test with three fake leads. Switch it on, and share the production link.  
   [VISUAL: DIAGRAM: Form > AI > Prompt > Gmail > Test > Go live]  
   [ON-SCREEN TEXT] THE RECAP
-- **[10:01]** [VOICEOVER] The full checklist and the AI prompt are free in the description and the pinned comment. If you decide to sign up for n8n through the link there, it may be an affiliate link, and the description will say so.  
+- **[11:07]** [VOICEOVER] The full checklist and the AI prompt are free in the description and the pinned comment. If you decide to sign up for n8n through the link there, it may be an affiliate link, and the description will say so.  
   [VISUAL: CALLOUT: Free checklist: Every click from this video, plus the AI prompt. In the description and pinned comment.]  
   [ON-SCREEN TEXT] CHECKLIST IN DESCRIPTION
-- **[10:14]** [VOICEOVER] Build it this weekend. Once one workflow runs on its own, you'll start seeing automations everywhere. And on Wednesday, I compare n8n with Zapier and Make, so you know which one fits your business best.  
+- **[11:20]** [VOICEOVER] Build it this weekend. Once one workflow runs on its own, you'll start seeing automations everywhere. And on Wednesday, I compare n8n with Zapier and Make, so you know which one fits your business best.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] BUILD IT THIS WEEKEND
 
@@ -268,7 +283,7 @@ Chapters:
 7:54 Make it better in week two
 8:32 Reuse the pattern everywhere
 9:15 What it costs and saves
-9:48 Recap and your next step
+9:48 Your questions, then the recap
 
 New AI and automation videos every week: https://www.youtube.com/@AInAutomate?sub_confirmation=1
 
