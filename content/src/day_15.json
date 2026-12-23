@@ -1,0 +1,96 @@
+{
+ "day": 15,
+ "date": "2027-01-07",
+ "weekday": "Thu",
+ "short": {
+  "title": "Stop chasing unpaid invoices by hand",
+  "featured_tool": "ChatGPT",
+  "asset": {
+   "kind": "prompt",
+   "title": "Polite invoice reminder prompt",
+   "text": "Write 3 invoice reminder emails for [client name], invoice [number], [amount], due [date]:\n1) Friendly reminder, 3 days after the due date.\n2) Firmer reminder, 10 days after, with the payment link [link].\n3) Final reminder, 21 days after, asking them to reply with a payment date.\nEach under 80 words, polite, no threats, no blame. Same sign-off: [your name]."
+  },
+  "beats": [
+   {
+    "say": "Chasing invoices by hand is costing you money.",
+    "visual": "closeup",
+    "text": "STOP CHASING INVOICES",
+    "sfx": "bass"
+   },
+   {
+    "say": "Awkward emails get delayed. Delayed emails mean late payments.",
+    "visual": "wide",
+    "text": "AWKWARD = LATE",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Give AI the invoice details and ask for three reminders.",
+    "visual": "demo",
+    "text": "3 REMINDERS AT ONCE",
+    "sfx": "click",
+    "demo": {
+     "app": "ChatGPT",
+     "typed": "Write 3 invoice reminders for Ana, invoice 104, $850, due Jan 2. Friendly, firmer, final. Under 80 words.",
+     "reply": "1) Hi Ana, just a friendly nudge on invoice 104 ($850), due Jan 2. Here's the link..."
+    }
+   },
+   {
+    "say": "Reminder one: friendly, three days after the due date.",
+    "visual": "point",
+    "text": "1: FRIENDLY (DAY 3)",
+    "sfx": "pop",
+    "tag": "1",
+    "headline": "Friendly"
+   },
+   {
+    "say": "Reminder two: firmer, with the payment link.",
+    "visual": "overlay",
+    "text": "2: FIRMER (DAY 10)",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Reminder three: polite, but asks for a payment date.",
+    "visual": "point",
+    "text": "3: FINAL (DAY 21)",
+    "sfx": "pop",
+    "tag": "3",
+    "headline": "Final"
+   },
+   {
+    "say": "Polite and clear beats angry, every time.",
+    "visual": "compare",
+    "text": "ANGRY vs CLEAR",
+    "sfx": "whoosh",
+    "compare": {
+     "left_label": "ANGRY",
+     "left": "Why haven't you paid yet??",
+     "right_label": "CLEAR",
+     "right": "Could you reply with the date we can expect payment?"
+    }
+   },
+   {
+    "say": "Write them once. Reuse them for every late invoice.",
+    "visual": "wide",
+    "text": "WRITE ONCE, REUSE",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Friday, I'll automate the whole thing for you.",
+    "visual": "closeup",
+    "text": "FULL AUTOMATION FRIDAY",
+    "sfx": "ding"
+   }
+  ],
+  "comment_keyword": "PAID",
+  "comment_question": "How late do your clients usually pay?",
+  "description": "Stop writing awkward invoice reminders by hand. Copy this prompt to get three polite, clear reminder emails at once.",
+  "tags": [
+   "invoice reminder email",
+   "late payment email",
+   "AI for freelancers",
+   "ChatGPT for small business",
+   "get paid faster"
+  ]
+ },
+ "fb_hook": "Freelancers and small businesses: late payments hurt. Here are three polite reminders, written in seconds."
+}

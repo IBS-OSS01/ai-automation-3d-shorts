@@ -1,0 +1,90 @@
+{
+  "title": "Turn any PDF into a podcast",
+  "featured_tool": "NotebookLM",
+  "asset": {
+    "kind": "workflow",
+    "title": "NotebookLM Audio Overview steps",
+    "text": "1) Go to notebooklm.google.com and create a new notebook.\n2) Add your source: upload a PDF, paste text, or add a Google Doc or website link.\n3) In the Studio panel, choose Audio Overview.\n4) Optional: customise it, e.g. \"Focus on the 3 key decisions for a small business owner.\"\n5) Generate, then play or download it.\nTip: only upload documents you're allowed to share, and check key facts against the original."
+  },
+  "beats": [
+    {
+      "say": "This free tool turns your PDF into a podcast.",
+      "visual": "closeup",
+      "text": "PDF INTO PODCAST",
+      "sfx": "bass"
+    },
+    {
+      "say": "It's Google's NotebookLM. The feature is Audio Overview.",
+      "visual": "wide",
+      "text": "NOTEBOOKLM AUDIO OVERVIEW",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Create a notebook and upload your PDF.",
+      "visual": "point",
+      "text": "1: UPLOAD YOUR PDF",
+      "sfx": "pop",
+      "tag": "1",
+      "headline": "Upload"
+    },
+    {
+      "say": "Tell it what to focus on before you generate.",
+      "visual": "demo",
+      "text": "2: SET THE FOCUS",
+      "sfx": "click",
+      "demo": {
+        "app": "NotebookLM",
+        "typed": "Customise: focus on the 3 key decisions for a small business owner.",
+        "reply": "Generating Audio Overview: two AI hosts discuss your document..."
+      }
+    },
+    {
+      "say": "Two AI hosts talk through your document.",
+      "visual": "point",
+      "text": "3: LISTEN ANYWHERE",
+      "sfx": "pop",
+      "tag": "3",
+      "headline": "Listen"
+    },
+    {
+      "say": "Reading forty pages, or listening on your commute?",
+      "visual": "compare",
+      "text": "READ vs LISTEN",
+      "sfx": "whoosh",
+      "compare": {
+        "left_label": "READ",
+        "left": "40 pages at your desk",
+        "right_label": "LISTEN",
+        "right": "A short audio summary on your commute"
+      }
+    },
+    {
+      "say": "Check key facts against the original. It can slip.",
+      "visual": "overlay",
+      "text": "CHECK KEY FACTS",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Only upload documents you're allowed to share.",
+      "visual": "wide",
+      "text": "ONLY SHAREABLE DOCS",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Monday: the full NotebookLM tutorial on our channel.",
+      "visual": "closeup",
+      "text": "FULL TUTORIAL MONDAY",
+      "sfx": "ding"
+    }
+  ],
+  "comment_keyword": "AUDIO",
+  "comment_question": "What document would you turn into a podcast first?",
+  "description": "Turn any PDF or document into an audio summary with Google NotebookLM's Audio Overview. Steps below; full tutorial Monday on our channel.",
+  "tags": [
+    "NotebookLM",
+    "NotebookLM Audio Overview",
+    "PDF to podcast",
+    "Google AI tools",
+    "AI study tools"
+  ]
+}

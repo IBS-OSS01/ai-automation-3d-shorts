@@ -1,0 +1,90 @@
+{
+  "title": "Catch AI mistakes with one follow-up prompt",
+  "featured_tool": "ChatGPT",
+  "asset": {
+    "kind": "prompt",
+    "title": "Check-your-answer prompt",
+    "text": "Now check your last answer. For each claim:\n1) Is it something you are sure of, something you are guessing, or something that may be out of date? Label it SURE / GUESS / CHECK.\n2) For each CHECK, tell me exactly what to look up and where (the official site or document).\n3) If anything was wrong, give a corrected answer.\nDon't defend your first answer. Be honest about uncertainty."
+  },
+  "beats": [
+    {
+      "say": "AI answers sound sure, even when they're wrong.",
+      "visual": "closeup",
+      "text": "SURE ≠ RIGHT",
+      "sfx": "bass"
+    },
+    {
+      "say": "It writes with the same confidence about everything.",
+      "visual": "wide",
+      "text": "SAME CONFIDENCE, ALWAYS",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Here's the fix: make it grade its own answer.",
+      "visual": "compare",
+      "text": "TRUST vs CHECK",
+      "sfx": "whoosh",
+      "compare": {
+        "left_label": "TRUST",
+        "left": "Great, I'll use that answer.",
+        "right_label": "CHECK",
+        "right": "Now label each claim SURE, GUESS or CHECK."
+      }
+    },
+    {
+      "say": "Ask this right after any important answer.",
+      "visual": "demo",
+      "text": "ASK THIS NEXT",
+      "sfx": "click",
+      "demo": {
+        "app": "ChatGPT",
+        "typed": "Now check your last answer. Label each claim SURE, GUESS or CHECK, and tell me what to look up.",
+        "reply": "SURE: the 3 steps. CHECK: the price, it may have changed. Look at the official pricing page."
+      }
+    },
+    {
+      "say": "Guesses get labelled, so you know what to verify.",
+      "visual": "point",
+      "text": "1: LABELS EVERY CLAIM",
+      "sfx": "pop",
+      "tag": "1",
+      "headline": "Labels"
+    },
+    {
+      "say": "It tells you exactly where to check each one.",
+      "visual": "overlay",
+      "text": "2: WHERE TO CHECK",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "And it corrects itself if something was wrong.",
+      "visual": "point",
+      "text": "3: FIXES MISTAKES",
+      "sfx": "pop",
+      "tag": "3",
+      "headline": "Fixes itself"
+    },
+    {
+      "say": "Prices, dates, laws, numbers: always check the source.",
+      "visual": "wide",
+      "text": "ALWAYS CHECK THE SOURCE",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Ten seconds that can save you real embarrassment.",
+      "visual": "closeup",
+      "text": "10 SECONDS, NO REGRETS",
+      "sfx": "ding"
+    }
+  ],
+  "comment_keyword": "CHECK",
+  "comment_question": "Has AI ever given you a confident wrong answer?",
+  "description": "AI can sound sure even when it's wrong. Use this follow-up prompt to make it label each claim and tell you what to check.",
+  "tags": [
+    "AI hallucinations",
+    "fact check AI",
+    "ChatGPT tips",
+    "AI accuracy",
+    "prompt tips"
+  ]
+}
