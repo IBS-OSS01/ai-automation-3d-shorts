@@ -71,7 +71,7 @@ class SingulatorWorld(SorterWorld):
         self.box("rbed", (HALF * 2 - 0.6, 1.6, 0.1), (0, YE + 0.9, TOP - 0.3), self.dark)
         self.box("outbelt", (1.9, Y_END - Y_ROLL, 0.14), (0, (Y_END + Y_ROLL) / 2, TOP - 0.07), self.belt)
         self.oflow = [self.box(f"of{i}", (1.7, 0.05, 0.01), (0, 0, TOP + 0.004), self.stripe, 0.004) for i in range(13)]
-        self.box("mouth", (HALF * 2 + 0.7, 1.4, 2.0), (0, Y_START - 0.2, TOP + 0.6), self.dark, 0.12)
+        self.hood = self.box("hood", (HALF * 2 + 0.7, 1.4, 2.0), (0, Y_START - 0.2, TOP + 0.6), self.dark, 0.12)
         self.box("tail", (2.6, 1.6, 1.8), (0, Y_END, TOP + 0.3), self.dark, 0.12)
         # rollers angled towards the middle
         n = 19
@@ -197,6 +197,7 @@ class SingulatorWorld(SorterWorld):
 
     def view(self, shot, k, h, t):
         nx, ny = self.nexo
+        self.hood.hide_render = shot == "infeed"  # it blocks this camera
         if shot == "pile":  # over the pile, flying towards the single line
             return (2.6 - 2.0 * k, -14.5 + 3.5 * k, 8.6 - 0.6 * k), (0, 0.5 + 2.0 * k, 0.9)
         if shot == "infeed":
