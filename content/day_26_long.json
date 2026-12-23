@@ -1,0 +1,996 @@
+{
+  "pillar": "A",
+  "topic": "NotebookLM tutorial for business: make your documents answer questions with citations, plus briefings, audio overviews and staff quizzes",
+  "titles": [
+    "NotebookLM Tutorial: Make Your Documents Answer Questions",
+    "NotebookLM for Business: Ask Your Files, Get Sourced Answers",
+    "The Free Google AI That Reads Your Documents for You"
+  ],
+  "thumbnail": {
+    "words": "ASK YOUR DOCS",
+    "accent": "yellow",
+    "layout": "Left: a stack of PDFs with a glowing chat bubble on top. Right: big yellow ASK YOUR DOCS on #0B0F19, Nexo reading. Small white tag NOTEBOOKLM."
+  },
+  "featured_tool": "NotebookLM",
+  "asset": {
+    "kind": "prompt_sheet",
+    "title": "NotebookLM question pack",
+    "text": "NOTEBOOKLM QUESTION PACK (paste into the chat of a notebook with your documents)\nUNDERSTAND: \"Summarise these sources in 5 bullets for a busy business owner.\" / \"What are the 3 most important numbers or dates, and where are they?\"\nFIND: \"Where do the sources mention [topic]? Quote the exact lines.\" / \"Do any sources disagree with each other? Show both sides.\"\nDECIDE: \"List the risks or obligations for us, with the source for each.\" / \"What questions should I ask before signing or deciding?\"\nCREATE: \"Draft a one-page briefing for my team using only these sources.\" / \"Make a 10-question quiz to check new staff understand this policy.\"\nCHECK: \"Which parts of your last answer are directly in the sources, and which are your interpretation?\"\n\nSETUP: notebooklm.google.com > New notebook > add sources (PDFs, Google Docs, websites, pasted text) > ask > click the citation numbers to check. Only add documents you're allowed to share."
+  },
+  "comment_question": "What's the most painful document you have to read at work?",
+  "description": "A step-by-step NotebookLM tutorial for small businesses and busy professionals: add your PDFs, Google Docs and web pages as sources, ask questions and get answers with clickable citations, then create briefings, audio overviews and staff quizzes. Free question pack below.",
+  "tags": [
+    "NotebookLM",
+    "NotebookLM tutorial",
+    "Google NotebookLM",
+    "AI for documents",
+    "AI research assistant",
+    "NotebookLM Audio Overview",
+    "AI for small business",
+    "chat with PDF"
+  ],
+  "sources": [
+    "https://support.google.com/notebooklm/"
+  ],
+  "chapters": [
+    {
+      "title": "Your documents, answering back",
+      "beats": [
+        {
+          "say": "Ask your own documents questions, and get answers with sources you can check.",
+          "visual": "nexo",
+          "text": "ASK YOUR DOCS"
+        },
+        {
+          "say": "Here's what we'll set up. You add your contracts, policies or reports to a notebook, ask a plain question, and get an answer with little numbered citations. Click a number, and it shows you the exact passage. This is an example screen.",
+          "visual": "screen",
+          "text": "THE RESULT",
+          "screen": {
+            "app": "NotebookLM",
+            "steps": [
+              {
+                "do": "type",
+                "text": "What does our supplier contract say about late deliveries?"
+              },
+              {
+                "do": "output",
+                "text": "Late deliveries over 5 days allow a 10% credit [1]. You must report it within 48 hours [2]."
+              },
+              {
+                "do": "click",
+                "target": "[1] supplier_terms.pdf, page 4"
+              }
+            ]
+          }
+        },
+        {
+          "say": "The tool is NotebookLM, from Google. What makes it different from a normal chatbot is that it's built to answer from the sources you give it, and it shows you where each answer came from. That makes it much easier to trust, and to check.",
+          "visual": "callout",
+          "text": "WHY NOTEBOOKLM",
+          "callout": {
+            "title": "Answers from your sources",
+            "body": "Built to answer from the sources you add, with citations showing where each answer came from."
+          }
+        },
+        {
+          "say": "We'll go step by step. Create a notebook. Add sources. Ask good questions. Check the citations. Then create useful things from your documents: briefings, audio overviews and quizzes for your team.",
+          "visual": "diagram",
+          "text": "THE PLAN",
+          "diagram": {
+            "nodes": [
+              "Notebook",
+              "Sources",
+              "Ask",
+              "Check",
+              "Create"
+            ],
+            "caption": "From files to answers"
+          }
+        }
+      ]
+    },
+    {
+      "title": "What NotebookLM is good for",
+      "beats": [
+        {
+          "say": "Here's where it shines for a business. Long contracts and terms. Policy documents and handbooks. Reports and research. Product manuals. Meeting notes from a whole quarter. Anything where the answer is in there somewhere, but nobody has time to find it.",
+          "visual": "table",
+          "text": "WHERE IT SHINES",
+          "table": {
+            "columns": [
+              "Document type",
+              "Example question"
+            ],
+            "rows": [
+              [
+                "Contracts",
+                "What are our obligations?"
+              ],
+              [
+                "Handbooks",
+                "What's the holiday policy?"
+              ],
+              [
+                "Reports",
+                "What are the 3 key findings?"
+              ],
+              [
+                "Manuals",
+                "How do I reset the machine?"
+              ],
+              [
+                "Meeting notes",
+                "What did we decide about pricing?"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "And here's what it's not for. It's not a replacement for a lawyer, an accountant or an expert. It helps you find and understand what's in your documents quickly, so you can ask the experts better questions.",
+          "visual": "callout",
+          "text": "WHAT IT'S NOT",
+          "callout": {
+            "title": "Not an expert",
+            "body": "It finds and explains what's in your documents. It doesn't replace a lawyer or accountant."
+          }
+        },
+        {
+          "say": "Think of it as a very fast research assistant who has read every page, and always tells you which page. You still make the decision. It just saves you the reading.",
+          "visual": "nexo",
+          "text": "A FAST RESEARCH ASSISTANT"
+        },
+        {
+          "say": "It's available free with a Google account, with higher limits on some paid Google plans. Limits like how many sources per notebook depend on your plan, so check Google's help page, linked in the description.",
+          "visual": "callout",
+          "text": "FREE TO START",
+          "callout": {
+            "title": "Plans and limits",
+            "body": "Free with a Google account; higher limits on some paid plans. Check Google's help page."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Before you add anything",
+      "beats": [
+        {
+          "say": "Before we upload a single file, one important rule. Only add documents you're allowed to share with a Google service. If it's a work document, check your company's rules. If it's full of customer personal data, think twice, or remove that data first.",
+          "visual": "nexo",
+          "text": "THE ONE RULE",
+          "callout": {
+            "title": "Only shareable documents",
+            "body": "Only add documents you're allowed to share. Check work rules. Remove customer personal data first."
+          }
+        },
+        {
+          "say": "A quick traffic light for documents. Green: public pages, your own guides, product manuals, published policies. Amber: internal reports, check the rules first. Red: anything with customer personal data, staff records or passwords.",
+          "visual": "table",
+          "text": "TRAFFIC LIGHT",
+          "table": {
+            "columns": [
+              "Light",
+              "Examples"
+            ],
+            "rows": [
+              [
+                "Green",
+                "Manuals, public policies, your guides"
+              ],
+              [
+                "Amber",
+                "Internal reports: check rules"
+              ],
+              [
+                "Red",
+                "Customer data, staff records, passwords"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "If you're on a Google Workspace work account, your admin may already have rules for NotebookLM. Ask first, it takes a minute.",
+          "visual": "nexo",
+          "text": "WORK ACCOUNT? ASK FIRST",
+          "interrupt": true
+        },
+        {
+          "say": "And if you're not sure about a document, there's an easy middle path. Copy only the sections you need into a new document, remove names, emails and account numbers, and add that instead. You still get great answers, with far less risk.",
+          "visual": "callout",
+          "text": "THE SAFE MIDDLE PATH",
+          "callout": {
+            "title": "Trim it first",
+            "body": "Copy only the sections you need, remove names, emails and account numbers, then add that."
+          }
+        },
+        {
+          "say": "Check Google's privacy information for NotebookLM too, so you know how your sources are handled. It's linked in the description, and it's worth a two-minute read before you rely on it for work.",
+          "visual": "nexo",
+          "text": "READ THE PRIVACY PAGE",
+          "callout": {
+            "title": "Two minutes",
+            "body": "Read Google's NotebookLM privacy information before using it for work."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Step 1: create a notebook",
+      "beats": [
+        {
+          "say": "Go to notebooklm.google.com and sign in with your Google account. Click to create a new notebook. Each notebook is like a folder for one topic, with its own sources and its own chat.",
+          "visual": "screen",
+          "text": "1: NEW NOTEBOOK",
+          "screen": {
+            "app": "NotebookLM",
+            "steps": [
+              {
+                "do": "click",
+                "target": "Create new notebook"
+              },
+              {
+                "do": "output",
+                "text": "Untitled notebook: Add sources to get started"
+              }
+            ]
+          }
+        },
+        {
+          "say": "One notebook per topic works best. For example, one for supplier contracts, one for your staff handbook, one for a project. Mixing unrelated documents makes answers less focused.",
+          "visual": "callout",
+          "text": "ONE TOPIC EACH",
+          "callout": {
+            "title": "Focused notebooks",
+            "body": "One notebook per topic: contracts, handbook, a project. Don't mix unrelated files."
+          }
+        },
+        {
+          "say": "Give it a clear name at the top, like Supplier contracts 2027, so you can find it later when you have ten notebooks.",
+          "visual": "screen",
+          "text": "NAME IT",
+          "screen": {
+            "app": "NotebookLM",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Supplier contracts 2027"
+              },
+              {
+                "do": "output",
+                "text": "Notebook renamed"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Ten seconds naming it now saves you hunting for it in three months.",
+          "visual": "nexo",
+          "text": "NAME IT NOW"
+        }
+      ]
+    },
+    {
+      "title": "Step 2: add your sources",
+      "beats": [
+        {
+          "say": "Now add your sources. You can upload PDFs, pick Google Docs and Slides from your Drive, add website links, or paste text directly. Let's add three supplier contracts as PDFs.",
+          "visual": "screen",
+          "text": "2: ADD SOURCES",
+          "screen": {
+            "app": "NotebookLM",
+            "steps": [
+              {
+                "do": "click",
+                "target": "Add source"
+              },
+              {
+                "do": "click",
+                "target": "Upload: supplier_A.pdf, supplier_B.pdf, supplier_C.pdf"
+              },
+              {
+                "do": "output",
+                "text": "3 sources added"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Here are the source types you can add, according to Google's help pages. Uploaded files like PDFs, Google Docs and Slides, website links, YouTube video links with transcripts, and pasted text. The exact list grows over time.",
+          "visual": "table",
+          "text": "SOURCE TYPES",
+          "table": {
+            "columns": [
+              "Source",
+              "Good for"
+            ],
+            "rows": [
+              [
+                "PDF upload",
+                "Contracts, reports"
+              ],
+              [
+                "Google Docs / Slides",
+                "Your own documents"
+              ],
+              [
+                "Website link",
+                "Public guides"
+              ],
+              [
+                "YouTube link",
+                "Talks and tutorials"
+              ],
+              [
+                "Pasted text",
+                "Notes, emails"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Once your sources are in, NotebookLM shows a short summary of them. Read it. If the summary looks wrong, a file may not have uploaded properly, for example a scanned image with no readable text.",
+          "visual": "callout",
+          "text": "CHECK THE SUMMARY",
+          "callout": {
+            "title": "Did it read them?",
+            "body": "Read the source summary. If it looks wrong, a file may be an unreadable scan."
+          }
+        },
+        {
+          "say": "Typed documents work best. Scans and photos can be hit and miss. If a scan matters, run it through a text scanner first, or ask the sender for the original file.",
+          "visual": "nexo",
+          "text": "TYPED DOCS WORK BEST"
+        }
+      ]
+    },
+    {
+      "title": "Step 3: ask good questions",
+      "beats": [
+        {
+          "say": "Now ask a question in the chat, in plain words, like you'd ask a colleague. Let's ask which supplier allows the longest payment terms. Notice the answer compares all three contracts.",
+          "visual": "screen",
+          "text": "3: ASK",
+          "screen": {
+            "app": "NotebookLM",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Which supplier gives us the longest payment terms?"
+              },
+              {
+                "do": "output",
+                "text": "Supplier B offers 60 days [1]; A and C offer 30 days [2][3]."
+              }
+            ]
+          }
+        },
+        {
+          "say": "Here are four kinds of questions that work brilliantly. Understand: summarise it for me. Find: where does it mention this. Decide: what are the risks for us. And create: draft something using only these sources. The question pack has examples of each.",
+          "visual": "table",
+          "text": "4 QUESTION TYPES",
+          "table": {
+            "columns": [
+              "Type",
+              "Example"
+            ],
+            "rows": [
+              [
+                "Understand",
+                "Summarise in 5 bullets"
+              ],
+              [
+                "Find",
+                "Where does it mention refunds?"
+              ],
+              [
+                "Decide",
+                "What are the risks for us?"
+              ],
+              [
+                "Create",
+                "Draft a team briefing"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Try the find question with a quote request. Ask it to quote the exact lines. That gives you the precise wording, which matters a lot for contracts and policies.",
+          "visual": "screen",
+          "text": "ASK FOR QUOTES",
+          "screen": {
+            "app": "NotebookLM",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Where do the contracts mention price increases? Quote the exact lines."
+              },
+              {
+                "do": "output",
+                "text": "Supplier A: \"Prices may be reviewed annually with 30 days' notice\" [1]"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Here's the trick most people miss: ask if the sources disagree. It finds contradictions humans skim past.",
+          "visual": "nexo",
+          "text": "ASK WHAT DISAGREES",
+          "interrupt": true
+        }
+      ]
+    },
+    {
+      "title": "Step 4: check the citations",
+      "beats": [
+        {
+          "say": "This is the step that makes NotebookLM worth using: check the citations. Every numbered reference links to the passage it came from. For anything important, click it and read the original lines yourself.",
+          "visual": "callout",
+          "text": "4: CHECK",
+          "callout": {
+            "title": "Click the numbers",
+            "body": "Every number links to the exact passage. For anything important, read the original."
+          }
+        },
+        {
+          "say": "Here's what clicking a citation looks like. The source opens on the side with the passage highlighted. Now you can see whether the answer says exactly what the document says.",
+          "visual": "screen",
+          "text": "CITATION IN ACTION",
+          "screen": {
+            "app": "NotebookLM",
+            "steps": [
+              {
+                "do": "click",
+                "target": "[1]"
+              },
+              {
+                "do": "output",
+                "text": "supplier_B.pdf: \"Payment is due within sixty (60) days of invoice date.\""
+              }
+            ]
+          }
+        },
+        {
+          "say": "You can also ask it to check itself. Ask which parts of the last answer are directly in the sources, and which are interpretation. It's a great habit for anything you'll act on.",
+          "visual": "callout",
+          "text": "ASK IT TO CHECK",
+          "screen": {
+            "app": "NotebookLM",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Which parts of your last answer are directly in the sources, and which are interpretation?"
+              },
+              {
+                "do": "output",
+                "text": "Directly in sources: payment terms. Interpretation: that B is the best choice overall."
+              }
+            ]
+          },
+          "callout": {
+            "title": "ASK IT TO CHECK",
+            "body": "You can also ask it to check itself. Ask which parts of the last answer are directly in the sources, and which are interpretation. It's a great habit for anythi"
+          }
+        },
+        {
+          "say": "Sourced answers are only safe if you actually look at the sources. Make clicking a habit, especially for numbers, dates and anything you'll sign or send to a customer.",
+          "visual": "nexo",
+          "text": "MAKE CLICKING A HABIT"
+        }
+      ]
+    },
+    {
+      "title": "Step 5: create a team briefing",
+      "beats": [
+        {
+          "say": "Now let's make things from your documents. First, a briefing. In the Studio area, NotebookLM can create reports such as a briefing document, and you can also simply ask the chat to draft one using only your sources.",
+          "visual": "callout",
+          "text": "5: A BRIEFING",
+          "callout": {
+            "title": "Studio or chat",
+            "body": "Create a briefing from the Studio area, or ask the chat to draft one from your sources."
+          }
+        },
+        {
+          "say": "Here's a chat version. Ask for a one-page briefing for your team about the three supplier contracts, with the key differences in a table. In a few seconds, you have something you can share at your next meeting.",
+          "visual": "screen",
+          "text": "BRIEFING IN ACTION",
+          "screen": {
+            "app": "NotebookLM",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Draft a one-page briefing for my team comparing the three supplier contracts, with a table of key differences."
+              },
+              {
+                "do": "output",
+                "text": "BRIEFING: Supplier contracts. Payment terms: A 30d, B 60d, C 30d. Notice periods..."
+              }
+            ]
+          }
+        },
+        {
+          "say": "Before you share it, read it against the sources, just like a colleague's draft. It's a first draft that saves you an hour, not a final document.",
+          "visual": "callout",
+          "text": "READ BEFORE SHARING",
+          "callout": {
+            "title": "First draft",
+            "body": "Read the briefing against the sources before sharing. It's a draft that saves an hour."
+          }
+        },
+        {
+          "say": "A briefing nobody had time to write is now on the meeting table. That's the win.",
+          "visual": "nexo",
+          "text": "THE BRIEFING NOBODY WROTE"
+        }
+      ]
+    },
+    {
+      "title": "Step 6: listen with an Audio Overview",
+      "beats": [
+        {
+          "say": "Next, the feature that went viral: Audio Overview. NotebookLM can turn your sources into a podcast-style conversation between two AI hosts, which you can listen to on your commute or while you walk.",
+          "visual": "callout",
+          "text": "6: AUDIO OVERVIEW",
+          "callout": {
+            "title": "Your docs as audio",
+            "body": "Turn your sources into a podcast-style conversation you can listen to anywhere."
+          }
+        },
+        {
+          "say": "In the Studio panel, choose Audio Overview. Before you generate it, you can customise it, telling it what to focus on, like the three key decisions for a small business owner.",
+          "visual": "screen",
+          "text": "CUSTOMISE IT",
+          "screen": {
+            "app": "NotebookLM",
+            "steps": [
+              {
+                "do": "click",
+                "target": "Studio: Audio Overview"
+              },
+              {
+                "do": "click",
+                "target": "Customise"
+              },
+              {
+                "do": "type",
+                "text": "Focus on the 3 key decisions for a small business owner."
+              },
+              {
+                "do": "click",
+                "target": "Generate"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Here's when audio works best. Getting the big picture of a long report. Preparing for a meeting while you travel. Helping a new team member get a feel for a topic. For exact details, go back to the text and the citations.",
+          "visual": "table",
+          "text": "WHEN AUDIO HELPS",
+          "table": {
+            "columns": [
+              "Use audio for",
+              "Use text for"
+            ],
+            "rows": [
+              [
+                "Big picture",
+                "Exact details"
+              ],
+              [
+                "Commute prep",
+                "Quotes and numbers"
+              ],
+              [
+                "Onboarding feel",
+                "Decisions"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "The hosts are AI, and they can occasionally get a detail wrong. Enjoy the overview, check the details.",
+          "visual": "nexo",
+          "text": "ENJOY, THEN CHECK",
+          "interrupt": true
+        }
+      ]
+    },
+    {
+      "title": "Step 7: quizzes for your team",
+      "beats": [
+        {
+          "say": "Here's a brilliant use for staff training. Add your staff handbook or a process document, and ask NotebookLM to make a short quiz. New team members answer it, and you know they've really understood the important parts.",
+          "visual": "callout",
+          "text": "7: STAFF QUIZZES",
+          "callout": {
+            "title": "Training made easy",
+            "body": "Turn a handbook or process into a quiz that checks new staff understood it."
+          }
+        },
+        {
+          "say": "Here's an example. Ask for a ten-question multiple-choice quiz about your returns policy, with the answers and the source for each. Some versions of NotebookLM also have built-in flashcards and quizzes in the Studio panel.",
+          "visual": "screen",
+          "text": "QUIZ IN ACTION",
+          "screen": {
+            "app": "NotebookLM",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Make a 10-question multiple-choice quiz about our returns policy, with answers and sources."
+              },
+              {
+                "do": "output",
+                "text": "Q1: How many days do customers have to return an unopened item? a) 7 b) 14 c) 30. Answer: b [1]"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Review the quiz before you use it. Make sure every answer matches the policy, and remove any trick questions. A good quiz checks the things that matter, like refunds, safety and customer data.",
+          "visual": "callout",
+          "text": "REVIEW THE QUIZ",
+          "callout": {
+            "title": "Check the answers",
+            "body": "Make sure every answer matches the policy. Focus on what matters most."
+          }
+        },
+        {
+          "say": "Training that used to take an hour of your time now takes ten minutes of theirs, and you know exactly what they understood.",
+          "visual": "nexo",
+          "text": "TRAINING IN 10 MINUTES"
+        }
+      ]
+    },
+    {
+      "title": "Three business notebooks to build",
+      "beats": [
+        {
+          "say": "Here are three notebooks every small business could set up this week. A contracts notebook with every supplier and client agreement. A handbook notebook with your policies and processes. And a customer notebook with your FAQ and product information.",
+          "visual": "table",
+          "text": "3 NOTEBOOKS TO BUILD",
+          "table": {
+            "columns": [
+              "Notebook",
+              "Sources",
+              "Ask"
+            ],
+            "rows": [
+              [
+                "Contracts",
+                "All agreements",
+                "Obligations, dates, risks"
+              ],
+              [
+                "Handbook",
+                "Policies, processes",
+                "How do we...?"
+              ],
+              [
+                "Customer info",
+                "FAQ, products",
+                "Draft answers"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "The customer notebook is especially handy. When a tricky question comes in, ask the notebook, and you get an answer with the exact policy line to quote. Just remember to write the reply yourself, in your own words.",
+          "visual": "callout",
+          "text": "THE CUSTOMER NOTEBOOK",
+          "callout": {
+            "title": "Policy lines on demand",
+            "body": "Ask the notebook, get the exact policy line, then write the reply yourself."
+          }
+        },
+        {
+          "say": "Three notebooks, one afternoon, and your business knowledge stops living only in your head.",
+          "visual": "nexo",
+          "text": "OUT OF YOUR HEAD"
+        },
+        {
+          "say": "Start with the notebook that answers the question you get asked most. For most small businesses, that's the customer notebook. You'll feel the time saving on day one, and that makes it easy to build the other two.",
+          "visual": "callout",
+          "text": "START WITH THE MOST ASKED",
+          "callout": {
+            "title": "Quick win first",
+            "body": "Build the notebook that answers your most common question first, usually the customer one."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Sharing and keeping it current",
+      "beats": [
+        {
+          "say": "You can share a notebook with colleagues, so they can ask the same documents their own questions. Sharing options and permissions are explained on Google's help pages, and on work accounts, your admin may control them.",
+          "visual": "nexo",
+          "text": "SHARING",
+          "callout": {
+            "title": "Ask the same sources",
+            "body": "Share a notebook so colleagues can ask their own questions. Check the sharing options."
+          }
+        },
+        {
+          "say": "Keep notebooks current. When a policy or contract changes, remove the old source and add the new one, the same day. Out-of-date sources give confident, out-of-date answers, and that's worse than no answer.",
+          "visual": "table",
+          "text": "KEEP IT CURRENT",
+          "table": {
+            "columns": [
+              "When",
+              "Do this"
+            ],
+            "rows": [
+              [
+                "Policy changes",
+                "Replace the source"
+              ],
+              [
+                "New contract",
+                "Add it, remove old"
+              ],
+              [
+                "Every quarter",
+                "Review all sources"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Here's the mistake to avoid: leaving last year's version in. Always remove the old file when you add the new one.",
+          "visual": "nexo",
+          "text": "REMOVE OLD VERSIONS",
+          "interrupt": true
+        }
+      ]
+    },
+    {
+      "title": "Five mistakes to avoid",
+      "beats": [
+        {
+          "say": "Here are the five mistakes I see most often. Mixing unrelated documents in one notebook. Uploading scans it can't read. Trusting an answer without clicking the citation. Leaving old versions in. And uploading documents you weren't allowed to share.",
+          "visual": "table",
+          "text": "5 MISTAKES",
+          "table": {
+            "columns": [
+              "Mistake",
+              "Fix"
+            ],
+            "rows": [
+              [
+                "Mixed topics",
+                "One notebook per topic"
+              ],
+              [
+                "Unreadable scans",
+                "Use typed documents"
+              ],
+              [
+                "No citation check",
+                "Click the numbers"
+              ],
+              [
+                "Old versions",
+                "Remove when replacing"
+              ],
+              [
+                "Private data",
+                "Only shareable docs"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "The citation check is the big one. If an answer has no citation at all, treat it as a guess and ask again, this time asking it to answer only from the sources and to say if the answer isn't there.",
+          "visual": "callout",
+          "text": "NO CITATION? ASK AGAIN",
+          "callout": {
+            "title": "Treat it as a guess",
+            "body": "If an answer has no citation, ask again: answer only from the sources, or say it isn't there."
+          }
+        },
+        {
+          "say": "Here's the follow-up prompt that fixes it. Tell it to answer only from the sources and to reply not in the sources if it can't find the answer. Now an honest not found is a useful answer too.",
+          "visual": "screen",
+          "text": "THE FIX PROMPT",
+          "screen": {
+            "app": "NotebookLM",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Answer only from the sources. If the answer isn't there, reply: Not in the sources."
+              },
+              {
+                "do": "output",
+                "text": "Not in the sources. None of the three contracts mention weekend deliveries."
+              }
+            ]
+          }
+        },
+        {
+          "say": "An honest not in the sources is worth more than a confident guess. It tells you exactly what to ask your supplier.",
+          "visual": "nexo",
+          "text": "HONEST BEATS CONFIDENT"
+        }
+      ]
+    },
+    {
+      "title": "A real example, start to finish",
+      "beats": [
+        {
+          "say": "Let's put it all together with a realistic example. You run a small online shop, and a new supplier sends you a twenty-page agreement. You have one evening to decide whether to sign it.",
+          "visual": "callout",
+          "text": "THE SITUATION",
+          "callout": {
+            "title": "20 pages, one evening",
+            "body": "A new supplier agreement, twenty pages, and one evening to decide."
+          }
+        },
+        {
+          "say": "You create a notebook called New supplier, add the agreement and your current supplier's terms, then ask for the five biggest differences in a table, with citations.",
+          "visual": "screen",
+          "text": "COMPARE IN ONE ASK",
+          "screen": {
+            "app": "NotebookLM",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Compare the new agreement with our current supplier's terms. Show the 5 biggest differences in a table, with citations."
+              },
+              {
+                "do": "output",
+                "text": "Payment: 30 vs 45 days [1][4]. Minimum order: 500 vs 200 units [2][5]. Notice to cancel: 90 vs 30 days [3][6]..."
+              }
+            ]
+          }
+        },
+        {
+          "say": "Then you ask the decide question: what risks does this create for a small shop, and what should I ask before signing. In two minutes, you have a short list of questions for the supplier.",
+          "visual": "callout",
+          "text": "QUESTIONS TO ASK",
+          "screen": {
+            "app": "NotebookLM",
+            "steps": [
+              {
+                "do": "type",
+                "text": "What risks does the new agreement create for a small shop? What should I ask before signing?"
+              },
+              {
+                "do": "output",
+                "text": "Risk: 90-day cancellation notice [3]. Ask: can this be reduced to 30 days?"
+              }
+            ]
+          },
+          "callout": {
+            "title": "QUESTIONS TO ASK",
+            "body": "Then you ask the decide question: what risks does this create for a small shop, and what should I ask before signing. In two minutes, you have a short list of q"
+          }
+        },
+        {
+          "say": "You still decide, and for big contracts you still ask a professional. But you walk in prepared, in one evening instead of a weekend.",
+          "visual": "nexo",
+          "text": "PREPARED IN ONE EVENING",
+          "interrupt": true
+        }
+      ]
+    },
+    {
+      "title": "Recap and your question pack",
+      "beats": [
+        {
+          "say": "Let's recap. Create one notebook per topic. Add only documents you're allowed to share. Ask plain questions. Click the citations. Then create briefings, audio overviews and quizzes, and keep the sources current.",
+          "visual": "diagram",
+          "text": "THE RECAP",
+          "diagram": {
+            "nodes": [
+              "Notebook",
+              "Sources",
+              "Ask",
+              "Check",
+              "Create",
+              "Update"
+            ],
+            "caption": "Documents that answer back"
+          }
+        },
+        {
+          "say": "The full question pack, with prompts to understand, find, decide, create and check, is free in the description and the pinned comment. Paste them into your first notebook today.",
+          "visual": "callout",
+          "text": "QUESTION PACK BELOW",
+          "callout": {
+            "title": "Free question pack",
+            "body": "Prompts to understand, find, decide, create and check. In the description and pinned comment."
+          }
+        },
+        {
+          "say": "Pick the document you've been avoiding, add it tonight, and ask it three questions. You'll never read the same way again.",
+          "visual": "nexo",
+          "text": "START TONIGHT"
+        }
+      ]
+    }
+  ],
+  "trailer": {
+    "title": "Ask your own documents questions",
+    "featured_tool": "NotebookLM",
+    "asset": {
+      "kind": "prompt",
+      "title": "NotebookLM question pack",
+      "text": "Add your PDFs to a NotebookLM notebook, then ask:\n1) \"Summarise these sources in 5 bullets for a busy business owner.\"\n2) \"Where do the sources mention [topic]? Quote the exact lines.\"\n3) \"List the risks or obligations for us, with the source for each.\"\n4) \"Which parts of your answer are directly in the sources?\"\nClick the citation numbers to check."
+    },
+    "beats": [
+      {
+        "say": "Ask your own documents questions. Get sourced answers.",
+        "visual": "closeup",
+        "text": "YOUR DOCS, ANSWERING",
+        "sfx": "bass"
+      },
+      {
+        "say": "Google's NotebookLM answers only from files you add.",
+        "visual": "wide",
+        "text": "ONLY FROM YOUR FILES",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "Add your PDFs, docs or website links as sources.",
+        "visual": "point",
+        "text": "1: ADD YOUR SOURCES",
+        "sfx": "pop",
+        "tag": "1",
+        "headline": "Add sources"
+      },
+      {
+        "say": "Ask a real question, like you'd ask a colleague.",
+        "visual": "demo",
+        "text": "2: ASK ANYTHING",
+        "sfx": "click",
+        "demo": {
+          "app": "NotebookLM",
+          "typed": "What does our supplier contract say about late deliveries?",
+          "reply": "Late deliveries over 5 days allow a 10% credit [1]. You must report it within 48 hours [2]."
+        }
+      },
+      {
+        "say": "Every answer has numbers. Click them to see the source.",
+        "visual": "point",
+        "text": "3: CLICK TO CHECK",
+        "sfx": "pop",
+        "tag": "3",
+        "headline": "Citations"
+      },
+      {
+        "say": "Searching forty pages, or asking one question?",
+        "visual": "compare",
+        "text": "SEARCH vs ASK",
+        "sfx": "whoosh",
+        "compare": {
+          "left_label": "SEARCH",
+          "left": "Ctrl+F through 40 pages",
+          "right_label": "ASK",
+          "right": "One question, sourced answer"
+        }
+      },
+      {
+        "say": "Only add documents you're allowed to share.",
+        "visual": "overlay",
+        "text": "ONLY SHAREABLE DOCS",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "The full NotebookLM tutorial is on our channel now.",
+        "visual": "wide",
+        "text": "FULL TUTORIAL ON CHANNEL",
+        "sfx": "ding"
+      }
+    ],
+    "comment_keyword": "NOTEBOOK",
+    "comment_question": "Which document would you ask questions first?",
+    "description": "Use Google NotebookLM to ask your own documents questions and get answers with citations you can click to check. Question pack below; full tutorial on our channel.",
+    "tags": [
+      "NotebookLM",
+      "NotebookLM tutorial",
+      "Google AI",
+      "AI for documents",
+      "AI research assistant"
+    ]
+  },
+  "words": 1854
+}
