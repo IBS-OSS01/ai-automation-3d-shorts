@@ -45,7 +45,7 @@ def taken(hist):
     """Publish times of Shorts already made (scheduled ones carry publish_at)."""
     out = []
     for v in hist.get("videos", []):
-        if v.get("publish_at") and v.get("youtube_id"):
+        if v.get("publish_at") and (v.get("youtube_id") or v.get("qa_failed")):  # QA-skipped slots stay skipped
             try:
                 out.append(parse(v["publish_at"]))
             except ValueError:

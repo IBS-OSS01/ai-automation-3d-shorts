@@ -27,8 +27,10 @@ CYAN = (0.15, 0.85, 1.0, 1)
 VIOLET = (0.45, 0.25, 1.0, 1)
 PINK = (1.0, 0.2, 0.6, 1)
 WHITE = (0.92, 0.94, 0.98, 1)
-NAVY_LIN = (0.0033, 0.0048, 0.0097, 1)      # #0B0F19 board face (linear)
-STUDIO_LIN = (0.0052, 0.0091, 0.0232)       # #0F172A dark studio walls and world (linear)
+import style  # noqa: E402  the channel's visual rules, also checked by tools/qa_gate.py
+NAVY_LIN = (*style.linear(style.BOARD["bg_hex"]), 1)   # #0B0F19 board face (linear)
+STUDIO_LIN = style.linear(style.STUDIO_HEX)           # #0F172A dark studio walls and world (linear)
+NEXO_ROUGH = style.NEXO["roughness"]
 
 
 def ease(x):
@@ -445,7 +447,7 @@ class World3D:
 
     def outfit(self, white):
         kind = self.look["outfit"]
-        acc = mat_plastic("outfit", PINK, rough=0.65, coat=0.0)
+        acc = mat_plastic("outfit", PINK, rough=NEXO_ROUGH, coat=style.NEXO["clearcoat"])
         if kind == "headphones":
             bpy.ops.mesh.primitive_torus_add(major_radius=0.82, minor_radius=0.05, location=(0, 0, 0.45),
                                              rotation=(math.radians(90), 0, 0))
@@ -474,9 +476,9 @@ class World3D:
 
     def robot(self):
         # satin finish (Sandeep 2026-12-23): roughness 0.65, no clearcoat, so no blown-out spot on the head
-        white = mat_plastic("white", WHITE, rough=0.65, coat=0.0)
-        grey = mat_plastic("grey", (0.25, 0.27, 0.38, 1), rough=0.65, coat=0.0, metal=0.3)
-        purple = mat_plastic("purple", VIOLET, rough=0.65, coat=0.0, metal=0.1)
+        white = mat_plastic("white", WHITE, rough=NEXO_ROUGH, coat=style.NEXO["clearcoat"])
+        grey = mat_plastic("grey", (0.25, 0.27, 0.38, 1), rough=NEXO_ROUGH, coat=style.NEXO["clearcoat"], metal=0.3)
+        purple = mat_plastic("purple", VIOLET, rough=NEXO_ROUGH, coat=style.NEXO["clearcoat"], metal=0.1)
         cyan = mat_emit("cyan", CYAN, 9)
         pink = mat_emit("pink", PINK, 10)
         self.rig = empty("rig", (self.rx, 0, 0.9))
@@ -752,8 +754,26 @@ class World3D:
             z = prev + (now - prev) * ease(lt / 0.12) if k else now
             self.cam.data.lens = self.lens0 * z
 
+    def material_report(self):
+        """The real material settings in this scene, for the pre-publish QA gate (tools/qa_gate.py)."""
+        out = {}
+        for m in bpy.data.materials:
+            if not m.use_nodes:
+                continue
+            nodes = m.node_tree.nodes
+            b = next((n for n in nodes if n.type == "BSDF_PRINCIPLED"), None)
+            if b is None and any(n.type == "EMISSION" for n in nodes):
+                out[m.name] = {"shader": "emission"}
+            elif b is not None:
+                out[m.name] = {"shader": "principled", "roughness": round(b.inputs["Roughness"].default_value, 3),
+                               "clearcoat": round(b.inputs["Coat Weight"].default_value, 3),
+                               "specular": round(b.inputs["Specular IOR Level"].default_value, 3)}
+        return out
+
     def render(self, outdir, only=None):
         os.makedirs(outdir, exist_ok=True)
+        with open(os.path.join(outdir, "qa_materials.json"), "w") as fh:
+            json.dump(self.material_report(), fh)
         fps = self.tl["fps"]
         n = int(self.tl["total"] * fps)
         frames = only if only else range(n)

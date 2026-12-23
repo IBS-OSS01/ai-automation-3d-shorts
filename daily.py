@@ -79,6 +79,28 @@ def main():
             title, desc, tags = growth.metadata(sc, g)
             if sc.get("related_video"):  # trailer for a long video: send viewers to the full version
                 desc = f"Watch the full video: https://youtu.be/{sc['related_video']}\n\n{desc}"
+            # pre-publish QA gate (Sandeep 2026-12-23): one automatic fix, else skip this slot and log why
+            from tools.qa_gate import gate
+            asset = sc.get("asset") or {}
+            spoken = [b.get("say", "") for b in sc.get("beats", [])] or \
+                [sc.get("hook", "")] + [p.get("say", "") for p in sc.get("points", [])] + [sc.get("cta", "")]
+            on_screen = [b.get("text", "") for b in sc.get("beats", [])] + [p.get("headline", "") for p in sc.get("points", [])]
+            texts = {"title": title, "description": desc, "tags": "\n".join(tags), "script": "\n".join(spoken),
+                     "captions": "\n".join(on_screen + list(sc.get("cta_card") or [])),
+                     "asset": asset.get("text", ""), "comment_question": sc.get("comment_question", "")}
+            ok, video, texts, qa = gate("short", video, texts, JOB, f"Short slot {a.slot + 1}: {sc['title']}")
+            if not ok:
+                entry.update(qa_failed=True, qa_errors=qa[:8], publish_at=a.publish_at or None)
+                hist["videos"].append(entry)
+                json.dump(hist, open(os.path.join(ROOT, "history.json"), "w", encoding="utf-8"), indent=2,
+                          ensure_ascii=False)
+                print("done: skipped by the QA gate (see failed_qa/)")
+                return
+            title, desc, tags = texts["title"], texts["description"], [t for t in texts["tags"].split("\n") if t]
+            if asset.get("text"):
+                sc["asset"] = dict(asset, text=texts["asset"])
+            if sc.get("comment_question"):
+                sc["comment_question"] = texts["comment_question"]
             vid, privacy = upload(video, title, desc, tags, cfg, "en", a.slot, a.publish_at or None)
             entry.update(youtube_id=vid, privacy=privacy, comment_question=sc.get("comment_question"),
                          series=growth.series(sc, g))
