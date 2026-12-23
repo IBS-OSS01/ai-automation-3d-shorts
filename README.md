@@ -71,7 +71,7 @@ themes and sets used most recently. Topics used in the last 20 videos are skippe
 Every Short script is beat by beat (`beats`: say / visual / text / sfx, 2 to 4 s each, 7 to 11 beats, 80 to 105
 words) with a 12-word pattern-interrupt hook and ONE copy-paste `asset` (prompt, workflow steps or before/after).
 `writer._beats()` rejects weak hooks, wrong lengths and missing assets, fixes repeated visuals, and adds the ending:
-"Grab the full prompt in the description. Comment PROMPT if you want more prompts like this." The asset goes in the
+"Prompt's in the description. Comment PROMPT for more." (about 3 seconds) The asset goes in the
 description at publish time and in the first comment (`.github/workflows/comments.yml` posts it hourly once the
 Short is public; pin it by hand). Affiliate lines appear only for tools listed in `growth.json` `affiliate_links`.
 

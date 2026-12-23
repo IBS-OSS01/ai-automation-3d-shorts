@@ -41,14 +41,14 @@ HOOK_RULES = """Hook and retention rules:
 # Sandeep's standing Shorts rules (22 Dec 2026): zero-fluff hook, one copy-paste asset, 28-38 s, a beat every
 # 2-4 s with a changing visual, a comment-keyword ending, and the promised asset in the description and comment.
 SHORT_RULES = """Short rules (these replace the line-length rules above):
-- HOOK (beat 1): max 12 words. Start with a pattern interrupt, a bold true claim, a specific mistake or a direct
+- HOOK (beat 1): max 12 words, ideally 6 to 8 (said in about 2 seconds). Start with a pattern interrupt, a bold true claim, a specific mistake or a direct
   outcome, e.g. "Stop using this weak ChatGPT prompt. It ruins your output." Never open with a generic question
   ("Did you know", "Think you need", "Have you ever"), "Hi", "Hey guys", "In this video", "Today" or the channel name.
 - ONE ASSET: the video delivers exactly one concrete thing people can use right now: an exact copy-paste prompt,
   a specific tool workflow (numbered steps), or a real before vs after. Never vague advice. Whatever the format,
   build it around that asset. Put the full asset in "asset.text" (max 600 characters; a prompt uses [brackets]
   for the parts people fill in).
-- LENGTH: 7 to 11 beats, 80 to 105 spoken words in total (the fixed ending beat is added after yours).
+- LENGTH: 7 to 11 beats, 82 to 105 spoken words in total (the fixed 3-second ending beat is added after yours).
   Brisk and energetic, no filler words ("basically", "so", "actually", "really").
 - BEATS: each beat is 2 to 4 seconds: "say" 6 to 12 words. "visual" is one of closeup, wide, demo, compare,
   overlay, point, and never the same visual twice in a row. Use at least one demo or compare beat.
@@ -153,9 +153,9 @@ SFX = {"whoosh", "pop", "click", "ding", "bass"}
 GENERIC_OPEN = re.compile(r"^\s*(did you know|think you|have you ever|ever wonder|hi\b|hey\b|hello|in this video|"
                           r"today\b|welcome)", re.I)
 ENDINGS = {
-    "prompt": "Grab the full prompt in the description. Comment {kw} if you want more prompts like this.",
-    "workflow": "All the steps are in the description. Comment {kw} if you want more workflows like this.",
-    "before_after": "The full template is in the description. Comment {kw} if you want more like this.",
+    "prompt": "Prompt's in the description. Comment {kw} for more.",
+    "workflow": "Steps are in the description. Comment {kw} for more.",
+    "before_after": "Template's in the description. Comment {kw} for more.",
 }
 
 

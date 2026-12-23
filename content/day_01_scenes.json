@@ -1,0 +1,144 @@
+{
+ "short": [
+  {
+   "beat": 1,
+   "start_sec": 0.0,
+   "end_sec": 3.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "3 PARTS. MOST SKIP ONE.",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/bass.wav"
+  },
+  {
+   "beat": 2,
+   "start_sec": 3.5,
+   "end_sec": 7.6,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "ROLE + KNOWLEDGE + RULES",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 3,
+   "start_sec": 7.6,
+   "end_sec": 11.1,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "1: GIVE IT A JOB",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 4,
+   "start_sec": 11.1,
+   "end_sec": 14.3,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "text_overlay",
+   "on_screen_text": "2: YOUR REAL FACTS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 5,
+   "start_sec": 14.3,
+   "end_sec": 17.1,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "3: THE RULES",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 17.1,
+   "end_sec": 21.0,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "side_by_side",
+   "on_screen_text": "NO RULES vs RULES",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 7,
+   "start_sec": 21.0,
+   "end_sec": 23.8,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "screen_mockup",
+   "on_screen_text": "PASTE THIS TEMPLATE",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/click.wav"
+  },
+  {
+   "beat": 8,
+   "start_sec": 23.8,
+   "end_sec": 27.3,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "A REAL AGENT",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/ding.wav"
+  },
+  {
+   "beat": 9,
+   "start_sec": 27.3,
+   "end_sec": 30.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "FULL BUILD: FRIDAY",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 10,
+   "start_sec": 30.5,
+   "end_sec": 33.3,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "comment_keyword_card",
+   "on_screen_text": "COMMENT \"AGENT\"",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/ding.wav"
+  }
+ ]
+}

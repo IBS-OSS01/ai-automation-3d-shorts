@@ -1,0 +1,302 @@
+[
+ {
+  "day": 1,
+  "date": "2026-12-24",
+  "kind": "short",
+  "pillar": "-",
+  "title": "Your first AI agent needs only 3 things",
+  "hook": "Every useful AI agent has three parts.",
+  "kw": "AGENT",
+  "offer": "Free: agent setup template (teases Fri long video)"
+ },
+ {
+  "day": 2,
+  "date": "2026-12-25",
+  "kind": "long",
+  "pillar": "A",
+  "title": "Build Your First No-Code AI Agent in 15 Minutes",
+  "hook": "This free AI agent answers customer questions for you.",
+  "kw": "AGENT",
+  "offer": "Free: Gem instructions template + FAQ sheet"
+ },
+ {
+  "day": 3,
+  "date": "2026-12-26",
+  "kind": "short",
+  "pillar": "-",
+  "title": "Turn messy notes into a to-do list",
+  "hook": "Your messy notes are hiding a to-do list.",
+  "kw": "TODO",
+  "offer": "Free: notes-to-tasks prompt"
+ },
+ {
+  "day": 4,
+  "date": "2026-12-27",
+  "kind": "short",
+  "pillar": "-",
+  "title": "Plan your 2027 with one AI prompt",
+  "hook": "One prompt turns vague goals into a weekly plan.",
+  "kw": "GOALS",
+  "offer": "Free: goal-to-plan prompt"
+ },
+ {
+  "day": 5,
+  "date": "2026-12-28",
+  "kind": "long",
+  "pillar": "C",
+  "title": "Turn Messy Meeting Notes Into an Action Plan With AI",
+  "hook": "Every meeting ends with a mess. Here's the fix.",
+  "kw": "ACTION",
+  "offer": "Free: meeting-to-action prompt sheet"
+ },
+ {
+  "day": 6,
+  "date": "2026-12-29",
+  "kind": "short",
+  "pillar": "-",
+  "title": "Stop AI training on your chats in 20 seconds",
+  "hook": "Your AI chats may be training the model.",
+  "kw": "PRIVATE",
+  "offer": "Free: settings checklist for ChatGPT, Gemini, Claude"
+ },
+ {
+  "day": 7,
+  "date": "2026-12-30",
+  "kind": "long",
+  "pillar": "A",
+  "title": "5 AI Privacy Mistakes That Put Your Work Data at Risk",
+  "hook": "These five habits leak your work data into AI.",
+  "kw": "SAFE",
+  "offer": "Free: AI privacy checklist"
+ },
+ {
+  "day": 8,
+  "date": "2026-12-31",
+  "kind": "short",
+  "pillar": "-",
+  "title": "Review your whole year with one prompt",
+  "hook": "Your calendar already knows your best month.",
+  "kw": "REVIEW",
+  "offer": "Free: year-in-review prompt"
+ },
+ {
+  "day": 9,
+  "date": "2027-01-01",
+  "kind": "long",
+  "pillar": "C",
+  "title": "How a Parcel Warehouse Sorts 10,000 Parcels an Hour",
+  "hook": "(sorter thread writes this one)",
+  "kw": "(sorter thread)",
+  "offer": "Machine explainer, Sandeep checks it first"
+ },
+ {
+  "day": 10,
+  "date": "2027-01-02",
+  "kind": "short",
+  "pillar": "-",
+  "title": "Make AI ask you questions first",
+  "hook": "Bad answers start with your first prompt.",
+  "kw": "ASK",
+  "offer": "Free: interview-me prompt"
+ },
+ {
+  "day": 11,
+  "date": "2027-01-03",
+  "kind": "short",
+  "pillar": "-",
+  "title": "What n8n actually does, in 30 seconds",
+  "hook": "This free tool connects your apps without code.",
+  "kw": "FLOW",
+  "offer": "n8n (affiliate once approved) + starter checklist"
+ },
+ {
+  "day": 12,
+  "date": "2027-01-04",
+  "kind": "long",
+  "pillar": "A",
+  "title": "n8n for Beginners: Build Your First AI Workflow",
+  "hook": "Every new form lead, summarised and emailed to you.",
+  "kw": "FLOW",
+  "offer": "n8n (affiliate once approved) + workflow checklist"
+ },
+ {
+  "day": 13,
+  "date": "2027-01-05",
+  "kind": "short",
+  "pillar": "-",
+  "title": "Zapier, Make or n8n? Pick in 30 seconds",
+  "hook": "Picking the wrong automation tool costs you months.",
+  "kw": "PICK",
+  "offer": "Make / n8n (affiliate once approved) + chooser checklist"
+ },
+ {
+  "day": 14,
+  "date": "2027-01-06",
+  "kind": "long",
+  "pillar": "B",
+  "title": "Zapier vs Make vs n8n: Which One Should You Use?",
+  "hook": "Three automation tools. One question decides it.",
+  "kw": "PICK",
+  "offer": "Make / n8n (affiliate once approved) + decision sheet"
+ },
+ {
+  "day": 15,
+  "date": "2027-01-07",
+  "kind": "short",
+  "pillar": "-",
+  "title": "Stop chasing unpaid invoices by hand",
+  "hook": "Chasing invoices by hand is costing you money.",
+  "kw": "PAID",
+  "offer": "Free: polite reminder email template"
+ },
+ {
+  "day": 16,
+  "date": "2027-01-08",
+  "kind": "long",
+  "pillar": "C",
+  "title": "Automate Invoice Reminders and Get Paid Faster",
+  "hook": "Late invoices, chased automatically. Politely.",
+  "kw": "PAID",
+  "offer": "Make (affiliate once approved) + reminder templates"
+ },
+ {
+  "day": 17,
+  "date": "2027-01-09",
+  "kind": "short",
+  "pillar": "-",
+  "title": "Turn one blog post into five social posts",
+  "hook": "One blog post is five posts you haven't written.",
+  "kw": "REPURPOSE",
+  "offer": "Free: repurpose prompt"
+ },
+ {
+  "day": 18,
+  "date": "2027-01-10",
+  "kind": "short",
+  "pillar": "-",
+  "title": "Teach AI your brand voice once",
+  "hook": "AI sounds generic because you never taught it.",
+  "kw": "VOICE",
+  "offer": "Free: brand voice brief template"
+ },
+ {
+  "day": 19,
+  "date": "2027-01-11",
+  "kind": "long",
+  "pillar": "A",
+  "title": "Claude Projects Tutorial: Your Business Writing Assistant",
+  "hook": "Stop re-explaining your business to AI every day.",
+  "kw": "VOICE",
+  "offer": "Free: project instructions template"
+ },
+ {
+  "day": 20,
+  "date": "2027-01-12",
+  "kind": "short",
+  "pillar": "-",
+  "title": "Catch AI mistakes with one follow-up prompt",
+  "hook": "AI answers sound sure even when they're wrong.",
+  "kw": "CHECK",
+  "offer": "Free: check-your-answer prompt"
+ },
+ {
+  "day": 21,
+  "date": "2027-01-13",
+  "kind": "long",
+  "pillar": "B",
+  "title": "ChatGPT vs Gemini vs Claude for Everyday Office Work",
+  "hook": "Three AI assistants. Each is built for different work.",
+  "kw": "OFFICE",
+  "offer": "Free: same-prompt test sheet"
+ },
+ {
+  "day": 22,
+  "date": "2027-01-14",
+  "kind": "short",
+  "pillar": "-",
+  "title": "Reply to an angry customer without stress",
+  "hook": "Never answer an angry email while you're angry.",
+  "kw": "CALM",
+  "offer": "Free: calm-reply prompt"
+ },
+ {
+  "day": 23,
+  "date": "2027-01-15",
+  "kind": "long",
+  "pillar": "C",
+  "title": "Answer Customer Emails Faster With AI (You Approve Each)",
+  "hook": "Draft every customer reply before you open the inbox.",
+  "kw": "REPLY",
+  "offer": "Make (affiliate once approved) + reply prompt sheet"
+ },
+ {
+  "day": 24,
+  "date": "2027-01-16",
+  "kind": "short",
+  "pillar": "-",
+  "title": "Turn any PDF into a podcast",
+  "hook": "This free tool turns your PDF into a podcast.",
+  "kw": "AUDIO",
+  "offer": "Free: NotebookLM steps"
+ },
+ {
+  "day": 25,
+  "date": "2027-01-17",
+  "kind": "short",
+  "pillar": "-",
+  "title": "Write a job post that attracts the right people",
+  "hook": "Most job posts attract the wrong people.",
+  "kw": "HIRE",
+  "offer": "Free: job post prompt"
+ },
+ {
+  "day": 26,
+  "date": "2027-01-18",
+  "kind": "long",
+  "pillar": "A",
+  "title": "NotebookLM Tutorial: Make Your Documents Answer Questions",
+  "hook": "Ask your own documents questions and get sourced answers.",
+  "kw": "NOTEBOOK",
+  "offer": "Free: NotebookLM question pack"
+ },
+ {
+  "day": 27,
+  "date": "2027-01-19",
+  "kind": "short",
+  "pillar": "-",
+  "title": "Turn a messy process into a one-page SOP",
+  "hook": "If it's only in your head, it isn't a process.",
+  "kw": "SOP",
+  "offer": "Free: SOP prompt"
+ },
+ {
+  "day": 28,
+  "date": "2027-01-20",
+  "kind": "long",
+  "pillar": "B",
+  "title": "Notion AI vs Gemini in Google Docs for Team Notes",
+  "hook": "Your team's notes live in one of two places.",
+  "kw": "NOTES",
+  "offer": "Notion (affiliate once approved) + team notes template"
+ },
+ {
+  "day": 29,
+  "date": "2027-01-21",
+  "kind": "short",
+  "pillar": "-",
+  "title": "Plan a week of posts with one prompt",
+  "hook": "Seven days of posts. One prompt. Five minutes.",
+  "kw": "WEEK",
+  "offer": "Free: weekly content prompt"
+ },
+ {
+  "day": 30,
+  "date": "2027-01-22",
+  "kind": "long",
+  "pillar": "C",
+  "title": "One Idea, a Week of Posts: An AI Content System",
+  "hook": "One idea on Monday becomes a full week of posts.",
+  "kw": "POSTS",
+  "offer": "Make (affiliate once approved) + content system sheet"
+ }
+]

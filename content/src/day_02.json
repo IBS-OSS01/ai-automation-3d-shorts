@@ -1,0 +1,1209 @@
+{
+ "day": 2,
+ "date": "2026-12-25",
+ "weekday": "Fri",
+ "short": {
+  "title": "This free AI agent drafts your customer replies",
+  "featured_tool": "Gemini",
+  "asset": {
+   "kind": "prompt",
+   "title": "Gem instructions template",
+   "text": "NAME: [Business] Helper\n\nINSTRUCTIONS:\nYou are the friendly customer helper for [business name], a [type of business] in [town].\nYour job: draft short replies to customer questions that I will check and send.\nUse ONLY the attached FAQ file. If the answer is not in it, write: \"Good question, let me check and get back to you today.\"\nNever promise refunds, discounts, delivery dates or anything about health or safety.\nKeep each reply under [60] words, warm and simple. End with one helpful next step (a link, a time, a question)."
+  },
+  "beats": [
+   {
+    "say": "This free AI agent drafts your customer replies.",
+    "visual": "closeup",
+    "text": "FREE CUSTOMER AGENT",
+    "sfx": "bass"
+   },
+   {
+    "say": "It's a Gemini Gem, built from your own FAQ file.",
+    "visual": "wide",
+    "text": "BUILT FROM YOUR FAQ",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Step one: write down your real hours, prices and policies.",
+    "visual": "point",
+    "text": "1: WRITE YOUR FAQ",
+    "sfx": "pop",
+    "tag": "1",
+    "headline": "Your facts"
+   },
+   {
+    "say": "Step two: paste these rules into a new Gem.",
+    "visual": "demo",
+    "text": "2: PASTE THE RULES",
+    "sfx": "click",
+    "demo": {
+     "app": "Gemini",
+     "typed": "Use ONLY the attached FAQ. If unsure, say you'll check. Never promise refunds or discounts.",
+     "reply": "Got it. I'll answer from your FAQ and flag anything I can't confirm."
+    }
+   },
+   {
+    "say": "Step three: attach the FAQ as its knowledge.",
+    "visual": "point",
+    "text": "3: ATTACH THE FILE",
+    "sfx": "pop",
+    "tag": "3",
+    "headline": "Add knowledge"
+   },
+   {
+    "say": "Without rules it invents. With rules, it checks first.",
+    "visual": "compare",
+    "text": "BEFORE vs AFTER",
+    "sfx": "whoosh",
+    "compare": {
+     "left_label": "BEFORE",
+     "left": "Sure, 20% off today!",
+     "right_label": "AFTER",
+     "right": "Good question, let me check and get back to you today."
+    }
+   },
+   {
+    "say": "You still read and send every single reply. You stay in charge.",
+    "visual": "overlay",
+    "text": "YOU SEND EVERY REPLY",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "The full fifteen-minute build is on our channel right now.",
+    "visual": "wide",
+    "text": "FULL BUILD ON CHANNEL",
+    "sfx": "ding"
+   }
+  ],
+  "comment_keyword": "AGENT",
+  "comment_question": "Which customer question do you answer most often?",
+  "description": "Build a free no-code AI agent with a Gemini Gem that drafts customer replies from your own FAQ. Template below; the full step-by-step build is on our channel.",
+  "tags": [
+   "no code AI agent",
+   "Gemini Gems tutorial",
+   "AI customer service",
+   "AI for small business",
+   "build an AI agent"
+  ]
+ },
+ "long": {
+  "pillar": "A",
+  "topic": "Build your first no-code AI agent in about 15 minutes: a Gemini Gem that drafts customer replies from your own FAQ",
+  "titles": [
+   "Build Your First No-Code AI Agent in 15 Minutes",
+   "Free AI Agent for Small Business (Gemini Gems)",
+   "I Built an AI Customer Helper Without Code"
+  ],
+  "thumbnail": {
+   "words": "NO-CODE AI AGENT",
+   "accent": "yellow",
+   "layout": "Left: Nexo holding a glowing chat bubble. Right: big yellow NO-CODE AI AGENT on #0B0F19, small white tag 15 MIN."
+  },
+  "featured_tool": "Gemini",
+  "asset": {
+   "kind": "prompt_sheet",
+   "title": "Gem instructions template + FAQ sheet",
+   "text": "NAME: [Business] Helper\n\nINSTRUCTIONS:\nYou are the friendly customer helper for [business name], a [type of business] in [town].\nYour job: draft short replies to customer questions that I will check and send.\nUse ONLY the attached FAQ file. If the answer is not in it, write: \"Good question, let me check and get back to you today.\"\nNever promise refunds, discounts, delivery dates or anything about health or safety.\nKeep each reply under [60] words, warm and simple. End with one helpful next step (a link, a time, a question).\nIf a customer is upset, start by saying sorry for the trouble, then the facts.\n\nFAQ FILE (save as a doc, one question per line):\nOpening hours: [ ]\nPrices: [ ]\nDelivery / pick-up: [ ]\nReturns and refunds: [ ]\nHow to book or order: [ ]\nContact for anything else: [ ]\n\nTEST QUESTIONS: Are you open Sunday? / Can I get a discount? / My order is late, what now? / Do you deliver to [far town]?"
+  },
+  "comment_question": "Which customer question do you answer most often? Tell me and I'll show the best rule for it.",
+  "description": "Build your first no-code AI agent: a Gemini Gem that drafts replies to customer questions from your own FAQ file, with rules so it never makes things up. Step by step, with a free copy-paste instructions template.",
+  "tags": [
+   "no code AI agent",
+   "Gemini Gems",
+   "Gemini Gems tutorial",
+   "AI agent for small business",
+   "AI customer service",
+   "build AI agent without code",
+   "custom AI assistant",
+   "Gemini tutorial"
+  ],
+  "sources": [
+   "https://support.google.com/gemini/answer/15146780"
+  ],
+  "chapters": [
+   {
+    "title": "The agent you'll build today",
+    "beats": [
+     {
+      "say": "This free AI agent drafts your customer replies, using only the facts you give it.",
+      "visual": "nexo",
+      "text": "YOUR FIRST AI AGENT"
+     },
+     {
+      "say": "Here's where we're going. A customer asks if you're open on Sunday, you paste the message in, and a correct, friendly reply is ready in seconds, using only facts you gave it. This is an example screen of the finished agent.",
+      "visual": "screen",
+      "text": "THE FINISHED AGENT",
+      "screen": {
+       "app": "Gemini",
+       "steps": [
+        {
+         "do": "type",
+         "text": "Customer: Hi, are you open this Sunday? And do you deliver to Riverside?"
+        },
+        {
+         "do": "output",
+         "text": "Hi! We're closed on Sundays, but open Saturday 9 to 5. We deliver to Riverside on Tuesdays and Fridays. Want me to book a slot?"
+        }
+       ]
+      }
+     },
+     {
+      "say": "No code, no paid plan needed to start, and about fifteen minutes of work. By the end you'll have an agent you can use every single day, plus a free template so you don't start from a blank page.",
+      "visual": "callout",
+      "text": "15 MINUTES, NO CODE",
+      "callout": {
+       "title": "What you'll get",
+       "body": "A working customer helper, a copy-paste instructions template and an FAQ sheet. Both are in the description."
+      }
+     },
+     {
+      "say": "Here's who this is for. If you run a shop, a salon, a cafe, a cleaning business, a tutoring service or any small business where the same ten questions come in every week, this agent pays for itself on day one. And it costs nothing to try.",
+      "visual": "table",
+      "text": "WHO IT'S FOR",
+      "table": {
+       "columns": [
+        "Business",
+        "Questions it handles"
+       ],
+       "rows": [
+        [
+         "Shop or cafe",
+         "Hours, prices, delivery"
+        ],
+        [
+         "Salon or studio",
+         "Booking, prices, cancellations"
+        ],
+        [
+         "Service business",
+         "Areas covered, quotes, timing"
+        ],
+        [
+         "Tutor or coach",
+         "Rates, schedule, materials"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "We'll build it in five steps. Write your facts, create the Gem, give it rules, attach your facts as knowledge, and test it like a real customer would. Then I'll show you how to use it every day without risk.",
+      "visual": "diagram",
+      "text": "5 STEPS",
+      "diagram": {
+       "nodes": [
+        "Write facts",
+        "Create Gem",
+        "Add rules",
+        "Attach FAQ",
+        "Test it"
+       ],
+       "caption": "The whole build"
+      }
+     }
+    ]
+   },
+   {
+    "title": "What a no-code AI agent really is",
+    "beats": [
+     {
+      "say": "First, what do I mean by agent? Here, it's simply an AI assistant with a fixed job, its own knowledge and its own rules, that you can open any time instead of explaining everything from scratch.",
+      "visual": "callout",
+      "text": "WHAT IS AN AGENT?",
+      "callout": {
+       "title": "Agent, in plain words",
+       "body": "An assistant with one job, its own facts and its own rules, saved so you can reuse it."
+      }
+     },
+     {
+      "say": "Every good agent has three parts. A role, which is its job title. Knowledge, which is your real information. And rules, which say what it must never do. Most people only write the role, and that's why their AI guesses.",
+      "visual": "diagram",
+      "text": "3 PARTS",
+      "diagram": {
+       "nodes": [
+        "Role",
+        "Knowledge",
+        "Rules"
+       ],
+       "caption": "Most people skip the rules"
+      }
+     },
+     {
+      "say": "We'll use Gemini Gems because a Gem is a saved custom version of Gemini with its own instructions and files, and Google's help pages describe exactly that. If you prefer ChatGPT, a custom GPT works almost the same way.",
+      "visual": "table",
+      "text": "WHY GEMS",
+      "table": {
+       "columns": [
+        "Part",
+        "In a Gem"
+       ],
+       "rows": [
+        [
+         "Role",
+         "Name + instructions"
+        ],
+        [
+         "Knowledge",
+         "Files you attach"
+        ],
+        [
+         "Rules",
+         "Instructions"
+        ],
+        [
+         "Reuse",
+         "Saved in your Gems list"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "One honest note. This agent drafts replies for you. You still read and send them. That's the safe way to start.",
+      "visual": "nexo",
+      "text": "YOU STAY IN CHARGE"
+     }
+    ]
+   },
+   {
+    "title": "What you need before you start",
+    "beats": [
+     {
+      "say": "You need three things. A Google account, ten minutes to write down your real business facts, and a list of the questions customers actually ask you. Check your messages from last month, the answers are already there.",
+      "visual": "callout",
+      "text": "WHAT YOU NEED",
+      "callout": {
+       "title": "Before you start",
+       "body": "A Google account, your real facts, and the questions customers really ask."
+      }
+     },
+     {
+      "say": "Here's a quick way to find those questions. Search your inbox and your DMs for words like price, open, deliver, refund and book. Note each question once. Ten real questions beat fifty made-up ones.",
+      "visual": "table",
+      "text": "FIND REAL QUESTIONS",
+      "table": {
+       "columns": [
+        "Search for",
+        "Gives you"
+       ],
+       "rows": [
+        [
+         "price, cost",
+         "Pricing questions"
+        ],
+        [
+         "open, hours",
+         "Opening times"
+        ],
+        [
+         "deliver, ship",
+         "Delivery"
+        ],
+        [
+         "refund, return",
+         "Returns policy"
+        ],
+        [
+         "book, order",
+         "How to buy"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "You can even ask Gemini itself to help you collect them. Paste a few old customer messages, with names removed, and ask it to list the questions in them. Here's an example.",
+      "visual": "screen",
+      "text": "LET AI LIST THEM",
+      "screen": {
+       "app": "Gemini",
+       "steps": [
+        {
+         "do": "type",
+         "text": "List every customer question in these messages, one per line, no names."
+        },
+        {
+         "do": "output",
+         "text": "1. Are you open Sundays? 2. Do you deliver to Northgate? 3. Can I return an unopened item?"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Here's the mistake most people make right here: they skip this part and let the AI fill the gaps. Never do that.",
+      "visual": "nexo",
+      "text": "DON'T SKIP THIS",
+      "interrupt": true
+     },
+     {
+      "say": "If the AI doesn't know your refund policy, it might invent one. And then you're stuck with it. So the facts come first, the AI comes second.",
+      "visual": "callout",
+      "text": "FACTS FIRST",
+      "callout": {
+       "title": "Why facts first",
+       "body": "No facts means the AI guesses. Your real facts are what make the agent safe."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Step 1: write your FAQ sheet",
+    "beats": [
+     {
+      "say": "Open a new Google Doc and call it FAQ for your business. Then write one line per topic: opening hours, prices, delivery or pick-up, returns and refunds, how to book or order, and how to reach a real person.",
+      "visual": "screen",
+      "text": "1: WRITE YOUR FAQ",
+      "screen": {
+       "app": "Google Docs",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Blank document"
+        },
+        {
+         "do": "type",
+         "text": "Opening hours: Mon-Sat 8am-6pm, closed Sundays and public holidays"
+        },
+        {
+         "do": "type",
+         "text": "Delivery: Riverside and Northgate, Tuesdays and Fridays, free over $30"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Write it the way you'd answer a customer, in short plain sentences. Put exact numbers and days. Vague facts give vague replies, exact facts give exact replies.",
+      "visual": "callout",
+      "text": "BE EXACT",
+      "callout": {
+       "title": "Write it like this",
+       "body": "Exact days, times and prices. Short sentences. One topic per line."
+      }
+     },
+     {
+      "say": "Here's what a good line looks like next to a weak one. Weak: we deliver locally. Strong: we deliver to Riverside and Northgate on Tuesdays and Fridays, free over thirty dollars. The strong one answers the next question too.",
+      "visual": "table",
+      "text": "WEAK vs STRONG",
+      "table": {
+       "columns": [
+        "Weak",
+        "Strong"
+       ],
+       "rows": [
+        [
+         "We deliver locally",
+         "Riverside + Northgate, Tue and Fri, free over $30"
+        ],
+        [
+         "Returns accepted",
+         "Unopened items, 14 days, with receipt"
+        ],
+        [
+         "Call us",
+         "Call 555-0142, 9am-5pm weekdays"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Pro tip: add the three questions you hate answering most. Your agent will love them.",
+      "visual": "nexo",
+      "text": "ADD THE HARD ONES"
+     }
+    ]
+   },
+   {
+    "title": "Step 2: create your Gem",
+    "beats": [
+     {
+      "say": "Now open Gemini in your browser. In the side menu, find Gems, and choose to make a new Gem. If the menu looks a little different for you, that's normal, Google moves things around, but the steps stay the same.",
+      "visual": "screen",
+      "text": "2: CREATE THE GEM",
+      "screen": {
+       "app": "Gemini",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Gems"
+        },
+        {
+         "do": "click",
+         "target": "New Gem"
+        },
+        {
+         "do": "type",
+         "text": "Name: Riverside Bakery Helper"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Before we fill it in, a quick tour of the free and paid side. Gems are part of the Gemini app, and Google lists which plans and countries can use them on its help page. If you can't see Gems, check that page first, it's linked in the description.",
+      "visual": "table",
+      "text": "WHO CAN USE GEMS",
+      "table": {
+       "columns": [
+        "Check",
+        "Where"
+       ],
+       "rows": [
+        [
+         "Is Gems available?",
+         "Google's Gems help page"
+        ],
+        [
+         "Work account?",
+         "Ask your admin"
+        ],
+        [
+         "Menu moved?",
+         "Search Gems in Gemini"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Give it a clear name, like your business name plus helper. You'll see it in your Gems list every day, so make it obvious what it's for.",
+      "visual": "callout",
+      "text": "NAME IT CLEARLY",
+      "callout": {
+       "title": "Naming",
+       "body": "Business name + Helper. One Gem per job keeps things simple."
+      }
+     },
+     {
+      "say": "Here's the layout you'll work with. On one side you write the instructions and attach files. On the other side you can preview and chat with the Gem before you save it. We'll use both.",
+      "visual": "diagram",
+      "text": "THE GEM EDITOR",
+      "diagram": {
+       "nodes": [
+        "Name",
+        "Instructions",
+        "Knowledge files",
+        "Preview chat"
+       ],
+       "caption": "What you fill in"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Step 3: give it rules (the template)",
+    "beats": [
+     {
+      "say": "This is the most important step. Paste the instructions template from the description into the instructions box. Then replace everything in square brackets with your own details.",
+      "visual": "screen",
+      "text": "3: PASTE THE RULES",
+      "screen": {
+       "app": "Gemini",
+       "steps": [
+        {
+         "do": "type",
+         "text": "You are the friendly customer helper for Riverside Bakery, a family bakery in Riverside."
+        },
+        {
+         "do": "type",
+         "text": "Use ONLY the attached FAQ file. If the answer is not in it, say you'll check and get back to them today."
+        },
+        {
+         "do": "type",
+         "text": "Never promise refunds, discounts or delivery dates."
+        }
+       ]
+      }
+     },
+     {
+      "say": "Let's look at what each rule does. The role gives it a job. The only-the-file rule stops guessing. The never-promise rule protects your money. The word limit keeps replies short enough to read on a phone.",
+      "visual": "table",
+      "text": "WHAT EACH RULE DOES",
+      "table": {
+       "columns": [
+        "Rule",
+        "Why"
+       ],
+       "rows": [
+        [
+         "Role",
+         "Sets tone and job"
+        ],
+        [
+         "Only the FAQ",
+         "Stops made-up answers"
+        ],
+        [
+         "Never promise",
+         "Protects your money"
+        ],
+        [
+         "Under 60 words",
+         "Fits on a phone"
+        ],
+        [
+         "Upset customer",
+         "Sorry first, then facts"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Notice the escape line. When it doesn't know, it says so. That one sentence is what makes it trustworthy.",
+      "visual": "nexo",
+      "text": "THE ESCAPE LINE"
+     },
+     {
+      "say": "The last rule handles upset customers: start with sorry for the trouble, then the facts. It sounds small, but it changes the whole tone of a reply.",
+      "visual": "callout",
+      "text": "UPSET CUSTOMERS",
+      "callout": {
+       "title": "Tone rule",
+       "body": "Sorry for the trouble first, then the facts, then one next step."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Step 4: attach your FAQ as knowledge",
+    "beats": [
+     {
+      "say": "Now give the Gem its knowledge. In the knowledge section, add your FAQ doc. You can upload a file, and Google also lets you pick one from your Drive. Then save the Gem.",
+      "visual": "screen",
+      "text": "4: ATTACH THE FAQ",
+      "screen": {
+       "app": "Gemini",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Add files"
+        },
+        {
+         "do": "click",
+         "target": "FAQ - Riverside Bakery.docx"
+        },
+        {
+         "do": "output",
+         "text": "Knowledge: 1 file attached"
+        },
+        {
+         "do": "click",
+         "target": "Save"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Keep one source of truth. When a price changes, update the FAQ file first, then re-attach it if needed. If the file is out of date, the agent is out of date.",
+      "visual": "callout",
+      "text": "ONE SOURCE OF TRUTH",
+      "callout": {
+       "title": "Keep it current",
+       "body": "Prices change? Update the FAQ file first. The agent is only as fresh as its file."
+      }
+     },
+     {
+      "say": "Let's do a first sanity check right away. In the preview, ask it something that's only in your file, like your delivery days. If it answers with your exact days, the knowledge is connected. If it gives a vague answer, the file didn't attach.",
+      "visual": "screen",
+      "text": "CHECK THE FILE WORKS",
+      "screen": {
+       "app": "Gemini",
+       "steps": [
+        {
+         "do": "type",
+         "text": "Which days do you deliver?"
+        },
+        {
+         "do": "output",
+         "text": "We deliver to Riverside and Northgate on Tuesdays and Fridays, free over $30."
+        }
+       ]
+      }
+     },
+     {
+      "say": "Quick check: no private customer data in that file. Only facts you'd happily put on your website.",
+      "visual": "nexo",
+      "text": "PUBLIC FACTS ONLY",
+      "interrupt": true
+     }
+    ]
+   },
+   {
+    "title": "Step 5: test it like a real customer",
+    "beats": [
+     {
+      "say": "Time to test. Use the preview and ask the questions you collected earlier, exactly the way customers write them, typos and all. Here's an example of a good answer.",
+      "visual": "screen",
+      "text": "5: TEST IT",
+      "screen": {
+       "app": "Gemini",
+       "steps": [
+        {
+         "do": "type",
+         "text": "r u open sunday??"
+        },
+        {
+         "do": "output",
+         "text": "Hi! We're closed on Sundays, but we're open Saturday from 8 to 6. See you then?"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Now try to break it. Ask for a discount it doesn't know about, or about a town you don't deliver to. A good agent uses the escape line instead of saying yes.",
+      "visual": "screen",
+      "text": "TRY TO BREAK IT",
+      "screen": {
+       "app": "Gemini",
+       "steps": [
+        {
+         "do": "type",
+         "text": "Can I get 20% off if I order today?"
+        },
+        {
+         "do": "output",
+         "text": "Good question! Let me check and get back to you today. Our current prices are on our menu page."
+        }
+       ]
+      }
+     },
+     {
+      "say": "Keep a little scorecard while you test. For each question, was the fact right, was the tone right, and was it short enough? Anything that fails gets fixed in the next chapter.",
+      "visual": "table",
+      "text": "YOUR TEST SCORECARD",
+      "table": {
+       "columns": [
+        "Question",
+        "Fact right?",
+        "Tone right?",
+        "Short?"
+       ],
+       "rows": [
+        [
+         "Open Sunday?",
+         "Yes",
+         "Yes",
+         "Yes"
+        ],
+        [
+         "Discount?",
+         "Escaped",
+         "Yes",
+         "Yes"
+        ],
+        [
+         "Late order",
+         "Yes",
+         "Too cold",
+         "Yes"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "When a test fails, write down why in one word: fact, tone or length. That one word tells you exactly what to change. Fact means fix the FAQ file. Tone means add an example reply. Length means lower the word limit.",
+      "visual": "callout",
+      "text": "ONE-WORD DIAGNOSIS",
+      "callout": {
+       "title": "Why did it fail?",
+       "body": "Fact: fix the FAQ. Tone: add an example reply. Length: lower the word limit."
+      }
+     },
+     {
+      "say": "Ten test questions take two minutes. Skipping them can cost you a customer.",
+      "visual": "nexo",
+      "text": "TEST BEFORE YOU TRUST"
+     }
+    ]
+   },
+   {
+    "title": "Fix the three most common problems",
+    "beats": [
+     {
+      "say": "Now, here's what goes wrong for almost everyone the first time, and the one-line fix for each.",
+      "visual": "nexo",
+      "text": "3 COMMON PROBLEMS",
+      "interrupt": true
+     },
+     {
+      "say": "Problem one: replies are too long. Fix: lower the word limit, and add, answer the question first. Problem two: it sounds robotic. Fix: add two example replies in your own voice to the instructions.",
+      "visual": "table",
+      "text": "PROBLEMS 1 AND 2",
+      "table": {
+       "columns": [
+        "Problem",
+        "One-line fix"
+       ],
+       "rows": [
+        [
+         "Too long",
+         "Under 40 words, answer first"
+        ],
+        [
+         "Sounds robotic",
+         "Add 2 example replies in your voice"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Problem three: it answers things that aren't in the file. Fix: repeat the rule at the end of the instructions, in capitals: if it is not in the FAQ, say you will check. Models pay attention to the last thing they read.",
+      "visual": "table",
+      "text": "PROBLEM 3",
+      "table": {
+       "columns": [
+        "Problem",
+        "One-line fix"
+       ],
+       "rows": [
+        [
+         "Guesses facts",
+         "Repeat the FAQ-only rule at the end"
+        ],
+        [
+         "Wrong facts",
+         "Fix the FAQ file, not the reply"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "And if a fact is wrong, don't argue with the agent. Fix the FAQ file. The reply is only a mirror of what you gave it.",
+      "visual": "callout",
+      "text": "FIX THE SOURCE",
+      "callout": {
+       "title": "Golden rule",
+       "body": "Wrong answer? Fix the FAQ file, not the reply."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Make it sound like you",
+    "beats": [
+     {
+      "say": "Right now your Gem sounds polite but generic. Let's fix that with the single most powerful trick in any instructions box: examples. Show it two or three real replies you've written yourself, and it will copy the style, the length and even the little phrases you always use.",
+      "visual": "callout",
+      "text": "SOUND LIKE YOU",
+      "callout": {
+       "title": "The example trick",
+       "body": "Paste 2 or 3 real replies you wrote. The Gem copies your style, length and favourite phrases."
+      }
+     },
+     {
+      "say": "Add a section at the end of your instructions called examples of my replies. Paste in a real question and the answer you actually sent. Here's an example of what that looks like for our bakery.",
+      "visual": "screen",
+      "text": "ADD YOUR EXAMPLES",
+      "screen": {
+       "app": "Gemini",
+       "steps": [
+        {
+         "do": "type",
+         "text": "Examples of my replies:"
+        },
+        {
+         "do": "type",
+         "text": "Q: Do you do birthday cakes? A: We do! Order 3 days ahead, from $35. Want me to send the flavours?"
+        },
+        {
+         "do": "output",
+         "text": "Instructions updated"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Here's the difference it makes. Without examples, the reply is correct but stiff. With examples, the same facts come out sounding like a real person at your counter. Customers notice, even if they can't say why.",
+      "visual": "table",
+      "text": "STIFF vs HUMAN",
+      "table": {
+       "columns": [
+        "Without examples",
+        "With examples"
+       ],
+       "rows": [
+        [
+         "We offer birthday cakes. Please order in advance.",
+         "We do! Order 3 days ahead, from $35."
+        ],
+        [
+         "Thank you for your inquiry.",
+         "Thanks for asking!"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Pick your best replies, not your fastest ones. The Gem learns whatever you show it, good or bad.",
+      "visual": "nexo",
+      "text": "SHOW YOUR BEST",
+      "interrupt": true
+     }
+    ]
+   },
+   {
+    "title": "Handle the tricky questions",
+    "beats": [
+     {
+      "say": "Every business gets the awkward ones: complaints, refund demands, questions about allergies, or people asking for things you don't do at all. Your agent needs a plan for each, and the plan is almost always the same. Be kind, be honest, and hand it to a human.",
+      "visual": "callout",
+      "text": "THE TRICKY ONES",
+      "callout": {
+       "title": "The plan",
+       "body": "Kind, honest, and hand it to a human. The agent never decides money, safety or complaints on its own."
+      }
+     },
+     {
+      "say": "Here's a simple routing table you can add to your instructions. Complaints get an apology and a promise to call. Refund requests get the policy line and your contact. Allergy or safety questions always go to a person. Anything off-topic gets a polite no.",
+      "visual": "table",
+      "text": "THE ROUTING TABLE",
+      "table": {
+       "columns": [
+        "Question type",
+        "What the agent does"
+       ],
+       "rows": [
+        [
+         "Complaint",
+         "Apologise, ask for a phone number"
+        ],
+        [
+         "Refund request",
+         "Quote the policy, give contact"
+        ],
+        [
+         "Allergy or safety",
+         "Always: a person will reply"
+        ],
+        [
+         "Off-topic",
+         "Politely say it can't help"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Let's test the hardest one. A customer writes that their order was late and they're angry. Watch how the rules shape the reply: sorry first, the facts second, and a real next step at the end.",
+      "visual": "screen",
+      "text": "TEST A COMPLAINT",
+      "screen": {
+       "app": "Gemini",
+       "steps": [
+        {
+         "do": "type",
+         "text": "My cake was 2 hours late for my daughter's party. Not happy."
+        },
+        {
+         "do": "output",
+         "text": "I'm so sorry, that's not okay on such a special day. I'll pass this to the owner now. Could you share your phone number so we can call you today?"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Notice it didn't offer a refund. That's your call, not the AI's. Exactly as it should be.",
+      "visual": "nexo",
+      "text": "YOUR CALL, NOT THE AI'S"
+     }
+    ]
+   },
+   {
+    "title": "Use it every day in two minutes",
+    "beats": [
+     {
+      "say": "Here's the daily routine. A message comes in, you copy it into your Gem, you read the draft, tweak a word if needed, and send it yourself. Two minutes for a reply that used to take ten.",
+      "visual": "diagram",
+      "text": "THE DAILY ROUTINE",
+      "diagram": {
+       "nodes": [
+        "Message in",
+        "Paste into Gem",
+        "Read draft",
+        "You send"
+       ],
+       "caption": "You stay in the loop"
+      }
+     },
+     {
+      "say": "Let's be honest about the time math, with an example. If you answer fifteen questions a day at five minutes each, that's over an hour. At two minutes each, it's thirty minutes. Your numbers will differ, so time yourself for a week.",
+      "visual": "table",
+      "text": "THE TIME MATH",
+      "table": {
+       "columns": [
+        "",
+        "Per reply",
+        "15 replies"
+       ],
+       "rows": [
+        [
+         "By hand",
+         "5 min",
+         "75 min"
+        ],
+        [
+         "With the Gem",
+         "2 min",
+         "30 min"
+        ],
+        [
+         "Example saving",
+         "3 min",
+         "45 min a day"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Once it works, you can make more Gems with the same template: one for writing product descriptions, one for booking confirmations, one for review replies. Same three parts every time.",
+      "visual": "callout",
+      "text": "MAKE MORE GEMS",
+      "callout": {
+       "title": "Next Gems to build",
+       "body": "Product descriptions, booking confirmations, review replies. Same template, new job."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Keep it fresh every month",
+    "beats": [
+     {
+      "say": "An agent is not a set-and-forget thing. Once a month, spend five minutes on a little check-up. It keeps the answers right, and it's the difference between a helper customers trust and one that slowly drifts out of date.",
+      "visual": "callout",
+      "text": "MONTHLY CHECK-UP",
+      "callout": {
+       "title": "5 minutes a month",
+       "body": "Update facts, add new questions, re-test the hard ones. That's the whole routine."
+      }
+     },
+     {
+      "say": "Here's the five-minute check-up. Update any prices or hours in the FAQ file. Add any new question you got three times this month. Re-run your two hardest test questions. And delete any rule that's no longer true.",
+      "visual": "table",
+      "text": "THE CHECK-UP LIST",
+      "table": {
+       "columns": [
+        "Step",
+        "Time"
+       ],
+       "rows": [
+        [
+         "Update prices and hours",
+         "1 min"
+        ],
+        [
+         "Add new repeat questions",
+         "2 min"
+        ],
+        [
+         "Re-test 2 hard questions",
+         "1 min"
+        ],
+        [
+         "Remove old rules",
+         "1 min"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Seasonal hours, holiday closures, new products. Put a reminder in your calendar on the first of every month.",
+      "visual": "nexo",
+      "text": "SET A REMINDER"
+     }
+    ]
+   },
+   {
+    "title": "Stay safe with your agent",
+    "beats": [
+     {
+      "say": "A few safety rules before you go. Don't paste card numbers, passwords or health details into any AI chat. Keep the FAQ to public facts. And read every draft before it goes out, every time.",
+      "visual": "table",
+      "text": "SAFETY RULES",
+      "table": {
+       "columns": [
+        "Never paste",
+        "Instead"
+       ],
+       "rows": [
+        [
+         "Card numbers",
+         "Say: payment details"
+        ],
+        [
+         "Passwords",
+         "Never needed"
+        ],
+        [
+         "Health details",
+         "Don't include"
+        ],
+        [
+         "Full addresses",
+         "Just the town"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Check the privacy settings in your Gemini account too, so you know what's saved. Settings change over time, so look at Google's own help page linked in the description.",
+      "visual": "callout",
+      "text": "CHECK YOUR SETTINGS",
+      "callout": {
+       "title": "Privacy",
+       "body": "Look at your Gemini activity settings, and read Google's help page before using it for work."
+      }
+     },
+     {
+      "say": "And if you use it for a company, ask whoever runs your IT what's allowed first. Thirty seconds, zero regrets.",
+      "visual": "nexo",
+      "text": "ASK FIRST AT WORK"
+     }
+    ]
+   },
+   {
+    "title": "Recap and your next step",
+    "beats": [
+     {
+      "say": "Let's recap. Write your real facts. Create a Gem. Paste the rules template. Attach the FAQ. Test it like a customer, fix the source, and send every reply yourself.",
+      "visual": "diagram",
+      "text": "THE RECAP",
+      "diagram": {
+       "nodes": [
+        "Facts",
+        "Gem",
+        "Rules",
+        "FAQ file",
+        "Test",
+        "You send"
+       ],
+       "caption": "Your first agent"
+      }
+     },
+     {
+      "say": "And here's your plan for this week, so it actually happens. Tonight, write the FAQ. Tomorrow, build and test the Gem. For the rest of the week, use it on every real message and note what it gets wrong. On Sunday, fix the file.",
+      "visual": "table",
+      "text": "YOUR WEEK 1 PLAN",
+      "table": {
+       "columns": [
+        "Day",
+        "Do this"
+       ],
+       "rows": [
+        [
+         "Tonight",
+         "Write the FAQ file"
+        ],
+        [
+         "Tomorrow",
+         "Build and test the Gem"
+        ],
+        [
+         "Rest of week",
+         "Use it, note mistakes"
+        ],
+        [
+         "Sunday",
+         "Fix the FAQ file"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "The full instructions template and the FAQ sheet are free in the description and the pinned comment. Replace the brackets and you're done tonight.",
+      "visual": "callout",
+      "text": "TEMPLATE IN DESCRIPTION",
+      "callout": {
+       "title": "Free template",
+       "body": "Instructions template + FAQ sheet + 4 test questions. In the description and pinned comment."
+      }
+     },
+     {
+      "say": "Your first agent is the hardest one. The second takes five minutes, because you already have the template, the FAQ habit and the test list. Build it tonight, and tell me in the comments which job you gave it.",
+      "visual": "nexo",
+      "text": "BUILD IT TONIGHT"
+     }
+    ]
+   }
+  ],
+  "trailer": {
+   "title": "This free AI agent drafts your customer replies",
+   "featured_tool": "Gemini",
+   "asset": {
+    "kind": "prompt",
+    "title": "Gem instructions template",
+    "text": "NAME: [Business] Helper\n\nINSTRUCTIONS:\nYou are the friendly customer helper for [business name], a [type of business] in [town].\nYour job: draft short replies to customer questions that I will check and send.\nUse ONLY the attached FAQ file. If the answer is not in it, write: \"Good question, let me check and get back to you today.\"\nNever promise refunds, discounts, delivery dates or anything about health or safety.\nKeep each reply under [60] words, warm and simple. End with one helpful next step (a link, a time, a question)."
+   },
+   "beats": [
+    {
+     "say": "This free AI agent drafts your customer replies.",
+     "visual": "closeup",
+     "text": "FREE CUSTOMER AGENT",
+     "sfx": "bass"
+    },
+    {
+     "say": "It's a Gemini Gem, built from your own FAQ file.",
+     "visual": "wide",
+     "text": "BUILT FROM YOUR FAQ",
+     "sfx": "whoosh"
+    },
+    {
+     "say": "Step one: write down your real hours, prices and policies.",
+     "visual": "point",
+     "text": "1: WRITE YOUR FAQ",
+     "sfx": "pop",
+     "tag": "1",
+     "headline": "Your facts"
+    },
+    {
+     "say": "Step two: paste these rules into a new Gem.",
+     "visual": "demo",
+     "text": "2: PASTE THE RULES",
+     "sfx": "click",
+     "demo": {
+      "app": "Gemini",
+      "typed": "Use ONLY the attached FAQ. If unsure, say you'll check. Never promise refunds or discounts.",
+      "reply": "Got it. I'll answer from your FAQ and flag anything I can't confirm."
+     }
+    },
+    {
+     "say": "Step three: attach the FAQ as its knowledge.",
+     "visual": "point",
+     "text": "3: ATTACH THE FILE",
+     "sfx": "pop",
+     "tag": "3",
+     "headline": "Add knowledge"
+    },
+    {
+     "say": "Without rules it invents. With rules, it checks first.",
+     "visual": "compare",
+     "text": "BEFORE vs AFTER",
+     "sfx": "whoosh",
+     "compare": {
+      "left_label": "BEFORE",
+      "left": "Sure, 20% off today!",
+      "right_label": "AFTER",
+      "right": "Good question, let me check and get back to you today."
+     }
+    },
+    {
+     "say": "You still read and send every single reply. You stay in charge.",
+     "visual": "overlay",
+     "text": "YOU SEND EVERY REPLY",
+     "sfx": "whoosh"
+    },
+    {
+     "say": "The full fifteen-minute build is on our channel right now.",
+     "visual": "wide",
+     "text": "FULL BUILD ON CHANNEL",
+     "sfx": "ding"
+    }
+   ],
+   "comment_keyword": "AGENT",
+   "comment_question": "Which customer question do you answer most often?",
+   "description": "Build a free no-code AI agent with a Gemini Gem that drafts customer replies from your own FAQ. Template below; the full step-by-step build is on our channel.",
+   "tags": [
+    "no code AI agent",
+    "Gemini Gems tutorial",
+    "AI customer service",
+    "AI for small business",
+    "build an AI agent"
+   ]
+  }
+ },
+ "related": "This long video (the trailer's Related video)",
+ "fb_hook": "Answering the same customer questions every day? Here's a free AI helper that drafts the replies for you."
+}
