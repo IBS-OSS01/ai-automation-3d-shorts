@@ -1,0 +1,1181 @@
+{
+ "day": 23,
+ "date": "2027-01-15",
+ "weekday": "Fri",
+ "short": {
+  "title": "Every customer email drafted before you open it",
+  "featured_tool": "Make",
+  "asset": {
+   "kind": "workflow",
+   "title": "Customer reply drafts setup",
+   "text": "1) Make: Gmail Watch emails (Customers label)\n2) AI: category, urgency, draft under 100 words from your FAQ only\n3) Router: urgent / normal / spam\n4) Gmail: create a DRAFT reply (never auto-send)\n5) Label: AI-draft-ready\n6) Urgent: alert yourself\nYou read and send every reply."
+  },
+  "beats": [
+   {
+    "say": "Draft every customer reply before you open the inbox.",
+    "visual": "closeup",
+    "text": "REPLIES DRAFTED FOR YOU",
+    "sfx": "bass"
+   },
+   {
+    "say": "Make reads new emails, AI drafts, you just check and send.",
+    "visual": "wide",
+    "text": "MAKE + AI + YOU",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Each email gets a category and an urgency.",
+    "visual": "point",
+    "text": "1: SORTED + RATED",
+    "sfx": "pop",
+    "tag": "1",
+    "headline": "Sorted"
+   },
+   {
+    "say": "Then a short draft reply, from your own FAQ only.",
+    "visual": "demo",
+    "text": "2: DRAFT FROM YOUR FAQ",
+    "sfx": "click",
+    "demo": {
+     "app": "Gmail",
+     "typed": "Customer: Do you deliver to Northgate on Saturdays?",
+     "reply": "Draft: Hi! We deliver to Northgate on Tuesdays and Fridays. Want me to book Friday?"
+    }
+   },
+   {
+    "say": "It saves a draft. It never sends on its own.",
+    "visual": "point",
+    "text": "3: DRAFTS, NEVER SENT",
+    "sfx": "pop",
+    "tag": "3",
+    "headline": "Drafts only"
+   },
+   {
+    "say": "You go from writing every reply to checking them.",
+    "visual": "compare",
+    "text": "WRITE vs CHECK",
+    "sfx": "whoosh",
+    "compare": {
+     "left_label": "WRITE",
+     "left": "Open, think, type, send x 20",
+     "right_label": "CHECK",
+     "right": "Read draft, tweak, send x 20"
+    }
+   },
+   {
+    "say": "Complaints get flagged, so you handle those personally.",
+    "visual": "overlay",
+    "text": "COMPLAINTS: YOU",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Full build, with the AI prompt, on our channel.",
+    "visual": "wide",
+    "text": "FULL BUILD ON CHANNEL",
+    "sfx": "ding"
+   }
+  ],
+  "comment_keyword": "REPLY",
+  "comment_question": "How many customer emails do you get a day?",
+  "description": "Answer customer emails faster: Make watches your inbox, AI sorts each email and drafts a reply from your own FAQ, and you approve every one. Setup below; full build on our channel.",
+  "tags": [
+   "customer service automation",
+   "Make.com Gmail",
+   "AI email replies",
+   "automation for small business",
+   "Gmail AI drafts"
+  ]
+ },
+ "long": {
+  "pillar": "C",
+  "topic": "Answer customer emails faster with AI: a Make scenario that sorts new emails, drafts replies from your FAQ as Gmail drafts, flags urgent ones, and never auto-sends",
+  "titles": [
+   "Answer Customer Emails Faster With AI (You Approve Each)",
+   "Your Inbox, Pre-Drafted: Make + AI Customer Replies",
+   "Cut Customer Email Time in Half (Safe AI Automation)"
+  ],
+  "thumbnail": {
+   "words": "INBOX PRE-DRAFTED",
+   "accent": "yellow",
+   "layout": "Left: a Gmail inbox with yellow DRAFT READY tags. Right: big yellow INBOX PRE-DRAFTED on #0B0F19, Nexo holding a green tick. Small white tag YOU APPROVE."
+  },
+  "featured_tool": "Make",
+  "asset": {
+   "kind": "checklist",
+   "title": "Customer reply drafts kit (scenario + AI prompt + rules)",
+   "text": "CUSTOMER EMAIL DRAFTS: Make + Gmail + AI (you approve every reply)\nSCENARIO: 1) Gmail: Watch emails (label: Customers, or a support inbox) 2) AI module: sort + draft (prompt below) 3) Router: Urgent / Normal / Spam 4) Gmail: Create a draft reply (never auto-send) 5) Gmail: add label AI-draft-ready 6) Urgent only: send yourself an alert.\n\nAI PROMPT: You draft replies for [business]. Use ONLY these facts: [paste FAQ: hours, prices, delivery, returns, contact].\nFor the email below: 1) CATEGORY: question / order / complaint / refund / spam 2) URGENCY: high (complaint, refund, deadline within 48h) / normal 3) DRAFT: under 100 words, warm, answer first, one next step. If the answer isn't in the facts, write: \"Thanks for your message, I'll check and reply today.\" Never promise refunds, discounts or dates.\nEmail: {{email text}}\n\nRULES: drafts only, a human sends; complaints and refunds always get a personal read; remove the automation from any VIP or legal emails."
+  },
+  "comment_question": "What's the question customers ask you most often by email?",
+  "description": "A practical automation for small businesses: Make watches your customer emails, an AI step sorts each one by category and urgency and drafts a short reply using only your FAQ, and Gmail saves it as a draft for you to check and send. Complaints and urgent emails get flagged for a personal reply. Nothing is ever sent automatically. Free kit below.",
+  "tags": [
+   "customer service automation",
+   "Make.com tutorial",
+   "AI email replies",
+   "Gmail automation",
+   "AI customer support",
+   "small business automation",
+   "email drafts AI",
+   "Make scenario Gmail"
+  ],
+  "sources": [
+   "https://www.make.com/en/integrations/gmail"
+  ],
+  "chapters": [
+   {
+    "title": "Your inbox, already drafted",
+    "beats": [
+     {
+      "say": "Imagine opening your inbox and every customer reply is already drafted, waiting for your okay.",
+      "visual": "nexo",
+      "text": "INBOX, PRE-DRAFTED"
+     },
+     {
+      "say": "Here's the result. Every new customer email gets a label, a category and a drafted reply sitting in Gmail's drafts. You read it, tweak a word if needed, and press send. This is an example screen.",
+      "visual": "screen",
+      "text": "THE RESULT",
+      "screen": {
+       "app": "Gmail",
+       "steps": [
+        {
+         "do": "output",
+         "text": "[AI-draft-ready] Do you deliver Saturdays? (question, normal)"
+        },
+        {
+         "do": "output",
+         "text": "[AI-draft-ready] My order was damaged (complaint, HIGH)"
+        },
+        {
+         "do": "output",
+         "text": "Draft: Hi! We deliver to Northgate on Tuesdays and Fridays. Want me to book Friday?"
+        }
+       ]
+      }
+     },
+     {
+      "say": "The golden rule of this build: it never sends anything by itself. It drafts, sorts and flags. You stay the one who presses send on every single customer email. That's what makes it safe to use with real customers.",
+      "visual": "callout",
+      "text": "THE GOLDEN RULE",
+      "callout": {
+       "title": "Never auto-send",
+       "body": "It drafts, sorts and flags. You press send on every customer email."
+      }
+     },
+     {
+      "say": "Five parts. Make watches your customer emails. An AI step sorts and drafts. A router splits urgent from normal. Gmail saves a draft and a label. And urgent ones send you an alert.",
+      "visual": "diagram",
+      "text": "5 PARTS",
+      "diagram": {
+       "nodes": [
+        "Watch inbox",
+        "AI sorts + drafts",
+        "Router",
+        "Save draft",
+        "Urgent alert"
+       ],
+       "caption": "The whole system"
+      }
+     }
+    ]
+   },
+   {
+    "title": "Why drafts beat auto-replies",
+    "beats": [
+     {
+      "say": "You might ask, why not let it reply automatically? Because AI can misread an email, and a wrong reply to a real customer costs more than the time you saved. Drafts give you the speed without the risk.",
+      "visual": "callout",
+      "text": "WHY NOT AUTO-REPLY?",
+      "callout": {
+       "title": "Speed without risk",
+       "body": "AI can misread an email. Drafts give you speed without a wrong reply reaching a customer."
+      }
+     },
+     {
+      "say": "Here's the trade-off clearly. Writing every reply yourself is slow but safe. Auto-sending is fast but risky. Drafts you approve are fast and safe, and that's the sweet spot for almost every small business.",
+      "visual": "table",
+      "text": "THE TRADE-OFF",
+      "table": {
+       "columns": [
+        "Method",
+        "Speed",
+        "Risk"
+       ],
+       "rows": [
+        [
+         "Write every reply",
+         "Slow",
+         "Low"
+        ],
+        [
+         "Auto-send",
+         "Fast",
+         "High"
+        ],
+        [
+         "Approve drafts",
+         "Fast",
+         "Low"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Here's the mistake people make with AI customer service: removing the human completely. Customers can tell when nobody's really there, and they rarely forgive it.",
+      "visual": "nexo",
+      "text": "KEEP THE HUMAN",
+      "interrupt": true
+     },
+     {
+      "say": "Checking a good draft takes about thirty seconds. Writing from scratch often takes five minutes. That gap, multiplied by every email, is where your time comes back.",
+      "visual": "callout",
+      "text": "30 SECONDS vs 5 MINUTES",
+      "callout": {
+       "title": "Where time comes back",
+       "body": "Checking a draft: about 30 seconds. Writing from scratch: about 5 minutes."
+      }
+     }
+    ]
+   },
+   {
+    "title": "What you need",
+    "beats": [
+     {
+      "say": "You need four things. A Make account. The Gmail account where customer emails arrive. An AI connection in Make, using the AI provider of your choice. And your FAQ: the facts the AI is allowed to use.",
+      "visual": "table",
+      "text": "WHAT YOU NEED",
+      "table": {
+       "columns": [
+        "Item",
+        "Notes"
+       ],
+       "rows": [
+        [
+         "Make account",
+         "Free plan to try"
+        ],
+        [
+         "Gmail",
+         "Your customer inbox"
+        ],
+        [
+         "AI connection",
+         "Your chosen provider"
+        ],
+        [
+         "Your FAQ",
+         "The only facts it may use"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "If you sign up for Make through the link in the description, it's an affiliate link, so I may earn a small commission at no extra cost to you. Check Make's pricing page for the current free plan limits before you start.",
+      "visual": "callout",
+      "text": "ABOUT THE LINK",
+      "callout": {
+       "title": "Affiliate link",
+       "body": "The Make link is an affiliate link. Check the free plan limits on Make's pricing page."
+      }
+     },
+     {
+      "say": "Your FAQ is the most important part. It's a short document with your hours, prices, delivery areas, return policy and how to contact a person. If you made one for the Gem video, reuse it.",
+      "visual": "callout",
+      "text": "YOUR FAQ",
+      "callout": {
+       "title": "The AI's only facts",
+       "body": "Hours, prices, delivery, returns and contact details. Reuse the one from the Gem video."
+      }
+     },
+     {
+      "say": "No FAQ, no automation. The AI must never guess your prices or policies. Ten minutes writing it now saves every customer from a wrong answer later.",
+      "visual": "nexo",
+      "text": "NO FAQ, NO GO"
+     }
+    ]
+   },
+   {
+    "title": "Step 1: a label for customer emails",
+    "beats": [
+     {
+      "say": "First, tell Gmail which emails are from customers. The simplest way is a label called Customers, with a Gmail filter that adds it to emails sent to your contact address, or from your website's contact form.",
+      "visual": "screen",
+      "text": "1: A CUSTOMERS LABEL",
+      "screen": {
+       "app": "Gmail",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Settings: Filters and blocked addresses"
+        },
+        {
+         "do": "click",
+         "target": "Create a new filter"
+        },
+        {
+         "do": "type",
+         "text": "To: hello@yourbusiness.com"
+        },
+        {
+         "do": "click",
+         "target": "Apply the label: Customers"
+        }
+       ]
+      }
+     },
+     {
+      "say": "This keeps the automation away from your personal emails, your suppliers and your bank. It only ever sees emails with the Customers label. That's a simple, important safety boundary.",
+      "visual": "callout",
+      "text": "A SAFETY BOUNDARY",
+      "callout": {
+       "title": "Only labelled emails",
+       "body": "The automation only sees Customers emails. Not personal, supplier or bank emails."
+      }
+     },
+     {
+      "say": "If customers reach you at more than one address, add each one to the filter. And if your website form sends emails from a no-reply address, filter on the form's subject line instead, so those get the label too.",
+      "visual": "table",
+      "text": "MORE THAN ONE ADDRESS?",
+      "table": {
+       "columns": [
+        "Emails come from",
+        "Filter on"
+       ],
+       "rows": [
+        [
+         "Your contact address",
+         "To: hello@..."
+        ],
+        [
+         "Website form",
+         "Subject: New form message"
+        ],
+        [
+         "Shop email",
+         "To: shop@..."
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Draw the line first, then automate inside it. Never point an automation at your whole inbox.",
+      "visual": "nexo",
+      "text": "DRAW THE LINE FIRST",
+      "interrupt": true
+     }
+    ]
+   },
+   {
+    "title": "Step 2: watch the emails in Make",
+    "beats": [
+     {
+      "say": "In Make, create a new scenario. Add the Gmail module that watches emails, connect your Google account, and set it to watch only the Customers label. Set it to start with new emails only.",
+      "visual": "screen",
+      "text": "2: WATCH EMAILS",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Create a new scenario"
+        },
+        {
+         "do": "click",
+         "target": "Gmail: Watch emails"
+        },
+        {
+         "do": "type",
+         "text": "Label: Customers"
+        },
+        {
+         "do": "type",
+         "text": "Criteria: only new emails"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Make will ask for permission to read your Gmail. That's needed for this to work, so connect only the account you need, and if you ever stop using the scenario, remove the connection in your Google account settings.",
+      "visual": "callout",
+      "text": "PERMISSIONS",
+      "callout": {
+       "title": "Connect only what's needed",
+       "body": "Make needs Gmail access. Connect only this account, and remove it if you stop."
+      }
+     },
+     {
+      "say": "Test the module by sending yourself a fake customer email to your contact address. Run the module once, and you should see the email's subject, sender and text appear as data in Make.",
+      "visual": "screen",
+      "text": "TEST IT",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Run once"
+        },
+        {
+         "do": "output",
+         "text": "1 email: Subject: Do you deliver Saturdays?"
+        },
+        {
+         "do": "output",
+         "text": "Text: Hi, do you deliver to Northgate on Saturdays? Thanks, Sam"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Every next step uses that data. If this step looks right, the rest gets easy. If it's empty, check the label name is exactly right, capital letters included.",
+      "visual": "nexo",
+      "text": "GOOD DATA, EASY STEPS"
+     }
+    ]
+   },
+   {
+    "title": "Step 3: the AI step",
+    "beats": [
+     {
+      "say": "Add an AI module from your chosen provider, the one that sends a prompt and returns text. Paste the AI prompt from the kit, then paste your FAQ facts into it, and drag the email's text into the email field.",
+      "visual": "screen",
+      "text": "3: THE AI STEP",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Add module: AI provider: create a completion / message"
+        },
+        {
+         "do": "type",
+         "text": "Use ONLY these facts: Hours Mon-Sat 8-6. Delivery: Northgate Tue + Fri..."
+        },
+        {
+         "do": "type",
+         "text": "Email: {{Text}}"
+        }
+       ]
+      }
+     },
+     {
+      "say": "The prompt asks for three things in a fixed format: a category, an urgency, and a draft. Fixed format matters, because the next steps read those labels to decide what to do with each email.",
+      "visual": "table",
+      "text": "3 OUTPUTS",
+      "table": {
+       "columns": [
+        "Output",
+        "Options"
+       ],
+       "rows": [
+        [
+         "Category",
+         "question / order / complaint / refund / spam"
+        ],
+        [
+         "Urgency",
+         "high / normal"
+        ],
+        [
+         "Draft",
+         "Under 100 words"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "And here are the rules in the prompt that keep it safe: use only these facts, answer first, never promise refunds, discounts or dates, and if the answer isn't in the facts, say you'll check and reply today.",
+      "visual": "callout",
+      "text": "SAFETY RULES",
+      "callout": {
+       "title": "In the prompt",
+       "body": "Only these facts. Never promise refunds, discounts or dates. If unsure, say you'll check."
+      }
+     },
+     {
+      "say": "Run it on your test email. You should get a category of question, urgency normal, and a short, correct draft. If the draft invents anything, tighten the only-these-facts rule.",
+      "visual": "screen",
+      "text": "TEST THE AI",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Run once"
+        },
+        {
+         "do": "output",
+         "text": "CATEGORY: question | URGENCY: normal"
+        },
+        {
+         "do": "output",
+         "text": "DRAFT: Hi Sam! We deliver to Northgate on Tuesdays and Fridays. Would Friday work?"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "title": "Step 4: the router",
+    "beats": [
+     {
+      "say": "Add a router after the AI step, with three routes. Route one: urgency is high. Route two: category is spam, which you simply skip. Route three: everything else, the normal emails.",
+      "visual": "screen",
+      "text": "4: THE ROUTER",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Flow control: Router"
+        },
+        {
+         "do": "type",
+         "text": "Route 1 filter: urgency = high"
+        },
+        {
+         "do": "type",
+         "text": "Route 2 filter: category = spam (no action)"
+        },
+        {
+         "do": "type",
+         "text": "Route 3: everything else"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Here's what counts as high urgency in the prompt: complaints, refund requests, and anything with a deadline in the next forty-eight hours. You can change that definition to match your business.",
+      "visual": "table",
+      "text": "WHAT'S URGENT?",
+      "table": {
+       "columns": [
+        "Signal",
+        "Urgency"
+       ],
+       "rows": [
+        [
+         "Complaint",
+         "High"
+        ],
+        [
+         "Refund request",
+         "High"
+        ],
+        [
+         "Deadline within 48h",
+         "High"
+        ],
+        [
+         "General question",
+         "Normal"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Define urgent in your own words. The AI will follow your definition far better than its own. A florist's urgent is very different from an accountant's.",
+      "visual": "nexo",
+      "text": "DEFINE URGENT",
+      "interrupt": true
+     }
+    ]
+   },
+   {
+    "title": "Step 5: save the draft",
+    "beats": [
+     {
+      "say": "On the normal and urgent routes, add Gmail's module for creating a draft. Set it as a reply to the original email, and put the AI's draft text in the body. Make sure it creates a draft, never sends an email.",
+      "visual": "screen",
+      "text": "5: CREATE A DRAFT",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Gmail: Create a draft"
+        },
+        {
+         "do": "type",
+         "text": "Reply to: {{original email}}"
+        },
+        {
+         "do": "type",
+         "text": "Body: {{AI draft}}"
+        },
+        {
+         "do": "output",
+         "text": "Draft created (not sent)"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Then add a label, AI-draft-ready, to the original email. Now your inbox clearly shows which emails have a draft waiting, and which still need you to start from scratch.",
+      "visual": "screen",
+      "text": "ADD A LABEL",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Gmail: Modify email labels"
+        },
+        {
+         "do": "type",
+         "text": "Add label: AI-draft-ready"
+        },
+        {
+         "do": "output",
+         "text": "Label added"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Double-check the module before you go any further. If it says send an email, change it. The whole point of this build is that a human sends every reply. One wrong module breaks that promise.",
+      "visual": "callout",
+      "text": "DRAFT, NOT SEND",
+      "callout": {
+       "title": "Check the module",
+       "body": "If the module says Send an email, swap it for Create a draft."
+      }
+     },
+     {
+      "say": "I'll say it one more time because it matters most: drafts only. Always. A draft that's slightly off costs you ten seconds. A sent email that's wrong can cost you a customer.",
+      "visual": "nexo",
+      "text": "DRAFTS ONLY. ALWAYS."
+     }
+    ]
+   },
+   {
+    "title": "Step 6: the urgent alert",
+    "beats": [
+     {
+      "say": "On the urgent route, add one more step: an alert to you. That can be an email to your personal address, or a message in a chat app you check often. Keep it short: who, what, and a link to the email.",
+      "visual": "screen",
+      "text": "6: URGENT ALERT",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Gmail: Send an email (to yourself)"
+        },
+        {
+         "do": "type",
+         "text": "Subject: URGENT customer email: {{category}} from {{sender name}}"
+        },
+        {
+         "do": "type",
+         "text": "Body: {{subject}} / open it now"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Tip: give the alert a sound on your phone that's different from normal email. Urgent should feel urgent.",
+      "visual": "nexo",
+      "text": "MAKE URGENT FEEL URGENT"
+     },
+     {
+      "say": "This is the only email the automation sends, and it only ever goes to you. Urgent customer issues get your attention within minutes instead of sitting in a pile until tomorrow.",
+      "visual": "callout",
+      "text": "ONLY TO YOU",
+      "callout": {
+       "title": "The one email it sends",
+       "body": "The alert goes only to you, so urgent issues get seen within minutes."
+      }
+     },
+     {
+      "say": "For complaints and refunds, the draft is a starting point, not a reply. Read the original email carefully, call the customer if it's serious, and edit the draft so it sounds personally written, because it should be.",
+      "visual": "table",
+      "text": "COMPLAINTS",
+      "table": {
+       "columns": [
+        "Email type",
+        "Your approach"
+       ],
+       "rows": [
+        [
+         "Complaint",
+         "Read fully, personal reply"
+        ],
+        [
+         "Refund",
+         "Check order, then decide"
+        ],
+        [
+         "Serious issue",
+         "Call the customer"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "title": "Test it with five fake emails",
+    "beats": [
+     {
+      "say": "Now, before any real customer email goes through this, we test it with fake ones. Five minutes.",
+      "visual": "nexo",
+      "text": "TEST FIRST",
+      "interrupt": true
+     },
+     {
+      "say": "Send yourself five test emails: a simple question, an order, a complaint, a refund request, and an obvious spam message. Then check what the automation did with each one.",
+      "visual": "table",
+      "text": "5 TEST EMAILS",
+      "table": {
+       "columns": [
+        "Test email",
+        "Expected"
+       ],
+       "rows": [
+        [
+         "Simple question",
+         "Normal, good draft"
+        ],
+        [
+         "Order",
+         "Normal, draft"
+        ],
+        [
+         "Complaint",
+         "High, draft + alert"
+        ],
+        [
+         "Refund",
+         "High, draft + alert"
+        ],
+        [
+         "Spam",
+         "Skipped"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Check Gmail. You should see four drafts, four labels, two urgent alerts, and the spam left alone. Then open each draft and read it like a customer would. Is it correct, kind and short?",
+      "visual": "screen",
+      "text": "CHECK THE RESULTS",
+      "screen": {
+       "app": "Gmail",
+       "steps": [
+        {
+         "do": "output",
+         "text": "Drafts: 4 | Labels: AI-draft-ready x4"
+        },
+        {
+         "do": "output",
+         "text": "Alerts: 2 (complaint, refund)"
+        },
+        {
+         "do": "output",
+         "text": "Spam: no draft created"
+        }
+       ]
+      }
+     },
+     {
+      "say": "If a draft is wrong, look at why. Missing fact: add it to the FAQ in the prompt. Wrong tone: add an example reply. Wrong category: make your category definitions clearer.",
+      "visual": "callout",
+      "text": "FIX WHAT'S WRONG",
+      "callout": {
+       "title": "Find the cause",
+       "body": "Missing fact: FAQ. Wrong tone: an example reply. Wrong category: clearer definitions."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Schedule it and go live",
+    "beats": [
+     {
+      "say": "When the tests pass, delete the test drafts and set the schedule. Every fifteen minutes during working hours is a good start, but check how often your Make plan allows it to run. Then switch the scenario on.",
+      "visual": "screen",
+      "text": "GO LIVE",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Schedule settings"
+        },
+        {
+         "do": "type",
+         "text": "Run every 15 minutes, Mon-Sat, 8:00-18:00"
+        },
+        {
+         "do": "click",
+         "target": "Switch on"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Here's a sensible starting schedule for most small businesses. During working hours, every fifteen minutes. Evenings and weekends, every hour or not at all. Holidays, pause it and set an out-of-office instead.",
+      "visual": "table",
+      "text": "STARTING SCHEDULE",
+      "table": {
+       "columns": [
+        "When",
+        "How often"
+       ],
+       "rows": [
+        [
+         "Working hours",
+         "Every 15 minutes"
+        ],
+        [
+         "Evenings + weekends",
+         "Hourly or off"
+        ],
+        [
+         "Holidays",
+         "Pause it"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Each run uses some of your Make plan's allowance, so a shorter interval uses more. Start with a sensible schedule, check your usage after a week, and adjust.",
+      "visual": "callout",
+      "text": "WATCH YOUR USAGE",
+      "callout": {
+       "title": "Check after a week",
+       "body": "Each run uses some of your plan. Start sensible and adjust after a week."
+      }
+     },
+     {
+      "say": "From now on, your mornings start with checking drafts instead of writing from scratch. Watch the first few days closely, then relax as you learn to trust it.",
+      "visual": "nexo",
+      "text": "CHECK, DON'T WRITE"
+     }
+    ]
+   },
+   {
+    "title": "Your new inbox routine",
+    "beats": [
+     {
+      "say": "Here's the new routine. Open Gmail. Handle anything in your urgent alerts first, personally. Then open the AI-draft-ready label, read each draft, edit, and send. Finally, reply to anything without a draft yourself.",
+      "visual": "diagram",
+      "text": "THE NEW ROUTINE",
+      "diagram": {
+       "nodes": [
+        "Urgent first",
+        "Read drafts",
+        "Edit + send",
+        "No-draft emails"
+       ],
+       "caption": "Every morning"
+      }
+     },
+     {
+      "say": "Here's the honest time maths, with an example. If you get twenty customer emails a day, at five minutes each that's over an hour and a half. If each draft takes thirty seconds to check plus a minute to edit, that's about thirty minutes.",
+      "visual": "table",
+      "text": "THE TIME MATHS",
+      "table": {
+       "columns": [
+        "",
+        "Example"
+       ],
+       "rows": [
+        [
+         "Emails a day",
+         "20"
+        ],
+        [
+         "Writing each",
+         "5 min = 100 min"
+        ],
+        [
+         "Checking drafts",
+         "1.5 min = 30 min"
+        ],
+        [
+         "Time back",
+         "About 70 min a day"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "And the bonus nobody measures: customers get answers sooner. On a busy day, the drafts are ready while you're still having your coffee.",
+      "visual": "nexo",
+      "text": "ANSWERS SOONER"
+     },
+     {
+      "say": "Your numbers will be different, so measure your own for a week before and after. And remember, the time saved is only real if the drafts are good, so keep improving the FAQ.",
+      "visual": "callout",
+      "text": "MEASURE YOURS",
+      "callout": {
+       "title": "Before and after",
+       "body": "Time a week before and after. Keep improving the FAQ so drafts stay good."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Make the drafts better every week",
+    "beats": [
+     {
+      "say": "The drafts get better when you feed back what you change. Once a week, look at the drafts you edited most. What did you add or remove? That's exactly what to add to the FAQ or the prompt.",
+      "visual": "callout",
+      "text": "IMPROVE WEEKLY",
+      "callout": {
+       "title": "Learn from your edits",
+       "body": "Look at the drafts you edited most each week. Add what you changed to the FAQ or prompt."
+      }
+     },
+     {
+      "say": "Here are the most common weekly fixes. A new question keeps coming up: add the answer to the FAQ. Drafts too stiff: add one example reply in your voice. Too long: lower the word limit. Wrong urgency: sharpen your definition.",
+      "visual": "table",
+      "text": "WEEKLY FIXES",
+      "table": {
+       "columns": [
+        "You notice",
+        "Fix"
+       ],
+       "rows": [
+        [
+         "New repeat question",
+         "Add to FAQ"
+        ],
+        [
+         "Too stiff",
+         "Add an example reply"
+        ],
+        [
+         "Too long",
+         "Lower word limit"
+        ],
+        [
+         "Wrong urgency",
+         "Sharpen the definition"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Here's an example of adding a voice example to the prompt. You paste one real reply you were proud of, and the next drafts start sounding much more like you.",
+      "visual": "screen",
+      "text": "ADD YOUR VOICE",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "type",
+         "text": "Example of my style: Hi Sam! Yes, Friday works. I'll pop it in the van at 9. See you then!"
+        },
+        {
+         "do": "output",
+         "text": "Prompt updated"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Ten minutes a week of tuning, and after a month, many drafts need only tiny edits. That's when this automation really starts paying you back every single day.",
+      "visual": "nexo",
+      "text": "TEN MINUTES A WEEK",
+      "interrupt": true
+     }
+    ]
+   },
+   {
+    "title": "Keep it safe and accurate",
+    "beats": [
+     {
+      "say": "A few safety rules to keep. Drafts only, a human sends. Complaints and refunds always get a personal read. Remove the automation from emails with legal matters or very important clients. And keep personal data out of the prompt's FAQ.",
+      "visual": "table",
+      "text": "SAFETY RULES",
+      "table": {
+       "columns": [
+        "Rule",
+        "Why"
+       ],
+       "rows": [
+        [
+         "Drafts only",
+         "A human sends"
+        ],
+        [
+         "Complaints: personal read",
+         "Trust"
+        ],
+        [
+         "Skip legal or VIP emails",
+         "Too important"
+        ],
+        [
+         "No personal data in FAQ",
+         "Privacy"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Your AI provider processes the email text to make a draft, so check its data and privacy settings, and if you're on a business plan, its business terms. If your company has an AI policy, follow it.",
+      "visual": "callout",
+      "text": "CHECK DATA SETTINGS",
+      "callout": {
+       "title": "Know where emails go",
+       "body": "The AI provider processes email text. Check its privacy settings and your company's AI policy."
+      }
+     },
+     {
+      "say": "Good automation is invisible to customers. They just notice you reply faster and kinder, and they tell their friends about the business that always answers.",
+      "visual": "nexo",
+      "text": "FASTER AND KINDER"
+     }
+    ]
+   },
+   {
+    "title": "Recap and your kit",
+    "beats": [
+     {
+      "say": "Let's recap. A Customers label in Gmail. Make watches it. AI sorts and drafts from your FAQ. A router splits urgent and normal. Gmail saves a draft and a label. Urgent ones alert you. You approve every reply.",
+      "visual": "diagram",
+      "text": "THE RECAP",
+      "diagram": {
+       "nodes": [
+        "Label",
+        "Watch",
+        "AI drafts",
+        "Router",
+        "Draft + label",
+        "You send"
+       ],
+       "caption": "Your pre-drafted inbox"
+      }
+     },
+     {
+      "say": "The full kit is free in the description and the pinned comment: every scenario step, the AI prompt with the safety rules, and the five test emails. Build it this weekend.",
+      "visual": "callout",
+      "text": "KIT IN DESCRIPTION",
+      "callout": {
+       "title": "Free kit",
+       "body": "Scenario steps, the AI prompt and the test plan. In the description and pinned comment."
+      }
+     },
+     {
+      "say": "Your plan for this week: today, write the FAQ and the Customers filter. Tomorrow, build and test the scenario with five fake emails. Then switch it on for working hours and review the drafts daily.",
+      "visual": "table",
+      "text": "YOUR WEEK",
+      "table": {
+       "columns": [
+        "When",
+        "Do this"
+       ],
+       "rows": [
+        [
+         "Today",
+         "FAQ + Customers filter"
+        ],
+        [
+         "Tomorrow",
+         "Build + 5 test emails"
+        ],
+        [
+         "Then",
+         "Go live, review daily"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Faster replies, happier customers, and your evenings back. And you still press send on every one. Next week, I'll show you how to make your own documents answer questions with NotebookLM.",
+      "visual": "nexo",
+      "text": "YOU STILL PRESS SEND"
+     }
+    ]
+   }
+  ],
+  "trailer": {
+   "title": "Every customer email drafted before you open it",
+   "featured_tool": "Make",
+   "asset": {
+    "kind": "workflow",
+    "title": "Customer reply drafts setup",
+    "text": "1) Make: Gmail Watch emails (Customers label)\n2) AI: category, urgency, draft under 100 words from your FAQ only\n3) Router: urgent / normal / spam\n4) Gmail: create a DRAFT reply (never auto-send)\n5) Label: AI-draft-ready\n6) Urgent: alert yourself\nYou read and send every reply."
+   },
+   "beats": [
+    {
+     "say": "Draft every customer reply before you open the inbox.",
+     "visual": "closeup",
+     "text": "REPLIES DRAFTED FOR YOU",
+     "sfx": "bass"
+    },
+    {
+     "say": "Make reads new emails, AI drafts, you just check and send.",
+     "visual": "wide",
+     "text": "MAKE + AI + YOU",
+     "sfx": "whoosh"
+    },
+    {
+     "say": "Each email gets a category and an urgency.",
+     "visual": "point",
+     "text": "1: SORTED + RATED",
+     "sfx": "pop",
+     "tag": "1",
+     "headline": "Sorted"
+    },
+    {
+     "say": "Then a short draft reply, from your own FAQ only.",
+     "visual": "demo",
+     "text": "2: DRAFT FROM YOUR FAQ",
+     "sfx": "click",
+     "demo": {
+      "app": "Gmail",
+      "typed": "Customer: Do you deliver to Northgate on Saturdays?",
+      "reply": "Draft: Hi! We deliver to Northgate on Tuesdays and Fridays. Want me to book Friday?"
+     }
+    },
+    {
+     "say": "It saves a draft. It never sends on its own.",
+     "visual": "point",
+     "text": "3: DRAFTS, NEVER SENT",
+     "sfx": "pop",
+     "tag": "3",
+     "headline": "Drafts only"
+    },
+    {
+     "say": "You go from writing every reply to checking them.",
+     "visual": "compare",
+     "text": "WRITE vs CHECK",
+     "sfx": "whoosh",
+     "compare": {
+      "left_label": "WRITE",
+      "left": "Open, think, type, send x 20",
+      "right_label": "CHECK",
+      "right": "Read draft, tweak, send x 20"
+     }
+    },
+    {
+     "say": "Complaints get flagged, so you handle those personally.",
+     "visual": "overlay",
+     "text": "COMPLAINTS: YOU",
+     "sfx": "whoosh"
+    },
+    {
+     "say": "Full build, with the AI prompt, on our channel.",
+     "visual": "wide",
+     "text": "FULL BUILD ON CHANNEL",
+     "sfx": "ding"
+    }
+   ],
+   "comment_keyword": "REPLY",
+   "comment_question": "How many customer emails do you get a day?",
+   "description": "Answer customer emails faster: Make watches your inbox, AI sorts each email and drafts a reply from your own FAQ, and you approve every one. Setup below; full build on our channel.",
+   "tags": [
+    "customer service automation",
+    "Make.com Gmail",
+    "AI email replies",
+    "automation for small business",
+    "Gmail AI drafts"
+   ]
+  }
+ },
+ "related": "This long video (the trailer's Related video)",
+ "fb_hook": "Business owners: spend your mornings checking replies instead of writing them. Here's how."
+}

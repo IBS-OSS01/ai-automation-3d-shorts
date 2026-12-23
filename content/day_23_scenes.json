@@ -1,0 +1,596 @@
+{
+ "long": [
+  {
+   "chapter": "Your inbox, already drafted",
+   "start_sec": 0.0,
+   "end_sec": 5.3,
+   "visual_type": "nexo",
+   "on_screen_text": "INBOX, PRE-DRAFTED",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Your inbox, already drafted",
+   "start_sec": 5.3,
+   "end_sec": 17.3,
+   "visual_type": "screen",
+   "on_screen_text": "THE RESULT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your inbox, already drafted",
+   "start_sec": 17.3,
+   "end_sec": 30.4,
+   "visual_type": "callout",
+   "on_screen_text": "THE GOLDEN RULE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your inbox, already drafted",
+   "start_sec": 30.4,
+   "end_sec": 41.5,
+   "visual_type": "diagram",
+   "on_screen_text": "5 PARTS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Why drafts beat auto-replies",
+   "start_sec": 41.5,
+   "end_sec": 54.2,
+   "visual_type": "callout",
+   "on_screen_text": "WHY NOT AUTO-REPLY?",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Why drafts beat auto-replies",
+   "start_sec": 54.2,
+   "end_sec": 65.6,
+   "visual_type": "table",
+   "on_screen_text": "THE TRADE-OFF",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Why drafts beat auto-replies",
+   "start_sec": 65.6,
+   "end_sec": 74.2,
+   "visual_type": "nexo",
+   "on_screen_text": "KEEP THE HUMAN",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Why drafts beat auto-replies",
+   "start_sec": 74.2,
+   "end_sec": 83.3,
+   "visual_type": "callout",
+   "on_screen_text": "30 SECONDS vs 5 MINUTES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What you need",
+   "start_sec": 83.3,
+   "end_sec": 95.7,
+   "visual_type": "table",
+   "on_screen_text": "WHAT YOU NEED",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "What you need",
+   "start_sec": 95.7,
+   "end_sec": 109.7,
+   "visual_type": "callout",
+   "on_screen_text": "ABOUT THE LINK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What you need",
+   "start_sec": 109.7,
+   "end_sec": 121.5,
+   "visual_type": "nexo",
+   "on_screen_text": "YOUR FAQ",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What you need",
+   "start_sec": 121.5,
+   "end_sec": 130.3,
+   "visual_type": "callout",
+   "on_screen_text": "NO FAQ, NO GO",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 1: a label for customer emails",
+   "start_sec": 130.3,
+   "end_sec": 142.4,
+   "visual_type": "screen",
+   "on_screen_text": "1: A CUSTOMERS LABEL",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 1: a label for customer emails",
+   "start_sec": 142.4,
+   "end_sec": 152.2,
+   "visual_type": "callout",
+   "on_screen_text": "A SAFETY BOUNDARY",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 1: a label for customer emails",
+   "start_sec": 152.2,
+   "end_sec": 165.2,
+   "visual_type": "table",
+   "on_screen_text": "MORE THAN ONE ADDRESS?",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 1: a label for customer emails",
+   "start_sec": 165.2,
+   "end_sec": 170.8,
+   "visual_type": "nexo",
+   "on_screen_text": "DRAW THE LINE FIRST",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Step 2: watch the emails in Make",
+   "start_sec": 170.8,
+   "end_sec": 182.3,
+   "visual_type": "screen",
+   "on_screen_text": "2: WATCH EMAILS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 2: watch the emails in Make",
+   "start_sec": 182.3,
+   "end_sec": 195.0,
+   "visual_type": "callout",
+   "on_screen_text": "PERMISSIONS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: watch the emails in Make",
+   "start_sec": 195.0,
+   "end_sec": 206.1,
+   "visual_type": "screen",
+   "on_screen_text": "TEST IT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: watch the emails in Make",
+   "start_sec": 206.1,
+   "end_sec": 215.6,
+   "visual_type": "nexo",
+   "on_screen_text": "GOOD DATA, EASY STEPS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 3: the AI step",
+   "start_sec": 215.6,
+   "end_sec": 228.9,
+   "visual_type": "screen",
+   "on_screen_text": "3: THE AI STEP",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 3: the AI step",
+   "start_sec": 228.9,
+   "end_sec": 240.7,
+   "visual_type": "table",
+   "on_screen_text": "3 OUTPUTS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 3: the AI step",
+   "start_sec": 240.7,
+   "end_sec": 253.4,
+   "visual_type": "callout",
+   "on_screen_text": "SAFETY RULES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 3: the AI step",
+   "start_sec": 253.4,
+   "end_sec": 263.2,
+   "visual_type": "screen",
+   "on_screen_text": "TEST THE AI",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 4: the router",
+   "start_sec": 263.2,
+   "end_sec": 273.7,
+   "visual_type": "callout",
+   "on_screen_text": "4: THE ROUTER",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 4: the router",
+   "start_sec": 273.7,
+   "end_sec": 284.1,
+   "visual_type": "table",
+   "on_screen_text": "WHAT'S URGENT?",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 4: the router",
+   "start_sec": 284.1,
+   "end_sec": 293.0,
+   "visual_type": "nexo",
+   "on_screen_text": "DEFINE URGENT",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Step 5: save the draft",
+   "start_sec": 293.0,
+   "end_sec": 306.7,
+   "visual_type": "screen",
+   "on_screen_text": "5: CREATE A DRAFT",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 5: save the draft",
+   "start_sec": 306.7,
+   "end_sec": 316.5,
+   "visual_type": "callout",
+   "on_screen_text": "ADD A LABEL",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 5: save the draft",
+   "start_sec": 316.5,
+   "end_sec": 328.2,
+   "visual_type": "nexo",
+   "on_screen_text": "DRAFT, NOT SEND",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 5: save the draft",
+   "start_sec": 328.2,
+   "end_sec": 339.0,
+   "visual_type": "callout",
+   "on_screen_text": "DRAFTS ONLY. ALWAYS.",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 6: the urgent alert",
+   "start_sec": 339.0,
+   "end_sec": 353.0,
+   "visual_type": "screen",
+   "on_screen_text": "6: URGENT ALERT",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 6: the urgent alert",
+   "start_sec": 353.0,
+   "end_sec": 359.3,
+   "visual_type": "nexo",
+   "on_screen_text": "MAKE URGENT FEEL URGENT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 6: the urgent alert",
+   "start_sec": 359.3,
+   "end_sec": 369.7,
+   "visual_type": "callout",
+   "on_screen_text": "ONLY TO YOU",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 6: the urgent alert",
+   "start_sec": 369.7,
+   "end_sec": 382.1,
+   "visual_type": "table",
+   "on_screen_text": "COMPLAINTS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Test it with five fake emails",
+   "start_sec": 382.1,
+   "end_sec": 388.0,
+   "visual_type": "nexo",
+   "on_screen_text": "TEST FIRST",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Test it with five fake emails",
+   "start_sec": 388.0,
+   "end_sec": 397.8,
+   "visual_type": "table",
+   "on_screen_text": "5 TEST EMAILS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Test it with five fake emails",
+   "start_sec": 397.8,
+   "end_sec": 409.3,
+   "visual_type": "screen",
+   "on_screen_text": "CHECK THE RESULTS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Test it with five fake emails",
+   "start_sec": 409.3,
+   "end_sec": 419.7,
+   "visual_type": "callout",
+   "on_screen_text": "FIX WHAT'S WRONG",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Schedule it and go live",
+   "start_sec": 419.7,
+   "end_sec": 432.4,
+   "visual_type": "screen",
+   "on_screen_text": "GO LIVE",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Schedule it and go live",
+   "start_sec": 432.4,
+   "end_sec": 443.2,
+   "visual_type": "table",
+   "on_screen_text": "STARTING SCHEDULE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Schedule it and go live",
+   "start_sec": 443.2,
+   "end_sec": 452.7,
+   "visual_type": "callout",
+   "on_screen_text": "WATCH YOUR USAGE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Schedule it and go live",
+   "start_sec": 452.7,
+   "end_sec": 462.2,
+   "visual_type": "nexo",
+   "on_screen_text": "CHECK, DON'T WRITE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your new inbox routine",
+   "start_sec": 462.2,
+   "end_sec": 473.3,
+   "visual_type": "diagram",
+   "on_screen_text": "THE NEW ROUTINE",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Your new inbox routine",
+   "start_sec": 473.3,
+   "end_sec": 487.9,
+   "visual_type": "table",
+   "on_screen_text": "THE TIME MATHS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your new inbox routine",
+   "start_sec": 487.9,
+   "end_sec": 495.8,
+   "visual_type": "nexo",
+   "on_screen_text": "ANSWERS SOONER",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your new inbox routine",
+   "start_sec": 495.8,
+   "end_sec": 506.9,
+   "visual_type": "callout",
+   "on_screen_text": "MEASURE YOURS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Make the drafts better every week",
+   "start_sec": 506.9,
+   "end_sec": 519.6,
+   "visual_type": "nexo",
+   "on_screen_text": "IMPROVE WEEKLY",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Make the drafts better every week",
+   "start_sec": 519.6,
+   "end_sec": 533.0,
+   "visual_type": "table",
+   "on_screen_text": "WEEKLY FIXES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Make the drafts better every week",
+   "start_sec": 533.0,
+   "end_sec": 543.1,
+   "visual_type": "screen",
+   "on_screen_text": "ADD YOUR VOICE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Make the drafts better every week",
+   "start_sec": 543.1,
+   "end_sec": 552.6,
+   "visual_type": "nexo",
+   "on_screen_text": "TEN MINUTES A WEEK",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Keep it safe and accurate",
+   "start_sec": 552.6,
+   "end_sec": 566.0,
+   "visual_type": "table",
+   "on_screen_text": "SAFETY RULES",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Keep it safe and accurate",
+   "start_sec": 566.0,
+   "end_sec": 578.4,
+   "visual_type": "callout",
+   "on_screen_text": "CHECK DATA SETTINGS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Keep it safe and accurate",
+   "start_sec": 578.4,
+   "end_sec": 586.9,
+   "visual_type": "nexo",
+   "on_screen_text": "FASTER AND KINDER",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Recap and your kit",
+   "start_sec": 586.9,
+   "end_sec": 599.6,
+   "visual_type": "diagram",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Recap and your kit",
+   "start_sec": 599.6,
+   "end_sec": 610.1,
+   "visual_type": "callout",
+   "on_screen_text": "KIT IN DESCRIPTION",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Recap and your kit",
+   "start_sec": 610.1,
+   "end_sec": 621.8,
+   "visual_type": "table",
+   "on_screen_text": "YOUR WEEK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Recap and your kit",
+   "start_sec": 621.8,
+   "end_sec": 632.3,
+   "visual_type": "nexo",
+   "on_screen_text": "YOU STILL PRESS SEND",
+   "sfx_cue": "none"
+  }
+ ],
+ "short": [
+  {
+   "beat": 1,
+   "start_sec": 0.0,
+   "end_sec": 3.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "REPLIES DRAFTED FOR YOU",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/bass.wav"
+  },
+  {
+   "beat": 2,
+   "start_sec": 3.2,
+   "end_sec": 7.0,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "MAKE + AI + YOU",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 3,
+   "start_sec": 7.0,
+   "end_sec": 9.8,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "1: SORTED + RATED",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 4,
+   "start_sec": 9.8,
+   "end_sec": 13.3,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "screen_mockup",
+   "on_screen_text": "2: DRAFT FROM YOUR FAQ",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/click.wav"
+  },
+  {
+   "beat": 5,
+   "start_sec": 13.3,
+   "end_sec": 16.8,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "3: DRAFTS, NEVER SENT",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 16.8,
+   "end_sec": 20.0,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "side_by_side",
+   "on_screen_text": "WRITE vs CHECK",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 7,
+   "start_sec": 20.0,
+   "end_sec": 22.8,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "text_overlay",
+   "on_screen_text": "COMPLAINTS: YOU",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 8,
+   "start_sec": 22.8,
+   "end_sec": 26.0,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "FULL BUILD ON CHANNEL",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/ding.wav"
+  },
+  {
+   "beat": 9,
+   "start_sec": 26.0,
+   "end_sec": 29.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "comment_keyword_card",
+   "on_screen_text": "COMMENT \"REPLY\"",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/ding.wav"
+  }
+ ]
+}
