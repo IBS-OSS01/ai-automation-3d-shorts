@@ -756,5 +756,7 @@ if __name__ == "__main__":
         only = todo[k::n_parts]
     if tl.get("scene") == "sorter":  # machine explainers have their own set and cameras
         from sorter3d import SorterWorld as World3D  # noqa: F811
+    elif tl.get("scene") == "singulator":
+        from singulator3d import SingulatorWorld as World3D  # noqa: F811
     W3 = World3D(tl, res, samples)
     W3.render(out, only)

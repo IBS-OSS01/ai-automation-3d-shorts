@@ -56,6 +56,8 @@ def sideways(tau):
 
 
 class SorterWorld(S.World3D):
+    shots, nexo = SHOTS, NEXO
+
     def __init__(self, tl, res=720, samples=16):
         tl["look"] = {**(tl.get("look") or S.pick_look(1)), "env": "studio", "theme": "neon"}  # studio() is the warehouse
         super().__init__(tl, res, samples)
@@ -258,7 +260,7 @@ class SorterWorld(S.World3D):
         """Which chute this parcel goes to. The hero always goes to chute 7."""
         return HERO if k == 0 else random.Random(k * 977 + lap * 31).randint(1, CHUTES * 2)
 
-    def run(self, ts):
+    def run(self, ts, shot=None):
         """Put every cell and parcel where it is at simulation time ts. Returns the hero parcel's position."""
         hero = Vector((0, 0, TOP))
         flash = 0.0
@@ -309,23 +311,32 @@ class SorterWorld(S.World3D):
         lt = t - t0
         b = seg.get("point") or {}
         shot = b.get("shot") or "panel"
-        y_start, rate = SHOTS[shot]
-        h = self.run((y_start + SPEED * rate * lt) / SPEED)
-        on_belt = h.y
+        start, rate = self.shots[shot]
+        h = self.run(self.sim_time(start, rate, lt), shot)
         k = S.ease(lt / 3.0)
         # Nexo floats in front of the machine and is only in his own shots
         nexo = shot in ("nexo", "panel")
-        self.rig.location = (*NEXO, self.rig.location.z if not first else 0.65)
-        self.glow.location = (*NEXO, 0.01)
+        nx, ny = self.nexo
+        self.rig.location = (nx, ny, self.rig.location.z if not first else 0.65)
+        self.glow.location = (nx, ny, 0.01)
         for o in [self.glow] + list(self.rig.children_recursive):
             o.hide_render = not nexo
+        cam, tgt = self.view(shot, k, h, t)
+        self.cam.data.lens = 35
+        self.cam.location, self.tgt.location = cam, tgt
+
+    def sim_time(self, start, rate, lt):
+        return (start + SPEED * rate * lt) / SPEED
+
+    def view(self, shot, k, h, t):
+        """Camera position and target. k eases from 0 to 1 over the shot, h is the highlighted parcel."""
+        on_belt = h.y
         tagged = shot in ("track", "divert") and h.x < 1.0
         for o in self.tag.children_recursive:
             o.hide_render = not tagged
         for o in self.team:
             o.hide_render = shot not in ("track", "divert", "slide")
         self.tag.location = (h.x, h.y, h.z + 1.75)
-        lens = 35
         if shot == "hero":  # high over the line, racing forward
             cam, tgt = (2.6 - 1.4 * k, 0.5 + 3.5 * k, 7.2 - 1.6 * k), (0.4, 11.5 + 2 * k, 1.0)
         elif shot == "cell":  # rides along beside one parcel
@@ -346,5 +357,4 @@ class SorterWorld(S.World3D):
             cam, tgt = (-4.7 + 0.4 * k, -14.2 + 0.9 * k, 3.3), (NEXO[0] + 0.55, NEXO[1], 2.75)
         else:  # panel: Nexo in the lower half, room for a 2D panel above
             cam, tgt = (-4.5 + math.sin(t * 0.4) * 0.3, -18.0, 4.6), (NEXO[0] + 0.7, NEXO[1], 4.1)
-        self.cam.data.lens = lens
-        self.cam.location, self.tgt.location = cam, tgt
+        return cam, tgt
