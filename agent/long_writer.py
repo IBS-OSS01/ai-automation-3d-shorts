@@ -37,7 +37,8 @@ LONG_VISUALS = {"nexo", "screen", "diagram", "table", "callout"}
 STEP_KINDS = {"click", "type", "output", "error", "fix"}
 
 LONG_RULES = """Long video rules (these replace the line-length rules above):
-- Runtime 10 to 15 minutes: 1,600 to 2,100 spoken words in total, clear brisk teaching pace, zero fluff.
+- Runtime 10 to 15 minutes: 1,900 to 2,500 spoken words in total (Nexo's voice speaks about 185 words a
+  minute), clear brisk teaching pace, zero fluff.
   Never "Hey guys", "welcome back" or the channel name as an intro.
 - Nexo is the presenter and guide only. Most of the video is screens, diagrams, tables and callouts.
   Nexo beats are only for the hook, transitions, pattern interrupts and punchlines (max 30 words each).
@@ -98,7 +99,7 @@ Do not repeat these earlier titles: {"; ".join(past[-40:]) or "none"}
 
 {RULES}
 {LONG_RULES}
-Plan 10 to 13 chapters of 60 to 90 seconds each (about 140 to 190 words each). Chapter 1 is the hook:
+Plan 10 to 13 chapters of 60 to 90 seconds each (about 170 to 220 words each). Chapter 1 is the hook:
 0-5 s one bold sentence (max 15 words) with the exact outcome or painful mistake, 5-15 s a preview of the finished
 result, 15-30 s the 3 steps they will learn plus a reason to stay to the end (the free asset).
 
@@ -124,7 +125,7 @@ Featured tool: {plan.get('featured_tool', '')}
 Free asset: {plan['asset']['title']}
 Full outline:
 {outline}
-Words already written: {done_words}. This chapter: about 150 to 190 words, 4 to 6 beats.
+Words already written: {done_words}. This chapter: about 170 to 220 words, 5 to 7 beats.
 Chapter {i + 1}: {ch['title']}: {ch.get('goal', '')}
 {first}
 Do not end the video in this chapter unless it is the last one; the last chapter recaps in one beat (the hand-off
@@ -155,7 +156,7 @@ def _fix_beat(b):
     return b
 
 
-def validate(pkg, min_words=1500, max_words=2200):
+def validate(pkg, min_words=1850, max_words=2700):  # ~10 to 14.5 min at 185 words a minute
     """Check and repair a package in place. Raises ValueError when it can't be used."""
     chs = [c for c in pkg.get("chapters", []) if c.get("title") and c.get("beats")]
     if not 8 <= len(chs) <= 15:
