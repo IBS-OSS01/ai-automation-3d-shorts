@@ -83,6 +83,9 @@ hand-off to an existing video or playlist, and writes a trailer Short. Affiliate
 in `growth.json`. `long_writer.description()` and `pinned_comment()` build the text; `samples/long_package_example.json`
 is a full example (Gemini routines, about 10 minutes; already published, so never reused).
 
+Topics Sandeep asks for go in `config.json` `long_queue` (id, pillar, topic): they are used first, in order, each
+once (matched against history), before automatic topic research.
+
 If Gemini fails, the writer tries once more after 4 minutes, then uses an unused package from `samples/long_bank/`
 (fresh hand-off added, a topic or title already published is never reused). `python tools/bank_long.py` tops the bank
 up to 2 spare packages while Gemini is up.
