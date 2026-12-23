@@ -1,7 +1,67 @@
 {
+    "2026-12-25": {
+        "script": "content/day_02_long.json",
+        "approved": true,
+        "note": "30-day sprint day 2"
+    },
+    "2026-12-28": {
+        "script": "content/day_05_long.json",
+        "approved": true,
+        "note": "30-day sprint day 5"
+    },
+    "2026-12-30": {
+        "script": "content/day_07_long.json",
+        "approved": true,
+        "note": "30-day sprint day 7"
+    },
     "2027-01-01": {
         "script": "samples/long_parcel_warehouse.json",
         "approved": false,
         "note": "Parcel warehouse video, Sandeep checks the machines first"
+    },
+    "2027-01-04": {
+        "script": "content/day_12_long.json",
+        "approved": true,
+        "note": "30-day sprint day 12"
+    },
+    "2027-01-06": {
+        "script": "content/day_14_long.json",
+        "approved": true,
+        "note": "30-day sprint day 14"
+    },
+    "2027-01-08": {
+        "script": "content/day_16_long.json",
+        "approved": true,
+        "note": "30-day sprint day 16"
+    },
+    "2027-01-11": {
+        "script": "content/day_19_long.json",
+        "approved": true,
+        "note": "30-day sprint day 19"
+    },
+    "2027-01-13": {
+        "script": "content/day_21_long.json",
+        "approved": true,
+        "note": "30-day sprint day 21"
+    },
+    "2027-01-15": {
+        "script": "content/day_23_long.json",
+        "approved": true,
+        "note": "30-day sprint day 23"
+    },
+    "2027-01-18": {
+        "script": "content/day_26_long.json",
+        "approved": true,
+        "note": "30-day sprint day 26"
+    },
+    "2027-01-20": {
+        "script": "content/day_28_long.json",
+        "approved": true,
+        "note": "30-day sprint day 28"
+    },
+    "2027-01-22": {
+        "script": "content/day_30_long.json",
+        "approved": true,
+        "note": "30-day sprint day 30"
     }
 }
