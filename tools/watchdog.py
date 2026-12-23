@@ -1,4 +1,4 @@
-"""Hourly check: is every scheduled video made, uploaded and live on time? Sends one Telegram status message.
+"""Hourly check: is every scheduled video made, uploaded and live on time? Silent unless a video was missed.
 
 Run every hour by watchdog.yml (started by keeper.yml). For each Short slot in the last 24 hours and the next
 one coming up (and the long video on its days), it says whether the video is live, scheduled, being made, or
@@ -78,7 +78,7 @@ def main():
             except ValueError:
                 pass
     live = statuses([v["youtube_id"] for t, v in made if now - dt.timedelta(days=1) <= t <= now + dt.timedelta(hours=12)])
-    lines, problems = [], 0
+    lines, problems, alerts = [], 0, 0
     window = [(i, t) for i, t in slots(cfg, now) if now - dt.timedelta(hours=24) <= t <= now + dt.timedelta(hours=9)]
     next_done = False
     for i, t in window:
@@ -91,6 +91,7 @@ def main():
                     lines.append(f"⚠️ {fmt(t)}: missed, catching up now")
                 else:
                     lines.append(f"❌ {fmt(t)}: missed")
+                    alerts += 1
                 problems += 1
             else:
                 st = live.get(v["youtube_id"])
@@ -123,12 +124,15 @@ def main():
         elif et > pub:
             lines.append("❌ Long video today: not made yet")
             problems += 1
+            alerts += 1
         else:
             lines.append(f"🎬 Long video today at {fmt(pub.astimezone(UTC))}: starts after 3:30 AM ET")
     head = "Hourly video check: all on track" if not problems else f"Hourly video check: {problems} need attention"
     msg = head + "\n" + "\n".join(lines)
     print(msg)
-    telegram(msg)
+    # Sandeep wants Telegram only for posted videos: stay silent unless a video was really missed
+    if alerts:
+        telegram(msg)
 
 
 if __name__ == "__main__":
