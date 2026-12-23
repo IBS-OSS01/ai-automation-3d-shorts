@@ -75,13 +75,6 @@
       "visual": "wide",
       "text": "FULL BUILD: FRIDAY",
       "sfx": "whoosh"
-    },
-    {
-      "say": "Prompt's in the description. Comment AGENT for more.",
-      "visual": "overlay",
-      "text": "COMMENT \"AGENT\"",
-      "sfx": "ding",
-      "end": true
     }
   ],
   "comment_keyword": "AGENT",
@@ -95,53 +88,5 @@
     "custom GPT",
     "AI for small business",
     "AI agent template"
-  ],
-  "hook": "Every useful AI agent has three parts. Most skip one.",
-  "cta": "Prompt's in the description. Comment AGENT for more.",
-  "cta_card": [
-    "COMMENT \"AGENT\"",
-    "PROMPT BELOW"
-  ],
-  "points": [
-    {
-      "tag": "",
-      "headline": "ROLE + KNOWLEDGE + RULES",
-      "say": "An AI agent isn't magic. It's a role, knowledge and clear rules."
-    },
-    {
-      "tag": "1",
-      "headline": "The role",
-      "say": "Part one: a job title. Customer helper for my bakery."
-    },
-    {
-      "tag": "",
-      "headline": "2: YOUR REAL FACTS",
-      "say": "Part two: knowledge. Your real prices, hours and FAQs."
-    },
-    {
-      "tag": "3",
-      "headline": "The rules",
-      "say": "Part three: rules. What it must never do."
-    },
-    {
-      "tag": "",
-      "headline": "NO RULES vs RULES",
-      "say": "Skip the rules and it guesses. Add them, and it's safe."
-    },
-    {
-      "tag": "",
-      "headline": "PASTE THIS TEMPLATE",
-      "say": "Paste this template into any custom assistant tool."
-    },
-    {
-      "tag": "",
-      "headline": "A REAL AGENT",
-      "say": "Role, knowledge, rules. That's a real agent, not a chatbot."
-    },
-    {
-      "tag": "",
-      "headline": "FULL BUILD: FRIDAY",
-      "say": "Friday, I'll build one with you, start to finish."
-    }
   ]
 }

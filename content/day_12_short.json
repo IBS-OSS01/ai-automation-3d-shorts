@@ -1,0 +1,84 @@
+{
+  "title": "Every new lead, summarised and emailed to you",
+  "featured_tool": "n8n",
+  "asset": {
+    "kind": "workflow",
+    "title": "n8n first workflow checklist",
+    "text": "1) n8n Form Trigger: Name, Email, Need, Budget, Deadline\n2) AI step: \"Summarise this lead in 3 lines, rate urgency High/Medium/Low with one reason, draft a 2-sentence reply. Use only the form data.\"\n3) Gmail: send to me, subject New lead: [name]\n4) Test with a fake lead\n5) Switch it on, share the form link\n6) Check Executions after day one"
+  },
+  "beats": [
+    {
+      "say": "Every new lead, summarised and emailed to you.",
+      "visual": "closeup",
+      "text": "LEADS ON AUTOPILOT",
+      "sfx": "bass"
+    },
+    {
+      "say": "No code. Three steps in n8n. Here's the shape.",
+      "visual": "wide",
+      "text": "3 STEPS IN n8n",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Step one: a form trigger catches the new lead.",
+      "visual": "point",
+      "text": "1: FORM CATCHES LEAD",
+      "sfx": "pop",
+      "tag": "1",
+      "headline": "Form trigger"
+    },
+    {
+      "say": "Step two: an AI step summarises it in three lines.",
+      "visual": "demo",
+      "text": "2: AI SUMMARY",
+      "sfx": "click",
+      "demo": {
+        "app": "n8n",
+        "typed": "Summarise this lead in 3 lines, rate urgency, draft a 2-sentence reply. Use only the form data.",
+        "reply": "Maria, bakery owner. Wants 200 cupcakes, $400, by Friday. Urgency: High (3 days)."
+      }
+    },
+    {
+      "say": "Step three: Gmail sends it straight to your inbox.",
+      "visual": "point",
+      "text": "3: EMAIL TO YOU",
+      "sfx": "pop",
+      "tag": "3",
+      "headline": "Email to you"
+    },
+    {
+      "say": "You stop digging through forms. The summary comes to you.",
+      "visual": "compare",
+      "text": "BEFORE vs AFTER",
+      "sfx": "whoosh",
+      "compare": {
+        "left_label": "BEFORE",
+        "left": "Check form, read, rate, reply",
+        "right_label": "AFTER",
+        "right": "Read 3 lines, send the draft"
+      }
+    },
+    {
+      "say": "Test with a fake lead first, then switch it on.",
+      "visual": "overlay",
+      "text": "TEST, THEN SWITCH ON",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "The full build, click by click, is on our channel.",
+      "visual": "wide",
+      "text": "FULL BUILD ON CHANNEL",
+      "sfx": "ding"
+    }
+  ],
+  "comment_keyword": "FLOW",
+  "comment_question": "What would you automate after leads?",
+  "description": "Build a no-code n8n workflow that summarises every new form lead with AI and emails it to you. Checklist below; the full click-by-click build is on our channel.",
+  "tags": [
+    "n8n tutorial",
+    "n8n for beginners",
+    "AI automation",
+    "lead automation",
+    "no code workflow"
+  ]
+}

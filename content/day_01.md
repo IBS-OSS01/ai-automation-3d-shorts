@@ -70,7 +70,7 @@ TONE: [warm, simple, no jargon].
 What job would you give your first AI agent?
 ```
 
-**Instagram caption:**
+**Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
 Every useful AI agent has three parts. Most skip one.
@@ -94,23 +94,22 @@ Made with AI: script, voice and Nexo the robot host are AI-generated.
 **ManyChat (Instagram, keyword AGENT): public reply to the comment:**
 
 ```
-Sent! Check your DMs for the agent setup template.
+Sent! Check your DMs for the template 📩
 ```
 
 **ManyChat DM:**
 
 ```
-Here's the agent setup template from the video:
+Here's your AI agent template (works in a Gemini Gem or a custom GPT):
 
-ROLE: You are the friendly [job title, e.g. customer helper] for [business name].
-KNOWLEDGE: Answer only from the attached [FAQ / price list / policies].
-RULES:
-1) If the answer isn't in the file, say "Let me check with the team" and ask for their email.
-2) Never promise refunds, discounts or delivery dates.
-3) Keep replies under [60] words.
-TONE: [warm, simple, no jargon].
+You are the friendly customer helper for [business name], a [type of business] in [town].
+Your job: draft short replies to customer questions that I will check and send.
+Use ONLY the attached FAQ file. If the answer is not in it, write: "Good question, let me check and get back to you today."
+Never promise refunds, discounts, delivery dates or anything about health or safety.
+Keep each reply under [60] words, warm and simple. End with one helpful next step.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the [brackets], attach your FAQ as the Gem's knowledge, and test it with 5 real customer questions.
+Full step-by-step build: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**

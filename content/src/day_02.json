@@ -1205,5 +1205,7 @@
   }
  },
  "related": "This long video (the trailer's Related video)",
- "fb_hook": "Answering the same customer questions every day? Here's a free AI helper that drafts the replies for you."
+ "fb_hook": "Answering the same customer questions every day? Here's a free AI helper that drafts the replies for you.",
+ "ig_dm": "Here's your AI agent template (works in a Gemini Gem or a custom GPT):\n\nYou are the friendly customer helper for [business name], a [type of business] in [town].\nYour job: draft short replies to customer questions that I will check and send.\nUse ONLY the attached FAQ file. If the answer is not in it, write: \"Good question, let me check and get back to you today.\"\nNever promise refunds, discounts, delivery dates or anything about health or safety.\nKeep each reply under [60] words, warm and simple. End with one helpful next step.\n\nReplace the [brackets], attach your FAQ as the Gem's knowledge, and test it with 5 real customer questions.\nFull step-by-step build: https://www.youtube.com/@AInAutomate",
+ "ig_public_reply": "Sent! Check your DMs for the template 📩"
 }

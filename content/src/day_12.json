@@ -1,0 +1,1112 @@
+{
+ "day": 12,
+ "date": "2027-01-04",
+ "weekday": "Mon",
+ "short": {
+  "title": "Every new lead, summarised and emailed to you",
+  "featured_tool": "n8n",
+  "asset": {
+   "kind": "workflow",
+   "title": "n8n first workflow checklist",
+   "text": "1) n8n Form Trigger: Name, Email, Need, Budget, Deadline\n2) AI step: \"Summarise this lead in 3 lines, rate urgency High/Medium/Low with one reason, draft a 2-sentence reply. Use only the form data.\"\n3) Gmail: send to me, subject New lead: [name]\n4) Test with a fake lead\n5) Switch it on, share the form link\n6) Check Executions after day one"
+  },
+  "beats": [
+   {
+    "say": "Every new lead, summarised and emailed to you.",
+    "visual": "closeup",
+    "text": "LEADS ON AUTOPILOT",
+    "sfx": "bass"
+   },
+   {
+    "say": "No code. Three steps in n8n. Here's the shape.",
+    "visual": "wide",
+    "text": "3 STEPS IN n8n",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Step one: a form trigger catches the new lead.",
+    "visual": "point",
+    "text": "1: FORM CATCHES LEAD",
+    "sfx": "pop",
+    "tag": "1",
+    "headline": "Form trigger"
+   },
+   {
+    "say": "Step two: an AI step summarises it in three lines.",
+    "visual": "demo",
+    "text": "2: AI SUMMARY",
+    "sfx": "click",
+    "demo": {
+     "app": "n8n",
+     "typed": "Summarise this lead in 3 lines, rate urgency, draft a 2-sentence reply. Use only the form data.",
+     "reply": "Maria, bakery owner. Wants 200 cupcakes, $400, by Friday. Urgency: High (3 days)."
+    }
+   },
+   {
+    "say": "Step three: Gmail sends it straight to your inbox.",
+    "visual": "point",
+    "text": "3: EMAIL TO YOU",
+    "sfx": "pop",
+    "tag": "3",
+    "headline": "Email to you"
+   },
+   {
+    "say": "You stop digging through forms. The summary comes to you.",
+    "visual": "compare",
+    "text": "BEFORE vs AFTER",
+    "sfx": "whoosh",
+    "compare": {
+     "left_label": "BEFORE",
+     "left": "Check form, read, rate, reply",
+     "right_label": "AFTER",
+     "right": "Read 3 lines, send the draft"
+    }
+   },
+   {
+    "say": "Test with a fake lead first, then switch it on.",
+    "visual": "overlay",
+    "text": "TEST, THEN SWITCH ON",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "The full build, click by click, is on our channel.",
+    "visual": "wide",
+    "text": "FULL BUILD ON CHANNEL",
+    "sfx": "ding"
+   }
+  ],
+  "comment_keyword": "FLOW",
+  "comment_question": "What would you automate after leads?",
+  "description": "Build a no-code n8n workflow that summarises every new form lead with AI and emails it to you. Checklist below; the full click-by-click build is on our channel.",
+  "tags": [
+   "n8n tutorial",
+   "n8n for beginners",
+   "AI automation",
+   "lead automation",
+   "no code workflow"
+  ]
+ },
+ "long": {
+  "pillar": "A",
+  "topic": "n8n for beginners: build your first AI workflow (form lead > AI summary > Gmail)",
+  "titles": [
+   "n8n for Beginners: Build Your First AI Workflow",
+   "n8n Tutorial: Leads Summarised by AI, Automatically",
+   "Your First n8n Automation in 20 Minutes (No Code)"
+  ],
+  "thumbnail": {
+   "words": "n8n FIRST WORKFLOW",
+   "accent": "yellow",
+   "layout": "Left: three glowing nodes connected by cyan lines (Form > AI > Email). Right: big yellow n8n FIRST WORKFLOW on #0B0F19, Nexo pointing."
+  },
+  "featured_tool": "n8n",
+  "asset": {
+   "kind": "checklist",
+   "title": "n8n first workflow checklist + AI prompt",
+   "text": "n8n FIRST WORKFLOW CHECKLIST: form lead > AI summary > email\n1) Sign up for n8n Cloud (free trial) or run the free self-hosted version.\n2) New workflow > add trigger: n8n Form Trigger (\"On form submission\"). Fields: Name, Email, What do you need?, Budget, Deadline.\n3) Add an AI step (an AI Agent or OpenAI / Gemini node). Connect your AI credentials.\n4) Paste the AI prompt below.\n5) Add a Gmail node: Send a message to yourself. Subject: New lead: {{name}}. Body: the AI summary.\n6) Test with a fake lead. Check the email.\n7) Switch the workflow on (make it active) and share the form link.\n8) Check Executions after day one.\n\nAI PROMPT: Summarise this new lead in 3 lines: who they are, what they need, budget and deadline. Then rate urgency High / Medium / Low with one reason. Then draft a 2-sentence friendly reply I can send. Use only the form data. Lead: {{form data}}"
+  },
+  "comment_question": "What's the next thing you'd automate after leads? Best idea gets its own video.",
+  "description": "A beginner n8n tutorial: build your first AI workflow with no code. A form catches each new lead, an AI step summarises it, rates urgency and drafts a reply, and Gmail sends it to your inbox. Free checklist and prompt below.",
+  "tags": [
+   "n8n tutorial",
+   "n8n for beginners",
+   "n8n AI agent",
+   "n8n workflow",
+   "no code automation",
+   "AI lead automation",
+   "n8n Gmail",
+   "automation for small business"
+  ],
+  "sources": [
+   "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.formtrigger/",
+   "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.gmail/"
+  ],
+  "chapters": [
+   {
+    "title": "What you'll build today",
+    "beats": [
+     {
+      "say": "Every new lead, summarised by AI and sitting in your inbox, without you lifting a finger.",
+      "visual": "nexo",
+      "text": "LEADS ON AUTOPILOT"
+     },
+     {
+      "say": "Here's the finished result. Someone fills in your form, and a minute later you get an email with a three-line summary, an urgency rating and a reply you can send. This is an example screen of what lands in your inbox.",
+      "visual": "screen",
+      "text": "THE FINISHED EMAIL",
+      "screen": {
+       "app": "Gmail",
+       "steps": [
+        {
+         "do": "output",
+         "text": "Subject: New lead: Maria (urgency: High)"
+        },
+        {
+         "do": "output",
+         "text": "Maria, bakery owner. Wants 200 cupcakes, about $400, by Friday."
+        },
+        {
+         "do": "output",
+         "text": "Draft reply: Hi Maria, thanks for reaching out! Friday works, I'll send a quote today."
+        }
+       ]
+      }
+     },
+     {
+      "say": "The workflow has just three steps. A form trigger catches the lead. An AI step summarises it, rates it and drafts a reply. And a Gmail step sends it to you. Once you understand these three, you can build almost anything in n8n.",
+      "visual": "diagram",
+      "text": "3 STEPS",
+      "diagram": {
+       "nodes": [
+        "Form trigger",
+        "AI step",
+        "Gmail"
+       ],
+       "caption": "Your first workflow"
+      }
+     },
+     {
+      "say": "This is a beginner tutorial, so we go click by click, and you don't need to write any code. The full checklist and the AI prompt are free in the description, so you can follow along with me.",
+      "visual": "callout",
+      "text": "BEGINNER FRIENDLY",
+      "callout": {
+       "title": "What you need to know",
+       "body": "Nothing. No code. Follow along with the free checklist in the description."
+      }
+     }
+    ]
+   },
+   {
+    "title": "What n8n is, in plain words",
+    "beats": [
+     {
+      "say": "n8n is a workflow automation tool. You connect apps together with little blocks called nodes, so that when something happens in one app, something else happens automatically. Think of it as: when this happens, do that, with as many steps as you like.",
+      "visual": "callout",
+      "text": "WHAT IS n8n?",
+      "callout": {
+       "title": "In plain words",
+       "body": "Blocks called nodes connect your apps: when this happens, do that, with as many steps as you like."
+      }
+     },
+     {
+      "say": "There are two kinds of nodes you'll use today. A trigger starts the workflow, like a new form entry. Action nodes do things, like asking an AI or sending an email. Every workflow starts with exactly one trigger.",
+      "visual": "table",
+      "text": "TRIGGERS AND ACTIONS",
+      "table": {
+       "columns": [
+        "Node type",
+        "Example",
+        "Job"
+       ],
+       "rows": [
+        [
+         "Trigger",
+         "Form submission",
+         "Starts it"
+        ],
+        [
+         "Action",
+         "AI step",
+         "Thinks"
+        ],
+        [
+         "Action",
+         "Gmail",
+         "Sends"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "You can use n8n in two ways. n8n Cloud runs it for you, with a free trial to start. Or you can host the free community version yourself, on your own computer or server. For a first workflow, the cloud is the easiest choice.",
+      "visual": "table",
+      "text": "CLOUD OR SELF-HOSTED",
+      "table": {
+       "columns": [
+        "Option",
+        "Good for"
+       ],
+       "rows": [
+        [
+         "n8n Cloud",
+         "Fastest start, no setup"
+        ],
+        [
+         "Self-hosted",
+         "Full control, more setup"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Here's what an n8n workflow looks like on screen: boxes joined by lines, each box one step. This is an example of the one we'll build, with the form on the left, the AI in the middle, and Gmail on the right.",
+      "visual": "screen",
+      "text": "WHAT IT LOOKS LIKE",
+      "screen": {
+       "app": "n8n",
+       "steps": [
+        {
+         "do": "output",
+         "text": "[Form Trigger] ---> [AI step] ---> [Gmail]"
+        },
+        {
+         "do": "output",
+         "text": "3 nodes, 2 connections"
+        }
+       ]
+      }
+     },
+     {
+      "say": "If you've used Zapier or Make, this will feel familiar. If you haven't, even better, no bad habits.",
+      "visual": "nexo",
+      "text": "NO BAD HABITS"
+     }
+    ]
+   },
+   {
+    "title": "Before you start",
+    "beats": [
+     {
+      "say": "You need four things. An n8n account, either a cloud trial or a self-hosted copy. A Gmail account for sending the email. An API key for the AI you want to use, such as OpenAI or Google Gemini. And about twenty minutes.",
+      "visual": "table",
+      "text": "WHAT YOU NEED",
+      "table": {
+       "columns": [
+        "Item",
+        "Notes"
+       ],
+       "rows": [
+        [
+         "n8n",
+         "Cloud trial or self-hosted"
+        ],
+        [
+         "Gmail",
+         "To send the summary"
+        ],
+        [
+         "AI API key",
+         "OpenAI or Gemini"
+        ],
+        [
+         "Time",
+         "About 20 minutes"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "A quick word on the AI key. It's a bit like a password that lets n8n use the AI on your behalf, and AI providers usually charge per use. A few lead summaries cost very little, but check the provider's pricing page and set a spending limit.",
+      "visual": "callout",
+      "text": "ABOUT API KEYS",
+      "callout": {
+       "title": "Treat it like a password",
+       "body": "Keep your API key private, check the provider's pricing, and set a spending limit."
+      }
+     },
+     {
+      "say": "If you'd rather not set up an AI key at all, check what's built in. n8n Cloud has offered some AI features and credits on its plans, and those offers change, so look at n8n's own pricing page before you decide.",
+      "visual": "callout",
+      "text": "CHECK WHAT'S BUILT IN",
+      "callout": {
+       "title": "Plans change",
+       "body": "Check n8n's pricing page for any built-in AI options before creating your own key."
+      }
+     },
+     {
+      "say": "Never paste your API key into a chat, a comment or a screenshot. It goes into n8n's credentials, and nowhere else.",
+      "visual": "nexo",
+      "text": "KEYS STAY SECRET",
+      "interrupt": true
+     }
+    ]
+   },
+   {
+    "title": "Step 1: create the workflow",
+    "beats": [
+     {
+      "say": "Log in to n8n and create a new workflow. You'll see an empty canvas with a button to add your first step. Give the workflow a clear name at the top, like New lead summary, so you can find it later.",
+      "visual": "screen",
+      "text": "1: NEW WORKFLOW",
+      "screen": {
+       "app": "n8n",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Create workflow"
+        },
+        {
+         "do": "type",
+         "text": "Name: New lead summary"
+        },
+        {
+         "do": "output",
+         "text": "Empty canvas: Add first step"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Here's how to read the canvas. Steps appear as boxes, and the lines between them show the order data flows in. Data moves from left to right, from the trigger at the start to the last action at the end.",
+      "visual": "callout",
+      "text": "READING THE CANVAS",
+      "callout": {
+       "title": "Left to right",
+       "body": "Boxes are steps. Lines show the order. Data flows from the trigger on the left to the end."
+      }
+     },
+     {
+      "say": "Simple rule for beginners: build one step, test it, then add the next. Never build all three and hope.",
+      "visual": "nexo",
+      "text": "ONE STEP AT A TIME"
+     }
+    ]
+   },
+   {
+    "title": "Step 2: the form trigger",
+    "beats": [
+     {
+      "say": "Click to add the first step and search for form. Choose the n8n Form Trigger, the one that starts the workflow on form submission. This gives you a real web form, hosted by n8n, with no extra tools needed.",
+      "visual": "screen",
+      "text": "2: FORM TRIGGER",
+      "screen": {
+       "app": "n8n",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Add first step"
+        },
+        {
+         "do": "type",
+         "text": "Search: form"
+        },
+        {
+         "do": "click",
+         "target": "n8n Form Trigger: On form submission"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Now add your form fields. Keep it short, five fields is plenty: name, email, what do you need, budget, and deadline. Give the form a friendly title, like Get a quote, because that's what your customers will see.",
+      "visual": "screen",
+      "text": "ADD THE FIELDS",
+      "screen": {
+       "app": "n8n",
+       "steps": [
+        {
+         "do": "type",
+         "text": "Form title: Get a quote"
+        },
+        {
+         "do": "type",
+         "text": "Fields: Name, Email, What do you need?, Budget, Deadline"
+        },
+        {
+         "do": "output",
+         "text": "Form ready: test URL and production URL"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Notice there are two links. The test link is for you, while you build. The production link is the one you share with customers, and it only works once the workflow is switched on. Mixing them up is the most common beginner mistake.",
+      "visual": "table",
+      "text": "TWO LINKS",
+      "table": {
+       "columns": [
+        "Link",
+        "Use it for"
+       ],
+       "rows": [
+        [
+         "Test URL",
+         "Building and testing"
+        ],
+        [
+         "Production URL",
+         "Real customers, once it's on"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Click to test the step and fill in the form yourself with a fake lead. You'll see the answers appear in n8n as data. That data is what every next step will use.",
+      "visual": "callout",
+      "text": "TEST THE FORM",
+      "callout": {
+       "title": "Your first data",
+       "body": "Submit a fake lead with the test link. The answers appear in n8n as data for the next steps."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Step 3: connect your AI",
+    "beats": [
+     {
+      "say": "Add the next step and search for the AI you want. n8n has nodes for well-known AI providers, and an AI Agent node too. For this workflow, a simple chat or message node from your provider is enough. The exact names can change, so pick the closest match.",
+      "visual": "screen",
+      "text": "3: ADD AN AI STEP",
+      "screen": {
+       "app": "n8n",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Add step"
+        },
+        {
+         "do": "type",
+         "text": "Search: OpenAI (or Gemini)"
+        },
+        {
+         "do": "click",
+         "target": "Message a model"
+        }
+       ]
+      }
+     },
+     {
+      "say": "The first time, n8n asks for credentials. Create a new credential, paste your API key there, and save it. It's stored in n8n, so you only do this once, and every future workflow can reuse it.",
+      "visual": "screen",
+      "text": "ADD CREDENTIALS",
+      "screen": {
+       "app": "n8n",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Create new credential"
+        },
+        {
+         "do": "type",
+         "text": "API key: ************"
+        },
+        {
+         "do": "output",
+         "text": "Connection tested successfully"
+        }
+       ]
+      }
+     },
+     {
+      "say": "If the connection fails, it's nearly always the key: a missing character, an old key, or no billing set up with the provider. Create a fresh key and try again before you change anything else.",
+      "visual": "callout",
+      "text": "IF IT FAILS",
+      "callout": {
+       "title": "Check the key",
+       "body": "Missing character, old key or no billing set up. Make a fresh key and try again."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Step 4: write the AI prompt",
+    "beats": [
+     {
+      "say": "Now paste the AI prompt from the description into the message box. Then drag the form fields into it from the left panel, so the AI sees the real answers. In n8n, those fields appear as expressions in double curly brackets.",
+      "visual": "screen",
+      "text": "4: THE PROMPT",
+      "screen": {
+       "app": "n8n",
+       "steps": [
+        {
+         "do": "type",
+         "text": "Summarise this new lead in 3 lines: who, what they need, budget and deadline."
+        },
+        {
+         "do": "type",
+         "text": "Rate urgency High / Medium / Low with one reason. Draft a 2-sentence reply."
+        },
+        {
+         "do": "type",
+         "text": "Lead: {{ $json['Name'] }} / {{ $json['What do you need?'] }} / {{ $json['Budget'] }}"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Here's why each line of the prompt matters. The three-line summary saves you reading. The urgency rating tells you who to answer first. The draft reply saves typing. And use only the form data stops the AI inventing details about your lead.",
+      "visual": "table",
+      "text": "WHY EACH LINE",
+      "table": {
+       "columns": [
+        "Prompt line",
+        "Saves you"
+       ],
+       "rows": [
+        [
+         "3-line summary",
+         "Reading time"
+        ],
+        [
+         "Urgency rating",
+         "Deciding who's first"
+        ],
+        [
+         "2-sentence reply",
+         "Typing"
+        ],
+        [
+         "Only the form data",
+         "Invented details"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Test the step. Using your fake lead, you should see a short summary, an urgency rating with a reason, and a draft reply. If it's too long, add a word limit. If it rates everything high, add what high means for your business.",
+      "visual": "screen",
+      "text": "TEST THE AI STEP",
+      "screen": {
+       "app": "n8n",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Test step"
+        },
+        {
+         "do": "output",
+         "text": "Maria, bakery owner. 200 cupcakes, about $400, Friday. Urgency: High (3 days away)."
+        }
+       ]
+      }
+     },
+     {
+      "say": "Tip: write what high urgency means, like deadline within a week or budget over five hundred dollars. The AI follows your definition.",
+      "visual": "nexo",
+      "text": "DEFINE URGENT",
+      "interrupt": true
+     }
+    ]
+   },
+   {
+    "title": "Step 5: send it with Gmail",
+    "beats": [
+     {
+      "say": "Add the last step: search for Gmail and choose send a message. Connect your Gmail account when it asks, using Google's sign-in. Then set the recipient to your own email address.",
+      "visual": "screen",
+      "text": "5: GMAIL",
+      "screen": {
+       "app": "n8n",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Add step"
+        },
+        {
+         "do": "click",
+         "target": "Gmail: Send a message"
+        },
+        {
+         "do": "click",
+         "target": "Sign in with Google"
+        },
+        {
+         "do": "type",
+         "text": "To: you@yourbusiness.com"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Now build the email. In the subject, put New lead, then drag in the name field and the urgency. In the body, drag in the AI's answer. Now every email tells you at a glance who it is and how urgent it is.",
+      "visual": "screen",
+      "text": "BUILD THE EMAIL",
+      "screen": {
+       "app": "n8n",
+       "steps": [
+        {
+         "do": "type",
+         "text": "Subject: New lead: {{ name }} ({{ urgency }})"
+        },
+        {
+         "do": "type",
+         "text": "Message: {{ AI summary and draft reply }}"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Only connect the Gmail account you need, and only give it permission to send. If you ever stop using this workflow, remove the connection too. Access you don't use is just risk.",
+      "visual": "callout",
+      "text": "MINIMAL ACCESS",
+      "callout": {
+       "title": "Connect only what's needed",
+       "body": "Connect one Gmail account, for sending only. Remove it if you stop using the workflow."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Test the whole workflow",
+    "beats": [
+     {
+      "say": "Now test everything end to end. Run the workflow, open the test form link, and submit another fake lead. Watch each box turn green as the data flows through, and then check your inbox.",
+      "visual": "screen",
+      "text": "TEST END TO END",
+      "screen": {
+       "app": "n8n",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Test workflow"
+        },
+        {
+         "do": "output",
+         "text": "Form Trigger: 1 item"
+        },
+        {
+         "do": "output",
+         "text": "AI step: done"
+        },
+        {
+         "do": "output",
+         "text": "Gmail: message sent"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Here's the email that arrives. A clear subject with the name and urgency, the three-line summary, and the draft reply. If anything looks wrong, you'll know exactly which box to fix, because n8n shows each step's input and output.",
+      "visual": "screen",
+      "text": "CHECK YOUR INBOX",
+      "screen": {
+       "app": "Gmail",
+       "steps": [
+        {
+         "do": "output",
+         "text": "New lead: Tom (Medium)"
+        },
+        {
+         "do": "output",
+         "text": "Tom, café owner. Wants a logo refresh, $300, end of month."
+        }
+       ]
+      }
+     },
+     {
+      "say": "Try three fake leads before going live: a perfect one, a vague one, and a rude one. The vague one should get a medium or low rating, and the reply should ask a question. The rude one should still get a polite draft.",
+      "visual": "table",
+      "text": "3 TEST LEADS",
+      "table": {
+       "columns": [
+        "Test lead",
+        "Good result"
+       ],
+       "rows": [
+        [
+         "Perfect",
+         "Clear summary, right rating"
+        ],
+        [
+         "Vague",
+         "Lower rating, asks a question"
+        ],
+        [
+         "Rude",
+         "Still a polite draft"
+        ]
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "title": "Switch it on",
+    "beats": [
+     {
+      "say": "When the tests pass, switch the workflow on so it runs by itself. In n8n that's the control at the top of the editor that makes the workflow active. Then copy the production form link, not the test one.",
+      "visual": "screen",
+      "text": "SWITCH IT ON",
+      "screen": {
+       "app": "n8n",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Save"
+        },
+        {
+         "do": "click",
+         "target": "Make the workflow active"
+        },
+        {
+         "do": "click",
+         "target": "Copy production form URL"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Put that link everywhere customers reach you. Your website contact page, your Instagram bio, your email signature, even a QR code at the counter. Every place it goes is another lead that arrives already summarised.",
+      "visual": "table",
+      "text": "SHARE THE LINK",
+      "table": {
+       "columns": [
+        "Place",
+        "Example"
+       ],
+       "rows": [
+        [
+         "Website",
+         "Get a quote button"
+        ],
+        [
+         "Instagram bio",
+         "Link in bio"
+        ],
+        [
+         "Email signature",
+         "Need a quote? link"
+        ],
+        [
+         "Shop counter",
+         "QR code"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "And that's it. Your first automation is live. It works while you sleep, on weekends and on holidays, and it never forgets to check the form.",
+      "visual": "nexo",
+      "text": "IT'S LIVE"
+     }
+    ]
+   },
+   {
+    "title": "Check it's working",
+    "beats": [
+     {
+      "say": "For the first week, check the executions list every day. n8n keeps a list of every time the workflow ran, and whether it succeeded or failed. It's the fastest way to spot a problem before a customer notices.",
+      "visual": "callout",
+      "text": "CHECK EXECUTIONS",
+      "callout": {
+       "title": "Your safety net",
+       "body": "n8n lists every run and whether it worked. Check it daily in week one."
+      }
+     },
+     {
+      "say": "Here are the most common failures and their fixes. AI step failed: check your API key or credit. Gmail failed: reconnect your Google sign-in. No runs at all: you shared the test link instead of the production link.",
+      "visual": "table",
+      "text": "COMMON FAILURES",
+      "table": {
+       "columns": [
+        "Problem",
+        "Fix"
+       ],
+       "rows": [
+        [
+         "AI step failed",
+         "Check API key or credit"
+        ],
+        [
+         "Gmail failed",
+         "Reconnect Google sign-in"
+        ],
+        [
+         "No runs at all",
+         "Share the production link"
+        ],
+        [
+         "Odd summaries",
+         "Tighten the prompt"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Here's the mistake I see most: sharing the test link. It only works while you're testing. Always share the production one.",
+      "visual": "nexo",
+      "text": "SHARE PRODUCTION LINK",
+      "interrupt": true
+     }
+    ]
+   },
+   {
+    "title": "Make it better in week two",
+    "beats": [
+     {
+      "say": "Once the basics work, here are three easy upgrades. Add a Google Sheets step to log every lead in a spreadsheet. Add a condition so only high-urgency leads also send you a text. And add a reply email to the customer saying you got their request.",
+      "visual": "table",
+      "text": "3 EASY UPGRADES",
+      "table": {
+       "columns": [
+        "Upgrade",
+        "Node to add"
+       ],
+       "rows": [
+        [
+         "Log every lead",
+         "Google Sheets: append row"
+        ],
+        [
+         "Alert for urgent ones",
+         "If node + a message app"
+        ],
+        [
+         "Thank the customer",
+         "Gmail: send to lead"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Here's what the upgraded workflow looks like. The form still starts it, the AI still summarises, but now there's a branch: urgent leads get an extra alert, and every lead gets logged and thanked.",
+      "visual": "diagram",
+      "text": "THE UPGRADED FLOW",
+      "diagram": {
+       "nodes": [
+        "Form",
+        "AI step",
+        "Is it urgent?",
+        "Alert + log",
+        "Thank-you email"
+       ],
+       "caption": "Week two version"
+      }
+     },
+     {
+      "say": "Add one upgrade at a time, test it, and only then add the next. That way, when something breaks, you know exactly what changed. It's the same rule as step one: one block, one test.",
+      "visual": "callout",
+      "text": "ONE UPGRADE AT A TIME",
+      "callout": {
+       "title": "Same rule",
+       "body": "Add one upgrade, test it, then the next. You always know what changed."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Reuse the pattern everywhere",
+    "beats": [
+     {
+      "say": "Here's the real lesson of today. You didn't just build a lead workflow. You learned a pattern: something arrives, AI reads it and decides, and the result goes where you'll see it. That same pattern solves dozens of everyday admin jobs.",
+      "visual": "callout",
+      "text": "THE PATTERN",
+      "callout": {
+       "title": "Arrive, think, deliver",
+       "body": "Something arrives, AI reads and decides, the result goes where you'll see it."
+      }
+     },
+     {
+      "say": "Here are four workflows you can build with exactly the same three blocks, just a different trigger and prompt. Support emails sorted by topic. Reviews summarised every week. Invoices checked for missing details. Job applications given a short summary.",
+      "visual": "table",
+      "text": "SAME BLOCKS, NEW JOBS",
+      "table": {
+       "columns": [
+        "Trigger",
+        "AI does",
+        "Delivered to"
+       ],
+       "rows": [
+        [
+         "New support email",
+         "Sorts by topic",
+         "Your inbox"
+        ],
+        [
+         "New review",
+         "Weekly summary",
+         "Email"
+        ],
+        [
+         "New invoice",
+         "Checks for gaps",
+         "Sheet"
+        ],
+        [
+         "New application",
+         "Short summary",
+         "Email"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "For job applications especially, keep a human in charge of every decision. Let the AI summarise, never let it reject anyone. Summaries save time, decisions stay with you.",
+      "visual": "callout",
+      "text": "HUMANS DECIDE",
+      "callout": {
+       "title": "Summaries, not decisions",
+       "body": "AI can summarise applications. Decisions about people always stay with a human."
+      }
+     },
+     {
+      "say": "Pick one of these for next week. Same three blocks, twenty minutes, and another hour back every week.",
+      "visual": "nexo",
+      "text": "PICK ONE FOR NEXT WEEK",
+      "interrupt": true
+     }
+    ]
+   },
+   {
+    "title": "What it costs and saves",
+    "beats": [
+     {
+      "say": "Let's talk honestly about cost and time, with an example. n8n has its own plans, and the AI provider charges per use, so check both pricing pages. On the time side, if reading and rating each lead takes five minutes, and you get ten a day, that's fifty minutes saved daily.",
+      "visual": "table",
+      "text": "COST vs TIME",
+      "table": {
+       "columns": [
+        "",
+        "Example"
+       ],
+       "rows": [
+        [
+         "Leads a day",
+         "10"
+        ],
+        [
+         "By hand",
+         "5 min each"
+        ],
+        [
+         "With the workflow",
+         "Under 1 min each"
+        ],
+        [
+         "Time back",
+         "About 40-50 min a day"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Your numbers will differ, so measure your own. Time yourself handling five leads by hand this week, then five with the workflow. That's the real number to compare with the cost.",
+      "visual": "callout",
+      "text": "MEASURE YOURS",
+      "callout": {
+       "title": "Your real numbers",
+       "body": "Time five leads by hand, then five with the workflow. Compare that with the cost."
+      }
+     },
+     {
+      "say": "And the hidden win: urgent leads get answered first. That alone can win you jobs you'd have missed.",
+      "visual": "nexo",
+      "text": "FASTER = MORE JOBS"
+     }
+    ]
+   },
+   {
+    "title": "Recap and your next step",
+    "beats": [
+     {
+      "say": "Let's recap. Create a workflow. Add the form trigger. Connect your AI with credentials. Paste the prompt and drag in the fields. Add Gmail. Test with three fake leads. Switch it on, and share the production link.",
+      "visual": "diagram",
+      "text": "THE RECAP",
+      "diagram": {
+       "nodes": [
+        "Form",
+        "AI",
+        "Prompt",
+        "Gmail",
+        "Test",
+        "Go live"
+       ],
+       "caption": "Your first n8n workflow"
+      }
+     },
+     {
+      "say": "The full checklist and the AI prompt are free in the description and the pinned comment. If you decide to sign up for n8n through the link there, it may be an affiliate link, and the description will say so.",
+      "visual": "callout",
+      "text": "CHECKLIST IN DESCRIPTION",
+      "callout": {
+       "title": "Free checklist",
+       "body": "Every click from this video, plus the AI prompt. In the description and pinned comment."
+      }
+     },
+     {
+      "say": "Build it this weekend. Once one workflow runs on its own, you'll start seeing automations everywhere. And on Wednesday, I compare n8n with Zapier and Make, so you know which one fits your business best.",
+      "visual": "nexo",
+      "text": "BUILD IT THIS WEEKEND"
+     }
+    ]
+   }
+  ],
+  "trailer": {
+   "title": "Every new lead, summarised and emailed to you",
+   "featured_tool": "n8n",
+   "asset": {
+    "kind": "workflow",
+    "title": "n8n first workflow checklist",
+    "text": "1) n8n Form Trigger: Name, Email, Need, Budget, Deadline\n2) AI step: \"Summarise this lead in 3 lines, rate urgency High/Medium/Low with one reason, draft a 2-sentence reply. Use only the form data.\"\n3) Gmail: send to me, subject New lead: [name]\n4) Test with a fake lead\n5) Switch it on, share the form link\n6) Check Executions after day one"
+   },
+   "beats": [
+    {
+     "say": "Every new lead, summarised and emailed to you.",
+     "visual": "closeup",
+     "text": "LEADS ON AUTOPILOT",
+     "sfx": "bass"
+    },
+    {
+     "say": "No code. Three steps in n8n. Here's the shape.",
+     "visual": "wide",
+     "text": "3 STEPS IN n8n",
+     "sfx": "whoosh"
+    },
+    {
+     "say": "Step one: a form trigger catches the new lead.",
+     "visual": "point",
+     "text": "1: FORM CATCHES LEAD",
+     "sfx": "pop",
+     "tag": "1",
+     "headline": "Form trigger"
+    },
+    {
+     "say": "Step two: an AI step summarises it in three lines.",
+     "visual": "demo",
+     "text": "2: AI SUMMARY",
+     "sfx": "click",
+     "demo": {
+      "app": "n8n",
+      "typed": "Summarise this lead in 3 lines, rate urgency, draft a 2-sentence reply. Use only the form data.",
+      "reply": "Maria, bakery owner. Wants 200 cupcakes, $400, by Friday. Urgency: High (3 days)."
+     }
+    },
+    {
+     "say": "Step three: Gmail sends it straight to your inbox.",
+     "visual": "point",
+     "text": "3: EMAIL TO YOU",
+     "sfx": "pop",
+     "tag": "3",
+     "headline": "Email to you"
+    },
+    {
+     "say": "You stop digging through forms. The summary comes to you.",
+     "visual": "compare",
+     "text": "BEFORE vs AFTER",
+     "sfx": "whoosh",
+     "compare": {
+      "left_label": "BEFORE",
+      "left": "Check form, read, rate, reply",
+      "right_label": "AFTER",
+      "right": "Read 3 lines, send the draft"
+     }
+    },
+    {
+     "say": "Test with a fake lead first, then switch it on.",
+     "visual": "overlay",
+     "text": "TEST, THEN SWITCH ON",
+     "sfx": "whoosh"
+    },
+    {
+     "say": "The full build, click by click, is on our channel.",
+     "visual": "wide",
+     "text": "FULL BUILD ON CHANNEL",
+     "sfx": "ding"
+    }
+   ],
+   "comment_keyword": "FLOW",
+   "comment_question": "What would you automate after leads?",
+   "description": "Build a no-code n8n workflow that summarises every new form lead with AI and emails it to you. Checklist below; the full click-by-click build is on our channel.",
+   "tags": [
+    "n8n tutorial",
+    "n8n for beginners",
+    "AI automation",
+    "lead automation",
+    "no code workflow"
+   ]
+  }
+ },
+ "related": "This long video (the trailer's Related video)",
+ "fb_hook": "Small business owners: let an automation read, rate and summarise every new lead for you."
+}

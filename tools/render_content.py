@@ -137,6 +137,10 @@ def build(path, g):
     d = json.load(open(path, encoding="utf-8"))
     n = d["day"]
     tag = f"day_{n:02d}"
+    if not d.get("short"):  # made in another thread: links only
+        L = [f"# Day {n}: {d['weekday']} {d['date']}", ""] + [f"- {x}" for x in d.get("links", [])]
+        open(os.path.join(OUT, f"{tag}.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
+        return n, 0, 0
     sc = writer._beats(copy.deepcopy(d["short"]))
     social(d, sc, g)
     L = [f"# Day {n}: {d['weekday']} {d['date']}", ""]
