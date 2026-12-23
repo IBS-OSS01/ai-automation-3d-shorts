@@ -325,6 +325,48 @@
       "facebook_state": "scheduled for 2026-12-23T05:00:00Z UTC",
       "instagram_id": "18130337818996679",
       "instagram_url": "https://www.instagram.com/reel/DhRWCfzK0tu/"
+    },
+    {
+      "date": "2026-12-23",
+      "slot": 2,
+      "title": "This belt sorts up to 10,800 parcels an hour",
+      "topic": "how a linear belt parcel sorter works",
+      "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+      "look": {
+        "seed": 55346988,
+        "env": "living_room",
+        "theme": "candy",
+        "set": "arches",
+        "bits": "ico",
+        "outfit": "scarf",
+        "body": [
+          0.98,
+          0.86,
+          0.7
+        ],
+        "floor": "rings",
+        "camera": "crane",
+        "chords": 3,
+        "beat": 0.578,
+        "robot_x": 0.0
+      },
+      "hook": null,
+      "asset": {
+        "kind": "prompt",
+        "title": "Sorter sizing prompt",
+        "text": "Act as a warehouse automation engineer. Help me size a parcel sorter.\nMy numbers: [parcels per day], [working hours per day], peak hour is [x] times the average, largest parcel [L x W x H cm], heaviest [kg], share of soft bags [%], destinations [number].\n1) Work out the peak parcels per hour I need.\n2) Work out the theoretical top speed with: line speed (m/s) / parcel spacing (m) x 3600. Use 1.5 m/s for a linear belt sorter unless I give another speed. Then show it at 70%, 80% and 90% of places filled.\n3) Compare a linear belt sorter, a loop cross-belt sorter and a sliding shoe sorter for my parcel mix, in a table.\n4) List 8 questions I must ask a supplier before buying.\nShow every calculation and tell me which numbers you assumed."
+      },
+      "featured_tool": null,
+      "comment_keyword": "SORTER",
+      "youtube_id": "BgGYdrpH3kE",
+      "privacy": "public at 2026-12-23T13:00:00Z UTC",
+      "comment_question": "Which machine should I explain next?",
+      "series": "Quick AI Tips",
+      "publish_at": "2026-12-23T13:00:00Z",
+      "facebook_id": "1210779134846903",
+      "facebook_state": "scheduled for 2026-12-23T13:00:00Z UTC",
+      "instagram_id": "17996664992861216",
+      "instagram_url": "https://www.instagram.com/reel/DhR-fLxJE3z/"
     }
   ]
 }
