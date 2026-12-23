@@ -1,0 +1,574 @@
+{
+ "long": [
+  {
+   "chapter": "One idea, a whole week",
+   "start_sec": 0.0,
+   "end_sec": 5.6,
+   "visual_type": "nexo",
+   "on_screen_text": "1 IDEA = 7 DAYS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "One idea, a whole week",
+   "start_sec": 5.6,
+   "end_sec": 19.6,
+   "visual_type": "callout",
+   "on_screen_text": "THE BLANK PAGE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "One idea, a whole week",
+   "start_sec": 19.6,
+   "end_sec": 31.4,
+   "visual_type": "diagram",
+   "on_screen_text": "THE SYSTEM",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "One idea, a whole week",
+   "start_sec": 31.4,
+   "end_sec": 45.1,
+   "visual_type": "callout",
+   "on_screen_text": "WHAT YOU'LL GET",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Why repurposing works",
+   "start_sec": 45.1,
+   "end_sec": 58.8,
+   "visual_type": "nexo",
+   "on_screen_text": "WHY IT WORKS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Why repurposing works",
+   "start_sec": 58.8,
+   "end_sec": 69.9,
+   "visual_type": "callout",
+   "on_screen_text": "REPETITION BUILDS MEMORY",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Why repurposing works",
+   "start_sec": 69.9,
+   "end_sec": 81.3,
+   "visual_type": "nexo",
+   "on_screen_text": "ADAPT, DON'T PASTE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 1: the idea bank",
+   "start_sec": 81.3,
+   "end_sec": 93.7,
+   "visual_type": "callout",
+   "on_screen_text": "1: IDEA BANK",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 1: the idea bank",
+   "start_sec": 93.7,
+   "end_sec": 105.4,
+   "visual_type": "table",
+   "on_screen_text": "WHERE IDEAS COME FROM",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 1: the idea bank",
+   "start_sec": 105.4,
+   "end_sec": 117.8,
+   "visual_type": "screen",
+   "on_screen_text": "ADD TO THE SHEET",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 1: the idea bank",
+   "start_sec": 117.8,
+   "end_sec": 124.4,
+   "visual_type": "nexo",
+   "on_screen_text": "NO EXAMPLE, NO POST",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Step 2: the sheet",
+   "start_sec": 124.4,
+   "end_sec": 135.5,
+   "visual_type": "callout",
+   "on_screen_text": "2: THE SHEET",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 2: the sheet",
+   "start_sec": 135.5,
+   "end_sec": 147.3,
+   "visual_type": "table",
+   "on_screen_text": "THE COLUMNS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: the sheet",
+   "start_sec": 147.3,
+   "end_sec": 153.5,
+   "visual_type": "nexo",
+   "on_screen_text": "APPROVED = HUMAN YES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: the sheet",
+   "start_sec": 153.5,
+   "end_sec": 161.0,
+   "visual_type": "callout",
+   "on_screen_text": "COPY THE SHEET",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 3: the master prompt",
+   "start_sec": 161.0,
+   "end_sec": 174.1,
+   "visual_type": "nexo",
+   "on_screen_text": "3: MASTER PROMPT",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 3: the master prompt",
+   "start_sec": 174.1,
+   "end_sec": 184.5,
+   "visual_type": "screen",
+   "on_screen_text": "THE PROMPT IN ACTION",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 3: the master prompt",
+   "start_sec": 184.5,
+   "end_sec": 198.6,
+   "visual_type": "table",
+   "on_screen_text": "THE RULES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 3: the master prompt",
+   "start_sec": 198.6,
+   "end_sec": 205.1,
+   "visual_type": "nexo",
+   "on_screen_text": "ONLY YOUR FACTS",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "What the six formats look like",
+   "start_sec": 205.1,
+   "end_sec": 219.8,
+   "visual_type": "table",
+   "on_screen_text": "THE 6 FORMATS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "What the six formats look like",
+   "start_sec": 219.8,
+   "end_sec": 231.9,
+   "visual_type": "screen",
+   "on_screen_text": "CAROUSEL SAMPLE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What the six formats look like",
+   "start_sec": 231.9,
+   "end_sec": 240.7,
+   "visual_type": "nexo",
+   "on_screen_text": "ONE MESSAGE, SIX WAYS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "A worked example",
+   "start_sec": 240.7,
+   "end_sec": 255.7,
+   "visual_type": "callout",
+   "on_screen_text": "THE BAKERY EXAMPLE",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "A worked example",
+   "start_sec": 255.7,
+   "end_sec": 267.8,
+   "visual_type": "screen",
+   "on_screen_text": "THE DRAFT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "A worked example",
+   "start_sec": 267.8,
+   "end_sec": 283.7,
+   "visual_type": "table",
+   "on_screen_text": "ONE STORY, ONE WEEK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "A worked example",
+   "start_sec": 283.7,
+   "end_sec": 290.0,
+   "visual_type": "nexo",
+   "on_screen_text": "CONTENT IS RESEARCH",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 4: the review",
+   "start_sec": 290.0,
+   "end_sec": 302.0,
+   "visual_type": "callout",
+   "on_screen_text": "4: REVIEW",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 4: the review",
+   "start_sec": 302.0,
+   "end_sec": 316.4,
+   "visual_type": "table",
+   "on_screen_text": "REVIEW CHECKLIST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 4: the review",
+   "start_sec": 316.4,
+   "end_sec": 323.3,
+   "visual_type": "nexo",
+   "on_screen_text": "ADD ONE REAL DETAIL",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Step 4: the review",
+   "start_sec": 323.3,
+   "end_sec": 331.8,
+   "visual_type": "callout",
+   "on_screen_text": "SET APPROVED",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 5: schedule the week",
+   "start_sec": 331.8,
+   "end_sec": 345.5,
+   "visual_type": "nexo",
+   "on_screen_text": "5: SCHEDULE",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 5: schedule the week",
+   "start_sec": 345.5,
+   "end_sec": 356.9,
+   "visual_type": "table",
+   "on_screen_text": "SAMPLE WEEK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 5: schedule the week",
+   "start_sec": 356.9,
+   "end_sec": 362.2,
+   "visual_type": "nexo",
+   "on_screen_text": "SUNDAY: PICK THE IDEA",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 5: schedule the week",
+   "start_sec": 362.2,
+   "end_sec": 373.6,
+   "visual_type": "callout",
+   "on_screen_text": "YOUR BEST TIMES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Optional: automate with Make",
+   "start_sec": 373.6,
+   "end_sec": 390.2,
+   "visual_type": "nexo",
+   "on_screen_text": "OPTIONAL: MAKE",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Optional: automate with Make",
+   "start_sec": 390.2,
+   "end_sec": 403.9,
+   "visual_type": "diagram",
+   "on_screen_text": "THE SCENARIO",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Optional: automate with Make",
+   "start_sec": 403.9,
+   "end_sec": 416.3,
+   "visual_type": "screen",
+   "on_screen_text": "BUILD IT IN MAKE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Optional: automate with Make",
+   "start_sec": 416.3,
+   "end_sec": 422.2,
+   "visual_type": "nexo",
+   "on_screen_text": "IT DRAFTS, YOU POST",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Make setup tips",
+   "start_sec": 422.2,
+   "end_sec": 436.6,
+   "visual_type": "callout",
+   "on_screen_text": "SETUP TIPS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Make setup tips",
+   "start_sec": 436.6,
+   "end_sec": 450.3,
+   "visual_type": "nexo",
+   "on_screen_text": "AFFILIATE DISCLOSURE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Make setup tips",
+   "start_sec": 450.3,
+   "end_sec": 459.1,
+   "visual_type": "callout",
+   "on_screen_text": "MANUAL FIRST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The honest time maths",
+   "start_sec": 459.1,
+   "end_sec": 470.2,
+   "visual_type": "nexo",
+   "on_screen_text": "TIME MATHS: BEFORE",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "The honest time maths",
+   "start_sec": 470.2,
+   "end_sec": 485.5,
+   "visual_type": "table",
+   "on_screen_text": "TIME MATHS: AFTER",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The honest time maths",
+   "start_sec": 485.5,
+   "end_sec": 496.6,
+   "visual_type": "callout",
+   "on_screen_text": "THE SAVING",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The honest time maths",
+   "start_sec": 496.6,
+   "end_sec": 502.5,
+   "visual_type": "nexo",
+   "on_screen_text": "CONSISTENCY, NO PANIC",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The honest time maths",
+   "start_sec": 502.5,
+   "end_sec": 512.7,
+   "visual_type": "callout",
+   "on_screen_text": "TRACK YOUR MINUTES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Mistakes to avoid",
+   "start_sec": 512.7,
+   "end_sec": 525.1,
+   "visual_type": "table",
+   "on_screen_text": "5 MISTAKES",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Mistakes to avoid",
+   "start_sec": 525.1,
+   "end_sec": 537.5,
+   "visual_type": "callout",
+   "on_screen_text": "SPECIFIC BEATS GENERIC",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Mistakes to avoid",
+   "start_sec": 537.5,
+   "end_sec": 544.4,
+   "visual_type": "nexo",
+   "on_screen_text": "YOU ARE THE INGREDIENT",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Measure and improve",
+   "start_sec": 544.4,
+   "end_sec": 554.5,
+   "visual_type": "callout",
+   "on_screen_text": "MEASURE MONTHLY",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Measure and improve",
+   "start_sec": 554.5,
+   "end_sec": 567.2,
+   "visual_type": "table",
+   "on_screen_text": "IMPROVE THE MIX",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Measure and improve",
+   "start_sec": 567.2,
+   "end_sec": 574.4,
+   "visual_type": "nexo",
+   "on_screen_text": "PART TWO IT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Measure and improve",
+   "start_sec": 574.4,
+   "end_sec": 587.8,
+   "visual_type": "callout",
+   "on_screen_text": "YOUR SWIPE FILE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Recap and your free sheet",
+   "start_sec": 587.8,
+   "end_sec": 600.2,
+   "visual_type": "diagram",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Recap and your free sheet",
+   "start_sec": 600.2,
+   "end_sec": 609.4,
+   "visual_type": "callout",
+   "on_screen_text": "FREE SHEET BELOW",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Recap and your free sheet",
+   "start_sec": 609.4,
+   "end_sec": 617.5,
+   "visual_type": "nexo",
+   "on_screen_text": "MORE AUTOMATIONS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Recap and your free sheet",
+   "start_sec": 617.5,
+   "end_sec": 624.4,
+   "visual_type": "callout",
+   "on_screen_text": "NO MORE BLANK PAGES",
+   "sfx_cue": "none"
+  }
+ ],
+ "short": [
+  {
+   "beat": 1,
+   "start_sec": 0.0,
+   "end_sec": 3.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "1 IDEA = 7 DAYS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/bass.wav"
+  },
+  {
+   "beat": 2,
+   "start_sec": 3.5,
+   "end_sec": 7.6,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "STOP STARTING FROM ZERO",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 3,
+   "start_sec": 7.6,
+   "end_sec": 11.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "1: ONE REAL IDEA",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 4,
+   "start_sec": 11.5,
+   "end_sec": 14.3,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "screen_mockup",
+   "on_screen_text": "2: ONE PROMPT",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/click.wav"
+  },
+  {
+   "beat": 5,
+   "start_sec": 14.3,
+   "end_sec": 18.4,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "3: YOU APPROVE",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 18.4,
+   "end_sec": 21.3,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "side_by_side",
+   "on_screen_text": "THE DIFFERENCE",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 7,
+   "start_sec": 21.3,
+   "end_sec": 24.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "FULL SYSTEM ON CHANNEL",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/ding.wav"
+  },
+  {
+   "beat": 8,
+   "start_sec": 24.5,
+   "end_sec": 27.3,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "comment_keyword_card",
+   "on_screen_text": "COMMENT \"POSTS\"",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/ding.wav"
+  }
+ ]
+}
