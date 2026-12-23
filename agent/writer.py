@@ -430,6 +430,10 @@ def write_long_package(cfg, hist, rng=random, topic=None, pillar=None):
     past = [v["title"] for v in vids if v.get("title")]
     heads = trends.headlines(limit=15)
     why = "given"
+    if not topic:  # Sandeep's queued ideas go first, in order, each once
+        q = next_queued_long(cfg, vids)
+        if q:
+            topic, pillar, why = q["topic"], q.get("pillar") or pillar, f"queued: {q.get('asked', 'by Sandeep')}"
     if not topic:
         topic, why = long_writer.pick_topic(cfg, pillar, past, heads, rng)
     import time
@@ -450,6 +454,16 @@ def write_long_package(cfg, hist, rng=random, topic=None, pillar=None):
         print(f"Gemini is down: using banked package '{pkg['topic']}'")
         return pkg
     raise err
+
+
+def next_queued_long(cfg, vids):
+    """First entry of config.json long_queue that hasn't been made yet (history stores the queue id)."""
+    done = {v.get("queue_id") for v in vids if v.get("longform")} | \
+           {str(v.get("topic", "")).lower() for v in vids if v.get("longform")}
+    for q in cfg.get("long_queue", []):
+        if q.get("id") not in done and q.get("topic", "").lower() not in done:
+            return q
+    return None
 
 
 def banked_long_package(vids, folder=None):

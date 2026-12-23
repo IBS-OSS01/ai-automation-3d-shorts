@@ -14,6 +14,14 @@
     "contains_synthetic_media": true
   },
   "tutorial": {"days": "Monday, Wednesday, Friday", "publish_time": "11:00"},
+  "long_queue": [
+    {"id": "no-code-agent", "pillar": "A", "asked": "Sandeep 2026-12-23 (YouTube ideas)",
+     "topic": "Build your first no-code AI agent in about 15 minutes: one free, widely available no-code tool (pick one with clear official docs, e.g. a custom Gem in Gemini or a custom GPT), set up step by step for one small-business job such as answering customer FAQs from your own notes. Follows on from our Short 'What is an AI agent? Explained in 30s'"},
+    {"id": "meeting-notes", "pillar": "C", "asked": "Sandeep 2026-12-23 (YouTube ideas)",
+     "topic": "Turn messy meeting notes into an action plan with AI: a copy-paste workflow that pulls out decisions, owners, deadlines and open questions, then drafts the follow-up email for you to review. Follows on from 'Gemini Routines: Automate Your Monday' and 'Summarise long documents in 3 steps'"},
+    {"id": "privacy-mistakes", "pillar": "A", "asked": "Sandeep 2026-12-23 (YouTube ideas)",
+     "topic": "5 AI privacy mistakes that put your work data at risk, and the fix for each: pasting customer data, ignoring the tool's chat-history and training settings, sharing chat links, connecting apps with too much access, skipping your company's AI policy. Show the real settings pages from each tool's own help docs. General good practice only: never legal or compliance advice, never fear-mongering"}
+  ],
   "learning": {"explore": 0.3, "news_share": 0.35, "follow_up_share": 0.2},
   "formats": [
     "Free AI tool most people miss: one widely known free AI tool and 3 genuinely useful things it really does today",

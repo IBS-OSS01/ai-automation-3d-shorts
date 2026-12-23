@@ -43,7 +43,8 @@ def main():
     while len(have) < a.keep:
         # the pillar it will likely air under, so rotation stays roughly A/B/C
         pillar = "ABC"[(longs + len(have)) % 3]
-        past = [v["title"] for v in vids if v.get("title")] + [(p.get("titles") or [""])[0] for p in have] \
+        past = [v["title"] for v in vids if v.get("title")] + [q["topic"] for q in cfg.get("long_queue", [])] \
+            + [(p.get("titles") or [""])[0] for p in have] \
             + [p.get("topic", "") for p in have]
         heads = trends.headlines(limit=15)
         topic, why = long_writer.pick_topic(cfg, pillar, past, heads)
