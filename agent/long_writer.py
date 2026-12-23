@@ -149,9 +149,13 @@ def _fix_beat(b):
             v = "callout"
         else:
             b["screen"] = {"app": scr.get("app") or "AI assistant", "steps": steps[:5]}
-    if v == "diagram" and not 2 <= len((b.get("diagram") or {}).get("nodes", [])) <= 6:
+    for k in ("diagram", "table", "callout"):  # Gemini sometimes sends a string or list here
+        if not isinstance(b.get(k), dict):
+            b.pop(k, None)
+    if v == "diagram" and not (isinstance(b.get("diagram", {}).get("nodes"), list)
+                               and 2 <= len(b["diagram"]["nodes"]) <= 6):
         v = "callout"
-    if v == "table" and not (b.get("table") or {}).get("rows"):
+    if v == "table" and not (isinstance(b.get("table", {}).get("rows"), list) and b["table"]["rows"]):
         v = "callout"
     if v == "callout":
         c = b.get("callout") or {}
@@ -201,7 +205,8 @@ def pick_next_video(recent, growth_cfg, topic=""):
     from agent.writer import _words
     longs = [v for v in recent if v.get("long") and v.get("youtube_id")
              and str(v.get("privacy", "")).startswith("public")  # never point viewers at a private test
-             and not str(v.get("title", "")).startswith(("(", "["))]
+             and str(v.get("title", "")).strip()
+             and not str(v["title"]).strip().startswith(("(", "["))]  # nor say a placeholder title aloud
     if longs:
         mine = _words(topic)
         best = max(longs, key=lambda v: len(mine & _words(v.get("title", "") + " " + str(v.get("topic", "")))))
