@@ -1,0 +1,158 @@
+{
+ "short": [
+  {
+   "beat": 1,
+   "start_sec": 0.0,
+   "end_sec": 2.8,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "BAD ANSWER? CHECK THIS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/bass.wav"
+  },
+  {
+   "beat": 2,
+   "start_sec": 2.8,
+   "end_sec": 6.3,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "AI GUESSES THE GAPS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 3,
+   "start_sec": 6.3,
+   "end_sec": 9.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "side_by_side",
+   "on_screen_text": "ONE-SHOT vs INTERVIEW",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 4,
+   "start_sec": 9.2,
+   "end_sec": 12.0,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "screen_mockup",
+   "on_screen_text": "SAY THIS FIRST",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/click.wav"
+  },
+  {
+   "beat": 5,
+   "start_sec": 12.0,
+   "end_sec": 14.9,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "1: GOAL + AUDIENCE",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 14.9,
+   "end_sec": 17.4,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "text_overlay",
+   "on_screen_text": "YOUR REAL LIMITS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 7,
+   "start_sec": 17.4,
+   "end_sec": 20.6,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "3: THEN IT WRITES",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 8,
+   "start_sec": 20.6,
+   "end_sec": 23.7,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "WORKS FOR ANYTHING",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 9,
+   "start_sec": 23.7,
+   "end_sec": 27.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "text_overlay",
+   "on_screen_text": "SHORT ANSWERS ARE FINE",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 10,
+   "start_sec": 27.5,
+   "end_sec": 30.1,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "5 QUESTIONS > 5 REWRITES",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/ding.wav"
+  },
+  {
+   "beat": 11,
+   "start_sec": 30.1,
+   "end_sec": 32.9,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "comment_keyword_card",
+   "on_screen_text": "COMMENT \"ASK\"",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/ding.wav"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "day": 3,
+ "date": "2026-12-26",
+ "weekday": "Sat",
+ "short": {
+  "title": "Turn messy notes into a to-do list",
+  "featured_tool": "ChatGPT",
+  "asset": {
+   "kind": "prompt",
+   "title": "Notes-to-tasks prompt",
+   "text": "Turn these notes into a to-do list. For each task: start with a verb, add who owns it (or \"me\"), and a due date if one is mentioned. Group by Today, This week, Later. List anything unclear as a question at the end. Don't add tasks I didn't mention.\n\nNOTES:\n[paste your notes]"
+  },
+  "beats": [
+   {
+    "say": "Your messy notes are hiding a to-do list.",
+    "visual": "closeup",
+    "text": "NOTES = HIDDEN TASKS",
+    "sfx": "bass"
+   },
+   {
+    "say": "Bullet scraps, half sentences, arrows everywhere. Sound familiar?",
+    "visual": "wide",
+    "text": "SOUND FAMILIAR?",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Asking AI to summarise gives you a shorter mess.",
+    "visual": "compare",
+    "text": "SUMMARY vs TASKS",
+    "sfx": "whoosh",
+    "compare": {
+     "left_label": "WEAK",
+     "left": "Summary: discussed launch, budget, Sam's idea",
+     "right_label": "STRONG",
+     "right": "Today: Email Sam the budget. Fri: Book launch venue."
+    }
+   },
+   {
+    "say": "Paste this prompt, then dump your notes underneath.",
+    "visual": "demo",
+    "text": "PASTE + DUMP NOTES",
+    "sfx": "click",
+    "demo": {
+     "app": "ChatGPT",
+     "typed": "Turn these notes into a to-do list. Start each task with a verb, add an owner and a due date if mentioned.",
+     "reply": "TODAY: Email Sam the budget. THIS WEEK: Book venue (me, Fri). QUESTION: Who approves the flyer?"
+    }
+   },
+   {
+    "say": "Every task starts with a verb. Instantly doable.",
+    "visual": "point",
+    "text": "1: START WITH A VERB",
+    "sfx": "pop",
+    "tag": "1",
+    "headline": "Verbs first"
+   },
+   {
+    "say": "Owners and dates get pulled out for you.",
+    "visual": "overlay",
+    "text": "OWNERS + DATES",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Unclear bits become questions, not guesses.",
+    "visual": "point",
+    "text": "3: QUESTIONS, NOT GUESSES",
+    "sfx": "pop",
+    "tag": "3",
+    "headline": "No guessing"
+   },
+   {
+    "say": "Works in ChatGPT, Gemini or Claude. Same prompt.",
+    "visual": "wide",
+    "text": "ANY AI ASSISTANT",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Paste the result into your notes app or task manager.",
+    "visual": "point",
+    "text": "PASTE INTO YOUR APP",
+    "sfx": "whoosh",
+    "tag": "4",
+    "headline": "Use it"
+   },
+   {
+    "say": "Messy in, clear plan out. Every single time.",
+    "visual": "closeup",
+    "text": "MESSY IN, PLAN OUT",
+    "sfx": "ding"
+   }
+  ],
+  "comment_keyword": "TODO",
+  "comment_question": "What's the messiest note on your phone right now?",
+  "description": "Turn messy notes into a clear to-do list with owners and dates. Copy the notes-to-tasks prompt below; it works in ChatGPT, Gemini or Claude.",
+  "tags": [
+   "AI to do list",
+   "ChatGPT prompt",
+   "organise notes with AI",
+   "AI productivity",
+   "meeting notes to tasks"
+  ]
+ },
+ "fb_hook": "Busy owners lose tasks in messy notes. This one prompt turns them into a clear plan."
+}

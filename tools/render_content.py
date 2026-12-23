@@ -103,7 +103,8 @@ def short_md(sc, d, g, label="Daily 9:16 vertical video"):
           "**YouTube description:**", "", "```", growth.metadata(sc, g)[1], "```", "",
           "**YouTube pinned comment (pin it in Studio once the Short is public):**", "", "```",
           growth.first_comment(sc, g) or "", "```", "",
-          "**Instagram caption:**", "", "```", d["ig_caption"], "```", "",
+          "**Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):", "",
+          "```", d["ig_caption"], "```", "",
           f"**ManyChat (Instagram, keyword {sc['comment_keyword']}): public reply to the comment:**", "", "```",
           d.get("ig_public_reply", "Sent! Check your DMs."), "```", "",
           "**ManyChat DM:**", "", "```", d["ig_dm"], "```", "",
@@ -168,7 +169,9 @@ def build(path, g):
     sm, ss = short_md(sc, d, g, "Trailer: 9:16 vertical video (Short + Reel + FB Reel)" if pkg else "Daily 9:16 vertical video")
     L += sm
     scenes["short"] = ss
-    json.dump(sc, open(os.path.join(OUT, f"{tag}_short.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+    # pipeline input: the script BEFORE _beats, so the daily run adds the keyword ending once (short_plan.json)
+    json.dump(d["short"], open(os.path.join(OUT, f"{tag}_short.json"), "w", encoding="utf-8"), indent=2,
+              ensure_ascii=False)
     json.dump(scenes, open(os.path.join(OUT, f"{tag}_scenes.json"), "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     open(os.path.join(OUT, f"{tag}.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
     return n, pkg["words"] if pkg else 0, sum(len(b["say"].split()) for b in sc["beats"])

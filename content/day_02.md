@@ -410,7 +410,7 @@ Keep each reply under [60] words, warm and simple. End with one helpful next ste
 Which customer question do you answer most often?
 ```
 
-**Instagram caption:**
+**Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
 This free AI agent drafts your customer replies.
