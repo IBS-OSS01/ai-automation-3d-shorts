@@ -68,13 +68,13 @@ class SorterWorld(S.World3D):
 
     def studio(self):
         """Dark warehouse with the sorter running away from the camera."""
-        self.sc.world.node_tree.nodes["Background"].inputs["Color"].default_value = (0.012, 0.022, 0.05, 1)
+        self.sc.world.node_tree.nodes["Background"].inputs["Color"].default_value = (*S.STUDIO_LIN, 1)
         self.rings, self.movers, self.bits, self.floor_mat = [], [], [], None
         self.steel = S.mat_plastic("steel", (0.32, 0.36, 0.44, 1), rough=0.35, metal=0.7)
-        self.dark = S.mat_plastic("dark", (0.02, 0.026, 0.045, 1), rough=0.45, coat=0.2)
+        self.dark = S.mat_plastic("dark", (0.02, 0.026, 0.045, 1), rough=0.65, coat=0.0)
         self.belt = S.mat_plastic("belt", (0.018, 0.02, 0.026, 1), rough=0.6, coat=0.0)
         self.stripe = S.mat_plastic("stripe", (0.16, 0.18, 0.22, 1), rough=0.6, coat=0.0)
-        self.blue = S.mat_plastic("chute", (0.015, 0.11, 0.42, 1), rough=0.3, coat=0.5)
+        self.blue = S.mat_plastic("chute", (0.015, 0.11, 0.42, 1), rough=0.5, coat=0.0)
         self.cy = S.mat_emit("sorter_cyan", (0.0, 0.79, 1.0, 1), 4)
         self.yel = S.mat_emit("sorter_yellow", (1.0, 0.62, 0.0, 1), 4)
         self.wht = S.mat_emit("sorter_white", (1, 1, 1, 1), 3)
@@ -102,7 +102,7 @@ class SorterWorld(S.World3D):
 
     def hall(self):
         bpy.ops.mesh.primitive_plane_add(size=120, location=(0, 20, 0))
-        S.obj_active().data.materials.append(S.mat_plastic("floor", (0.03, 0.038, 0.06, 1), rough=0.3, coat=0.3))
+        S.obj_active().data.materials.append(S.mat_plastic("floor", (0.03, 0.038, 0.06, 1), rough=0.6, coat=0.0))
         strip = S.mat_emit("strip", (0.75, 0.88, 1, 1), 7)
         for i in range(8):  # ceiling lights and roof beams
             y = -14 + i * 7
