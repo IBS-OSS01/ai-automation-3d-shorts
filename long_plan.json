@@ -15,9 +15,9 @@
         "note": "30-day sprint day 7"
     },
     "2027-01-01": {
-        "script": "samples/long_parcel_warehouse.json",
+        "script": "samples/long_robot_warehouse.json",
         "approved": true,
-        "note": "Parcel warehouse video, released by Sandeep on 2026-12-24"
+        "note": "Robot warehouse video, Sandeep said yes to this slot on 2026-12-24. Fallback: samples/long_parcel_warehouse.json"
     },
     "2027-01-04": {
         "script": "content/day_12_long.json",
