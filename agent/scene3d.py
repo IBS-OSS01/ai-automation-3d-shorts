@@ -802,6 +802,8 @@ if __name__ == "__main__":
         from sorter3d import SorterWorld as World3D  # noqa: F811
     elif tl.get("scene") == "singulator":
         from singulator3d import SingulatorWorld as World3D  # noqa: F811
+    elif tl.get("scene") == "vision":  # cameras and AI checking tablets
+        from vision3d import VisionWorld as World3D  # noqa: F811
     elif tl.get("scene") == "robots":  # AMR, AGV, pallet shuttle and humanoid
         from robots3d import RobotWorld as World3D  # noqa: F811
     elif tl.get("scene") == "flow":  # AI automations shown as a running line of machines

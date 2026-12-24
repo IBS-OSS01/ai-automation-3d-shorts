@@ -1,0 +1,96 @@
+{
+  "title": "AI cameras check 10,000 tablets a minute",
+  "topic": "how AI vision inspects products at high speed in a factory",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "vision",
+  "lead_in": 0.3,
+  "comment_keyword": "VISION",
+  "beats": [
+    {
+      "say": "This machine checks ten thousand medicine tablets every minute.",
+      "visual": "closeup",
+      "shot": "rush",
+      "text": "10,000 a minute",
+      "sfx": "bass"
+    },
+    {
+      "say": "That's a hundred and sixty-seven a second, so I slowed it down.",
+      "visual": "closeup",
+      "shot": "pile",
+      "text": "167 every second",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "On one maker's machine, ten cameras watch every lane.",
+      "visual": "closeup",
+      "shot": "cams",
+      "text": "10 cameras per lane",
+      "sfx": "pop"
+    },
+    {
+      "say": "Lasers measure the shape, because a photo can miss a chip.",
+      "visual": "closeup",
+      "shot": "laser",
+      "text": "Lasers check the shape",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Like this one. A piece is missing.",
+      "visual": "closeup",
+      "shot": "macro",
+      "text": "Chipped: rejected",
+      "sfx": "bass"
+    },
+    {
+      "say": "A vacuum belt picks them up, and cameras check the other side.",
+      "visual": "closeup",
+      "shot": "under",
+      "text": "Now the other side",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "The software learns what's normal, then flags chips, cracks and spots.",
+      "visual": "closeup",
+      "shot": "screen",
+      "text": "AI learns the defects",
+      "sfx": "ding"
+    },
+    {
+      "say": "One puff of air, and the bad one is out.",
+      "visual": "closeup",
+      "shot": "jet",
+      "text": "One puff of air",
+      "sfx": "pop"
+    },
+    {
+      "say": "Sixty seconds, divided by ten thousand. Six milliseconds each.",
+      "visual": "overlay",
+      "shot": "drum",
+      "text": "6 ms each",
+      "sfx": "bass"
+    },
+    {
+      "say": "Free inspection planner below. Comment VISION.",
+      "visual": "closeup",
+      "shot": "nexo",
+      "text": "Comment VISION",
+      "sfx": "ding",
+      "end": true
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Vision inspection planner prompt",
+    "text": "Act as a machine vision engineer. Help me plan automatic visual inspection for my product.\nMy product: (name, size in mm, material, shiny or matt), (number) pieces per minute, defects I must catch: (list), smallest defect: (mm), how it is checked today: (people or machine).\n1) Time per piece = 60 / pieces per minute, in seconds. If I use several lanes, show the time per lane.\n2) For each defect, say if it needs a colour camera, a 3D laser, light from the side or a view from below, and why.\n3) Tell me which defects simple rules can catch, and which ones need AI trained on examples.\n4) List the example pictures I should collect: good ones, each defect, and borderline ones.\n5) Plan a test: mix known bad pieces into good ones, then count missed defects and good pieces thrown away by mistake.\n6) List 8 questions for a supplier, including the speed for my exact size.\nShow every calculation and mark every number you assumed. Don't invent accuracy figures."
+  },
+  "comment_question": "What should a machine like this check next?",
+  "description": "How a high-speed inspection machine works, step by step in 3D: cameras and lasers check every tablet, a vacuum belt shows the other side, and a puff of air removes the bad ones. Several makers list up to 600,000 small tablets an hour, which is 10,000 a minute; larger ones run slower. The animation is slowed down and is an original, simplified model, not any maker's product.",
+  "tags": [
+    "machine vision",
+    "AI inspection",
+    "factory automation",
+    "quality control",
+    "tablet inspection machine",
+    "how machines work"
+  ]
+}
