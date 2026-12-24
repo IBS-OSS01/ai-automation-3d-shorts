@@ -15,7 +15,8 @@
     "say": "These five habits leak your work data into AI.",
     "visual": "closeup",
     "text": "5 HABITS THAT LEAK DATA",
-    "sfx": "bass"
+    "sfx": "bass",
+    "shot": "overview"
    },
    {
     "say": "One: pasting real customer names and emails.",
@@ -23,13 +24,15 @@
     "text": "1: REAL CUSTOMER DATA",
     "sfx": "pop",
     "tag": "1",
-    "headline": "Real customer data"
+    "headline": "Real customer data",
+    "shot": "input"
    },
    {
     "say": "Two: never checking your training and history settings.",
     "visual": "wide",
     "text": "2: SETTINGS UNCHECKED",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "ai"
    },
    {
     "say": "Three: sharing chat links that anyone can open.",
@@ -37,13 +40,15 @@
     "text": "3: SHARED CHAT LINKS",
     "sfx": "pop",
     "tag": "3",
-    "headline": "Public links"
+    "headline": "Public links",
+    "shot": "split"
    },
    {
     "say": "Four: connecting your inbox when you don't need to.",
     "visual": "overlay",
     "text": "4: TOO MUCH ACCESS",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "panel"
    },
    {
     "say": "Five: ignoring your company's AI rules.",
@@ -51,7 +56,8 @@
     "text": "5: SKIPPING THE RULES",
     "sfx": "pop",
     "tag": "5",
-    "headline": "Company rules"
+    "headline": "Company rules",
+    "shot": "output"
    },
    {
     "say": "The fix for the first one takes ten seconds.",
@@ -63,13 +69,15 @@
      "left": "Refund for Maria Lopez, maria@mail.com",
      "right_label": "SAFE",
      "right": "Refund for (CUSTOMER 1), (EMAIL 1)"
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "All five fixes are in the full video on our channel.",
     "visual": "wide",
     "text": "ALL 5 FIXES: FULL VIDEO",
-    "sfx": "ding"
+    "sfx": "ding",
+    "shot": "nexo"
    }
   ],
   "comment_keyword": "SAFE",
@@ -81,7 +89,17 @@
    "AI data security",
    "AI at work",
    "protect customer data"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+   "input": "PROMPTS",
+   "ai": "CHECK",
+   "outputs": [
+    "SAFE",
+    "REMOVE"
+   ],
+   "item": "PROMPT"
+  }
  },
  "long": {
   "pillar": "A",
@@ -1057,7 +1075,8 @@
      "say": "These five habits leak your work data into AI.",
      "visual": "closeup",
      "text": "5 HABITS THAT LEAK DATA",
-     "sfx": "bass"
+     "sfx": "bass",
+     "shot": "overview"
     },
     {
      "say": "One: pasting real customer names and emails.",
@@ -1065,13 +1084,15 @@
      "text": "1: REAL CUSTOMER DATA",
      "sfx": "pop",
      "tag": "1",
-     "headline": "Real customer data"
+     "headline": "Real customer data",
+     "shot": "input"
     },
     {
      "say": "Two: never checking your training and history settings.",
      "visual": "wide",
      "text": "2: SETTINGS UNCHECKED",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "ai"
     },
     {
      "say": "Three: sharing chat links that anyone can open.",
@@ -1079,13 +1100,15 @@
      "text": "3: SHARED CHAT LINKS",
      "sfx": "pop",
      "tag": "3",
-     "headline": "Public links"
+     "headline": "Public links",
+     "shot": "split"
     },
     {
      "say": "Four: connecting your inbox when you don't need to.",
      "visual": "overlay",
      "text": "4: TOO MUCH ACCESS",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "panel"
     },
     {
      "say": "Five: ignoring your company's AI rules.",
@@ -1093,7 +1116,8 @@
      "text": "5: SKIPPING THE RULES",
      "sfx": "pop",
      "tag": "5",
-     "headline": "Company rules"
+     "headline": "Company rules",
+     "shot": "output"
     },
     {
      "say": "The fix for the first one takes ten seconds.",
@@ -1105,13 +1129,15 @@
       "left": "Refund for Maria Lopez, maria@mail.com",
       "right_label": "SAFE",
       "right": "Refund for (CUSTOMER 1), (EMAIL 1)"
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "All five fixes are in the full video on our channel.",
      "visual": "wide",
      "text": "ALL 5 FIXES: FULL VIDEO",
-     "sfx": "ding"
+     "sfx": "ding",
+     "shot": "nexo"
     }
    ],
    "comment_keyword": "SAFE",
@@ -1123,7 +1149,17 @@
     "AI data security",
     "AI at work",
     "protect customer data"
-   ]
+   ],
+   "scene": "flow",
+   "flow": {
+    "input": "PROMPTS",
+    "ai": "CHECK",
+    "outputs": [
+     "SAFE",
+     "REMOVE"
+    ],
+    "item": "PROMPT"
+   }
   }
  },
  "related": "This long video (the trailer's Related video)",

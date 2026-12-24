@@ -15,13 +15,15 @@
     "say": "One prompt turns vague goals into a weekly plan.",
     "visual": "closeup",
     "text": "GOALS INTO A PLAN",
-    "sfx": "bass"
+    "sfx": "bass",
+    "shot": "overview"
    },
    {
     "say": "Most New Year goals fail. They're wishes, not plans.",
     "visual": "wide",
     "text": "WISHES, NOT PLANS",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "input"
    },
    {
     "say": "Here's the difference between a wish and a plan.",
@@ -33,7 +35,8 @@
      "left": "Get fit in 2027",
      "right_label": "PLAN",
      "right": "Run 5 km by June. Week 1: three 20-minute walks."
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Tell AI your goal and your real weekly hours.",
@@ -44,7 +47,8 @@
      "app": "ChatGPT",
      "typed": "My goal for 2027: start a side business. I have 5 hours a week. Ask me 3 questions first.",
      "reply": "Great goal! 1) What skill would you sell? 2) Online or local? 3) What does success look like by June?"
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "It asks you questions first. Better plan, less guessing.",
@@ -52,13 +56,15 @@
     "text": "1: IT ASKS FIRST",
     "sfx": "pop",
     "tag": "1",
-    "headline": "Questions first"
+    "headline": "Questions first",
+    "shot": "ai"
    },
    {
     "say": "Then you get milestones and four small weekly actions.",
     "visual": "overlay",
     "text": "MILESTONES + ACTIONS",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "panel"
    },
    {
     "say": "Plus the reason you'd quit, and a fix for it.",
@@ -66,19 +72,22 @@
     "text": "3: PLAN FOR QUITTING",
     "sfx": "pop",
     "tag": "3",
-    "headline": "Plan to not quit"
+    "headline": "Plan to not quit",
+    "shot": "split"
    },
    {
     "say": "Put the four weekly actions straight into your calendar.",
     "visual": "closeup",
     "text": "BOOK THEM IN",
-    "sfx": "click"
+    "sfx": "click",
+    "shot": "output"
    },
    {
     "say": "Copy it tonight. Start the first action on Monday.",
     "visual": "wide",
     "text": "START MONDAY",
-    "sfx": "ding"
+    "sfx": "ding",
+    "shot": "nexo"
    }
   ],
   "comment_keyword": "GOALS",
@@ -90,7 +99,19 @@
    "ChatGPT goal planning",
    "AI planner prompt",
    "goal setting with AI"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+   "input": "GOALS",
+   "ai": "AI",
+   "outputs": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "item": "GOAL"
+  }
  },
  "fb_hook": "Planning 2027 for your business? Turn one goal into a weekly plan in a minute."
 }

@@ -11,13 +11,15 @@
       "say": "Picking the wrong automation tool costs you months.",
       "visual": "closeup",
       "text": "WRONG TOOL = WASTED MONTHS",
-      "sfx": "bass"
+      "sfx": "bass",
+      "shot": "overview"
     },
     {
       "say": "Zapier, Make and n8n all connect your apps. They differ.",
       "visual": "wide",
       "text": "SAME JOB, DIFFERENT TOOLS",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "input"
     },
     {
       "say": "Want the simplest setup and lots of ready apps? Zapier.",
@@ -25,13 +27,15 @@
       "text": "1: SIMPLEST: ZAPIER",
       "sfx": "pop",
       "tag": "1",
-      "headline": "Simplest"
+      "headline": "Simplest",
+      "shot": "ai"
     },
     {
       "say": "Want a visual canvas with branches and control? Make.",
       "visual": "overlay",
       "text": "2: VISUAL: MAKE",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "panel"
     },
     {
       "say": "Want to self-host on your own server? n8n.",
@@ -39,7 +43,8 @@
       "text": "3: SELF-HOST: n8n",
       "sfx": "pop",
       "tag": "3",
-      "headline": "Self-host"
+      "headline": "Self-host",
+      "shot": "split"
     },
     {
       "say": "And they count usage differently, so price your real volume.",
@@ -51,19 +56,22 @@
         "left": "Zapier counts tasks",
         "right_label": "MAKE / n8n",
         "right": "Make counts operations or credits; n8n counts executions"
-      }
+      },
+      "shot": "panel"
     },
     {
       "say": "Check each official pricing page with your real monthly numbers.",
       "visual": "wide",
       "text": "PRICE YOUR REAL VOLUME",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "output"
     },
     {
       "say": "Tomorrow, the full side-by-side comparison on our channel.",
       "visual": "closeup",
       "text": "FULL COMPARISON TOMORROW",
-      "sfx": "ding"
+      "sfx": "ding",
+      "shot": "follow"
     }
   ],
   "comment_keyword": "PICK",
@@ -75,5 +83,16 @@
     "best automation tool",
     "no code automation",
     "Zapier alternative"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+    "input": "TASKS",
+    "ai": "PICK",
+    "outputs": [
+      "ZAPIER",
+      "MAKE",
+      "N8N"
+    ],
+    "item": "TASK"
+  }
 }

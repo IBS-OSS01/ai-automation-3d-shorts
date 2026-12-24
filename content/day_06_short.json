@@ -11,13 +11,15 @@
       "say": "Your AI chats may be training the next model.",
       "visual": "closeup",
       "text": "YOUR CHATS = TRAINING?",
-      "sfx": "bass"
+      "sfx": "bass",
+      "shot": "overview"
     },
     {
       "say": "Many AI apps can use your chats to improve models.",
       "visual": "wide",
       "text": "IT'S OFTEN ON BY DEFAULT",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "input"
     },
     {
       "say": "In ChatGPT, open Data controls in Settings.",
@@ -28,7 +30,8 @@
         "app": "ChatGPT",
         "typed": "Settings > Data controls > Improve the model for everyone",
         "reply": "Improve the model for everyone: Off"
-      }
+      },
+      "shot": "panel"
     },
     {
       "say": "Gemini keeps this under your Gemini Apps activity.",
@@ -36,7 +39,8 @@
       "text": "2: GEMINI ACTIVITY",
       "sfx": "pop",
       "tag": "2",
-      "headline": "Gemini"
+      "headline": "Gemini",
+      "shot": "ai"
     },
     {
       "say": "Claude has a model training switch in Privacy settings.",
@@ -44,7 +48,8 @@
       "text": "3: CLAUDE PRIVACY",
       "sfx": "pop",
       "tag": "3",
-      "headline": "Claude"
+      "headline": "Claude",
+      "shot": "split"
     },
     {
       "say": "Turning it off doesn't break anything you use daily.",
@@ -56,25 +61,29 @@
         "left": "Chats may help train models",
         "right_label": "AFTER",
         "right": "Chats not used for training"
-      }
+      },
+      "shot": "panel"
     },
     {
       "say": "On a work account? Your admin may already control it.",
       "visual": "overlay",
       "text": "WORK ACCOUNT? ASK IT",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "panel"
     },
     {
       "say": "Still never paste passwords or card numbers into any chat.",
       "visual": "wide",
       "text": "NEVER PASTE PASSWORDS",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "output"
     },
     {
       "say": "Twenty seconds per app. Do all three tonight.",
       "visual": "closeup",
       "text": "20 SECONDS EACH",
-      "sfx": "ding"
+      "sfx": "ding",
+      "shot": "follow"
     }
   ],
   "comment_keyword": "PRIVATE",
@@ -86,5 +95,15 @@
     "Gemini privacy settings",
     "Claude privacy",
     "AI privacy tips"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+    "input": "CHATS",
+    "ai": "SETTINGS",
+    "outputs": [
+      "PRIVATE",
+      "TRAINING"
+    ],
+    "item": "CHAT"
+  }
 }

@@ -15,13 +15,15 @@
     "say": "This free AI agent drafts your customer replies.",
     "visual": "closeup",
     "text": "FREE CUSTOMER AGENT",
-    "sfx": "bass"
+    "sfx": "bass",
+    "shot": "overview"
    },
    {
     "say": "It's a Gemini Gem, built from your own FAQ file.",
     "visual": "wide",
     "text": "BUILT FROM YOUR FAQ",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "input"
    },
    {
     "say": "Step one: write down your real hours, prices and policies.",
@@ -29,7 +31,8 @@
     "text": "1: WRITE YOUR FAQ",
     "sfx": "pop",
     "tag": "1",
-    "headline": "Your facts"
+    "headline": "Your facts",
+    "shot": "ai"
    },
    {
     "say": "Step two: paste these rules into a new Gem.",
@@ -40,7 +43,8 @@
      "app": "Gemini",
      "typed": "Use ONLY the attached FAQ. If unsure, say you'll check. Never promise refunds or discounts.",
      "reply": "Got it. I'll answer from your FAQ and flag anything I can't confirm."
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Step three: attach the FAQ as its knowledge.",
@@ -48,7 +52,8 @@
     "text": "3: ATTACH THE FILE",
     "sfx": "pop",
     "tag": "3",
-    "headline": "Add knowledge"
+    "headline": "Add knowledge",
+    "shot": "split"
    },
    {
     "say": "Without rules it invents. With rules, it checks first.",
@@ -60,19 +65,22 @@
      "left": "Sure, 20% off today!",
      "right_label": "AFTER",
      "right": "Good question, let me check and get back to you today."
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "You still read and send every single reply. You stay in charge.",
     "visual": "overlay",
     "text": "YOU SEND EVERY REPLY",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "panel"
    },
    {
     "say": "The full fifteen-minute build is on our channel right now.",
     "visual": "wide",
     "text": "FULL BUILD ON CHANNEL",
-    "sfx": "ding"
+    "sfx": "ding",
+    "shot": "nexo"
    }
   ],
   "comment_keyword": "AGENT",
@@ -84,7 +92,17 @@
    "AI customer service",
    "AI for small business",
    "build an AI agent"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+   "input": "INBOX",
+   "ai": "AI AGENT",
+   "outputs": [
+    "DRAFT",
+    "ASK YOU"
+   ],
+   "item": "QUESTION"
+  }
  },
  "long": {
   "pillar": "A",
@@ -1169,13 +1187,15 @@
      "say": "This free AI agent drafts your customer replies.",
      "visual": "closeup",
      "text": "FREE CUSTOMER AGENT",
-     "sfx": "bass"
+     "sfx": "bass",
+     "shot": "overview"
     },
     {
      "say": "It's a Gemini Gem, built from your own FAQ file.",
      "visual": "wide",
      "text": "BUILT FROM YOUR FAQ",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "input"
     },
     {
      "say": "Step one: write down your real hours, prices and policies.",
@@ -1183,7 +1203,8 @@
      "text": "1: WRITE YOUR FAQ",
      "sfx": "pop",
      "tag": "1",
-     "headline": "Your facts"
+     "headline": "Your facts",
+     "shot": "ai"
     },
     {
      "say": "Step two: paste these rules into a new Gem.",
@@ -1194,7 +1215,8 @@
       "app": "Gemini",
       "typed": "Use ONLY the attached FAQ. If unsure, say you'll check. Never promise refunds or discounts.",
       "reply": "Got it. I'll answer from your FAQ and flag anything I can't confirm."
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "Step three: attach the FAQ as its knowledge.",
@@ -1202,7 +1224,8 @@
      "text": "3: ATTACH THE FILE",
      "sfx": "pop",
      "tag": "3",
-     "headline": "Add knowledge"
+     "headline": "Add knowledge",
+     "shot": "split"
     },
     {
      "say": "Without rules it invents. With rules, it checks first.",
@@ -1214,19 +1237,22 @@
       "left": "Sure, 20% off today!",
       "right_label": "AFTER",
       "right": "Good question, let me check and get back to you today."
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "You still read and send every single reply. You stay in charge.",
      "visual": "overlay",
      "text": "YOU SEND EVERY REPLY",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "panel"
     },
     {
      "say": "The full fifteen-minute build is on our channel right now.",
      "visual": "wide",
      "text": "FULL BUILD ON CHANNEL",
-     "sfx": "ding"
+     "sfx": "ding",
+     "shot": "nexo"
     }
    ],
    "comment_keyword": "AGENT",
@@ -1238,7 +1264,17 @@
     "AI customer service",
     "AI for small business",
     "build an AI agent"
-   ]
+   ],
+   "scene": "flow",
+   "flow": {
+    "input": "INBOX",
+    "ai": "AI AGENT",
+    "outputs": [
+     "DRAFT",
+     "ASK YOU"
+    ],
+    "item": "QUESTION"
+   }
   }
  },
  "related": "This long video (the trailer's Related video)",

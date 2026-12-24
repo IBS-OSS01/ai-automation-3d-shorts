@@ -7,7 +7,8 @@
   "title": "Your first AI agent needs only 3 things",
   "hook": "Every useful AI agent has three parts.",
   "kw": "AGENT",
-  "offer": "Free: agent setup template (teases Fri long video)"
+  "offer": "Free: agent setup template (teases Fri long video)",
+  "short_style": "Nexo (already scheduled)"
  },
  {
   "day": 2,
@@ -17,7 +18,8 @@
   "title": "Build Your First No-Code AI Agent in 15 Minutes",
   "hook": "This free AI agent answers customer questions for you.",
   "kw": "AGENT",
-  "offer": "Free: Gem instructions template + FAQ sheet"
+  "offer": "Free: Gem instructions template + FAQ sheet",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 3,
@@ -27,7 +29,8 @@
   "title": "Turn messy notes into a to-do list",
   "hook": "Your messy notes are hiding a to-do list.",
   "kw": "TASKS",
-  "offer": "Free: notes-to-tasks prompt"
+  "offer": "Free: notes-to-tasks prompt",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 4,
@@ -37,7 +40,8 @@
   "title": "Plan your 2027 with one AI prompt",
   "hook": "One prompt turns vague goals into a weekly plan.",
   "kw": "GOALS",
-  "offer": "Free: goal-to-plan prompt"
+  "offer": "Free: goal-to-plan prompt",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 5,
@@ -47,7 +51,8 @@
   "title": "Turn Messy Meeting Notes Into an Action Plan With AI",
   "hook": "Every meeting ends with a mess. Here's the fix.",
   "kw": "ACTION",
-  "offer": "Free: meeting-to-action prompt sheet"
+  "offer": "Free: meeting-to-action prompt sheet",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 6,
@@ -57,7 +62,10 @@
   "title": "Stop AI training on your chats in 20 seconds",
   "hook": "Your AI chats may be training the model.",
   "kw": "PRIVATE",
-  "offer": "Free: settings checklist for ChatGPT, Gemini, Claude"
+  "offer": "Free: settings checklist for ChatGPT, Gemini, Claude",
+  "short_style": "robot 3D (warehouse thread)",
+  "robot_topic": "AMR robots moving shelves",
+  "fallback": "the AI Short written for this day"
  },
  {
   "day": 7,
@@ -67,7 +75,8 @@
   "title": "5 AI Privacy Mistakes That Put Your Work Data at Risk",
   "hook": "These five habits leak your work data into AI.",
   "kw": "SAFE",
-  "offer": "Free: AI privacy checklist"
+  "offer": "Free: AI privacy checklist",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 8,
@@ -77,7 +86,10 @@
   "title": "Review your whole year with one prompt",
   "hook": "Your calendar already knows your best month.",
   "kw": "REVIEW",
-  "offer": "Free: year-in-review prompt"
+  "offer": "Free: year-in-review prompt",
+  "short_style": "robot 3D (warehouse thread)",
+  "robot_topic": "Pallet shuttle in a rack (teaser for 1 Jan)",
+  "fallback": "the AI Short written for this day"
  },
  {
   "day": 9,
@@ -87,7 +99,8 @@
   "title": "How a Parcel Warehouse Sorts 10,000 Parcels an Hour",
   "hook": "(sorter thread writes this one)",
   "kw": "(sorter thread)",
-  "offer": "Machine explainer, Sandeep checks it first"
+  "offer": "Machine explainer, Sandeep checks it first",
+  "short_style": "warehouse trailer"
  },
  {
   "day": 10,
@@ -97,7 +110,10 @@
   "title": "Make AI ask you questions first",
   "hook": "Bad answers start with your first prompt.",
   "kw": "ASK",
-  "offer": "Free: interview-me prompt"
+  "offer": "Free: interview-me prompt",
+  "short_style": "robot 3D (warehouse thread)",
+  "robot_topic": "AGV next to AMR at an obstacle",
+  "fallback": "the AI Short written for this day"
  },
  {
   "day": 11,
@@ -107,7 +123,10 @@
   "title": "What n8n actually does, in 30 seconds",
   "hook": "This free tool connects your apps without code.",
   "kw": "FLOW",
-  "offer": "n8n (affiliate once approved) + starter checklist"
+  "offer": "n8n (affiliate once approved) + starter checklist",
+  "short_style": "robot 3D (warehouse thread)",
+  "robot_topic": "What a humanoid really does in a warehouse",
+  "fallback": "the AI Short written for this day"
  },
  {
   "day": 12,
@@ -117,7 +136,8 @@
   "title": "n8n for Beginners: Build Your First AI Workflow",
   "hook": "Every new form lead, summarised and emailed to you.",
   "kw": "FLOW",
-  "offer": "n8n (affiliate once approved) + workflow checklist"
+  "offer": "n8n (affiliate once approved) + workflow checklist",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 13,
@@ -127,7 +147,10 @@
   "title": "Zapier, Make or n8n? Pick in 30 seconds",
   "hook": "Picking the wrong automation tool costs you months.",
   "kw": "PICK",
-  "offer": "Make / n8n (affiliate once approved) + chooser checklist"
+  "offer": "Make / n8n (affiliate once approved) + chooser checklist",
+  "short_style": "robot 3D (warehouse thread)",
+  "robot_topic": "Robot palletiser stacking mixed cartons (proposal, figures checked first)",
+  "fallback": "the AI Short written for this day"
  },
  {
   "day": 14,
@@ -137,7 +160,8 @@
   "title": "Zapier vs Make vs n8n: Which One Should You Use?",
   "hook": "Three automation tools. One question decides it.",
   "kw": "PICK",
-  "offer": "Make / n8n (affiliate once approved) + decision sheet"
+  "offer": "Make / n8n (affiliate once approved) + decision sheet",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 15,
@@ -147,7 +171,10 @@
   "title": "Stop chasing unpaid invoices by hand",
   "hook": "Chasing invoices by hand is costing you money.",
   "kw": "PAID",
-  "offer": "Free: polite reminder email template"
+  "offer": "Free: polite reminder email template",
+  "short_style": "robot 3D (warehouse thread)",
+  "robot_topic": "Robot arm picking single items from a tote (proposal, figures checked first)",
+  "fallback": "the AI Short written for this day"
  },
  {
   "day": 16,
@@ -157,7 +184,8 @@
   "title": "Automate Invoice Reminders and Get Paid Faster",
   "hook": "Late invoices, chased automatically. Politely.",
   "kw": "PAID",
-  "offer": "Make (affiliate once approved) + reminder templates"
+  "offer": "Make (affiliate once approved) + reminder templates",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 17,
@@ -167,7 +195,8 @@
   "title": "Turn one blog post into five social posts",
   "hook": "One blog post is five posts you haven't written.",
   "kw": "REPURPOSE",
-  "offer": "Free: repurpose prompt"
+  "offer": "Free: repurpose prompt",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 18,
@@ -177,7 +206,8 @@
   "title": "Teach AI your brand voice once",
   "hook": "AI sounds generic because you never taught it.",
   "kw": "VOICE",
-  "offer": "Free: brand voice brief template"
+  "offer": "Free: brand voice brief template",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 19,
@@ -187,7 +217,8 @@
   "title": "Claude Projects Tutorial: Your Business Writing Assistant",
   "hook": "Stop re-explaining your business to AI every day.",
   "kw": "VOICE",
-  "offer": "Free: project instructions template"
+  "offer": "Free: project instructions template",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 20,
@@ -197,7 +228,10 @@
   "title": "Catch AI mistakes with one follow-up prompt",
   "hook": "AI answers sound sure even when they're wrong.",
   "kw": "CHECK",
-  "offer": "Free: check-your-answer prompt"
+  "offer": "Free: check-your-answer prompt",
+  "short_style": "robot 3D (warehouse thread)",
+  "robot_topic": "Automatic truck unloading (proposal, figures checked first)",
+  "fallback": "the AI Short written for this day"
  },
  {
   "day": 21,
@@ -207,7 +241,8 @@
   "title": "ChatGPT vs Gemini vs Claude for Everyday Office Work",
   "hook": "Three AI assistants. Each is built for different work.",
   "kw": "OFFICE",
-  "offer": "Free: same-prompt test sheet"
+  "offer": "Free: same-prompt test sheet",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 22,
@@ -217,7 +252,10 @@
   "title": "Reply to an angry customer without stress",
   "hook": "Never answer an angry email while you're angry.",
   "kw": "CALM",
-  "offer": "Free: calm-reply prompt"
+  "offer": "Free: calm-reply prompt",
+  "short_style": "robot 3D (warehouse thread)",
+  "robot_topic": "Tall crane storage (AS/RS) fetching a pallet (proposal, figures checked first)",
+  "fallback": "the AI Short written for this day"
  },
  {
   "day": 23,
@@ -227,7 +265,8 @@
   "title": "Answer Customer Emails Faster With AI (You Approve Each)",
   "hook": "Draft every customer reply before you open the inbox.",
   "kw": "REPLY",
-  "offer": "Make (affiliate once approved) + reply prompt sheet"
+  "offer": "Make (affiliate once approved) + reply prompt sheet",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 24,
@@ -237,7 +276,8 @@
   "title": "Turn any PDF into a podcast",
   "hook": "This free tool turns your PDF into a podcast.",
   "kw": "AUDIO",
-  "offer": "Free: NotebookLM steps"
+  "offer": "Free: NotebookLM steps",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 25,
@@ -247,7 +287,8 @@
   "title": "Write a job post that attracts the right people",
   "hook": "Most job posts attract the wrong people.",
   "kw": "HIRE",
-  "offer": "Free: job post prompt"
+  "offer": "Free: job post prompt",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 26,
@@ -257,7 +298,8 @@
   "title": "NotebookLM Tutorial: Make Your Documents Answer Questions",
   "hook": "Ask your own documents questions and get sourced answers.",
   "kw": "NOTEBOOK",
-  "offer": "Free: NotebookLM question pack"
+  "offer": "Free: NotebookLM question pack",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 27,
@@ -267,7 +309,10 @@
   "title": "Turn a messy process into a one-page SOP",
   "hook": "If it's only in your head, it isn't a process.",
   "kw": "SOP",
-  "offer": "Free: SOP prompt"
+  "offer": "Free: SOP prompt",
+  "short_style": "robot 3D (warehouse thread)",
+  "robot_topic": "Cube storage robots on a grid (proposal, figures checked first)",
+  "fallback": "the AI Short written for this day"
  },
  {
   "day": 28,
@@ -277,7 +322,8 @@
   "title": "Notion AI vs Gemini in Google Docs for Team Notes",
   "hook": "Your team's notes live in one of two places.",
   "kw": "NOTES",
-  "offer": "Notion (affiliate once approved) + team notes template"
+  "offer": "Notion (affiliate once approved) + team notes template",
+  "short_style": "flow 3D production line"
  },
  {
   "day": 29,
@@ -287,7 +333,10 @@
   "title": "Plan a week of posts with one prompt",
   "hook": "Seven days of posts. One prompt. Five minutes.",
   "kw": "WEEK",
-  "offer": "Free: weekly content prompt"
+  "offer": "Free: weekly content prompt",
+  "short_style": "robot 3D (warehouse thread)",
+  "robot_topic": "Drone or robot stock counting (proposal, figures checked first)",
+  "fallback": "the AI Short written for this day"
  },
  {
   "day": 30,
@@ -297,6 +346,7 @@
   "title": "One Idea, a Week of Posts: An AI Content System",
   "hook": "One idea on Monday becomes a full week of posts.",
   "kw": "POSTS",
-  "offer": "Make (affiliate once approved) + content system sheet"
+  "offer": "Make (affiliate once approved) + content system sheet",
+  "short_style": "flow 3D production line"
  }
 ]

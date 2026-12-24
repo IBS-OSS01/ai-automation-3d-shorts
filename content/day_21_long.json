@@ -884,13 +884,15 @@
         "say": "Three AI assistants. Each is built around different work.",
         "visual": "closeup",
         "text": "3 AIs, DIFFERENT STRENGTHS",
-        "sfx": "bass"
+        "sfx": "bass",
+        "shot": "overview"
       },
       {
         "say": "ChatGPT, Gemini and Claude all write, summarise and analyse.",
         "visual": "wide",
         "text": "SAME BASICS",
-        "sfx": "whoosh"
+        "sfx": "whoosh",
+        "shot": "input"
       },
       {
         "say": "Live in Google Workspace? Gemini is built into it.",
@@ -898,13 +900,15 @@
         "text": "1: GOOGLE? GEMINI",
         "sfx": "pop",
         "tag": "1",
-        "headline": "Google users"
+        "headline": "Google users",
+        "shot": "ai"
       },
       {
         "say": "Want projects, custom GPTs and lots of add-ons? ChatGPT.",
         "visual": "overlay",
         "text": "2: ADD-ONS: CHATGPT",
-        "sfx": "whoosh"
+        "sfx": "whoosh",
+        "shot": "panel"
       },
       {
         "say": "Long documents and careful writing? Many pick Claude.",
@@ -912,7 +916,8 @@
         "text": "3: LONG DOCS: CLAUDE",
         "sfx": "pop",
         "tag": "3",
-        "headline": "Long docs"
+        "headline": "Long docs",
+        "shot": "split"
       },
       {
         "say": "Don't trust rankings. Run the same prompt in all three.",
@@ -924,19 +929,22 @@
           "left": "Someone's top-10 list",
           "right_label": "YOUR TEST",
           "right": "Your 5 real tasks, scored by you"
-        }
+        },
+        "shot": "panel"
       },
       {
         "say": "The free test sheet gives you five ready prompts.",
         "visual": "wide",
         "text": "5 READY TEST PROMPTS",
-        "sfx": "whoosh"
+        "sfx": "whoosh",
+        "shot": "output"
       },
       {
         "say": "The full comparison, task by task, is on our channel.",
         "visual": "closeup",
         "text": "FULL COMPARISON ON CHANNEL",
-        "sfx": "ding"
+        "sfx": "ding",
+        "shot": "follow"
       }
     ],
     "comment_keyword": "OFFICE",
@@ -948,7 +956,18 @@
       "Gemini vs Claude",
       "best AI assistant",
       "AI for office work"
-    ]
+    ],
+    "scene": "flow",
+    "flow": {
+      "input": "TASKS",
+      "ai": "TEST",
+      "outputs": [
+        "CHATGPT",
+        "GEMINI",
+        "CLAUDE"
+      ],
+      "item": "TASK"
+    }
   },
   "words": 2055
 }

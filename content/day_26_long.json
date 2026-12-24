@@ -958,13 +958,15 @@
         "say": "Ask your own documents questions. Get sourced answers.",
         "visual": "closeup",
         "text": "YOUR DOCS, ANSWERING",
-        "sfx": "bass"
+        "sfx": "bass",
+        "shot": "overview"
       },
       {
         "say": "Google's NotebookLM answers only from files you add.",
         "visual": "wide",
         "text": "ONLY FROM YOUR FILES",
-        "sfx": "whoosh"
+        "sfx": "whoosh",
+        "shot": "input"
       },
       {
         "say": "Add your PDFs, docs or website links as sources.",
@@ -972,7 +974,8 @@
         "text": "1: ADD YOUR SOURCES",
         "sfx": "pop",
         "tag": "1",
-        "headline": "Add sources"
+        "headline": "Add sources",
+        "shot": "ai"
       },
       {
         "say": "Ask a real question, like you'd ask a colleague.",
@@ -983,7 +986,8 @@
           "app": "NotebookLM",
           "typed": "What does our supplier contract say about late deliveries?",
           "reply": "Late deliveries over 5 days allow a 10% credit (1). You must report it within 48 hours (2)."
-        }
+        },
+        "shot": "panel"
       },
       {
         "say": "Every answer has numbers. Click them to see the source.",
@@ -991,7 +995,8 @@
         "text": "3: CLICK TO CHECK",
         "sfx": "pop",
         "tag": "3",
-        "headline": "Citations"
+        "headline": "Citations",
+        "shot": "split"
       },
       {
         "say": "Searching forty pages, or asking one question?",
@@ -1003,19 +1008,22 @@
           "left": "Ctrl+F through 40 pages",
           "right_label": "ASK",
           "right": "One question, sourced answer"
-        }
+        },
+        "shot": "panel"
       },
       {
         "say": "Only add documents you're allowed to share.",
         "visual": "overlay",
         "text": "ONLY SHAREABLE DOCS",
-        "sfx": "whoosh"
+        "sfx": "whoosh",
+        "shot": "panel"
       },
       {
         "say": "The full NotebookLM tutorial is on our channel now.",
         "visual": "wide",
         "text": "FULL TUTORIAL ON CHANNEL",
-        "sfx": "ding"
+        "sfx": "ding",
+        "shot": "nexo"
       }
     ],
     "comment_keyword": "NOTEBOOK",
@@ -1027,7 +1035,17 @@
       "Google AI",
       "AI for documents",
       "AI research assistant"
-    ]
+    ],
+    "scene": "flow",
+    "flow": {
+      "input": "DOCS",
+      "ai": "NOTEBOOK",
+      "outputs": [
+        "ANSWER",
+        "SOURCE"
+      ],
+      "item": "QUESTION"
+    }
   },
   "words": 2056
 }
