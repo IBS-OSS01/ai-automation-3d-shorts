@@ -98,10 +98,10 @@
   ],
   "scene": "flow",
   "flow": {
-    "input": "COMPLAINT",
+    "input": "ANGRY",
     "ai": "AI",
     "outputs": [
-      "CALM REPLY",
+      "REPLY",
       "YOU"
     ],
     "item": "EMAIL"

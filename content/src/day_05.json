@@ -98,9 +98,9 @@
    "input": "NOTES",
    "ai": "AI",
    "outputs": [
-    "DECISIONS",
+    "DECIDED",
     "ACTIONS",
-    "QUESTIONS"
+    "QUESTION"
    ],
    "item": "NOTE"
   }
@@ -1178,9 +1178,9 @@
     "input": "NOTES",
     "ai": "AI",
     "outputs": [
-     "DECISIONS",
+     "DECIDED",
      "ACTIONS",
-     "QUESTIONS"
+     "QUESTION"
     ],
     "item": "NOTE"
    }

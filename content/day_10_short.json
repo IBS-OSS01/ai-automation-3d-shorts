@@ -108,7 +108,7 @@
     "input": "TASK",
     "ai": "AI",
     "outputs": [
-      "QUESTIONS",
+      "QUESTION",
       "ANSWER"
     ],
     "item": "PROMPT"

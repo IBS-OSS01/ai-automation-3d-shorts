@@ -1173,7 +1173,7 @@
     ],
     "scene": "flow",
     "flow": {
-      "input": "QUESTIONS",
+      "input": "INBOX",
       "ai": "AI AGENT",
       "outputs": [
         "DRAFT",
