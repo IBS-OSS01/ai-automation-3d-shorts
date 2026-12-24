@@ -149,7 +149,7 @@
   "kw": "PICK",
   "offer": "Make / n8n (affiliate once approved) + chooser checklist",
   "short_style": "robot 3D (warehouse thread)",
-  "robot_topic": "Robot Short (topic from the warehouse thread)",
+  "robot_topic": "Robot palletiser stacking mixed cartons (proposal, figures checked first)",
   "fallback": "the AI Short written for this day"
  },
  {
@@ -173,7 +173,7 @@
   "kw": "PAID",
   "offer": "Free: polite reminder email template",
   "short_style": "robot 3D (warehouse thread)",
-  "robot_topic": "Robot Short (topic from the warehouse thread)",
+  "robot_topic": "Robot arm picking single items from a tote (proposal, figures checked first)",
   "fallback": "the AI Short written for this day"
  },
  {
@@ -230,7 +230,7 @@
   "kw": "CHECK",
   "offer": "Free: check-your-answer prompt",
   "short_style": "robot 3D (warehouse thread)",
-  "robot_topic": "Robot Short (topic from the warehouse thread)",
+  "robot_topic": "Automatic truck unloading (proposal, figures checked first)",
   "fallback": "the AI Short written for this day"
  },
  {
@@ -254,7 +254,7 @@
   "kw": "CALM",
   "offer": "Free: calm-reply prompt",
   "short_style": "robot 3D (warehouse thread)",
-  "robot_topic": "Robot Short (topic from the warehouse thread)",
+  "robot_topic": "Tall crane storage (AS/RS) fetching a pallet (proposal, figures checked first)",
   "fallback": "the AI Short written for this day"
  },
  {
@@ -311,7 +311,7 @@
   "kw": "SOP",
   "offer": "Free: SOP prompt",
   "short_style": "robot 3D (warehouse thread)",
-  "robot_topic": "Robot Short (topic from the warehouse thread)",
+  "robot_topic": "Cube storage robots on a grid (proposal, figures checked first)",
   "fallback": "the AI Short written for this day"
  },
  {
@@ -335,7 +335,7 @@
   "kw": "WEEK",
   "offer": "Free: weekly content prompt",
   "short_style": "robot 3D (warehouse thread)",
-  "robot_topic": "Robot Short (topic from the warehouse thread)",
+  "robot_topic": "Drone or robot stock counting (proposal, figures checked first)",
   "fallback": "the AI Short written for this day"
  },
  {
