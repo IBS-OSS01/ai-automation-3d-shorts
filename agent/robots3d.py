@@ -792,9 +792,9 @@ class RobotWorld(H.HubWorld):
         if shot == "aisle":
             return (-19 + 3 * k, CROSS - 5.5, 12.5 - 1.5 * k), (2, CROSS + 1, 6), 34
         if shot == "agvpick":
-            return (LIFT_X - 11.5 + 1.5 * k, 24.5 + 1.5 * k, 4.8), (LIFT_X - 0.4, 32.4, 2.0), 36
+            return (LIFT_X - 11.5 + 1.5 * k, 24.5 + 1.5 * k, 4.8), (LIFT_X - 0.4, 32.4, 2.0), 36 if w else 27
         if shot == "agv":  # drives beside it
-            return (ax - 8.0 + 1.5 * k, ay - 8.5 + 3 * k, 4.0), (ax, ay + 0.2, 2.4), 38
+            return (ax - 8.0 + 1.5 * k, ay - 8.5 + 3 * k, 4.0), (ax, ay + 0.2, 2.4), 38 if w else 28
         if shot == "agvdrop":
             return (8.0 - 1.5 * k, -25 + 1.5 * k, 6.0), (12.4, -13.5, 1.8), 36
         if shot in ("podlift", "carry", "station"):

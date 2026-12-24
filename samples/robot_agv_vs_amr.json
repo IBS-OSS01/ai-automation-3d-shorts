@@ -1,0 +1,106 @@
+{
+  "title": "One box on the floor: AGV vs AMR",
+  "topic": "the difference between an AGV and an AMR",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "robots",
+  "lead_in": 0.3,
+  "comment_keyword": "ROUTE",
+  "beats": [
+    {
+      "say": "One box on the floor stops this robot. The other doesn't care.",
+      "visual": "closeup",
+      "shot": "both",
+      "text": "One box, two robots",
+      "sfx": "bass"
+    },
+    {
+      "say": "This is an AGV. It follows a route that somebody planned.",
+      "visual": "closeup",
+      "shot": "agv",
+      "text": "AGV: planned route",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "It sees the box, stops safely, and waits.",
+      "visual": "closeup",
+      "shot": "stop",
+      "text": "It stops",
+      "sfx": "bass",
+      "at": 3.2
+    },
+    {
+      "say": "And it keeps waiting, until a person moves the box.",
+      "visual": "closeup",
+      "shot": "clear",
+      "text": "A person has to come",
+      "sfx": "pop",
+      "at": 10.0,
+      "rate": 1.3
+    },
+    {
+      "say": "This is an AMR. It checks its map, and drives around.",
+      "visual": "closeup",
+      "shot": "around",
+      "text": "AMR: finds a way",
+      "sfx": "whoosh",
+      "at": 4.5
+    },
+    {
+      "say": "So is the AGV worse? No. It's predictable.",
+      "visual": "closeup",
+      "shot": "agvdrop",
+      "text": "So why use an AGV?",
+      "sfx": "ding"
+    },
+    {
+      "say": "Same heavy pallet, same trip, all day long. That's its job.",
+      "visual": "closeup",
+      "shot": "agvpick",
+      "text": "Same trip, all day",
+      "sfx": "pop"
+    },
+    {
+      "say": "Trips never change? AGV. Trips change every hour? AMR.",
+      "visual": "compare",
+      "shot": "nexo_rack",
+      "text": "Which one fits?",
+      "sfx": "whoosh",
+      "compare": {
+        "left_label": "AGV",
+        "left": "Same trip, clear floor",
+        "right_label": "AMR",
+        "right": "Changing trips, busy floor"
+      }
+    },
+    {
+      "say": "And always ask the seller what it does when something's in the way.",
+      "visual": "closeup",
+      "shot": "go",
+      "text": "Ask this first",
+      "sfx": "bass"
+    },
+    {
+      "say": "Free AGV or AMR checklist below. Comment ROUTE.",
+      "visual": "closeup",
+      "shot": "nexo_field",
+      "text": "Comment ROUTE",
+      "sfx": "ding",
+      "end": true
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "AGV or AMR checklist prompt",
+    "text": "Act as a warehouse automation engineer. Tell me if an AGV or an AMR fits each trip in my building.\nMy trips: (list each one: from, to, metres, trips per hour, load in kg, how often the route changes)\nMy floor: narrowest aisle (metres), what often blocks it, people and forklifts nearby (yes or no), ramps or doors.\n1) Make a table: trip, AGV or AMR, and the reason in one sentence.\n2) For each trip, say what happens when a box blocks the way, and who has to clear it.\n3) Estimate the minutes lost per day: blocks per day x minutes until somebody clears it.\n4) Name the trips where a simple conveyor or a person with a pallet truck is still better.\n5) List 8 questions for the seller. Start with: what exactly does the robot do when something is in the way?\nMark every number you assumed."
+  },
+  "comment_question": "Which one would last longer on your floor?",
+  "description": "AGV or AMR? A 3D test with one box in the way shows the difference. In general, an AGV follows a planned route and waits, and an AMR plans its own way around. Makers don't always use the names the same way. The animation is an original, simplified model and not any maker's product.",
+  "tags": [
+    "AGV vs AMR",
+    "automated guided vehicle",
+    "autonomous mobile robot",
+    "warehouse robots",
+    "warehouse automation",
+    "logistics"
+  ]
+}

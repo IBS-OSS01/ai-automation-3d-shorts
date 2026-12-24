@@ -1,0 +1,92 @@
+{
+  "title": "What a humanoid robot really does at work",
+  "topic": "what a humanoid robot really does in a warehouse today",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "robots",
+  "lead_in": 0.3,
+  "comment_keyword": "TOTE",
+  "beats": [
+    {
+      "say": "This job moved a hundred thousand totes. Here's the part nobody mentions.",
+      "visual": "closeup",
+      "shot": "place",
+      "text": "100,000 totes",
+      "sfx": "bass"
+    },
+    {
+      "say": "A mobile robot brings boxes. A conveyor takes them away.",
+      "visual": "closeup",
+      "shot": "totes",
+      "text": "The gap in between",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "The humanoid does the bit in between. It reaches in, and lifts.",
+      "visual": "closeup",
+      "shot": "grip",
+      "text": "Reach, grip, lift",
+      "sfx": "pop",
+      "at": 0.0,
+      "rate": 0.45
+    },
+    {
+      "say": "It turns, takes a few steps, and keeps its balance.",
+      "visual": "closeup",
+      "shot": "walk",
+      "text": "A few steps",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Then it puts the tote on the belt. Again and again.",
+      "visual": "closeup",
+      "shot": "place",
+      "text": "Down on the belt",
+      "sfx": "ding"
+    },
+    {
+      "say": "But over about seventeen months, that's roughly two hundred a day.",
+      "visual": "overlay",
+      "shot": "totes",
+      "text": "About 200 a day",
+      "sfx": "bass",
+      "at": 9.0
+    },
+    {
+      "say": "And it lifts about twenty kilos. The shuttle beside it carries fifteen hundred.",
+      "visual": "closeup",
+      "shot": "team",
+      "text": "It carries the least",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "So it isn't replacing the warehouse. It's filling one gap.",
+      "visual": "closeup",
+      "shot": "station",
+      "text": "People still pick",
+      "sfx": "pop"
+    },
+    {
+      "say": "Free test for your own jobs below. Comment TOTE.",
+      "visual": "closeup",
+      "shot": "nexo_hum",
+      "text": "Comment TOTE",
+      "sfx": "ding",
+      "end": true
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Humanoid job test prompt",
+    "text": "Act as a warehouse automation engineer. Tell me honestly if a humanoid robot fits any job in my building.\nMy jobs: (list each one: what is lifted, weight in kg, times per hour, distance in metres, how often the job changes)\n1) Score each job from 0 to 5 for: same movement every time, weight under 16 kg, both ends at waist height, few people nearby, expensive to rebuild for a conveyor.\n2) For each job, compare a humanoid, a fixed robot arm, a conveyor and a person. Say which is best today and why.\n3) Work out how many lifts per hour I need, and ask me for the robot's measured rate before you compare.\n4) List what must be true before people can work next to it, and which safety documents to ask for.\n5) Name the one job I should test first, and a 4-week test with a clear pass or fail number.\nDon't guess the robot's speed or price. Say what is unknown."
+  },
+  "comment_question": "Which job would you give a humanoid first?",
+  "description": "What a humanoid robot does in a warehouse today, in 3D: it moves totes from a mobile robot to a conveyor. The 100,000 totes figure was published by the maker of the Digit robot in November 2025. The daily average is our own rough calculation, and the number of robots was not published. The animation is an original, simplified model and not any maker's product.",
+  "tags": [
+    "humanoid robot",
+    "warehouse robots",
+    "humanoid robot warehouse",
+    "warehouse automation",
+    "robotics",
+    "future of work"
+  ]
+}
