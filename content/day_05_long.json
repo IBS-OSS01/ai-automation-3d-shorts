@@ -35,8 +35,9 @@
       "beats": [
         {
           "say": "Every meeting ends with a mess. Today you'll turn it into a plan in five minutes.",
-          "visual": "nexo",
-          "text": "MEETING MESS, FIXED"
+          "visual": "machine",
+          "text": "MEETING MESS, FIXED",
+          "shot": "overview"
         },
         {
           "say": "Here's where we're going. You paste in messy notes or a transcript, and you get back clear decisions, an action table with owners and dates, open questions, and a follow-up email ready to check. This is an example screen of the finished result.",
@@ -109,12 +110,13 @@
       "beats": [
         {
           "say": "First, why do notes fail? It's not laziness. Notes capture what people said, but a plan needs three different things: what was decided, who does what, and by when. Those are usually scattered across the notes, or never said out loud at all.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "WHY NOTES FAIL",
           "callout": {
             "title": "Notes vs plan",
             "body": "Notes record talk. A plan needs decisions, owners and dates, and those are often missing."
-          }
+          },
+          "shot": "ai"
         },
         {
           "say": "Here's what typically goes missing. A task with no owner, so everyone assumes someone else has it. A task with no date, so it drifts. A decision that was half made, so it gets argued again next week.",
@@ -147,9 +149,10 @@
         },
         {
           "say": "And here's the trap most people fall into with AI: they ask for a summary. A summary is just a shorter mess.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "DON'T ASK FOR A SUMMARY",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "follow"
         },
         {
           "say": "Here's the difference on screen. Ask for a summary and you get a neat paragraph that still doesn't tell anyone what to do on Monday. Ask for structure and you get a list people can act on. Same notes, completely different usefulness.",
@@ -214,16 +217,17 @@
         },
         {
           "say": "A quick word on transcripts. Many meeting tools can create one, but only record or transcribe when everyone in the meeting knows and agrees. Check your company's rules, and tell people at the start.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "ASK BEFORE RECORDING",
           "callout": {
             "title": "Consent first",
             "body": "Only record or transcribe when everyone knows and agrees. Say it at the start of the meeting."
-          }
+          },
+          "shot": "split"
         },
         {
           "say": "And if you use a work account, check which AI tools your company allows for meeting content before you start. Many companies have an approved assistant, and using that one keeps you out of trouble.",
-          "visual": "nexo",
+          "visual": "callout",
           "text": "USE APPROVED TOOLS",
           "callout": {
             "title": "At work",
@@ -232,12 +236,9 @@
         },
         {
           "say": "No transcript? No problem. Rough bullet points work fine. The prompt does the heavy lifting.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "ROUGH NOTES ARE FINE",
-          "callout": {
-            "title": "ROUGH NOTES ARE FINE",
-            "body": "No transcript? No problem. Rough bullet points work fine. The prompt does the heavy lifting."
-          }
+          "shot": "ai"
         }
       ]
     },
@@ -246,12 +247,13 @@
       "beats": [
         {
           "say": "Before the prompt, a tiny upgrade to how you take notes makes the output dramatically better. You don't need full sentences. You need one line per topic, with any name and any day that was said, written next to it, even in shorthand.",
-          "visual": "nexo",
+          "visual": "callout",
           "text": "BETTER NOTES, BETTER PLAN",
           "callout": {
             "title": "One line per topic",
             "body": "Write one line per topic, with any name and day that was said. Shorthand is fine."
-          }
+          },
+          "shot": "output"
         },
         {
           "say": "Here's a simple shorthand you can use live. Write D for a decision, A for an action, Q for a question, and an arrow for who owns it. It takes no extra time in the meeting, and the AI reads it perfectly well afterwards.",
@@ -311,9 +313,10 @@
         },
         {
           "say": "Ten seconds of shorthand in the meeting saves you ten minutes of guessing afterwards. Best trade you'll make all week.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "10 SECONDS, 10 MINUTES",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "split"
         }
       ]
     },
@@ -431,12 +434,13 @@
         },
         {
           "say": "Look at how it handles the missing date. Instead of inventing one, the email asks Raj to suggest a date. That's the question mark turning into a polite question, which is exactly how a good manager would write it.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "QUESTIONS, NOT GUESSES",
           "callout": {
             "title": "Gaps become questions",
             "body": "A missing date becomes a polite question in the email, never a made-up deadline."
-          }
+          },
+          "shot": "input"
         },
         {
           "say": "You can also change the tone with one word in the prompt. Formal for clients, friendly for your team, ultra-short for a busy boss. Here's what that one word changes in the opening line of the email.",
@@ -465,8 +469,9 @@
         },
         {
           "say": "Sending this within five minutes of the meeting ending is a superpower. Nobody forgets, and nobody can say they didn't know.",
-          "visual": "nexo",
-          "text": "SEND IT IN 5 MINUTES"
+          "visual": "machine",
+          "text": "SEND IT IN 5 MINUTES",
+          "shot": "output"
         }
       ]
     },
@@ -478,6 +483,7 @@
           "visual": "callout",
           "text": "DON'T SKIP THIS",
           "interrupt": true,
+          "shot": "input",
           "callout": {
             "title": "DON'T SKIP THIS",
             "body": "Now, here's the step almost everyone skips, and it's the one that makes this trustworthy."
@@ -568,9 +574,10 @@
         },
         {
           "say": "Here's a little trick: colour overdue rows red in the sheet. Nobody likes being the red row, and nobody needs to nag.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "MAKE OVERDUE RED",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "follow"
         },
         {
           "say": "Then once a week, paste the open rows into the weekly prompt from the sheet. It lists overdue items by owner and drafts one friendly reminder each. Chasing becomes a two-minute job.",
@@ -579,7 +586,8 @@
           "callout": {
             "title": "The weekly prompt",
             "body": "Paste open actions; get overdue items by owner and one friendly reminder each."
-          }
+          },
+          "shot": "follow"
         }
       ]
     },
@@ -588,8 +596,9 @@
       "beats": [
         {
           "say": "Level three. What if you never had to paste anything at all? Let's automate it.",
-          "visual": "nexo",
-          "text": "LEVEL 3: AUTOMATE"
+          "visual": "machine",
+          "text": "LEVEL 3: AUTOMATE",
+          "shot": "ai"
         },
         {
           "say": "Here's the automation. You drop your notes into one Google Drive folder. Make notices the new file, sends the text to an AI module with our prompt, and emails the action plan back to you to check. You stay the one who sends it to the team.",
@@ -694,17 +703,23 @@
         },
         {
           "say": "If something fails, Make shows each run in the scenario's history, with the step that failed highlighted. The most common cause is a file the scenario can't read, like a scanned image. Typed docs work best.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "IF IT FAILS",
           "callout": {
             "title": "Check the history",
             "body": "Each run shows which step failed. Typed docs work best; scanned images often can't be read."
-          }
+          },
+          "shot": "ai"
         },
         {
           "say": "And keep the review step. The automation drafts, you approve. That's how you keep the trust of your team.",
-          "visual": "nexo",
-          "text": "YOU APPROVE IT"
+          "visual": "callout",
+          "text": "YOU APPROVE IT",
+          "shot": "split",
+          "callout": {
+            "title": "YOU APPROVE IT",
+            "body": "And keep the review step. The automation drafts, you approve. That's how you keep the trust of your team."
+          }
         }
       ]
     },
@@ -713,7 +728,7 @@
       "beats": [
         {
           "say": "The same prompt works for almost every meeting you have, with one small tweak per type. You just add a single line at the top that tells the AI what kind of meeting it was, so it knows what matters most in the output.",
-          "visual": "callout",
+          "visual": "nexo",
           "text": "EVERY MEETING TYPE",
           "callout": {
             "title": "One extra line",
@@ -773,8 +788,9 @@
         },
         {
           "say": "Promises to clients are the actions that cost you most when they slip. Put them on top, every time.",
-          "visual": "nexo",
-          "text": "PROMISES ON TOP"
+          "visual": "machine",
+          "text": "PROMISES ON TOP",
+          "shot": "output"
         }
       ]
     },
@@ -788,7 +804,8 @@
           "callout": {
             "title": "Simple roles",
             "body": "One note-taker, one person runs the prompt, plan out in 5 minutes. Rotate weekly."
-          }
+          },
+          "shot": "split"
         },
         {
           "say": "Here's a simple four-week rollout. Week one, you do it yourself so people see the result. Week two, share the prompt sheet. Week three, rotate the note-taker. Week four, switch on the Make automation for your regular meetings.",
@@ -881,12 +898,13 @@
         },
         {
           "say": "That last one is the habit that changes teams. Open every meeting by reading the open actions from the tracker. It takes two minutes, and it makes the whole system stick.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "START WITH ACTIONS",
           "callout": {
             "title": "The habit that sticks",
             "body": "Open every meeting with last week's open actions. Two minutes, every time."
-          }
+          },
+          "shot": "output"
         }
       ]
     },
@@ -904,8 +922,9 @@
         },
         {
           "say": "Second: what if the AI gets an owner or a date wrong? Fix it before you send anything. That's why the prompt asks it to flag missing owners instead of guessing, and why you always review the follow-up email.",
-          "visual": "nexo",
-          "text": "WRONG OWNER? FIX IT FIRST"
+          "visual": "machine",
+          "text": "WRONG OWNER? FIX IT FIRST",
+          "shot": "input"
         },
         {
           "say": "Third: which AI tool should I use? Any good assistant handles this, such as Gemini, ChatGPT or Claude. Pick the one your company allows for work data, and use the same prompt every time so your notes look consistent.",
@@ -918,8 +937,9 @@
         },
         {
           "say": "Fourth: should I automate it with Make straight away? Only after a couple of weeks of doing it by hand. Once the prompt gives you great results every time, then it's worth automating.",
-          "visual": "nexo",
-          "text": "MANUAL FIRST, THEN MAKE"
+          "visual": "machine",
+          "text": "MANUAL FIRST, THEN MAKE",
+          "shot": "follow"
         },
         {
           "say": "And a final tip: send the follow-up within an hour of the meeting. People remember what they agreed while it's fresh, and a quick, clear email makes you look organised every single time.",
@@ -991,108 +1011,16 @@
       ]
     }
   ],
-  "trailer": {
-    "title": "Turn meeting notes into an action plan",
-    "featured_tool": "Make",
-    "asset": {
-      "kind": "prompt",
-      "title": "Meeting-to-action prompt",
-      "text": "Here are my meeting notes: (paste). Give me: 1) DECISIONS, one line each. 2) ACTIONS as a table: Task (starts with a verb) | Owner | Due date, with \"?\" if not said. 3) OPEN QUESTIONS. 4) A follow-up email under 150 words for me to check. Use only what's in the notes. Never invent owners or dates."
-    },
-    "beats": [
-      {
-        "say": "Every meeting ends in a mess. Here's the fix.",
-        "visual": "closeup",
-        "text": "MEETING MESS? FIXED",
-        "sfx": "bass",
-        "shot": "overview"
-      },
-      {
-        "say": "Notes everywhere, nobody sure who does what by when.",
-        "visual": "wide",
-        "text": "WHO DOES WHAT?",
-        "sfx": "whoosh",
-        "shot": "input"
-      },
-      {
-        "say": "Paste your notes with this prompt. Any AI assistant.",
-        "visual": "demo",
-        "text": "PASTE + PROMPT",
-        "sfx": "click",
-        "demo": {
-          "app": "ChatGPT",
-          "typed": "Here are my meeting notes. Give me decisions, actions with owner and due date, and open questions.",
-          "reply": "ACTIONS: Send quote (Ana, Thu). Book venue (Raj, ?). OPEN: Who approves the budget?"
-        },
-        "shot": "panel"
-      },
-      {
-        "say": "Every task gets an owner and a date, or a question mark.",
-        "visual": "point",
-        "text": "1: OWNER + DATE",
-        "sfx": "pop",
-        "tag": "1",
-        "headline": "No guessing",
-        "shot": "ai"
-      },
-      {
-        "say": "Missing info gets flagged, never invented.",
-        "visual": "compare",
-        "text": "GUESS vs FLAG",
-        "sfx": "whoosh",
-        "compare": {
-          "left_label": "GUESS",
-          "left": "Owner: Raj (guessed)",
-          "right_label": "FLAG",
-          "right": "Owner: ? (not said in meeting)"
-        },
-        "shot": "panel"
-      },
-      {
-        "say": "Then it drafts the follow-up email for you to check.",
-        "visual": "point",
-        "text": "3: FOLLOW-UP DRAFTED",
-        "sfx": "pop",
-        "tag": "3",
-        "headline": "Follow-up email",
-        "shot": "split"
-      },
-      {
-        "say": "Five minutes after the meeting, everyone knows the plan.",
-        "visual": "overlay",
-        "text": "PLAN SENT IN 5 MIN",
-        "sfx": "whoosh",
-        "shot": "panel"
-      },
-      {
-        "say": "The full workflow, plus the automatic version, is on our channel.",
-        "visual": "wide",
-        "text": "FULL VIDEO ON CHANNEL",
-        "sfx": "ding",
-        "shot": "nexo"
-      }
+  "scene": "flow",
+  "flow": {
+    "input": "NOTES",
+    "ai": "AI",
+    "outputs": [
+      "DECIDED",
+      "ACTIONS",
+      "QUESTION"
     ],
-    "comment_keyword": "ACTION",
-    "comment_question": "How many meetings do you have a week?",
-    "description": "Turn messy meeting notes into decisions, an action table and a follow-up email with one AI prompt. Copy it below; the full workflow is on our channel.",
-    "tags": [
-      "meeting notes AI",
-      "AI action items",
-      "meeting minutes ChatGPT",
-      "AI productivity",
-      "follow up email AI"
-    ],
-    "scene": "flow",
-    "flow": {
-      "input": "NOTES",
-      "ai": "AI",
-      "outputs": [
-        "DECIDED",
-        "ACTIONS",
-        "QUESTION"
-      ],
-      "item": "NOTE"
-    }
+    "item": "NOTE"
   },
   "words": 2052
 }

@@ -4,7 +4,7 @@
    "chapter": "The money you're leaving waiting",
    "start_sec": 0.0,
    "end_sec": 4.9,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "INVOICES ON AUTOPILOT",
    "sfx_cue": "whoosh"
   },
@@ -52,7 +52,7 @@
    "chapter": "The three reminder stages",
    "start_sec": 69.9,
    "end_sec": 77.7,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "STAGES BEAT SPAM",
    "sfx_cue": "pop"
   },
@@ -92,7 +92,7 @@
    "chapter": "Step 1: the invoice sheet",
    "start_sec": 126.0,
    "end_sec": 137.1,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "YOUR ONLY JOB: YES",
    "sfx_cue": "none"
   },
@@ -108,7 +108,7 @@
    "chapter": "Step 2: create the Make scenario",
    "start_sec": 150.5,
    "end_sec": 165.5,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "ABOUT THE LINK",
    "sfx_cue": "none"
   },
@@ -148,7 +148,7 @@
    "chapter": "Step 3: the router and filters",
    "start_sec": 218.0,
    "end_sec": 231.4,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "EXACTLY ONCE",
    "sfx_cue": "none"
   },
@@ -180,7 +180,7 @@
    "chapter": "Step 4: the emails",
    "start_sec": 265.3,
    "end_sec": 277.4,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "TURN SILENCE INTO TALK",
    "sfx_cue": "none"
   },
@@ -204,7 +204,7 @@
    "chapter": "Step 5: update the sheet",
    "start_sec": 300.9,
    "end_sec": 307.5,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "YOUR MINI DASHBOARD",
    "sfx_cue": "none"
   },
@@ -236,7 +236,7 @@
    "chapter": "Step 6: test it safely",
    "start_sec": 335.6,
    "end_sec": 347.7,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "IF IT REPEATS",
    "sfx_cue": "none"
   },
@@ -260,7 +260,7 @@
    "chapter": "Step 7: schedule it",
    "start_sec": 372.5,
    "end_sec": 382.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "THEY CHASE THEMSELVES",
    "sfx_cue": "none"
   },
@@ -292,7 +292,7 @@
    "chapter": "Make paying effortless",
    "start_sec": 421.8,
    "end_sec": 426.4,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "REMOVE EVERY STEP",
    "sfx_cue": "pop"
   },
@@ -348,7 +348,7 @@
    "chapter": "Bonus: a weekly cash summary",
    "start_sec": 501.4,
    "end_sec": 509.3,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "KNOW WHERE YOUR MONEY IS",
    "sfx_cue": "none"
   },
@@ -372,7 +372,7 @@
    "chapter": "Keep the human touch",
    "start_sec": 534.7,
    "end_sec": 542.9,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "ROUTINE vs RELATIONSHIPS",
    "sfx_cue": "none"
   },
@@ -396,7 +396,7 @@
    "chapter": "The time and money maths",
    "start_sec": 568.4,
    "end_sec": 578.5,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "PAID SOONER",
    "sfx_cue": "none"
   },
@@ -412,7 +412,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 591.9,
    "end_sec": 602.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "MARK IT PAID SAME DAY",
    "sfx_cue": "none"
   },
@@ -428,7 +428,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 614.7,
    "end_sec": 625.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "LATE? PICK UP THE PHONE",
    "sfx_cue": "none"
   },

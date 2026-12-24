@@ -51,7 +51,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 #### Why meeting notes go wrong
 
 - **[0:50]** [VOICEOVER] First, why do notes fail? It's not laziness. Notes capture what people said, but a plan needs three different things: what was decided, who does what, and by when. Those are usually scattered across the notes, or never said out loud at all.  
-  [VISUAL: CALLOUT: Notes vs plan: Notes record talk. A plan needs decisions, owners and dates, and those are often missing.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] WHY NOTES FAIL
 - **[1:04]** [VOICEOVER] Here's what typically goes missing. A task with no owner, so everyone assumes someone else has it. A task with no date, so it drifts. A decision that was half made, so it gets argued again next week.  
   [VISUAL: TABLE: Missing | What happens / Owner | Everyone assumes someone else; Due date | It drifts for weeks; Clear decision | Re-argued next meeting; Open question | Nobody follows up]  
@@ -72,19 +72,19 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: TABLE: Item | Options / AI assistant | ChatGPT, Gemini or Claude; Notes | Typed, pasted or transcript; For automation | A Make account; Storage | A Google Drive folder]  
   [ON-SCREEN TEXT] WHAT YOU NEED
 - **[2:00]** [VOICEOVER] A quick word on transcripts. Many meeting tools can create one, but only record or transcribe when everyone in the meeting knows and agrees. Check your company's rules, and tell people at the start.  
-  [VISUAL: CALLOUT: Consent first: Only record or transcribe when everyone knows and agrees. Say it at the start of the meeting.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] ASK BEFORE RECORDING
 - **[2:11]** [VOICEOVER] And if you use a work account, check which AI tools your company allows for meeting content before you start. Many companies have an approved assistant, and using that one keeps you out of trouble.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: At work: Check which AI tools your company allows for meeting content, and use the approved one.]  
   [ON-SCREEN TEXT] USE APPROVED TOOLS
 - **[2:23]** [VOICEOVER] No transcript? No problem. Rough bullet points work fine. The prompt does the heavy lifting.  
-  [VISUAL: CALLOUT: ROUGH NOTES ARE FINE: No transcript? No problem. Rough bullet points work fine. The prompt does the heavy lifting.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] ROUGH NOTES ARE FINE
 
 #### Take notes the AI can use
 
 - **[2:28]** [VOICEOVER] Before the prompt, a tiny upgrade to how you take notes makes the output dramatically better. You don't need full sentences. You need one line per topic, with any name and any day that was said, written next to it, even in shorthand.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: One line per topic: Write one line per topic, with any name and day that was said. Shorthand is fine.]  
   [ON-SCREEN TEXT] BETTER NOTES, BETTER PLAN
 - **[2:43]** [VOICEOVER] Here's a simple shorthand you can use live. Write D for a decision, A for an action, Q for a question, and an arrow for who owns it. It takes no extra time in the meeting, and the AI reads it perfectly well afterwards.  
   [VISUAL: TABLE: Write | Means | Example / D: | Decision | D: launch in March; A: | Action | A: venue quote -> Ana Thu; Q: | Open question | Q: budget owner?; ! | Risk | ! Sam away next week]  
@@ -117,7 +117,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: SCREEN DEMO (Gmail): output Subject: Tuesday planning: decisions and next steps; output Hi all, thanks for today. We agreed to plan the launch for March. Ana: venue quote by Thursday. Raj: flyer draft, can you suggest a date?]  
   [ON-SCREEN TEXT] THE FOLLOW-UP EMAIL
 - **[4:18]** [VOICEOVER] Look at how it handles the missing date. Instead of inventing one, the email asks Raj to suggest a date. That's the question mark turning into a polite question, which is exactly how a good manager would write it.  
-  [VISUAL: CALLOUT: Gaps become questions: A missing date becomes a polite question in the email, never a made-up deadline.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] QUESTIONS, NOT GUESSES
 - **[4:31]** [VOICEOVER] You can also change the tone with one word in the prompt. Formal for clients, friendly for your team, ultra-short for a busy boss. Here's what that one word changes in the opening line of the email.  
   [VISUAL: TABLE: Tone word | Opening line / Formal | Thank you for your time today.; Friendly | Thanks all, great session!; Ultra-short | Decisions and actions below.]  
@@ -177,16 +177,16 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: TABLE: Check | Pass if / Question marks kept | Missing info flagged; Nothing invented | Matches the notes; Short email | Readable on a phone]  
   [ON-SCREEN TEXT] 3 CHECKS
 - **[7:26]** [VOICEOVER] If something fails, Make shows each run in the scenario's history, with the step that failed highlighted. The most common cause is a file the scenario can't read, like a scanned image. Typed docs work best.  
-  [VISUAL: CALLOUT: Check the history: Each run shows which step failed. Typed docs work best; scanned images often can't be read.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] IF IT FAILS
 - **[7:38]** [VOICEOVER] And keep the review step. The automation drafts, you approve. That's how you keep the trust of your team.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: YOU APPROVE IT: And keep the review step. The automation drafts, you approve. That's how you keep the trust of your team.]  
   [ON-SCREEN TEXT] YOU APPROVE IT
 
 #### One prompt, every kind of meeting
 
 - **[7:45]** [VOICEOVER] The same prompt works for almost every meeting you have, with one small tweak per type. You just add a single line at the top that tells the AI what kind of meeting it was, so it knows what matters most in the output.  
-  [VISUAL: CALLOUT: One extra line: Add one line at the top saying what kind of meeting it was. The rest of the prompt stays the same.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] EVERY MEETING TYPE
 - **[7:59]** [VOICEOVER] Here are the tweaks I'd use. For a client call, add: highlight anything we promised the client. For a one-to-one, add: keep it private and list support the person asked for. For a daily stand-up, add: only list blockers and today's actions.  
   [VISUAL: TABLE: Meeting | Add this line / Client call | Highlight anything we promised the client; One-to-one | List support they asked for; Stand-up | Only blockers and today's actions; Planning | Group actions by week]  
@@ -320,7 +320,7 @@ Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may
 How many meetings a week do you sit through? I'll do a video on the busiest answer's setup.
 ```
 
-## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 29 s, 83 words)
+## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 30 s, 85 words)
 
 **Title:** Turn meeting notes into an action plan  
 **Comment keyword:** ACTION  
@@ -330,15 +330,15 @@ How many meetings a week do you sit through? I'll do a video on the busiest answ
 
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
 |---|---|---|---|---|
-| 0-3s | Every meeting ends in a mess. Here's the fix. | nexo_closeup, zoom 1.0x to 1.12x | MEETING MESS? FIXED | bass |
-| 3-6s | Notes everywhere, nobody sure who does what by when. | nexo_wide, zoom 1.12x to 1.0x | WHO DOES WHAT? | whoosh |
-| 6-10s | Paste your notes with this prompt. Any AI assistant. | screen_mockup: types "Here are my meeting notes. Give me decisions, actions with owner and due date, and open questions.", reply "ACTIONS: Send quote (Ana, Thu). Book venue (Raj, ?). OPEN: Who approves the budget?", zoom 1.0x to 1.12x | PASTE + PROMPT | click |
+| 0-4s | This messy meeting note hides four tasks and one missing owner. | nexo_closeup, zoom 1.0x to 1.12x | 4 TASKS, 1 MISSING OWNER | bass |
+| 4-7s | Notes everywhere, nobody sure who does what by when. | nexo_wide, zoom 1.12x to 1.0x | WHO DOES WHAT? | whoosh |
+| 7-10s | Paste your notes with this prompt. Any AI assistant. | screen_mockup: types "Here are my meeting notes. Give me decisions, actions with owner and due date, and open questions.", reply "ACTIONS: Send quote (Ana, Thu). Book venue (Raj, ?). OPEN: Who approves the budget?", zoom 1.0x to 1.12x | PASTE + PROMPT | click |
 | 10-14s | Every task gets an owner and a date, or a question mark. | numbered_point, zoom 1.12x to 1.0x | 1: OWNER + DATE | pop |
 | 14-16s | Missing info gets flagged, never invented. | side_by_side: GUESS "Owner: Raj (guessed)" vs FLAG "Owner: ? (not said in meeting)", zoom 1.0x to 1.12x | GUESS vs FLAG | whoosh |
-| 16-19s | Then it drafts the follow-up email for you to check. | numbered_point, zoom 1.12x to 1.0x | 3: FOLLOW-UP DRAFTED | pop |
-| 19-22s | Five minutes after the meeting, everyone knows the plan. | text_overlay, zoom 1.0x to 1.12x | PLAN SENT IN 5 MIN | whoosh |
-| 22-26s | The full workflow, plus the automatic version, is on our channel. | nexo_wide, zoom 1.12x to 1.0x | FULL VIDEO ON CHANNEL | ding |
-| 26-29s | Prompt's in the description. Comment ACTION for more. | comment_keyword_card, zoom 1.0x to 1.12x | COMMENT "ACTION" | ding |
+| 16-20s | Then it drafts the follow-up email for you to check. | numbered_point, zoom 1.12x to 1.0x | 3: FOLLOW-UP DRAFTED | pop |
+| 20-23s | Five minutes after the meeting, everyone knows the plan. | text_overlay, zoom 1.0x to 1.12x | PLAN SENT IN 5 MIN | whoosh |
+| 23-27s | The full workflow, plus the automatic version, is on our channel. | nexo_wide, zoom 1.12x to 1.0x | FULL VIDEO ON CHANNEL | ding |
+| 27-30s | Prompt's in the description. Comment ACTION for more. | comment_keyword_card, zoom 1.0x to 1.12x | COMMENT "ACTION" | ding |
 
 **Copy-paste asset (Meeting-to-action prompt):**
 
@@ -380,7 +380,7 @@ How many meetings do you have a week?
 **Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
-Every meeting ends in a mess. Here's the fix.
+This messy meeting note hides four tasks and one missing owner.
 
 Comment ACTION and I'll DM you the meeting-to-action prompt. Or copy it right here:
 

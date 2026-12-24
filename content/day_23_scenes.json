@@ -4,7 +4,7 @@
    "chapter": "Your inbox, already drafted",
    "start_sec": 0.0,
    "end_sec": 5.3,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "INBOX, PRE-DRAFTED",
    "sfx_cue": "whoosh"
   },
@@ -20,7 +20,7 @@
    "chapter": "Your inbox, already drafted",
    "start_sec": 17.3,
    "end_sec": 30.4,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "THE GOLDEN RULE",
    "sfx_cue": "none"
   },
@@ -52,7 +52,7 @@
    "chapter": "Why drafts beat auto-replies",
    "start_sec": 65.6,
    "end_sec": 74.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "KEEP THE HUMAN",
    "sfx_cue": "pop"
   },
@@ -84,7 +84,7 @@
    "chapter": "What you need",
    "start_sec": 109.7,
    "end_sec": 121.5,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "YOUR FAQ",
    "sfx_cue": "none"
   },
@@ -124,7 +124,7 @@
    "chapter": "Step 1: a label for customer emails",
    "start_sec": 165.2,
    "end_sec": 170.8,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "DRAW THE LINE FIRST",
    "sfx_cue": "pop"
   },
@@ -140,7 +140,7 @@
    "chapter": "Step 2: watch the emails in Make",
    "start_sec": 182.3,
    "end_sec": 195.0,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "PERMISSIONS",
    "sfx_cue": "none"
   },
@@ -156,7 +156,7 @@
    "chapter": "Step 2: watch the emails in Make",
    "start_sec": 206.1,
    "end_sec": 215.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "GOOD DATA, EASY STEPS",
    "sfx_cue": "none"
   },
@@ -212,7 +212,7 @@
    "chapter": "Step 4: the router",
    "start_sec": 284.1,
    "end_sec": 293.0,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "DEFINE URGENT",
    "sfx_cue": "pop"
   },
@@ -236,7 +236,7 @@
    "chapter": "Step 5: save the draft",
    "start_sec": 316.5,
    "end_sec": 328.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "DRAFT, NOT SEND",
    "sfx_cue": "none"
   },
@@ -260,7 +260,7 @@
    "chapter": "Step 6: the urgent alert",
    "start_sec": 353.0,
    "end_sec": 359.3,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "MAKE URGENT FEEL URGENT",
    "sfx_cue": "none"
   },
@@ -284,7 +284,7 @@
    "chapter": "Test it with five fake emails",
    "start_sec": 382.1,
    "end_sec": 388.0,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "TEST FIRST",
    "sfx_cue": "whoosh"
   },
@@ -308,7 +308,7 @@
    "chapter": "Test it with five fake emails",
    "start_sec": 409.3,
    "end_sec": 419.7,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "FIX WHAT'S WRONG",
    "sfx_cue": "none"
   },
@@ -340,7 +340,7 @@
    "chapter": "Schedule it and go live",
    "start_sec": 452.7,
    "end_sec": 462.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "CHECK, DON'T WRITE",
    "sfx_cue": "none"
   },
@@ -364,7 +364,7 @@
    "chapter": "Your new inbox routine",
    "start_sec": 487.9,
    "end_sec": 495.8,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "ANSWERS SOONER",
    "sfx_cue": "none"
   },
@@ -404,7 +404,7 @@
    "chapter": "Make the drafts better every week",
    "start_sec": 543.1,
    "end_sec": 552.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "TEN MINUTES A WEEK",
    "sfx_cue": "pop"
   },
@@ -428,7 +428,7 @@
    "chapter": "Keep it safe and accurate",
    "start_sec": 578.4,
    "end_sec": 586.9,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "FASTER AND KINDER",
    "sfx_cue": "none"
   },
@@ -444,7 +444,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 599.9,
    "end_sec": 611.4,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "WRONG DRAFT? FIX THE FAQ",
    "sfx_cue": "none"
   },
@@ -460,7 +460,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 622.2,
    "end_sec": 632.0,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "COMPLAINTS: YOU REPLY",
    "sfx_cue": "none"
   },

@@ -40,8 +40,9 @@
       "beats": [
         {
           "say": "Three AI assistants, each built for different work. Let's find yours.",
-          "visual": "nexo",
-          "text": "WHICH ONE FOR YOU?"
+          "visual": "machine",
+          "text": "WHICH ONE FOR YOU?",
+          "shot": "overview"
         },
         {
           "say": "ChatGPT, Gemini and Claude can all write emails, summarise documents, analyse data and answer questions. For simple tasks, any of them will do a good job. The real differences are in what they connect to, how they organise your work, and how they feel to use every day.",
@@ -50,7 +51,8 @@
           "callout": {
             "title": "Where they differ",
             "body": "All three write, summarise and analyse. They differ in connections, organisation and feel."
-          }
+          },
+          "shot": "output"
         },
         {
           "say": "How I compared them: using each company's own feature and pricing pages as of this video, plus a test you can run yourself. No invented benchmark scores. These tools update constantly, so check the official pages linked in the description before you pay.",
@@ -109,9 +111,10 @@
         },
         {
           "say": "But that's a generalisation, and your work isn't general. So let's go job by job.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "NOW JOB BY JOB",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "follow"
         },
         {
           "say": "One thing they all share: on free plans you get limited use of the best models, and paid plans give you more. Work and business plans add admin controls and different data settings, which matters if you handle customer information.",
@@ -120,7 +123,8 @@
           "callout": {
             "title": "All three",
             "body": "Free plans are limited, paid plans give more, business plans add admin and data controls."
-          }
+          },
+          "shot": "input"
         }
       ]
     },
@@ -181,8 +185,9 @@
         },
         {
           "say": "Whatever you use, remove customer names before pasting. The draft is just as good without them, and you put the name back in yourself when you send it.",
-          "visual": "nexo",
-          "text": "REMOVE NAMES FIRST"
+          "visual": "machine",
+          "text": "REMOVE NAMES FIRST",
+          "shot": "ai"
         }
       ]
     },
@@ -196,7 +201,8 @@
           "callout": {
             "title": "Side-by-side editing",
             "body": "ChatGPT canvas, Claude's side panel, Gemini inside Google Docs (supported plans)."
-          }
+          },
+          "shot": "follow"
         },
         {
           "say": "Here's the test prompt from the sheet: turn these notes into a one-page proposal with headings. Run it in each one. Look at the structure, the tone, and whether it added anything you didn't say.",
@@ -243,9 +249,10 @@
         },
         {
           "say": "The best document assistant is often the one that lives where your documents already live. Every copy and paste you skip is time back and one less chance to make a mistake.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "WORK WHERE YOUR DOCS LIVE",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "split"
         }
       ]
     },
@@ -281,9 +288,10 @@
         },
         {
           "say": "Here's the rule with numbers: always check them. AI can misread a column or round something oddly. Verify before you put it in a report.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "ALWAYS CHECK NUMBERS",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "output"
         },
         {
           "say": "Here's what asking for the working looks like. You ask how it got the thirty-two percent, and it shows the two cells and the calculation. Now checking takes five seconds instead of five minutes.",
@@ -305,12 +313,13 @@
         },
         {
           "say": "For serious spreadsheet work, the winner is the one whose numbers you can verify fastest. Ask it to show the exact cells or the calculation it used. Then you can check it in seconds.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "ASK FOR THE WORKING",
           "callout": {
             "title": "Verify fast",
             "body": "Ask it to show the cells or calculation it used, so you can check in seconds."
-          }
+          },
+          "shot": "ai"
         }
       ]
     },
@@ -319,7 +328,7 @@
       "beats": [
         {
           "say": "Job four: long documents. Contracts, reports, manuals, the forty-page PDF nobody wants to read. All three can take uploaded files, and how much they can read at once depends on the model and your plan, so check each help page for file limits.",
-          "visual": "nexo",
+          "visual": "callout",
           "text": "JOB 4: LONG PDFs",
           "callout": {
             "title": "Upload and ask",
@@ -346,17 +355,23 @@
         },
         {
           "say": "For contracts and anything legal, use the summary to know what to look at, then read those parts yourself or ask a professional. An AI summary is a map, not a lawyer.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "A MAP, NOT A LAWYER",
           "callout": {
             "title": "Contracts",
             "body": "Use AI to find what matters, then read it yourself or ask a professional."
-          }
+          },
+          "shot": "split"
         },
         {
           "say": "And remember, Google's NotebookLM is another free option built just for asking questions about your documents, with answers that point to the exact passage. I'll cover it next week.",
-          "visual": "nexo",
-          "text": "NOTEBOOKLM: NEXT WEEK"
+          "visual": "callout",
+          "text": "NOTEBOOKLM: NEXT WEEK",
+          "shot": "input",
+          "callout": {
+            "title": "NOTEBOOKLM: NEXT WEEK",
+            "body": "And remember, Google's NotebookLM is another free option built just for asking questions about your documents, with answers that point to the exact passage. I'l"
+          }
         }
       ]
     },
@@ -365,7 +380,7 @@
       "beats": [
         {
           "say": "Job five: research. All three can search the web and give answers with sources, and each has a deeper research mode that reads many pages and writes a report. Names and limits differ by plan, so check the feature pages.",
-          "visual": "callout",
+          "visual": "nexo",
           "text": "JOB 5: RESEARCH",
           "callout": {
             "title": "Web + deep research",
@@ -417,9 +432,10 @@
         },
         {
           "say": "For anything legal, medical or financial, treat AI research as a starting point, and check with the official source or a professional.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "STARTING POINT ONLY",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "follow"
         }
       ]
     },
@@ -540,8 +556,9 @@
         },
         {
           "say": "I've made full tutorials on Gems and Claude Projects. They're on our channel if you want to set one up today.",
-          "visual": "nexo",
-          "text": "TUTORIALS ON CHANNEL"
+          "visual": "machine",
+          "text": "TUTORIALS ON CHANNEL",
+          "shot": "ai"
         }
       ]
     },
@@ -588,9 +605,10 @@
         },
         {
           "say": "My full video on five AI privacy mistakes covers this in detail. Worth ten minutes before you put work data into any of them.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "SEE THE PRIVACY VIDEO",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "split"
         }
       ]
     },
@@ -637,9 +655,10 @@
         },
         {
           "say": "AI makes you faster. It doesn't make you responsible for less. Keep that in mind, and any of these three will serve you well.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "FASTER, STILL RESPONSIBLE",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "output"
         },
         {
           "say": "If you lead a team, write that rule down and share it. It takes two minutes, and it stops the most common and most embarrassing AI mistakes at work before they happen.",
@@ -719,8 +738,9 @@
         },
         {
           "say": "Your sixth prompt, the task you do most, counts double. That's the one you'll do a hundred times this year, so it matters far more than any clever demo you'll ever see online.",
-          "visual": "nexo",
-          "text": "YOUR TASK COUNTS DOUBLE"
+          "visual": "machine",
+          "text": "YOUR TASK COUNTS DOUBLE",
+          "shot": "input"
         }
       ]
     },
@@ -772,8 +792,9 @@
         },
         {
           "say": "The best assistant is the one you actually open every morning. Pick it, learn its shortcuts, and use it for a month before you judge it.",
-          "visual": "nexo",
-          "text": "THE ONE YOU OPEN"
+          "visual": "machine",
+          "text": "THE ONE YOU OPEN",
+          "shot": "follow"
         }
       ]
     },
@@ -791,8 +812,9 @@
         },
         {
           "say": "Second: which is most accurate? All three can make mistakes, and results change with every update. For facts, numbers and anything you'll send, always check the answer yourself.",
-          "visual": "nexo",
-          "text": "ALL CAN MAKE MISTAKES"
+          "visual": "machine",
+          "text": "ALL CAN MAKE MISTAKES",
+          "shot": "ai"
         },
         {
           "say": "Third: what about work data? Check which assistant your company approves, and whether there's a business version with stronger data controls. That decision often matters more than which one writes best.",
@@ -805,8 +827,9 @@
         },
         {
           "say": "Fourth: do I need to learn special prompts for each? Not really. Clear instructions, your context and an example work well in all three. The test sheet uses the same prompts on purpose.",
-          "visual": "nexo",
-          "text": "SAME PROMPTS WORK"
+          "visual": "machine",
+          "text": "SAME PROMPTS WORK",
+          "shot": "split"
         },
         {
           "say": "And my honest tip: run the test sheet again every few months. These tools update often, and the one that suits you best today might not be the best fit next year. Keep your notes from each round in the sheet, so you can see how the answers changed over time and spot which assistant improved most on the tasks you care about. If one is clearly ahead on your most common task, that's your daily driver.",
@@ -871,103 +894,16 @@
       ]
     }
   ],
-  "trailer": {
-    "title": "ChatGPT, Gemini or Claude for office work?",
-    "featured_tool": "ChatGPT",
-    "asset": {
-      "kind": "workflow",
-      "title": "Same-prompt test sheet",
-      "text": "Run the same 5 prompts in ChatGPT, Gemini and Claude:\n1) Reply to a customer email\n2) Turn notes into a 1-page proposal\n3) Find 3 changes in a sample spreadsheet\n4) Summarise a 10-page PDF in 5 bullets\n5) Your most common weekly task\nScore accuracy, tone, format and speed 1-5. Note which apps it connects to."
-    },
-    "beats": [
-      {
-        "say": "Three AI assistants. Each is built around different work.",
-        "visual": "closeup",
-        "text": "3 AIs, DIFFERENT STRENGTHS",
-        "sfx": "bass",
-        "shot": "overview"
-      },
-      {
-        "say": "ChatGPT, Gemini and Claude all write, summarise and analyse.",
-        "visual": "wide",
-        "text": "SAME BASICS",
-        "sfx": "whoosh",
-        "shot": "input"
-      },
-      {
-        "say": "Live in Google Workspace? Gemini is built into it.",
-        "visual": "point",
-        "text": "1: GOOGLE? GEMINI",
-        "sfx": "pop",
-        "tag": "1",
-        "headline": "Google users",
-        "shot": "ai"
-      },
-      {
-        "say": "Want projects, custom GPTs and lots of add-ons? ChatGPT.",
-        "visual": "overlay",
-        "text": "2: ADD-ONS: CHATGPT",
-        "sfx": "whoosh",
-        "shot": "panel"
-      },
-      {
-        "say": "Long documents and careful writing? Many pick Claude.",
-        "visual": "point",
-        "text": "3: LONG DOCS: CLAUDE",
-        "sfx": "pop",
-        "tag": "3",
-        "headline": "Long docs",
-        "shot": "split"
-      },
-      {
-        "say": "Don't trust rankings. Run the same prompt in all three.",
-        "visual": "compare",
-        "text": "RANKINGS vs YOUR TEST",
-        "sfx": "whoosh",
-        "compare": {
-          "left_label": "RANKINGS",
-          "left": "Someone's top-10 list",
-          "right_label": "YOUR TEST",
-          "right": "Your 5 real tasks, scored by you"
-        },
-        "shot": "panel"
-      },
-      {
-        "say": "The free test sheet gives you five ready prompts.",
-        "visual": "wide",
-        "text": "5 READY TEST PROMPTS",
-        "sfx": "whoosh",
-        "shot": "output"
-      },
-      {
-        "say": "The full comparison, task by task, is on our channel.",
-        "visual": "closeup",
-        "text": "FULL COMPARISON ON CHANNEL",
-        "sfx": "ding",
-        "shot": "follow"
-      }
+  "scene": "flow",
+  "flow": {
+    "input": "TASKS",
+    "ai": "TEST",
+    "outputs": [
+      "CHATGPT",
+      "GEMINI",
+      "CLAUDE"
     ],
-    "comment_keyword": "OFFICE",
-    "comment_question": "Which AI assistant do you use most at work?",
-    "description": "ChatGPT vs Gemini vs Claude for everyday office work, compared on documented features, plus a same-prompt test sheet so you can decide with your own tasks.",
-    "tags": [
-      "ChatGPT vs Gemini",
-      "ChatGPT vs Claude",
-      "Gemini vs Claude",
-      "best AI assistant",
-      "AI for office work"
-    ],
-    "scene": "flow",
-    "flow": {
-      "input": "TASKS",
-      "ai": "TEST",
-      "outputs": [
-        "CHATGPT",
-        "GEMINI",
-        "CLAUDE"
-      ],
-      "item": "TASK"
-    }
+    "item": "TASK"
   },
   "words": 2055
 }

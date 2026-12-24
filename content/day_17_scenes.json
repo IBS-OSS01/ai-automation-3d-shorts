@@ -3,139 +3,111 @@
   {
    "beat": 1,
    "start_sec": 0.0,
-   "end_sec": 3.2,
+   "end_sec": 3.8,
    "camera_zoom": [
     1.0,
     1.12
    ],
    "overlay_type": "nexo_closeup",
-   "on_screen_text": "1 POST = 5 POSTS",
+   "on_screen_text": "6 SECONDS TO IMPRESS",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/bass.wav"
   },
   {
    "beat": 2,
-   "start_sec": 3.2,
-   "end_sec": 6.3,
+   "start_sec": 3.8,
+   "end_sec": 8.3,
    "camera_zoom": [
     1.12,
     1.0
    ],
    "overlay_type": "nexo_wide",
-   "on_screen_text": "THINK ONCE, POST 5X",
+   "on_screen_text": "ONE RESUME, EVERY JOB?",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFFFFF",
    "sfx_file": "sfx/whoosh.wav"
   },
   {
    "beat": 3,
-   "start_sec": 6.3,
-   "end_sec": 8.5,
+   "start_sec": 8.3,
+   "end_sec": 12.8,
    "camera_zoom": [
     1.0,
     1.12
    ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "1: JOB AD + RESUME",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 4,
+   "start_sec": 12.8,
+   "end_sec": 16.2,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
    "overlay_type": "screen_mockup",
-   "on_screen_text": "PASTE + PROMPT",
+   "on_screen_text": "2: FIND THE KEYWORDS",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFFFFF",
    "sfx_file": "sfx/click.wav"
   },
   {
-   "beat": 4,
-   "start_sec": 8.5,
-   "end_sec": 11.4,
-   "camera_zoom": [
-    1.12,
-    1.0
-   ],
-   "overlay_type": "numbered_point",
-   "on_screen_text": "1: EACH PLATFORM'S STYLE",
-   "bg_hex": "#0B0F19",
-   "text_hex": "#FFD60A",
-   "sfx_file": "sfx/pop.wav"
-  },
-  {
    "beat": 5,
-   "start_sec": 11.4,
-   "end_sec": 13.9,
+   "start_sec": 16.2,
+   "end_sec": 20.4,
    "camera_zoom": [
     1.0,
     1.12
    ],
-   "overlay_type": "side_by_side",
-   "on_screen_text": "SAME vs NATIVE",
+   "overlay_type": "numbered_point",
+   "on_screen_text": "3: ONLY REAL EXPERIENCE",
    "bg_hex": "#0B0F19",
-   "text_hex": "#FFFFFF",
-   "sfx_file": "sfx/whoosh.wav"
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
   },
   {
    "beat": 6,
-   "start_sec": 13.9,
-   "end_sec": 16.7,
+   "start_sec": 20.4,
+   "end_sec": 22.3,
    "camera_zoom": [
     1.12,
     1.0
    ],
+   "overlay_type": "side_by_side",
+   "on_screen_text": "SAME JOB, BETTER WORDS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 7,
+   "start_sec": 22.3,
+   "end_sec": 26.7,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
    "overlay_type": "numbered_point",
-   "on_screen_text": "2: ONLY YOUR IDEAS",
+   "on_screen_text": "4: KNOW YOUR GAPS",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/pop.wav"
   },
   {
-   "beat": 7,
-   "start_sec": 16.7,
-   "end_sec": 19.9,
-   "camera_zoom": [
-    1.0,
-    1.12
-   ],
-   "overlay_type": "text_overlay",
-   "on_screen_text": "3: KEEP YOUR TONE",
-   "bg_hex": "#0B0F19",
-   "text_hex": "#FFFFFF",
-   "sfx_file": "sfx/whoosh.wav"
-  },
-  {
    "beat": 8,
-   "start_sec": 19.9,
-   "end_sec": 23.4,
-   "camera_zoom": [
-    1.12,
-    1.0
-   ],
-   "overlay_type": "nexo_wide",
-   "on_screen_text": "A WEEK FROM ONE POST",
-   "bg_hex": "#0B0F19",
-   "text_hex": "#FFFFFF",
-   "sfx_file": "sfx/whoosh.wav"
-  },
-  {
-   "beat": 9,
-   "start_sec": 23.4,
-   "end_sec": 25.3,
-   "camera_zoom": [
-    1.0,
-    1.12
-   ],
-   "overlay_type": "nexo_closeup",
-   "on_screen_text": "WRITE ONCE. POST ALL WEEK.",
-   "bg_hex": "#0B0F19",
-   "text_hex": "#FFFFFF",
-   "sfx_file": "sfx/ding.wav"
-  },
-  {
-   "beat": 10,
-   "start_sec": 25.3,
-   "end_sec": 28.1,
+   "start_sec": 26.7,
+   "end_sec": 29.6,
    "camera_zoom": [
     1.12,
     1.0
    ],
    "overlay_type": "comment_keyword_card",
-   "on_screen_text": "COMMENT \"REPURPOSE\"",
+   "on_screen_text": "COMMENT \"RESUME\"",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/ding.wav"

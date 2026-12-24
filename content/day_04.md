@@ -1,39 +1,41 @@
 # Day 4: Sun 2026-12-27
 
-## Daily 9:16 vertical video (about 32 s, 90 words)
+## Daily 9:16 vertical video (about 31 s, 89 words)
 
-**Title:** Plan your 2027 with one AI prompt  
+**Title:** Make AI predict why your 2027 goal fails  
 **Comment keyword:** GOALS  
-**Featured tool:** ChatGPT
+**Featured tool:** -
 
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
 |---|---|---|---|---|
-| 0-3s | One prompt turns vague goals into a weekly plan. | nexo_closeup, zoom 1.0x to 1.12x | GOALS INTO A PLAN | bass |
-| 3-6s | Most New Year goals fail. They're wishes, not plans. | nexo_wide, zoom 1.12x to 1.0x | WISHES, NOT PLANS | whoosh |
-| 6-10s | Here's the difference between a wish and a plan. | side_by_side: WISH "Get fit in 2027" vs PLAN "Run 5 km by June. Week 1: three 20-minute walks.", zoom 1.0x to 1.12x | WISH vs PLAN | whoosh |
-| 10-13s | Tell AI your goal and your real weekly hours. | screen_mockup: types "My goal for 2027: start a side business. I have 5 hours a week. Ask me 3 questions first.", reply "Great goal! 1) What skill would you sell? 2) Online or local? 3) What does success look like by June?", zoom 1.12x to 1.0x | GOAL + REAL HOURS | click |
-| 13-16s | It asks you questions first. Better plan, less guessing. | numbered_point, zoom 1.0x to 1.12x | 1: IT ASKS FIRST | pop |
-| 16-19s | Then you get milestones and four small weekly actions. | text_overlay, zoom 1.12x to 1.0x | MILESTONES + ACTIONS | whoosh |
-| 19-22s | Plus the reason you'd quit, and a fix for it. | numbered_point, zoom 1.0x to 1.12x | 3: PLAN FOR QUITTING | pop |
-| 22-26s | Put the four weekly actions straight into your calendar. | nexo_closeup, zoom 1.12x to 1.0x | BOOK THEM IN | click |
-| 26-29s | Copy it tonight. Start the first action on Monday. | nexo_wide, zoom 1.0x to 1.12x | START MONDAY | ding |
-| 29-32s | Prompt's in the description. Comment GOALS for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "GOALS" | ding |
+| 0-4s | Don't ask AI how to reach your goal. Ask why you'll fail. | nexo_closeup, zoom 1.0x to 1.12x | ASK WHY YOU'LL FAIL | bass |
+| 4-9s | Project teams call this a pre-mortem. Almost nobody uses it on their own goals. | nexo_wide, zoom 1.12x to 1.0x | THE PRE-MORTEM | whoosh |
+| 9-14s | Tell it it's next December, and you failed. Ask for the five likeliest reasons. | screen_mockup: types "It's December 2027 and I failed to run a 10K. Why?", reply "1) You trained only on weekends. 2) No plan for rainy weeks...", zoom 1.0x to 1.12x | IMAGINE YOU FAILED | click |
+| 14-18s | For each reason, you get the warning sign you'd notice in month one. | numbered_point, zoom 1.12x to 1.0x | 1: SPOT IT EARLY | pop |
+| 18-22s | And one small change that stops it before it starts. | nexo_closeup, zoom 1.0x to 1.12x | 2: FIX IT NOW | pop |
+| 22-25s | A normal goal versus a goal that survived the pre-mortem. | side_by_side: WISH "Run a 10K this year" vs PLAN "Run 3 x 20 min a week, indoors if it rains", zoom 1.12x to 1.0x | BEFORE vs AFTER | whoosh |
+| 25-28s | Two minutes now saves you quitting in February. | nexo_wide, zoom 1.0x to 1.12x | DON'T QUIT IN FEBRUARY | whoosh |
+| 28-31s | Prompt's in the description. Comment GOALS for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "GOALS" | ding |
 
-**Copy-paste asset (Goal-to-plan prompt):**
+**Copy-paste asset (Goal pre-mortem prompt):**
 
 ```
-My goal for 2027: (goal). I have about (hours) hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
+My goal for 2027: (goal). It's 31 December 2027 and I FAILED. Write the 5 most likely reasons why, from most to least likely, based on what I told you: (your hours per week, budget, past attempts).
+For each reason: 1) the early warning sign I'd notice in the first month, 2) one small change I can make now to prevent it.
+Then rewrite my goal so it survives all 5.
 ```
 
 **YouTube description:**
 
 ```
-Turn a vague New Year goal into a real weekly plan with one AI prompt. Copy the goal-to-plan prompt below.
+The pre-mortem prompt: make AI imagine your 2027 goal already failed, list the likeliest reasons, the early warning signs and a fix for each. Prompt below.
 
-Copy-paste prompt: Goal-to-plan prompt
-My goal for 2027: (goal). I have about (hours) hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
+Copy-paste prompt: Goal pre-mortem prompt
+My goal for 2027: (goal). It's 31 December 2027 and I FAILED. Write the 5 most likely reasons why, from most to least likely, based on what I told you: (your hours per week, budget, past attempts).
+For each reason: 1) the early warning sign I'd notice in the first month, 2) one small change I can make now to prevent it.
+Then rewrite my goal so it survives all 5.
 
-What's your one big goal for 2027?
+What's the goal you'd run through this first?
 
 New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
@@ -46,22 +48,26 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 **YouTube pinned comment (pin it in Studio once the Short is public):**
 
 ```
-Goal-to-plan prompt:
-My goal for 2027: (goal). I have about (hours) hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
+Goal pre-mortem prompt:
+My goal for 2027: (goal). It's 31 December 2027 and I FAILED. Write the 5 most likely reasons why, from most to least likely, based on what I told you: (your hours per week, budget, past attempts).
+For each reason: 1) the early warning sign I'd notice in the first month, 2) one small change I can make now to prevent it.
+Then rewrite my goal so it survives all 5.
 
-What's your one big goal for 2027?
+What's the goal you'd run through this first?
 ```
 
 **Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
-One prompt turns vague goals into a weekly plan.
+Don't ask AI how to reach your goal. Ask why you'll fail.
 
-Comment GOALS and I'll DM you the goal-to-plan prompt. Or copy it right here:
+Comment GOALS and I'll DM you the goal pre-mortem prompt. Or copy it right here:
 
-My goal for 2027: (goal). I have about (hours) hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
+My goal for 2027: (goal). It's 31 December 2027 and I FAILED. Write the 5 most likely reasons why, from most to least likely, based on what I told you: (your hours per week, budget, past attempts).
+For each reason: 1) the early warning sign I'd notice in the first month, 2) one small change I can make now to prevent it.
+Then rewrite my goal so it survives all 5.
 
-What's your one big goal for 2027?
+What's the goal you'd run through this first?
 
 Made with AI: script, voice and Nexo the robot host are AI-generated.
 #AI #AItools #automation #productivity
@@ -70,15 +76,17 @@ Made with AI: script, voice and Nexo the robot host are AI-generated.
 **ManyChat (Instagram, keyword GOALS): public reply to the comment:**
 
 ```
-Sent! Check your DMs for the goal-to-plan prompt.
+Sent! Check your DMs for the goal pre-mortem prompt.
 ```
 
 **ManyChat DM:**
 
 ```
-Here's the goal-to-plan prompt from the video:
+Here's the goal pre-mortem prompt from the video:
 
-My goal for 2027: (goal). I have about (hours) hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
+My goal for 2027: (goal). It's 31 December 2027 and I FAILED. Write the 5 most likely reasons why, from most to least likely, based on what I told you: (your hours per week, budget, past attempts).
+For each reason: 1) the early warning sign I'd notice in the first month, 2) one small change I can make now to prevent it.
+Then rewrite my goal so it survives all 5.
 
 Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
@@ -86,11 +94,11 @@ Replace the (brackets) with your details. Full walkthroughs: https://www.youtube
 **Facebook Reel caption:**
 
 ```
-Planning 2027 for your business? Turn one goal into a weekly plan in a minute.
+Don't ask AI how to reach your goal. Ask it why you'll fail.
 
-Grab the goal-to-plan prompt in the first comment.
+Grab the goal pre-mortem prompt in the first comment.
 
-What's your one big goal for 2027?
+What's the goal you'd run through this first?
 
 Made with AI: script, voice and Nexo the robot host are AI-generated.
 ```
@@ -98,9 +106,11 @@ Made with AI: script, voice and Nexo the robot host are AI-generated.
 **Facebook first comment:**
 
 ```
-Goal-to-plan prompt:
+Goal pre-mortem prompt:
 
-My goal for 2027: (goal). I have about (hours) hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear.
+My goal for 2027: (goal). It's 31 December 2027 and I FAILED. Write the 5 most likely reasons why, from most to least likely, based on what I told you: (your hours per week, budget, past attempts).
+For each reason: 1) the early warning sign I'd notice in the first month, 2) one small change I can make now to prevent it.
+Then rewrite my goal so it survives all 5.
 
 More like this: https://www.youtube.com/@AInAutomate
 ```

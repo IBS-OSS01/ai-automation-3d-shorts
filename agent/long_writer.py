@@ -33,7 +33,7 @@ PILLARS = {
          "documented features and plans. Never invent test results, speeds, scores or prices",
     "C": "Practical business ROI workflow: one workflow that saves a small business real time every week",
 }
-LONG_VISUALS = {"nexo", "screen", "diagram", "table", "callout"}
+LONG_VISUALS = {"nexo", "machine", "screen", "diagram", "table", "callout"}  # machine: the 3D scene full screen ("scene": "flow" or "hub")
 STEP_KINDS = {"click", "type", "output", "error", "fix"}
 
 LONG_RULES = """Long video rules (these replace the line-length rules above):

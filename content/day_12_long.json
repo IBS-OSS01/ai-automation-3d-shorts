@@ -39,8 +39,9 @@
       "beats": [
         {
           "say": "Every new lead, summarised by AI and sitting in your inbox, without you lifting a finger.",
-          "visual": "nexo",
-          "text": "LEADS ON AUTOPILOT"
+          "visual": "machine",
+          "text": "LEADS ON AUTOPILOT",
+          "shot": "overview"
         },
         {
           "say": "Here's the finished result. Someone fills in your form, and a minute later you get an email with a three-line summary, an urgency rating and a reply you can send. This is an example screen of what lands in your inbox.",
@@ -79,12 +80,13 @@
         },
         {
           "say": "This is a beginner tutorial, so we go click by click, and you don't need to write any code. The full checklist and the AI prompt are free in the description, so you can follow along with me.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "BEGINNER FRIENDLY",
           "callout": {
             "title": "What you need to know",
             "body": "Nothing. No code. Follow along with the free checklist in the description."
-          }
+          },
+          "shot": "follow"
         }
       ]
     },
@@ -93,7 +95,7 @@
       "beats": [
         {
           "say": "n8n is a workflow automation tool. You connect apps together with little blocks called nodes, so that when something happens in one app, something else happens automatically. Think of it as: when this happens, do that, with as many steps as you like.",
-          "visual": "nexo",
+          "visual": "callout",
           "text": "WHAT IS n8n?",
           "callout": {
             "title": "In plain words",
@@ -174,8 +176,9 @@
         },
         {
           "say": "If you've used Zapier or Make, this will feel familiar. If you haven't, even better, no bad habits.",
-          "visual": "nexo",
-          "text": "NO BAD HABITS"
+          "visual": "machine",
+          "text": "NO BAD HABITS",
+          "shot": "follow"
         }
       ]
     },
@@ -213,16 +216,17 @@
         },
         {
           "say": "A quick word on the AI key. It's a bit like a password that lets n8n use the AI on your behalf, and AI providers usually charge per use. A few lead summaries cost very little, but check the provider's pricing page and set a spending limit.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "ABOUT API KEYS",
           "callout": {
             "title": "Treat it like a password",
             "body": "Keep your API key private, check the provider's pricing, and set a spending limit."
-          }
+          },
+          "shot": "ai"
         },
         {
           "say": "If you'd rather not set up an AI key at all, check what's built in. n8n Cloud has offered some AI features and credits on its plans, and those offers change, so look at n8n's own pricing page before you decide.",
-          "visual": "nexo",
+          "visual": "callout",
           "text": "CHECK WHAT'S BUILT IN",
           "callout": {
             "title": "Plans change",
@@ -231,13 +235,10 @@
         },
         {
           "say": "Never paste your API key into a chat, a comment or a screenshot. It goes into n8n's credentials, and nowhere else.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "KEYS STAY SECRET",
           "interrupt": true,
-          "callout": {
-            "title": "KEYS STAY SECRET",
-            "body": "Never paste your API key into a chat, a comment or a screenshot. It goes into n8n's credentials, and nowhere else."
-          }
+          "shot": "ai"
         }
       ]
     },
@@ -268,17 +269,23 @@
         },
         {
           "say": "Here's how to read the canvas. Steps appear as boxes, and the lines between them show the order data flows in. Data moves from left to right, from the trigger at the start to the last action at the end.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "READING THE CANVAS",
           "callout": {
             "title": "Left to right",
             "body": "Boxes are steps. Lines show the order. Data flows from the trigger on the left to the end."
-          }
+          },
+          "shot": "split"
         },
         {
           "say": "Simple rule for beginners: build one step, test it, then add the next. Never build all three and hope.",
-          "visual": "nexo",
-          "text": "ONE STEP AT A TIME"
+          "visual": "callout",
+          "text": "ONE STEP AT A TIME",
+          "shot": "split",
+          "callout": {
+            "title": "ONE STEP AT A TIME",
+            "body": "Simple rule for beginners: build one step, test it, then add the next. Never build all three and hope."
+          }
         }
       ]
     },
@@ -418,12 +425,13 @@
         },
         {
           "say": "If the connection fails, it's nearly always the key: a missing character, an old key, or no billing set up with the provider. Create a fresh key and try again before you change anything else.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "IF IT FAILS",
           "callout": {
             "title": "Check the key",
             "body": "Missing character, old key or no billing set up. Make a fresh key and try again."
-          }
+          },
+          "shot": "output"
         }
       ]
     },
@@ -501,9 +509,10 @@
         },
         {
           "say": "Tip: write what high urgency means, like deadline within a week or budget over five hundred dollars. The AI follows your definition.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "DEFINE URGENT",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "output"
         }
       ]
     },
@@ -703,8 +712,9 @@
         },
         {
           "say": "And that's it. Your first automation is live. It works while you sleep, on weekends and on holidays, and it never forgets to check the form.",
-          "visual": "nexo",
-          "text": "IT'S LIVE"
+          "visual": "machine",
+          "text": "IT'S LIVE",
+          "shot": "input"
         }
       ]
     },
@@ -718,7 +728,8 @@
           "callout": {
             "title": "Your safety net",
             "body": "n8n lists every run and whether it worked. Check it daily in week one."
-          }
+          },
+          "shot": "input"
         },
         {
           "say": "Here are the most common failures and their fixes. AI step failed: check your API key or credit. Gmail failed: reconnect your Google sign-in. No runs at all: you shared the test link instead of the production link.",
@@ -751,9 +762,10 @@
         },
         {
           "say": "Here's the mistake I see most: sharing the test link. It only works while you're testing. Always share the production one.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "SHARE PRODUCTION LINK",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "follow"
         }
       ]
     },
@@ -816,12 +828,13 @@
       "beats": [
         {
           "say": "Here's the real lesson of today. You didn't just build a lead workflow. You learned a pattern: something arrives, AI reads it and decides, and the result goes where you'll see it. That same pattern solves dozens of everyday admin jobs.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "THE PATTERN",
           "callout": {
             "title": "Arrive, think, deliver",
             "body": "Something arrives, AI reads and decides, the result goes where you'll see it."
-          }
+          },
+          "shot": "follow"
         },
         {
           "say": "Here are four workflows you can build with exactly the same three blocks, just a different trigger and prompt. Support emails sorted by topic. Reviews summarised every week. Invoices checked for missing details. Job applications given a short summary.",
@@ -868,9 +881,10 @@
         },
         {
           "say": "Pick one of these for next week. Same three blocks, twenty minutes, and another hour back every week.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "PICK ONE FOR NEXT WEEK",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "ai"
         }
       ]
     },
@@ -908,17 +922,23 @@
         },
         {
           "say": "Your numbers will differ, so measure your own. Time yourself handling five leads by hand this week, then five with the workflow. That's the real number to compare with the cost.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "MEASURE YOURS",
           "callout": {
             "title": "Your real numbers",
             "body": "Time five leads by hand, then five with the workflow. Compare that with the cost."
-          }
+          },
+          "shot": "ai"
         },
         {
           "say": "And the hidden win: urgent leads get answered first. That alone can win you jobs you'd have missed.",
-          "visual": "nexo",
-          "text": "FASTER = MORE JOBS"
+          "visual": "callout",
+          "text": "FASTER = MORE JOBS",
+          "shot": "split",
+          "callout": {
+            "title": "FASTER = MORE JOBS",
+            "body": "And the hidden win: urgent leads get answered first. That alone can win you jobs you'd have missed."
+          }
         }
       ]
     },
@@ -927,7 +947,7 @@
       "beats": [
         {
           "say": "Quick questions about n8n. First: do I need to be a programmer? No. Everything in this video uses the visual editor. You drag nodes, connect them, and fill in fields. Code is optional, for later.",
-          "visual": "callout",
+          "visual": "nexo",
           "text": "DO I NEED TO CODE?",
           "callout": {
             "title": "No",
@@ -936,8 +956,9 @@
         },
         {
           "say": "Second: cloud or self-hosted? Beginners should start with n8n's cloud version. Self-hosting is powerful and can save money later, but you have to look after updates and security yourself.",
-          "visual": "nexo",
-          "text": "START WITH CLOUD"
+          "visual": "machine",
+          "text": "START WITH CLOUD",
+          "shot": "output"
         },
         {
           "say": "Third: what if a workflow fails? n8n keeps a list of executions, so you can open a failed run and see exactly which node broke and why. Usually it's a changed field name or an expired login.",
@@ -946,12 +967,14 @@
           "callout": {
             "title": "Check the executions",
             "body": "Open the failed run, find the node that broke, and fix the field or the login."
-          }
+          },
+          "shot": "split"
         },
         {
           "say": "Fourth: what should I build next? Pick one boring task you do every week, like copying form answers into a sheet, and automate just that. Small wins teach you faster than big projects.",
-          "visual": "nexo",
-          "text": "NEXT: ONE BORING TASK"
+          "visual": "machine",
+          "text": "NEXT: ONE BORING TASK",
+          "shot": "input"
         },
         {
           "say": "And a final tip: name every node clearly, like Get new form answers or Summarise with AI. In three months, you'll open this workflow again, and clear names make it obvious what each step does. Clear names also help a colleague take over the workflow if you're away, without needing you to explain anything, and they make error messages much easier to understand.",
@@ -995,107 +1018,15 @@
       ]
     }
   ],
-  "trailer": {
-    "title": "Every new lead, summarised and emailed to you",
-    "featured_tool": "n8n",
-    "asset": {
-      "kind": "workflow",
-      "title": "n8n first workflow checklist",
-      "text": "1) n8n Form Trigger: Name, Email, Need, Budget, Deadline\n2) AI step: \"Summarise this lead in 3 lines, rate urgency High/Medium/Low with one reason, draft a 2-sentence reply. Use only the form data.\"\n3) Gmail: send to me, subject New lead: (name)\n4) Test with a fake lead\n5) Switch it on, share the form link\n6) Check Executions after day one"
-    },
-    "beats": [
-      {
-        "say": "Every new lead, summarised and emailed to you.",
-        "visual": "closeup",
-        "text": "LEADS ON AUTOPILOT",
-        "sfx": "bass",
-        "shot": "overview"
-      },
-      {
-        "say": "No code. Three steps in n8n. Here's the shape.",
-        "visual": "wide",
-        "text": "3 STEPS IN n8n",
-        "sfx": "whoosh",
-        "shot": "input"
-      },
-      {
-        "say": "Step one: a form trigger catches the new lead.",
-        "visual": "point",
-        "text": "1: FORM CATCHES LEAD",
-        "sfx": "pop",
-        "tag": "1",
-        "headline": "Form trigger",
-        "shot": "ai"
-      },
-      {
-        "say": "Step two: an AI step summarises it in three lines.",
-        "visual": "demo",
-        "text": "2: AI SUMMARY",
-        "sfx": "click",
-        "demo": {
-          "app": "n8n",
-          "typed": "Summarise this lead in 3 lines, rate urgency, draft a 2-sentence reply. Use only the form data.",
-          "reply": "Maria, bakery owner. Wants 200 cupcakes, $400, by Friday. Urgency: High (3 days)."
-        },
-        "shot": "panel"
-      },
-      {
-        "say": "Step three: Gmail sends it straight to your inbox.",
-        "visual": "point",
-        "text": "3: EMAIL TO YOU",
-        "sfx": "pop",
-        "tag": "3",
-        "headline": "Email to you",
-        "shot": "split"
-      },
-      {
-        "say": "You stop digging through forms. The summary comes to you.",
-        "visual": "compare",
-        "text": "BEFORE vs AFTER",
-        "sfx": "whoosh",
-        "compare": {
-          "left_label": "BEFORE",
-          "left": "Check form, read, rate, reply",
-          "right_label": "AFTER",
-          "right": "Read 3 lines, send the draft"
-        },
-        "shot": "panel"
-      },
-      {
-        "say": "Test with a fake lead first, then switch it on.",
-        "visual": "overlay",
-        "text": "TEST, THEN SWITCH ON",
-        "sfx": "whoosh",
-        "shot": "panel"
-      },
-      {
-        "say": "The full build, click by click, is on our channel.",
-        "visual": "wide",
-        "text": "FULL BUILD ON CHANNEL",
-        "sfx": "ding",
-        "shot": "nexo"
-      }
+  "scene": "flow",
+  "flow": {
+    "input": "FORMS",
+    "ai": "N8N",
+    "outputs": [
+      "HOT LEAD",
+      "FOLLOW"
     ],
-    "comment_keyword": "FLOW",
-    "comment_question": "What would you automate after leads?",
-    "description": "Build a no-code n8n workflow that summarises every new form lead with AI and emails it to you. Checklist below; the full click-by-click build is on our channel.",
-    "tags": [
-      "n8n tutorial",
-      "n8n for beginners",
-      "AI automation",
-      "lead automation",
-      "no code workflow"
-    ],
-    "scene": "flow",
-    "flow": {
-      "input": "FORMS",
-      "ai": "AI",
-      "outputs": [
-        "HOT LEAD",
-        "FOLLOW"
-      ],
-      "item": "LEAD"
-    }
+    "item": "LEAD"
   },
   "words": 2063
 }

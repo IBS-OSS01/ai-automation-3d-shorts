@@ -38,8 +38,9 @@
       "beats": [
         {
           "say": "One idea on Monday becomes a full week of posts. Let me show you the system.",
-          "visual": "nexo",
-          "text": "1 IDEA = 7 DAYS"
+          "visual": "machine",
+          "text": "1 IDEA = 7 DAYS",
+          "shot": "overview"
         },
         {
           "say": "Here's the problem most small businesses and creators have. Every day, you open a blank page and try to think of something to post. It takes ages, the quality goes up and down, and some days you just don't post at all.",
@@ -48,7 +49,8 @@
           "callout": {
             "title": "Every day from zero",
             "body": "Starting every post from scratch is slow, inconsistent, and easy to skip."
-          }
+          },
+          "shot": "follow"
         },
         {
           "say": "The fix is a system. You write one good idea, with a real example. One prompt turns it into six formats. A simple sheet tracks it. You review everything. Then you post through the week.",
@@ -81,17 +83,19 @@
       "beats": [
         {
           "say": "Here's why this works. Most of your followers don't see every post. One post reaches some people, a carousel reaches others, an email reaches a different group again. Saying one good idea in six ways means more people actually see it.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "WHY IT WORKS",
           "callout": {
             "title": "Different people, different formats",
             "body": "Most followers miss most posts. One idea in six formats reaches more of them."
-          }
+          },
+          "shot": "ai"
         },
         {
           "say": "And repeating a good idea isn't lazy. It's how people remember you. They need to hear something a few times before it sticks, and you'll get bored of it long before they do.",
           "visual": "callout",
           "text": "REPETITION BUILDS MEMORY",
+          "shot": "follow",
           "callout": {
             "title": "REPETITION BUILDS MEMORY",
             "body": "And repeating a good idea isn't lazy. It's how people remember you. They need to hear something a few times before it sticks, and you'll get bored of it long be"
@@ -113,12 +117,13 @@
       "beats": [
         {
           "say": "Step one is an idea bank. This is just a list of ideas worth posting about. The best ideas come from real things: questions customers ask, mistakes you see, results you've had, and lessons from your work.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "1: IDEA BANK",
           "callout": {
             "title": "Real sources only",
             "body": "Customer questions, common mistakes, real results and lessons from your work."
-          }
+          },
+          "shot": "split"
         },
         {
           "say": "Here are four places to find ideas every week. Your inbox: what did customers ask? Your work: what went wrong or right? Your industry news: what changed? And your comments: what are people confused about?",
@@ -169,9 +174,10 @@
         },
         {
           "say": "No example, no post. A real example is the difference between content people trust and content they scroll past.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "NO EXAMPLE, NO POST",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "ai"
         }
       ]
     },
@@ -214,8 +220,9 @@
         },
         {
           "say": "The Approved column is the most important one. Nothing gets posted until a human sets it to yes.",
-          "visual": "nexo",
-          "text": "APPROVED = HUMAN YES"
+          "visual": "machine",
+          "text": "APPROVED = HUMAN YES",
+          "shot": "split"
         },
         {
           "say": "The full sheet layout is in the description and the pinned comment. Make a copy, and you're set up in five minutes.",
@@ -224,7 +231,8 @@
           "callout": {
             "title": "5-minute setup",
             "body": "The full sheet layout is in the description and pinned comment."
-          }
+          },
+          "shot": "output"
         }
       ]
     },
@@ -289,9 +297,10 @@
         },
         {
           "say": "That only my facts rule matters a lot. Made-up statistics in a business post can damage trust in seconds.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "ONLY YOUR FACTS",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "output"
         }
       ]
     },
@@ -358,8 +367,9 @@
         },
         {
           "say": "Six formats, but one consistent message. That's what makes people remember it, and it's why the same idea can carry a whole week without feeling repetitive.",
-          "visual": "nexo",
-          "text": "ONE MESSAGE, SIX WAYS"
+          "visual": "machine",
+          "text": "ONE MESSAGE, SIX WAYS",
+          "shot": "input"
         }
       ]
     },
@@ -373,7 +383,8 @@
           "callout": {
             "title": "One real story",
             "body": "Why we stopped selling sourdough on Mondays: leftovers half the time, so baking moved to Tuesday."
-          }
+          },
+          "shot": "input"
         },
         {
           "say": "The owner fills in one row, runs the master prompt, and gets the week back. Here's the start of the long post it drafts. Notice it only uses the facts given, with no invented percentages. Mock-up.",
@@ -428,8 +439,9 @@
         },
         {
           "say": "Notice the Thursday poll. It's not just content, it's research. The answers tell the bakery when to bake.",
-          "visual": "nexo",
-          "text": "CONTENT IS RESEARCH"
+          "visual": "machine",
+          "text": "CONTENT IS RESEARCH",
+          "shot": "follow"
         }
       ]
     },
@@ -480,9 +492,10 @@
         },
         {
           "say": "Add one personal sentence to each long post. One real detail from your week. It turns AI-drafted into clearly yours.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "ADD ONE REAL DETAIL",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "ai"
         },
         {
           "say": "Once a row passes the checklist, set Approved to yes. That's your green light, and it's the only thing that lets a post move forward.",
@@ -491,7 +504,8 @@
           "callout": {
             "title": "Your green light",
             "body": "Only after the checklist passes does a row get Approved = Yes."
-          }
+          },
+          "shot": "follow"
         }
       ]
     },
@@ -550,8 +564,9 @@
         },
         {
           "say": "Sunday is for choosing the next idea, not for writing. Ten minutes, one row, done.",
-          "visual": "nexo",
-          "text": "SUNDAY: PICK THE IDEA"
+          "visual": "machine",
+          "text": "SUNDAY: PICK THE IDEA",
+          "shot": "split"
         },
         {
           "say": "One more scheduling tip. Post at the times your own audience is active. Both Meta and LinkedIn show you basic audience activity in their insights. Use those, not generic best time to post lists.",
@@ -623,9 +638,10 @@
         },
         {
           "say": "Notice what's not in the scenario: posting. The automation drafts. You decide what goes live. That's deliberate.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "IT DRAFTS, YOU POST",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "output"
         }
       ]
     },
@@ -652,12 +668,9 @@
         },
         {
           "say": "Start manual for two weeks. Automate only once you know the system works for you, and you know exactly which prompt gives you the best drafts.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "MANUAL FIRST",
-          "callout": {
-            "title": "MANUAL FIRST",
-            "body": "Start manual for two weeks. Automate only once you know the system works for you, and you know exactly which prompt gives you the best drafts."
-          }
+          "shot": "input"
         }
       ]
     },
@@ -666,7 +679,7 @@
       "beats": [
         {
           "say": "Let's do the honest time maths, using example numbers, not a promise. Say writing seven posts from scratch takes you about thirty minutes each. That's around three and a half hours a week.",
-          "visual": "nexo",
+          "visual": "callout",
           "text": "TIME MATHS: BEFORE",
           "callout": {
             "title": "Example: 7 × 30 min",
@@ -717,8 +730,9 @@
         },
         {
           "say": "And consistency matters as much as time. A week of posts every week, without the daily panic.",
-          "visual": "nexo",
-          "text": "CONSISTENCY, NO PANIC"
+          "visual": "machine",
+          "text": "CONSISTENCY, NO PANIC",
+          "shot": "follow"
         },
         {
           "say": "Track it simply: write the minutes you spend in a column of the sheet for two weeks before and two weeks after. Then you'll know your real saving, not mine.",
@@ -778,9 +792,10 @@
         },
         {
           "say": "If an AI could write the idea without you, it's not a good enough idea. Your experience is the ingredient.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "YOU ARE THE INGREDIENT",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "ai"
         }
       ]
     },
@@ -827,8 +842,9 @@
         },
         {
           "say": "When one idea really takes off, that's your next idea: a part two. Your audience just told you what they want.",
-          "visual": "nexo",
-          "text": "PART TWO IT"
+          "visual": "machine",
+          "text": "PART TWO IT",
+          "shot": "split"
         },
         {
           "say": "And keep a simple swipe file in the sheet: your ten best-performing posts. When you run the master prompt, paste one in as an example of your voice. The drafts get closer to how you actually write, week after week.",
@@ -855,16 +871,13 @@
         },
         {
           "say": "Second: should I tell people I use AI? Being open is a good habit, and some platforms have their own rules on labelling AI content. Check each platform's current policy, especially for images and video.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "BE OPEN ABOUT AI",
-          "callout": {
-            "title": "BE OPEN ABOUT AI",
-            "body": "Second: should I tell people I use AI? Being open is a good habit, and some platforms have their own rules on labelling AI content. Check each platform's curren"
-          }
+          "shot": "output"
         },
         {
           "say": "Third: how many ideas do I need? One a week is enough to start. If you have more, keep them in the idea bank. A full bank means you'll never panic on a Sunday.",
-          "visual": "nexo",
+          "visual": "callout",
           "text": "HOW MANY IDEAS?",
           "callout": {
             "title": "One a week",
@@ -873,16 +886,13 @@
         },
         {
           "say": "Fourth: which AI is best for this? Any good assistant works with the master prompt. Pick the one you like writing with, and stick with it so your drafts stay consistent.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "PICK ONE, STICK WITH IT",
-          "callout": {
-            "title": "PICK ONE, STICK WITH IT",
-            "body": "Fourth: which AI is best for this? Any good assistant works with the master prompt. Pick the one you like writing with, and stick with it so your drafts stay co"
-          }
+          "shot": "input"
         },
         {
           "say": "And a final tip: batch your reviews. Review the whole week's posts in one sitting, with a coffee, instead of a little every day. It's faster, and the posts sound more consistent. Then spend the rest of the week replying to comments instead of writing posts. Conversations with real people grow an account far faster than one extra post ever will.",
-          "visual": "nexo",
+          "visual": "callout",
           "text": "BATCH YOUR REVIEWS",
           "callout": {
             "title": "One sitting",
@@ -935,102 +945,17 @@
       ]
     }
   ],
-  "trailer": {
-    "title": "One idea, a week of posts",
-    "featured_tool": "Make",
-    "asset": {
-      "kind": "prompt",
-      "title": "One idea to a week of posts",
-      "text": "\"Here is one idea for (audience): (idea). Key point: (point). Real example: (example). Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers.\""
-    },
-    "beats": [
-      {
-        "say": "One idea on Monday becomes a full week of posts.",
-        "visual": "closeup",
-        "text": "1 IDEA = 7 DAYS",
-        "sfx": "bass",
-        "shot": "overview"
-      },
-      {
-        "say": "Most people write every single post from scratch. That's the slow way.",
-        "visual": "wide",
-        "text": "STOP STARTING FROM ZERO",
-        "sfx": "whoosh",
-        "shot": "input"
-      },
-      {
-        "say": "Write one idea, with a real example from your own work.",
-        "visual": "point",
-        "text": "1: ONE REAL IDEA",
-        "sfx": "pop",
-        "tag": "1",
-        "headline": "One idea",
-        "shot": "ai"
-      },
-      {
-        "say": "Then one prompt turns it into six formats.",
-        "visual": "demo",
-        "text": "2: ONE PROMPT",
-        "sfx": "click",
-        "demo": {
-          "app": "AI assistant",
-          "typed": "One idea, six formats: post, tips, carousel, poll, email, recap.",
-          "reply": "Post (150 words), 3 tips, 6 slides, 1 poll, email, Saturday recap: ready to review."
-        },
-        "shot": "panel"
-      },
-      {
-        "say": "You review every post, add one real detail, then schedule the week.",
-        "visual": "point",
-        "text": "3: YOU APPROVE",
-        "sfx": "pop",
-        "tag": "3",
-        "headline": "You approve",
-        "shot": "split"
-      },
-      {
-        "say": "Seven blank pages, or one idea reused well?",
-        "visual": "compare",
-        "text": "THE DIFFERENCE",
-        "sfx": "whoosh",
-        "compare": {
-          "left_label": "SLOW",
-          "left": "7 posts from scratch",
-          "right_label": "SYSTEM",
-          "right": "1 idea, 6 formats"
-        },
-        "shot": "panel"
-      },
-      {
-        "say": "The full content system is on our channel now.",
-        "visual": "wide",
-        "text": "FULL SYSTEM ON CHANNEL",
-        "sfx": "ding",
-        "shot": "nexo"
-      }
+  "scene": "flow",
+  "flow": {
+    "input": "IDEA",
+    "ai": "AI",
+    "outputs": [
+      "POST",
+      "TIPS",
+      "EMAIL",
+      "POLL"
     ],
-    "comment_keyword": "POSTS",
-    "comment_question": "How many hours a week do you spend writing posts?",
-    "description": "Turn one idea into a week of posts with one AI prompt and a simple sheet. Prompt below; full content system on our channel.",
-    "tags": [
-      "AI content system",
-      "content repurposing",
-      "AI for social media",
-      "content calendar",
-      "Make automation"
-    ],
-    "scene": "flow",
-    "flow": {
-      "input": "IDEA",
-      "ai": "AI",
-      "outputs": [
-        "POST",
-        "TIPS",
-        "EMAIL",
-        "POLL"
-      ],
-      "item": "IDEA"
-    }
+    "item": "IDEA"
   },
   "words": 2051
 }

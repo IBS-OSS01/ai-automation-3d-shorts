@@ -4,7 +4,7 @@
    "chapter": "Two homes for your team's notes",
    "start_sec": 0.0,
    "end_sec": 5.3,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "NOTION OR DOCS?",
    "sfx_cue": "whoosh"
   },
@@ -20,7 +20,7 @@
    "chapter": "Two homes for your team's notes",
    "start_sec": 17.7,
    "end_sec": 26.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "REAL JOBS, NOT DEMOS",
    "sfx_cue": "none"
   },
@@ -44,7 +44,7 @@
    "chapter": "The five jobs we'll test",
    "start_sec": 53.9,
    "end_sec": 64.7,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "SAME PROMPT, FAIR FIGHT",
    "sfx_cue": "none"
   },
@@ -68,7 +68,7 @@
    "chapter": "Meet the contenders",
    "start_sec": 87.8,
    "end_sec": 100.6,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "NOTION AI",
    "sfx_cue": "whoosh"
   },
@@ -76,7 +76,7 @@
    "chapter": "Meet the contenders",
    "start_sec": 100.6,
    "end_sec": 113.3,
-   "visual_type": "nexo",
+   "visual_type": "callout",
    "on_screen_text": "GEMINI IN DOCS",
    "sfx_cue": "none"
   },
@@ -92,7 +92,7 @@
    "chapter": "Meet the contenders",
    "start_sec": 125.7,
    "end_sec": 134.5,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "CHECK THE PLAN PAGES",
    "sfx_cue": "none"
   },
@@ -116,7 +116,7 @@
    "chapter": "Job 1: write up a meeting",
    "start_sec": 155.8,
    "end_sec": 169.8,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "JOB 1 RESULT: A TIE",
    "sfx_cue": "none"
   },
@@ -156,7 +156,7 @@
    "chapter": "Job 2: pull out action items",
    "start_sec": 219.4,
    "end_sec": 229.8,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "FORGOTTEN TASKS? NOTION",
    "sfx_cue": "none"
   },
@@ -212,7 +212,7 @@
    "chapter": "Job 4: share an update",
    "start_sec": 302.0,
    "end_sec": 309.8,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "READ BEFORE SENDING",
    "sfx_cue": "pop"
   },
@@ -244,7 +244,7 @@
    "chapter": "Job 5: stay organised",
    "start_sec": 345.1,
    "end_sec": 351.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "DISCIPLINED? GOOGLE WORKS",
    "sfx_cue": "none"
   },
@@ -276,7 +276,7 @@
    "chapter": "Privacy and admin controls",
    "start_sec": 387.5,
    "end_sec": 397.0,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "NO PASSWORDS IN NOTES",
    "sfx_cue": "pop"
   },
@@ -300,7 +300,7 @@
    "chapter": "Cost: how to compare fairly",
    "start_sec": 427.7,
    "end_sec": 435.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "USE WHAT YOU HAVE",
    "sfx_cue": "none"
   },
@@ -324,7 +324,7 @@
    "chapter": "The scorecard",
    "start_sec": 462.9,
    "end_sec": 472.7,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "NO KNOCKOUT",
    "sfx_cue": "none"
   },
@@ -356,7 +356,7 @@
    "chapter": "Which team should pick which",
    "start_sec": 509.3,
    "end_sec": 518.4,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "MOVING IS THE COST",
    "sfx_cue": "pop"
   },
@@ -388,7 +388,7 @@
    "chapter": "Four mistakes with AI notes",
    "start_sec": 560.2,
    "end_sec": 565.1,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "TEN SECONDS OF CHECKING",
    "sfx_cue": "none"
   },
@@ -412,7 +412,7 @@
    "chapter": "The template that works in both",
    "start_sec": 583.1,
    "end_sec": 592.9,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "FREE TEMPLATE BELOW",
    "sfx_cue": "none"
   },
@@ -428,7 +428,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 605.6,
    "end_sec": 617.7,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "TELL PEOPLE FIRST",
    "sfx_cue": "none"
   },
@@ -444,7 +444,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 628.8,
    "end_sec": 638.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "ROTATE THE NOTE-TAKER",
    "sfx_cue": "none"
   },

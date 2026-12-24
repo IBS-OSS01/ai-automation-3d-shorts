@@ -3,115 +3,99 @@
  "date": "2026-12-27",
  "weekday": "Sun",
  "short": {
-  "title": "Plan your 2027 with one AI prompt",
-  "featured_tool": "ChatGPT",
+  "title": "Make AI predict why your 2027 goal fails",
+  "featured_tool": "",
+  "scene": "flow",
+  "flow": {
+   "input": "GOAL",
+   "ai": "AI",
+   "outputs": [
+    "REASONS",
+    "WARNINGS",
+    "FIXES"
+   ],
+   "item": "GOAL"
+  },
   "asset": {
    "kind": "prompt",
-   "title": "Goal-to-plan prompt",
-   "text": "My goal for 2027: (goal). I have about (hours) hours a week. Turn it into: 1) one measurable target for the year, 2) three milestones by quarter, 3) the first 4 weekly actions, each under 1 hour, 4) the most likely reason I'll quit and a plan for it. Ask me 3 questions first if anything is unclear."
+   "title": "Goal pre-mortem prompt",
+   "text": "My goal for 2027: (goal). It's 31 December 2027 and I FAILED. Write the 5 most likely reasons why, from most to least likely, based on what I told you: (your hours per week, budget, past attempts).\nFor each reason: 1) the early warning sign I'd notice in the first month, 2) one small change I can make now to prevent it.\nThen rewrite my goal so it survives all 5."
   },
   "beats": [
    {
-    "say": "One prompt turns vague goals into a weekly plan.",
+    "say": "Don't ask AI how to reach your goal. Ask why you'll fail.",
     "visual": "closeup",
-    "text": "GOALS INTO A PLAN",
+    "text": "ASK WHY YOU'LL FAIL",
     "sfx": "bass",
     "shot": "overview"
    },
    {
-    "say": "Most New Year goals fail. They're wishes, not plans.",
+    "say": "Project teams call this a pre-mortem. Almost nobody uses it on their own goals.",
     "visual": "wide",
-    "text": "WISHES, NOT PLANS",
+    "text": "THE PRE-MORTEM",
     "sfx": "whoosh",
     "shot": "input"
    },
    {
-    "say": "Here's the difference between a wish and a plan.",
-    "visual": "compare",
-    "text": "WISH vs PLAN",
-    "sfx": "whoosh",
-    "compare": {
-     "left_label": "WISH",
-     "left": "Get fit in 2027",
-     "right_label": "PLAN",
-     "right": "Run 5 km by June. Week 1: three 20-minute walks."
-    },
-    "shot": "panel"
-   },
-   {
-    "say": "Tell AI your goal and your real weekly hours.",
+    "say": "Tell it it's next December, and you failed. Ask for the five likeliest reasons.",
     "visual": "demo",
-    "text": "GOAL + REAL HOURS",
+    "text": "IMAGINE YOU FAILED",
     "sfx": "click",
     "demo": {
-     "app": "ChatGPT",
-     "typed": "My goal for 2027: start a side business. I have 5 hours a week. Ask me 3 questions first.",
-     "reply": "Great goal! 1) What skill would you sell? 2) Online or local? 3) What does success look like by June?"
+     "app": "AI assistant",
+     "typed": "It's December 2027 and I failed to run a 10K. Why?",
+     "reply": "1) You trained only on weekends. 2) No plan for rainy weeks..."
     },
     "shot": "panel"
    },
    {
-    "say": "It asks you questions first. Better plan, less guessing.",
+    "say": "For each reason, you get the warning sign you'd notice in month one.",
     "visual": "point",
-    "text": "1: IT ASKS FIRST",
+    "text": "1: SPOT IT EARLY",
     "sfx": "pop",
     "tag": "1",
-    "headline": "Questions first",
+    "headline": "Early warnings",
     "shot": "ai"
    },
    {
-    "say": "Then you get milestones and four small weekly actions.",
-    "visual": "overlay",
-    "text": "MILESTONES + ACTIONS",
-    "sfx": "whoosh",
-    "shot": "panel"
-   },
-   {
-    "say": "Plus the reason you'd quit, and a fix for it.",
+    "say": "And one small change that stops it before it starts.",
     "visual": "point",
-    "text": "3: PLAN FOR QUITTING",
+    "text": "2: FIX IT NOW",
     "sfx": "pop",
-    "tag": "3",
-    "headline": "Plan to not quit",
+    "tag": "2",
+    "headline": "Prevent it",
     "shot": "split"
    },
    {
-    "say": "Put the four weekly actions straight into your calendar.",
-    "visual": "closeup",
-    "text": "BOOK THEM IN",
-    "sfx": "click",
-    "shot": "output"
+    "say": "A normal goal versus a goal that survived the pre-mortem.",
+    "visual": "compare",
+    "text": "BEFORE vs AFTER",
+    "sfx": "whoosh",
+    "compare": {
+     "left_label": "WISH",
+     "left": "Run a 10K this year",
+     "right_label": "PLAN",
+     "right": "Run 3 x 20 min a week, indoors if it rains"
+    }
    },
    {
-    "say": "Copy it tonight. Start the first action on Monday.",
+    "say": "Two minutes now saves you quitting in February.",
     "visual": "wide",
-    "text": "START MONDAY",
-    "sfx": "ding",
-    "shot": "nexo"
+    "text": "DON'T QUIT IN FEBRUARY",
+    "sfx": "whoosh",
+    "shot": "output"
    }
   ],
   "comment_keyword": "GOALS",
-  "comment_question": "What's your one big goal for 2027?",
-  "description": "Turn a vague New Year goal into a real weekly plan with one AI prompt. Copy the goal-to-plan prompt below.",
+  "comment_question": "What's the goal you'd run through this first?",
+  "description": "The pre-mortem prompt: make AI imagine your 2027 goal already failed, list the likeliest reasons, the early warning signs and a fix for each. Prompt below.",
   "tags": [
-   "New Year goals AI",
-   "2027 goals",
-   "ChatGPT goal planning",
-   "AI planner prompt",
-   "goal setting with AI"
-  ],
-  "scene": "flow",
-  "flow": {
-   "input": "GOALS",
-   "ai": "AI",
-   "outputs": [
-    "Q1",
-    "Q2",
-    "Q3",
-    "Q4"
-   ],
-   "item": "GOAL"
-  }
+   "AI goals",
+   "pre-mortem",
+   "New Year goals",
+   "AI prompt",
+   "planning with AI"
+  ]
  },
- "fb_hook": "Planning 2027 for your business? Turn one goal into a weekly plan in a minute."
+ "fb_hook": "Don't ask AI how to reach your goal. Ask it why you'll fail."
 }

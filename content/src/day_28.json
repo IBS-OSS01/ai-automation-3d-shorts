@@ -138,22 +138,25 @@
     "beats": [
      {
       "say": "Your team's notes live in one of two places. Both now have AI built in.",
-      "visual": "nexo",
-      "text": "NOTION OR DOCS?"
+      "visual": "machine",
+      "text": "NOTION OR DOCS?",
+      "shot": "overview"
      },
      {
       "say": "For most small teams, notes live either in Notion, with pages and databases, or in Google Docs, inside Google Drive. Both companies have now built AI directly into those apps: Notion AI, and Gemini in Google Docs.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "THE TWO CONTENDERS",
       "callout": {
        "title": "Notion AI vs Gemini in Docs",
        "body": "Notion AI lives inside Notion pages and databases. Gemini lives inside Google Docs, Drive and Meet."
-      }
+      },
+      "shot": "follow"
      },
      {
       "say": "So which one should your team use for notes? Today we'll compare them on the real jobs teams do every week, not on flashy demos.",
-      "visual": "nexo",
-      "text": "REAL JOBS, NOT DEMOS"
+      "visual": "machine",
+      "text": "REAL JOBS, NOT DEMOS",
+      "shot": "follow"
      },
      {
       "say": "A quick honesty note before we start. Everything here is based on what each company publishes about its features, and both change often. The screens you'll see are mock-ups to show the idea, not live recordings. Check each tool's current plan page before you pay.",
@@ -204,17 +207,19 @@
      },
      {
       "say": "We'll use the same prompt in both tools for each job, so it's a fair fight. And we'll use the same rough notes from one realistic team meeting about a product launch.",
-      "visual": "nexo",
-      "text": "SAME PROMPT, FAIR FIGHT"
+      "visual": "machine",
+      "text": "SAME PROMPT, FAIR FIGHT",
+      "shot": "ai"
      },
      {
       "say": "Here are the rough notes we'll feed both tools. Launch date discussed, third of February agreed. Priya to update the pricing page by Friday. Someone needs to update the FAQ. Sam to call the supplier. Budget still not agreed. Messy, just like real notes.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "OUR TEST NOTES",
       "callout": {
        "title": "Realistic and messy",
        "body": "Launch 3 Feb agreed. Priya: pricing page by Fri. FAQ: no owner. Sam: call supplier, no date. Budget open."
-      }
+      },
+      "shot": "ai"
      },
      {
       "say": "And the winner isn't the smartest AI. It's the one that fits how your team already works. A brilliant tool nobody opens is worth nothing.",
@@ -232,12 +237,13 @@
     "beats": [
      {
       "say": "Notion AI is built into Notion. It can write and edit on any page, summarise, and, depending on your plan, answer questions across your workspace and connected apps. Notion also offers AI meeting notes features on some plans.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "NOTION AI",
       "callout": {
        "title": "Inside Notion",
        "body": "Writes and edits on pages, summarises, and on some plans answers questions across your workspace."
-      }
+      },
+      "shot": "split"
      },
      {
       "say": "Gemini in Google Docs is built into Google Workspace. It can help you write, summarise and refine documents, and Gemini also works across Gmail, Drive and Meet, where on some plans it can take meeting notes for you.",
@@ -279,8 +285,9 @@
      },
      {
       "say": "Both are paid add-ons or bundled into paid plans in some form, and the details change. That's why I'll keep pointing you to the plan pages.",
-      "visual": "nexo",
-      "text": "CHECK THE PLAN PAGES"
+      "visual": "machine",
+      "text": "CHECK THE PLAN PAGES",
+      "shot": "split"
      }
     ]
    },
@@ -329,18 +336,20 @@
      },
      {
       "say": "On this job, both do well, because summarising your own text is something modern AI handles reliably. The important part of the prompt is the last line: don't add anything that isn't in the notes. That stops either tool from filling gaps.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "JOB 1 RESULT: A TIE",
       "callout": {
        "title": "Both handle it",
        "body": "Summarising your own notes works well in both. Always add: don't add anything not in the notes."
-      }
+      },
+      "shot": "output"
      },
      {
       "say": "If you join meetings on Google Meet, Gemini's note-taking in Meet can be a big plus. If you use another call app, that advantage mostly disappears.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "MEET USERS: NOTE THIS",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "output"
      }
     ]
    },
@@ -385,8 +394,9 @@
      },
      {
       "say": "If your team's main problem is forgotten tasks, that database structure is a strong reason to pick Notion. Every meeting feeds the same task list, and nothing hides inside old pages.",
-      "visual": "nexo",
-      "text": "FORGOTTEN TASKS? NOTION"
+      "visual": "machine",
+      "text": "FORGOTTEN TASKS? NOTION",
+      "shot": "input"
      }
     ]
    },
@@ -481,9 +491,10 @@
      },
      {
       "say": "Tip for both: always read the update before you send it. AI summaries can drop the one detail that matters to one person.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "READ BEFORE SENDING",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "follow"
      },
      {
       "say": "A useful trick: ask for two versions. One five-line update for the whole team, and one line per person with just their own tasks. People read their own line, every time.",
@@ -544,8 +555,9 @@
      },
      {
       "say": "If your team is disciplined with folders and names, Google works fine. If not, Notion's structure helps a lot.",
-      "visual": "nexo",
-      "text": "DISCIPLINED? GOOGLE WORKS"
+      "visual": "machine",
+      "text": "DISCIPLINED? GOOGLE WORKS",
+      "shot": "ai"
      },
      {
       "say": "A simple naming rule for Google Docs teams: date first, then type, then topic. For example, 2027-01-20 meeting pricing. Files sort by date automatically, and search finds them instantly.",
@@ -597,9 +609,10 @@
      },
      {
       "say": "And keep the basics: no passwords or card numbers in meeting notes, in either tool, ever. Notes get shared, copied and searched far more widely than you expect.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "NO PASSWORDS IN NOTES",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "split"
      }
     ]
    },
@@ -642,8 +655,9 @@
      },
      {
       "say": "The cheapest AI is often the one already inside a tool you pay for. Try that one properly before buying anything new.",
-      "visual": "nexo",
-      "text": "USE WHAT YOU HAVE"
+      "visual": "machine",
+      "text": "USE WHAT YOU HAVE",
+      "shot": "output"
      },
      {
       "say": "And count the hidden cost too: time. If switching tools means moving two years of notes and retraining the team, that can cost far more than any subscription. Factor in the move before you compare prices.",
@@ -694,8 +708,9 @@
      },
      {
       "say": "No knockout. And that's the honest answer: the right pick depends on your team, not on the AI. Anyone telling you one tool wins for everyone is selling something.",
-      "visual": "nexo",
-      "text": "NO KNOCKOUT"
+      "visual": "machine",
+      "text": "NO KNOCKOUT",
+      "shot": "input"
      },
      {
       "say": "If you're on Google Meet all day, give Gemini an extra point. If your team runs projects in Notion databases, give Notion an extra point. That usually settles it.",
@@ -747,9 +762,10 @@
      },
      {
       "say": "Don't move your whole team to a new app for one AI feature. Moving is the expensive part, and the AI in both tools keeps improving anyway.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "MOVING IS THE COST",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "follow"
      }
     ]
    },
@@ -814,8 +830,9 @@
      },
      {
       "say": "Ten seconds of checking protects your team from acting on something nobody actually said.",
-      "visual": "nexo",
-      "text": "TEN SECONDS OF CHECKING"
+      "visual": "machine",
+      "text": "TEN SECONDS OF CHECKING",
+      "shot": "ai"
      }
     ]
    },
@@ -849,8 +866,9 @@
      },
      {
       "say": "It works the same in a Notion page or a Google Doc, and it's free in the description and the pinned comment, with the four prompts we used today.",
-      "visual": "nexo",
-      "text": "FREE TEMPLATE BELOW"
+      "visual": "machine",
+      "text": "FREE TEMPLATE BELOW",
+      "shot": "split"
      }
     ]
    },
@@ -868,8 +886,9 @@
      },
      {
       "say": "Second: can the AI join my meetings for me? Some plans offer meeting note features, like Gemini in Google Meet or Notion's AI meeting notes. Always tell people when a meeting is being recorded or transcribed.",
-      "visual": "nexo",
-      "text": "TELL PEOPLE FIRST"
+      "visual": "machine",
+      "text": "TELL PEOPLE FIRST",
+      "shot": "output"
      },
      {
       "say": "Third: what about old notes? You don't have to move everything. Start the template from today, and only move old notes that people still look up. Most old notes are never opened again.",
@@ -882,8 +901,9 @@
      },
      {
       "say": "Fourth: who should write the notes? Rotate it. One person each meeting writes rough notes, and the AI tidies them up. Nobody gets stuck being the team's permanent note-taker.",
-      "visual": "nexo",
-      "text": "ROTATE THE NOTE-TAKER"
+      "visual": "machine",
+      "text": "ROTATE THE NOTE-TAKER",
+      "shot": "input"
      },
      {
       "say": "And a final tip: end every meeting by reading the actions out loud, with owners and dates. It takes one minute, and the AI summary then matches what everyone actually agreed. If anything sounds different from what was agreed, fix it there and then, while everyone is still in the room. That one minute saves a week of confused emails.",
@@ -1020,6 +1040,16 @@
     ],
     "item": "NOTE"
    }
+  },
+  "scene": "flow",
+  "flow": {
+   "input": "NOTES",
+   "ai": "AI",
+   "outputs": [
+    "NOTION",
+    "DOCS"
+   ],
+   "item": "NOTE"
   }
  },
  "related": "This long video (the trailer's Related video)",

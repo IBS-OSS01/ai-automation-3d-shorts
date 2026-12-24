@@ -46,13 +46,13 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: DIAGRAM: Form trigger > AI step > Gmail]  
   [ON-SCREEN TEXT] 3 STEPS
 - **[0:34]** [VOICEOVER] This is a beginner tutorial, so we go click by click, and you don't need to write any code. The full checklist and the AI prompt are free in the description, so you can follow along with me.  
-  [VISUAL: CALLOUT: What you need to know: Nothing. No code. Follow along with the free checklist in the description.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] BEGINNER FRIENDLY
 
 #### What n8n is, in plain words
 
 - **[0:46]** [VOICEOVER] n8n is a workflow automation tool. You connect apps together with little blocks called nodes, so that when something happens in one app, something else happens automatically. Think of it as: when this happens, do that, with as many steps as you like.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: In plain words: Blocks called nodes connect your apps: when this happens, do that, with as many steps as you like.]  
   [ON-SCREEN TEXT] WHAT IS n8n?
 - **[1:01]** [VOICEOVER] There are two kinds of nodes you'll use today. A trigger starts the workflow, like a new form entry. Action nodes do things, like asking an AI or sending an email. Every workflow starts with exactly one trigger.  
   [VISUAL: TABLE: Node type | Example | Job / Trigger | Form submission | Starts it; Action | AI step | Thinks; Action | Gmail | Sends]  
@@ -73,13 +73,13 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: TABLE: Item | Notes / n8n | Cloud trial or self-hosted; Gmail | To send the summary; AI API key | OpenAI or Gemini; Time | About 20 minutes]  
   [ON-SCREEN TEXT] WHAT YOU NEED
 - **[2:02]** [VOICEOVER] A quick word on the AI key. It's a bit like a password that lets n8n use the AI on your behalf, and AI providers usually charge per use. A few lead summaries cost very little, but check the provider's pricing page and set a spending limit.  
-  [VISUAL: CALLOUT: Treat it like a password: Keep your API key private, check the provider's pricing, and set a spending limit.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] ABOUT API KEYS
 - **[2:18]** [VOICEOVER] If you'd rather not set up an AI key at all, check what's built in. n8n Cloud has offered some AI features and credits on its plans, and those offers change, so look at n8n's own pricing page before you decide.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: Plans change: Check n8n's pricing page for any built-in AI options before creating your own key.]  
   [ON-SCREEN TEXT] CHECK WHAT'S BUILT IN
 - **[2:32]** [VOICEOVER] Never paste your API key into a chat, a comment or a screenshot. It goes into n8n's credentials, and nowhere else.  
-  [VISUAL: CALLOUT: KEYS STAY SECRET: Never paste your API key into a chat, a comment or a screenshot. It goes into n8n's credentials, and nowhere else.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] KEYS STAY SECRET
 
 #### Step 1: create the workflow
@@ -88,10 +88,10 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: SCREEN DEMO (n8n): click; type Name: New lead summary; output Empty canvas: Add first step]  
   [ON-SCREEN TEXT] 1: NEW WORKFLOW
 - **[2:53]** [VOICEOVER] Here's how to read the canvas. Steps appear as boxes, and the lines between them show the order data flows in. Data moves from left to right, from the trigger at the start to the last action at the end.  
-  [VISUAL: CALLOUT: Left to right: Boxes are steps. Lines show the order. Data flows from the trigger on the left to the end.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] READING THE CANVAS
 - **[3:06]** [VOICEOVER] Simple rule for beginners: build one step, test it, then add the next. Never build all three and hope.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: ONE STEP AT A TIME: Simple rule for beginners: build one step, test it, then add the next. Never build all three and hope.]  
   [ON-SCREEN TEXT] ONE STEP AT A TIME
 
 #### Step 2: the form trigger
@@ -217,16 +217,16 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: TABLE:  | Example / Leads a day | 10; By hand | 5 min each; With the workflow | Under 1 min each; Time back | About 40-50 min a day]  
   [ON-SCREEN TEXT] COST vs TIME
 - **[9:32]** [VOICEOVER] Your numbers will differ, so measure your own. Time yourself handling five leads by hand this week, then five with the workflow. That's the real number to compare with the cost.  
-  [VISUAL: CALLOUT: Your real numbers: Time five leads by hand, then five with the workflow. Compare that with the cost.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] MEASURE YOURS
 - **[9:42]** [VOICEOVER] And the hidden win: urgent leads get answered first. That alone can win you jobs you'd have missed.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: FASTER = MORE JOBS: And the hidden win: urgent leads get answered first. That alone can win you jobs you'd have missed.]  
   [ON-SCREEN TEXT] FASTER = MORE JOBS
 
 #### Your questions, then the recap
 
 - **[9:48]** [VOICEOVER] Quick questions about n8n. First: do I need to be a programmer? No. Everything in this video uses the visual editor. You drag nodes, connect them, and fill in fields. Code is optional, for later.  
-  [VISUAL: CALLOUT: No: Everything here uses the visual editor. Code is optional, for later.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] DO I NEED TO CODE?
 - **[10:00]** [VOICEOVER] Second: cloud or self-hosted? Beginners should start with n8n's cloud version. Self-hosting is powerful and can save money later, but you have to look after updates and security yourself.  
   [VISUAL: NEXO (presenter cutaway)]  

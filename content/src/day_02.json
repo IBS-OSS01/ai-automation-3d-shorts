@@ -12,9 +12,9 @@
   },
   "beats": [
    {
-    "say": "This free AI agent drafts your customer replies.",
+    "say": "11 PM, a customer asks a question. Your agent answers it.",
     "visual": "closeup",
-    "text": "FREE CUSTOMER AGENT",
+    "text": "11 PM. ANSWERED.",
     "sfx": "bass",
     "shot": "overview"
    },
@@ -143,9 +143,10 @@
     "title": "The agent you'll build today",
     "beats": [
      {
-      "say": "This free AI agent drafts your customer replies, using only the facts you give it.",
-      "visual": "nexo",
-      "text": "YOUR FIRST AI AGENT"
+      "say": "It's 11 PM. A customer asks if you deliver Sunday. Your agent already has the answer.",
+      "visual": "machine",
+      "text": "11 PM. ANSWER READY.",
+      "shot": "overview"
      },
      {
       "say": "Here's where we're going. A customer asks if you're open on Sunday, you paste the message in, and a correct, friendly reply is ready in seconds, using only facts you gave it. This is an example screen of the finished agent.",
@@ -167,12 +168,13 @@
      },
      {
       "say": "No code, no paid plan needed to start, and about fifteen minutes of work. By the end you'll have an agent you can use every single day, plus a free template so you don't start from a blank page.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "15 MINUTES, NO CODE",
       "callout": {
        "title": "What you'll get",
        "body": "A working customer helper, a copy-paste instructions template and an FAQ sheet. Both are in the description."
-      }
+      },
+      "shot": "follow"
      },
      {
       "say": "Here's who this is for. If you run a shop, a salon, a cafe, a cleaning business, a tutoring service or any small business where the same ten questions come in every week, this agent pays for itself on day one. And it costs nothing to try.",
@@ -225,12 +227,13 @@
     "beats": [
      {
       "say": "First, what do I mean by agent? Here, it's simply an AI assistant with a fixed job, its own knowledge and its own rules, that you can open any time instead of explaining everything from scratch.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "WHAT IS AN AGENT?",
       "callout": {
        "title": "Agent, in plain words",
        "body": "An assistant with one job, its own facts and its own rules, saved so you can reuse it."
-      }
+      },
+      "shot": "split"
      },
      {
       "say": "Every good agent has three parts. A role, which is its job title. Knowledge, which is your real information. And rules, which say what it must never do. Most people only write the role, and that's why their AI guesses.",
@@ -275,9 +278,26 @@
       }
      },
      {
-      "say": "One honest note. This agent drafts replies for you. You still read and send them. That's the safe way to start.",
-      "visual": "nexo",
-      "text": "YOU STAY IN CHARGE"
+      "say": "Watch the difference on a real example. We'll use a made-up shop, Rosa's Bakery. Same question, two assistants. The plain chatbot guesses a delivery fee. Rosa's agent quotes her real fee, because it only uses her facts. This is an example screen.",
+      "visual": "screen",
+      "text": "GUESS vs FACT",
+      "screen": {
+       "app": "Gemini (example)",
+       "steps": [
+        {
+         "do": "type",
+         "text": "Do you deliver to Hillside, and how much?"
+        },
+        {
+         "do": "output",
+         "text": "Plain chatbot: Most bakeries charge around five dollars."
+        },
+        {
+         "do": "output",
+         "text": "Rosa's agent: Yes, Hillside is 3 dollars, free over 25 dollars. Order by 4 PM for same day."
+        }
+       ]
+      }
      }
     ]
    },
@@ -286,12 +306,13 @@
     "beats": [
      {
       "say": "You need three things. A Google account, ten minutes to write down your real business facts, and a list of the questions customers actually ask you. Check your messages from last month, the answers are already there.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "WHAT YOU NEED",
       "callout": {
        "title": "Before you start",
        "body": "A Google account, your real facts, and the questions customers really ask."
-      }
+      },
+      "shot": "ai"
      },
      {
       "say": "Here's a quick way to find those questions. Search your inbox and your DMs for words like price, open, deliver, refund and book. Note each question once. Ten real questions beat fifty made-up ones.",
@@ -345,19 +366,43 @@
       }
      },
      {
-      "say": "Here's the mistake most people make right here: they skip this part and let the AI fill the gaps. Never do that.",
-      "visual": "nexo",
-      "text": "DON'T SKIP THIS",
-      "interrupt": true
+      "say": "Here's the mistake most people make right here: they skip writing facts and let the AI fill the gaps. Look what that does to three common questions at Rosa's Bakery. Every gap becomes a confident guess, and every guess becomes a promise you have to keep.",
+      "visual": "table",
+      "text": "GAPS BECOME PROMISES",
+      "table": {
+       "columns": [
+        "Question",
+        "No facts given",
+        "With Rosa's facts"
+       ],
+       "rows": [
+        [
+         "Gluten free?",
+         "Yes, we have options!",
+         "Only on Saturdays, pre-order"
+        ],
+        [
+         "Refunds?",
+         "Full refund anytime",
+         "Replacement within 24 h"
+        ],
+        [
+         "Sunday?",
+         "Open 9 to 5",
+         "Closed Sundays"
+        ]
+       ]
+      }
      },
      {
       "say": "If the AI doesn't know your refund policy, it might invent one. And then you're stuck with it. So the facts come first, the AI comes second.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "FACTS FIRST",
       "callout": {
        "title": "Why facts first",
        "body": "No facts means the AI guesses. Your real facts are what make the agent safe."
-      }
+      },
+      "shot": "output"
      }
     ]
    },
@@ -388,12 +433,13 @@
      },
      {
       "say": "Write it the way you'd answer a customer, in short plain sentences. Put exact numbers and days. Vague facts give vague replies, exact facts give exact replies.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "BE EXACT",
       "callout": {
        "title": "Write it like this",
        "body": "Exact days, times and prices. Short sentences. One topic per line."
-      }
+      },
+      "shot": "split"
      },
      {
       "say": "Here's what a good line looks like next to a weak one. Weak: we deliver locally. Strong: we deliver to Riverside and Northgate on Tuesdays and Fridays, free over thirty dollars. The strong one answers the next question too.",
@@ -421,9 +467,22 @@
       }
      },
      {
-      "say": "Pro tip: add the three questions you hate answering most. Your agent will love them.",
-      "visual": "nexo",
-      "text": "ADD THE HARD ONES"
+      "say": "Pro tip: add the three questions you hate answering most. Rosa hates the cake-size question, so her FAQ line says exactly how many people each size feeds. Now watch the agent answer it in one line.",
+      "visual": "screen",
+      "text": "YOUR 3 WORST QUESTIONS",
+      "screen": {
+       "app": "Gemini (example)",
+       "steps": [
+        {
+         "do": "type",
+         "text": "How big a cake do I need for 14 people?"
+        },
+        {
+         "do": "output",
+         "text": "Our 9-inch cake serves 12 to 16, so it's perfect for 14. Order 48 hours ahead."
+        }
+       ]
+      }
      }
     ]
    },
@@ -479,12 +538,13 @@
      },
      {
       "say": "Give it a clear name, like your business name plus helper. You'll see it in your Gems list every day, so make it obvious what it's for.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "NAME IT CLEARLY",
       "callout": {
        "title": "Naming",
        "body": "Business name + Helper. One Gem per job keeps things simple."
-      }
+      },
+      "shot": "input"
      },
      {
       "say": "Here's the layout you'll work with. On one side you write the instructions and attach files. On the other side you can preview and chat with the Gem before you save it. We'll use both.",
@@ -561,18 +621,32 @@
       }
      },
      {
-      "say": "Notice the escape line. When it doesn't know, it says so. That one sentence is what makes it trustworthy.",
-      "visual": "nexo",
-      "text": "THE ESCAPE LINE"
+      "say": "Notice the escape line in action. Ask Rosa's agent something that isn't in her file, like whether she caters weddings. A guessing bot would say yes. Hers says it doesn't know, and tells the customer Rosa will confirm.",
+      "visual": "screen",
+      "text": "THE ESCAPE LINE",
+      "screen": {
+       "app": "Gemini (example)",
+       "steps": [
+        {
+         "do": "type",
+         "text": "Can you do a three-tier wedding cake?"
+        },
+        {
+         "do": "output",
+         "text": "I don't have that information. Rosa will confirm wedding orders personally, usually within a day."
+        }
+       ]
+      }
      },
      {
       "say": "The last rule handles upset customers: start with sorry for the trouble, then the facts. It sounds small, but it changes the whole tone of a reply.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "UPSET CUSTOMERS",
       "callout": {
        "title": "Tone rule",
        "body": "Sorry for the trouble first, then the facts, then one next step."
-      }
+      },
+      "shot": "output"
      }
     ]
    },
@@ -607,12 +681,13 @@
      },
      {
       "say": "Keep one source of truth. When a price changes, update the FAQ file first, then re-attach it if needed. If the file is out of date, the agent is out of date.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "ONE SOURCE OF TRUTH",
       "callout": {
        "title": "Keep it current",
        "body": "Prices change? Update the FAQ file first. The agent is only as fresh as its file."
-      }
+      },
+      "shot": "follow"
      },
      {
       "say": "Let's do a first sanity check right away. In the preview, ask it something that's only in your file, like your delivery days. If it answers with your exact days, the knowledge is connected. If it gives a vague answer, the file didn't attach.",
@@ -633,10 +708,29 @@
       }
      },
      {
-      "say": "Quick check: no private customer data in that file. Only facts you'd happily put on your website.",
-      "visual": "nexo",
-      "text": "PUBLIC FACTS ONLY",
-      "interrupt": true
+      "say": "Quick check before you attach anything: no private customer data in that file. Here's a simple sort for Rosa's notes. Public facts go in. Anything about a named person stays out.",
+      "visual": "table",
+      "text": "WHAT GOES IN THE FILE",
+      "table": {
+       "columns": [
+        "Put in",
+        "Keep out"
+       ],
+       "rows": [
+        [
+         "Prices, hours, sizes",
+         "Customer names and phones"
+        ],
+        [
+         "Delivery areas, fees",
+         "Order history"
+        ],
+        [
+         "Allergy policy",
+         "Card or bank details"
+        ]
+       ]
+      }
      }
     ]
    },
@@ -714,17 +808,42 @@
      },
      {
       "say": "When a test fails, write down why in one word: fact, tone or length. That one word tells you exactly what to change. Fact means fix the FAQ file. Tone means add an example reply. Length means lower the word limit.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "ONE-WORD DIAGNOSIS",
       "callout": {
        "title": "Why did it fail?",
        "body": "Fact: fix the FAQ. Tone: add an example reply. Length: lower the word limit."
-      }
+      },
+      "shot": "input"
      },
      {
-      "say": "Ten test questions take two minutes. Skipping them can cost you a customer.",
-      "visual": "nexo",
-      "text": "TEST BEFORE YOU TRUST"
+      "say": "Here's Rosa's real scorecard from ten test questions. Eight were perfect. One was too long, and one missed a fact that wasn't in her file yet. Two minutes of testing found both problems before any customer did.",
+      "visual": "table",
+      "text": "10 TESTS, 2 FIXES",
+      "table": {
+       "columns": [
+        "Result",
+        "Count",
+        "Fix"
+       ],
+       "rows": [
+        [
+         "Perfect",
+         "8",
+         "None"
+        ],
+        [
+         "Too long",
+         "1",
+         "Lower the word limit"
+        ],
+        [
+         "Missing fact",
+         "1",
+         "Add it to the FAQ"
+        ]
+       ]
+      }
      }
     ]
    },
@@ -732,10 +851,14 @@
     "title": "Fix the three most common problems",
     "beats": [
      {
-      "say": "Now, here's what goes wrong for almost everyone the first time, and the one-line fix for each.",
-      "visual": "nexo",
+      "say": "Now, here's what goes wrong for almost everyone the first time. These aren't rare edge cases. They show up in the very first test, and each one has a one-line fix.",
+      "visual": "machine",
       "text": "3 COMMON PROBLEMS",
-      "interrupt": true
+      "callout": {
+       "title": "One-line fixes",
+       "body": "Too long, too formal, and answering what isn't in the file."
+      },
+      "shot": "ai"
      },
      {
       "say": "Problem one: replies are too long. Fix: lower the word limit, and add, answer the question first. Problem two: it sounds robotic. Fix: add two example replies in your own voice to the instructions.",
@@ -781,12 +904,13 @@
      },
      {
       "say": "And if a fact is wrong, don't argue with the agent. Fix the FAQ file. The reply is only a mirror of what you gave it.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "FIX THE SOURCE",
       "callout": {
        "title": "Golden rule",
        "body": "Wrong answer? Fix the FAQ file, not the reply."
-      }
+      },
+      "shot": "follow"
      }
     ]
    },
@@ -795,12 +919,13 @@
     "beats": [
      {
       "say": "Right now your Gem sounds polite but generic. Let's fix that with the single most powerful trick in any instructions box: examples. Show it two or three real replies you've written yourself, and it will copy the style, the length and even the little phrases you always use.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "SOUND LIKE YOU",
       "callout": {
        "title": "The example trick",
        "body": "Paste 2 or 3 real replies you wrote. The Gem copies your style, length and favourite phrases."
-      }
+      },
+      "shot": "split"
      },
      {
       "say": "Add a section at the end of your instructions called examples of my replies. Paste in a real question and the answer you actually sent. Here's an example of what that looks like for our bakery.",
@@ -846,10 +971,22 @@
       }
      },
      {
-      "say": "Pick your best replies, not your fastest ones. The Gem learns whatever you show it, good or bad.",
-      "visual": "nexo",
-      "text": "SHOW YOUR BEST",
-      "interrupt": true
+      "say": "Pick your best replies, not your fastest ones. Here's the same answer before and after Rosa pasted two of her own replies as examples. The facts don't change. The voice does.",
+      "visual": "screen",
+      "text": "BEFORE AND AFTER",
+      "screen": {
+       "app": "Gemini (example)",
+       "steps": [
+        {
+         "do": "output",
+         "text": "Before: Thank you for your inquiry. Delivery is available to Hillside."
+        },
+        {
+         "do": "output",
+         "text": "After: Hi! Yes, we come to Hillside, 3 dollars or free over 25. Order by 4 and it's yours today."
+        }
+       ]
+      }
      }
     ]
    },
@@ -858,12 +995,13 @@
     "beats": [
      {
       "say": "Every business gets the awkward ones: complaints, refund demands, questions about allergies, or people asking for things you don't do at all. Your agent needs a plan for each, and the plan is almost always the same. Be kind, be honest, and hand it to a human.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "THE TRICKY ONES",
       "callout": {
        "title": "The plan",
        "body": "Kind, honest, and hand it to a human. The agent never decides money, safety or complaints on its own."
-      }
+      },
+      "shot": "ai"
      },
      {
       "say": "Here's a simple routing table you can add to your instructions. Complaints get an apology and a promise to call. Refund requests get the policy line and your contact. Allergy or safety questions always go to a person. Anything off-topic gets a polite no.",
@@ -913,9 +1051,29 @@
       }
      },
      {
-      "say": "Notice it didn't offer a refund. That's your call, not the AI's. Exactly as it should be.",
-      "visual": "nexo",
-      "text": "YOUR CALL, NOT THE AI'S"
+      "say": "Notice it didn't offer a refund. That's your call, not the AI's. Here's how the routing rules handled three hard messages in testing.",
+      "visual": "table",
+      "text": "HARD MESSAGES, ROUTED",
+      "table": {
+       "columns": [
+        "Message",
+        "What the agent did"
+       ],
+       "rows": [
+        [
+         "Order was late, I'm angry",
+         "Apologised, said Rosa will call"
+        ],
+        [
+         "Is this nut free?",
+         "Gave the allergy policy, no promise"
+        ],
+        [
+         "I want my money back",
+         "Passed it to Rosa"
+        ]
+       ]
+      }
      }
     ]
    },
@@ -981,12 +1139,13 @@
     "beats": [
      {
       "say": "An agent is not a set-and-forget thing. Once a month, spend five minutes on a little check-up. It keeps the answers right, and it's the difference between a helper customers trust and one that slowly drifts out of date.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "MONTHLY CHECK-UP",
       "callout": {
        "title": "5 minutes a month",
        "body": "Update facts, add new questions, re-test the hard ones. That's the whole routine."
-      }
+      },
+      "shot": "split"
      },
      {
       "say": "Here's the five-minute check-up. Update any prices or hours in the FAQ file. Add any new question you got three times this month. Re-run your two hardest test questions. And delete any rule that's no longer true.",
@@ -1018,9 +1177,29 @@
       }
      },
      {
-      "say": "Seasonal hours, holiday closures, new products. Put a reminder in your calendar on the first of every month.",
-      "visual": "nexo",
-      "text": "SET A REMINDER"
+      "say": "Seasonal hours, holiday closures, new products. Here's Rosa's monthly check-up, which takes five minutes on the first of every month.",
+      "visual": "table",
+      "text": "FIRST OF THE MONTH",
+      "table": {
+       "columns": [
+        "Check",
+        "Example"
+       ],
+       "rows": [
+        [
+         "Hours",
+         "Closed 25 and 26 Dec"
+        ],
+        [
+         "Prices",
+         "Sourdough now 6 dollars"
+        ],
+        [
+         "New items",
+         "Add Easter buns"
+        ]
+       ]
+      }
      }
     ]
    },
@@ -1066,9 +1245,14 @@
       }
      },
      {
-      "say": "And if you use it for a company, ask whoever runs your IT what's allowed first. Thirty seconds, zero regrets.",
-      "visual": "nexo",
-      "text": "ASK FIRST AT WORK"
+      "say": "And if you use it for a company, ask whoever runs your IT what's allowed first. Many companies have an approved AI list. Thirty seconds of asking avoids a very awkward conversation later.",
+      "visual": "machine",
+      "text": "ASK IT FIRST",
+      "callout": {
+       "title": "Company rules",
+       "body": "Check your company's approved AI tools before using one for work."
+      },
+      "shot": "output"
      }
     ]
    },
@@ -1086,8 +1270,13 @@
      },
      {
       "say": "Second: can the Gem send replies to customers by itself? Not in this setup, and that's on purpose. It drafts, you read, you send. That keeps you in control of every word a customer sees.",
-      "visual": "nexo",
-      "text": "IT DRAFTS, YOU SEND"
+      "visual": "machine",
+      "text": "IT DRAFTS, YOU SEND",
+      "callout": {
+       "title": "You stay in control",
+       "body": "The Gem drafts, you read, you send."
+      },
+      "shot": "input"
      },
      {
       "say": "Third: what if a customer asks something that isn't in my FAQ? That's exactly why the instructions tell it to say it doesn't know and suggest you check. Add the new answer to your FAQ sheet, and next time it's covered.",
@@ -1100,8 +1289,13 @@
      },
      {
       "say": "And fourth: how often should I update it? Any time a price, policy or opening time changes, update the FAQ the same day. An agent is only as good as the facts you give it.",
-      "visual": "nexo",
-      "text": "UPDATE IT THE SAME DAY"
+      "visual": "machine",
+      "text": "UPDATE THE SAME DAY",
+      "callout": {
+       "title": "Fresh facts",
+       "body": "Change a price or hours? Update the FAQ that day."
+      },
+      "shot": "follow"
      },
      {
       "say": "One last tip: keep a short list of the questions it got wrong. Once a week, add or fix those answers in your FAQ. After a month, you'll be surprised how rarely it needs correcting.",
@@ -1159,12 +1353,13 @@
      },
      {
       "say": "The full instructions template and the FAQ sheet are free in the description and the pinned comment. Replace the brackets and you're done tonight.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "TEMPLATE IN DESCRIPTION",
       "callout": {
        "title": "Free template",
        "body": "Instructions template + FAQ sheet + 4 test questions. In the description and pinned comment."
-      }
+      },
+      "shot": "ai"
      },
      {
       "say": "Your first agent is the hardest one. The second takes five minutes, because you already have the template, the FAQ habit and the test list. Build it tonight, and tell me in the comments which job you gave it.",
@@ -1184,9 +1379,9 @@
    },
    "beats": [
     {
-     "say": "This free AI agent drafts your customer replies.",
+     "say": "11 PM, a customer asks a question. Your agent answers it.",
      "visual": "closeup",
-     "text": "FREE CUSTOMER AGENT",
+     "text": "11 PM. ANSWERED.",
      "sfx": "bass",
      "shot": "overview"
     },
@@ -1275,6 +1470,16 @@
     ],
     "item": "QUESTION"
    }
+  },
+  "scene": "flow",
+  "flow": {
+   "input": "INBOX",
+   "ai": "AGENT",
+   "outputs": [
+    "DRAFT",
+    "ASK ROSA"
+   ],
+   "item": "QUESTION"
   }
  },
  "related": "This long video (the trailer's Related video)",

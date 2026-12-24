@@ -30,17 +30,19 @@
   "hook": "Your messy notes are hiding a to-do list.",
   "kw": "TASKS",
   "offer": "Free: notes-to-tasks prompt",
-  "short_style": "flow 3D production line"
+  "short_style": "AI vision inspection 3D (warehouse thread)",
+  "script": "samples/vision_inspection.json",
+  "spare": "content/day_03_short.json (messy notes, unpinned)"
  },
  {
   "day": 4,
   "date": "2026-12-27",
   "kind": "short",
   "pillar": "-",
-  "title": "Plan your 2027 with one AI prompt",
-  "hook": "One prompt turns vague goals into a weekly plan.",
+  "title": "Make AI predict why your 2027 goal fails",
+  "hook": "Don't ask AI how to reach your goal. Ask why you'll fail.",
   "kw": "GOALS",
-  "offer": "Free: goal-to-plan prompt",
+  "offer": "Free: goal pre-mortem prompt",
   "short_style": "flow 3D production line"
  },
  {
@@ -65,7 +67,8 @@
   "offer": "Free: settings checklist for ChatGPT, Gemini, Claude",
   "short_style": "robot 3D (warehouse thread)",
   "robot_topic": "AMR robots moving shelves",
-  "fallback": "the AI Short written for this day"
+  "fallback": "content/day_06_short.json (unpinned)",
+  "script": "samples/robot_amr_shelf.json"
  },
  {
   "day": 7,
@@ -89,7 +92,8 @@
   "offer": "Free: year-in-review prompt",
   "short_style": "robot 3D (warehouse thread)",
   "robot_topic": "Pallet shuttle in a rack (teaser for 1 Jan)",
-  "fallback": "the AI Short written for this day"
+  "fallback": "content/day_08_short.json (unpinned)",
+  "script": "samples/robot_pallet_shuttle.json"
  },
  {
   "day": 9,
@@ -113,7 +117,8 @@
   "offer": "Free: interview-me prompt",
   "short_style": "robot 3D (warehouse thread)",
   "robot_topic": "AGV next to AMR at an obstacle",
-  "fallback": "the AI Short written for this day"
+  "fallback": "content/day_10_short.json (unpinned)",
+  "script": "samples/robot_agv_vs_amr.json"
  },
  {
   "day": 11,
@@ -126,7 +131,8 @@
   "offer": "n8n (affiliate once approved) + starter checklist",
   "short_style": "robot 3D (warehouse thread)",
   "robot_topic": "What a humanoid really does in a warehouse",
-  "fallback": "the AI Short written for this day"
+  "fallback": "content/day_11_short.json (unpinned)",
+  "script": "samples/robot_humanoid.json"
  },
  {
   "day": 12,
@@ -192,11 +198,12 @@
   "date": "2027-01-09",
   "kind": "short",
   "pillar": "-",
-  "title": "Turn one blog post into five social posts",
-  "hook": "One blog post is five posts you haven't written.",
-  "kw": "REPURPOSE",
-  "offer": "Free: repurpose prompt",
-  "short_style": "flow 3D production line"
+  "title": "Tailor your resume to any job in 2 minutes",
+  "hook": "Recruiters skim your resume for about six seconds. Make them count.",
+  "kw": "RESUME",
+  "offer": "Free: resume tailoring prompt",
+  "short_style": "flow 3D production line",
+  "note": "Sandeep asked 2026-12-24 (follows the job interview Short, 444 views)"
  },
  {
   "day": 18,

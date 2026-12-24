@@ -145,8 +145,9 @@
     "beats": [
      {
       "say": "Every new lead, summarised by AI and sitting in your inbox, without you lifting a finger.",
-      "visual": "nexo",
-      "text": "LEADS ON AUTOPILOT"
+      "visual": "machine",
+      "text": "LEADS ON AUTOPILOT",
+      "shot": "overview"
      },
      {
       "say": "Here's the finished result. Someone fills in your form, and a minute later you get an email with a three-line summary, an urgency rating and a reply you can send. This is an example screen of what lands in your inbox.",
@@ -185,12 +186,13 @@
      },
      {
       "say": "This is a beginner tutorial, so we go click by click, and you don't need to write any code. The full checklist and the AI prompt are free in the description, so you can follow along with me.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "BEGINNER FRIENDLY",
       "callout": {
        "title": "What you need to know",
        "body": "Nothing. No code. Follow along with the free checklist in the description."
-      }
+      },
+      "shot": "follow"
      }
     ]
    },
@@ -276,8 +278,9 @@
      },
      {
       "say": "If you've used Zapier or Make, this will feel familiar. If you haven't, even better, no bad habits.",
-      "visual": "nexo",
-      "text": "NO BAD HABITS"
+      "visual": "machine",
+      "text": "NO BAD HABITS",
+      "shot": "follow"
      }
     ]
    },
@@ -315,12 +318,13 @@
      },
      {
       "say": "A quick word on the AI key. It's a bit like a password that lets n8n use the AI on your behalf, and AI providers usually charge per use. A few lead summaries cost very little, but check the provider's pricing page and set a spending limit.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "ABOUT API KEYS",
       "callout": {
        "title": "Treat it like a password",
        "body": "Keep your API key private, check the provider's pricing, and set a spending limit."
-      }
+      },
+      "shot": "ai"
      },
      {
       "say": "If you'd rather not set up an AI key at all, check what's built in. n8n Cloud has offered some AI features and credits on its plans, and those offers change, so look at n8n's own pricing page before you decide.",
@@ -333,9 +337,10 @@
      },
      {
       "say": "Never paste your API key into a chat, a comment or a screenshot. It goes into n8n's credentials, and nowhere else.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "KEYS STAY SECRET",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "ai"
      }
     ]
    },
@@ -366,17 +371,19 @@
      },
      {
       "say": "Here's how to read the canvas. Steps appear as boxes, and the lines between them show the order data flows in. Data moves from left to right, from the trigger at the start to the last action at the end.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "READING THE CANVAS",
       "callout": {
        "title": "Left to right",
        "body": "Boxes are steps. Lines show the order. Data flows from the trigger on the left to the end."
-      }
+      },
+      "shot": "split"
      },
      {
       "say": "Simple rule for beginners: build one step, test it, then add the next. Never build all three and hope.",
-      "visual": "nexo",
-      "text": "ONE STEP AT A TIME"
+      "visual": "machine",
+      "text": "ONE STEP AT A TIME",
+      "shot": "split"
      }
     ]
    },
@@ -508,12 +515,13 @@
      },
      {
       "say": "If the connection fails, it's nearly always the key: a missing character, an old key, or no billing set up with the provider. Create a fresh key and try again before you change anything else.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "IF IT FAILS",
       "callout": {
        "title": "Check the key",
        "body": "Missing character, old key or no billing set up. Make a fresh key and try again."
-      }
+      },
+      "shot": "output"
      }
     ]
    },
@@ -591,9 +599,10 @@
      },
      {
       "say": "Tip: write what high urgency means, like deadline within a week or budget over five hundred dollars. The AI follows your definition.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "DEFINE URGENT",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "output"
      }
     ]
    },
@@ -785,8 +794,9 @@
      },
      {
       "say": "And that's it. Your first automation is live. It works while you sleep, on weekends and on holidays, and it never forgets to check the form.",
-      "visual": "nexo",
-      "text": "IT'S LIVE"
+      "visual": "machine",
+      "text": "IT'S LIVE",
+      "shot": "input"
      }
     ]
    },
@@ -795,12 +805,13 @@
     "beats": [
      {
       "say": "For the first week, check the executions list every day. n8n keeps a list of every time the workflow ran, and whether it succeeded or failed. It's the fastest way to spot a problem before a customer notices.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "CHECK EXECUTIONS",
       "callout": {
        "title": "Your safety net",
        "body": "n8n lists every run and whether it worked. Check it daily in week one."
-      }
+      },
+      "shot": "input"
      },
      {
       "say": "Here are the most common failures and their fixes. AI step failed: check your API key or credit. Gmail failed: reconnect your Google sign-in. No runs at all: you shared the test link instead of the production link.",
@@ -833,9 +844,10 @@
      },
      {
       "say": "Here's the mistake I see most: sharing the test link. It only works while you're testing. Always share the production one.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "SHARE PRODUCTION LINK",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "follow"
      }
     ]
    },
@@ -898,12 +910,13 @@
     "beats": [
      {
       "say": "Here's the real lesson of today. You didn't just build a lead workflow. You learned a pattern: something arrives, AI reads it and decides, and the result goes where you'll see it. That same pattern solves dozens of everyday admin jobs.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "THE PATTERN",
       "callout": {
        "title": "Arrive, think, deliver",
        "body": "Something arrives, AI reads and decides, the result goes where you'll see it."
-      }
+      },
+      "shot": "follow"
      },
      {
       "say": "Here are four workflows you can build with exactly the same three blocks, just a different trigger and prompt. Support emails sorted by topic. Reviews summarised every week. Invoices checked for missing details. Job applications given a short summary.",
@@ -950,9 +963,10 @@
      },
      {
       "say": "Pick one of these for next week. Same three blocks, twenty minutes, and another hour back every week.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "PICK ONE FOR NEXT WEEK",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "ai"
      }
     ]
    },
@@ -990,17 +1004,19 @@
      },
      {
       "say": "Your numbers will differ, so measure your own. Time yourself handling five leads by hand this week, then five with the workflow. That's the real number to compare with the cost.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "MEASURE YOURS",
       "callout": {
        "title": "Your real numbers",
        "body": "Time five leads by hand, then five with the workflow. Compare that with the cost."
-      }
+      },
+      "shot": "ai"
      },
      {
       "say": "And the hidden win: urgent leads get answered first. That alone can win you jobs you'd have missed.",
-      "visual": "nexo",
-      "text": "FASTER = MORE JOBS"
+      "visual": "machine",
+      "text": "FASTER = MORE JOBS",
+      "shot": "split"
      }
     ]
    },
@@ -1018,22 +1034,25 @@
      },
      {
       "say": "Second: cloud or self-hosted? Beginners should start with n8n's cloud version. Self-hosting is powerful and can save money later, but you have to look after updates and security yourself.",
-      "visual": "nexo",
-      "text": "START WITH CLOUD"
+      "visual": "machine",
+      "text": "START WITH CLOUD",
+      "shot": "output"
      },
      {
       "say": "Third: what if a workflow fails? n8n keeps a list of executions, so you can open a failed run and see exactly which node broke and why. Usually it's a changed field name or an expired login.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "WHEN IT FAILS",
       "callout": {
        "title": "Check the executions",
        "body": "Open the failed run, find the node that broke, and fix the field or the login."
-      }
+      },
+      "shot": "split"
      },
      {
       "say": "Fourth: what should I build next? Pick one boring task you do every week, like copying form answers into a sheet, and automate just that. Small wins teach you faster than big projects.",
-      "visual": "nexo",
-      "text": "NEXT: ONE BORING TASK"
+      "visual": "machine",
+      "text": "NEXT: ONE BORING TASK",
+      "shot": "input"
      },
      {
       "say": "And a final tip: name every node clearly, like Get new form answers or Summarise with AI. In three months, you'll open this workflow again, and clear names make it obvious what each step does. Clear names also help a colleague take over the workflow if you're away, without needing you to explain anything, and they make error messages much easier to understand.",
@@ -1178,6 +1197,16 @@
     ],
     "item": "LEAD"
    }
+  },
+  "scene": "flow",
+  "flow": {
+   "input": "FORMS",
+   "ai": "N8N",
+   "outputs": [
+    "HOT LEAD",
+    "FOLLOW"
+   ],
+   "item": "LEAD"
   }
  },
  "related": "This long video (the trailer's Related video)",

@@ -4,7 +4,7 @@
    "chapter": "Three assistants, three strengths",
    "start_sec": 0.0,
    "end_sec": 4.0,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "WHICH ONE FOR YOU?",
    "sfx_cue": "whoosh"
   },
@@ -44,7 +44,7 @@
    "chapter": "The quick answer",
    "start_sec": 62.0,
    "end_sec": 67.3,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "NOW JOB BY JOB",
    "sfx_cue": "pop"
   },
@@ -84,7 +84,7 @@
    "chapter": "Job 1: emails",
    "start_sec": 119.1,
    "end_sec": 128.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "REMOVE NAMES FIRST",
    "sfx_cue": "none"
   },
@@ -116,7 +116,7 @@
    "chapter": "Job 2: documents",
    "start_sec": 168.7,
    "end_sec": 179.5,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "WORK WHERE YOUR DOCS LIVE",
    "sfx_cue": "pop"
   },
@@ -140,7 +140,7 @@
    "chapter": "Job 3: spreadsheets",
    "start_sec": 205.9,
    "end_sec": 214.4,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "ALWAYS CHECK NUMBERS",
    "sfx_cue": "pop"
   },
@@ -156,7 +156,7 @@
    "chapter": "Job 3: spreadsheets",
    "start_sec": 225.9,
    "end_sec": 237.3,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "ASK FOR THE WORKING",
    "sfx_cue": "none"
   },
@@ -164,7 +164,7 @@
    "chapter": "Job 4: long PDFs",
    "start_sec": 237.3,
    "end_sec": 251.6,
-   "visual_type": "nexo",
+   "visual_type": "callout",
    "on_screen_text": "JOB 4: LONG PDFs",
    "sfx_cue": "whoosh"
   },
@@ -180,7 +180,7 @@
    "chapter": "Job 4: long PDFs",
    "start_sec": 262.4,
    "end_sec": 273.2,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "A MAP, NOT A LAWYER",
    "sfx_cue": "none"
   },
@@ -188,7 +188,7 @@
    "chapter": "Job 4: long PDFs",
    "start_sec": 273.2,
    "end_sec": 283.0,
-   "visual_type": "nexo",
+   "visual_type": "callout",
    "on_screen_text": "NOTEBOOKLM: NEXT WEEK",
    "sfx_cue": "none"
   },
@@ -196,7 +196,7 @@
    "chapter": "Job 5: research",
    "start_sec": 283.0,
    "end_sec": 296.4,
-   "visual_type": "callout",
+   "visual_type": "nexo",
    "on_screen_text": "JOB 5: RESEARCH",
    "sfx_cue": "whoosh"
   },
@@ -220,7 +220,7 @@
    "chapter": "Job 5: research",
    "start_sec": 321.8,
    "end_sec": 329.4,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "STARTING POINT ONLY",
    "sfx_cue": "pop"
   },
@@ -276,7 +276,7 @@
    "chapter": "Organising your work",
    "start_sec": 404.7,
    "end_sec": 411.9,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "TUTORIALS ON CHANNEL",
    "sfx_cue": "none"
   },
@@ -300,7 +300,7 @@
    "chapter": "Privacy and work accounts",
    "start_sec": 437.7,
    "end_sec": 445.9,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "SEE THE PRIVACY VIDEO",
    "sfx_cue": "pop"
   },
@@ -324,7 +324,7 @@
    "chapter": "What none of them should do alone",
    "start_sec": 470.7,
    "end_sec": 478.9,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "FASTER, STILL RESPONSIBLE",
    "sfx_cue": "pop"
   },
@@ -364,7 +364,7 @@
    "chapter": "The ten-minute test",
    "start_sec": 525.9,
    "end_sec": 537.0,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "YOUR TASK COUNTS DOUBLE",
    "sfx_cue": "none"
   },
@@ -396,7 +396,7 @@
    "chapter": "Should you pay for more than one?",
    "start_sec": 574.8,
    "end_sec": 583.7,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "THE ONE YOU OPEN",
    "sfx_cue": "none"
   },
@@ -412,7 +412,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 595.1,
    "end_sec": 604.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "ALL CAN MAKE MISTAKES",
    "sfx_cue": "none"
   },
@@ -428,7 +428,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 615.0,
    "end_sec": 626.1,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "SAME PROMPTS WORK",
    "sfx_cue": "none"
   },

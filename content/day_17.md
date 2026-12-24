@@ -1,51 +1,45 @@
 # Day 17: Sat 2027-01-09
 
-## Daily 9:16 vertical video (about 28 s, 79 words)
+## Daily 9:16 vertical video (about 30 s, 85 words)
 
-**Title:** Turn one blog post into five social posts  
-**Comment keyword:** REPURPOSE  
-**Featured tool:** Claude
+**Title:** Tailor your resume to any job in 2 minutes  
+**Comment keyword:** RESUME  
+**Featured tool:** -
+
+**Related video (set in Studio):** Ace your job interview with AI (https://youtu.be/UQbNQlD_Dis)
 
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
 |---|---|---|---|---|
-| 0-3s | One blog post is five posts you haven't written. | nexo_closeup, zoom 1.0x to 1.12x | 1 POST = 5 POSTS | bass |
-| 3-6s | You did the hard thinking once. Reuse it everywhere. | nexo_wide, zoom 1.12x to 1.0x | THINK ONCE, POST 5X | whoosh |
-| 6-8s | Paste your post with this prompt. | screen_mockup: types "Turn this blog post into 5 posts: LinkedIn, Instagram, Threads, Facebook, newsletter. Use only ideas from the post.", reply "LINKEDIN: Last spring I nearly lost my biggest client. Here's the one email that saved it...", zoom 1.0x to 1.12x | PASTE + PROMPT | click |
-| 8-11s | Each platform gets its own length and style. | numbered_point, zoom 1.12x to 1.0x | 1: EACH PLATFORM'S STYLE | pop |
-| 11-14s | Copy-pasting the same text everywhere looks lazy. | side_by_side: SAME "Same paragraph on every app" vs NATIVE "Story on LinkedIn, one-liner on Threads", zoom 1.0x to 1.12x | SAME vs NATIVE | whoosh |
-| 14-17s | Only ideas from your post. No made-up claims. | numbered_point, zoom 1.12x to 1.0x | 2: ONLY YOUR IDEAS | pop |
-| 17-20s | Add your tone, so it still sounds like you. | text_overlay, zoom 1.0x to 1.12x | 3: KEEP YOUR TONE | whoosh |
-| 20-23s | Schedule one a day. A full week from one post. | nexo_wide, zoom 1.12x to 1.0x | A WEEK FROM ONE POST | whoosh |
-| 23-25s | Write once. Post all week. | nexo_closeup, zoom 1.0x to 1.12x | WRITE ONCE. POST ALL WEEK. | ding |
-| 25-28s | Prompt's in the description. Comment REPURPOSE for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "REPURPOSE" | ding |
+| 0-4s | Recruiters skim your resume for about six seconds. Make them count. | nexo_closeup, zoom 1.0x to 1.12x | 6 SECONDS TO IMPRESS | bass |
+| 4-8s | One generic resume for every job gets ignored. Tailor it in two minutes. | nexo_wide, zoom 1.12x to 1.0x | ONE RESUME, EVERY JOB? | whoosh |
+| 8-13s | Paste the job ad and your resume, minus your address and phone number. | numbered_point, zoom 1.0x to 1.12x | 1: JOB AD + RESUME | pop |
+| 13-16s | Ask it to pull the skills this job really wants. | screen_mockup: types "List the 8 skills this job cares about most.", reply "Excel reporting, stakeholder updates, budgeting, SQL basics...", zoom 1.12x to 1.0x | 2: FIND THE KEYWORDS | click |
+| 16-20s | Then rewrite your summary and bullets to match, using only real experience. | numbered_point, zoom 1.0x to 1.12x | 3: ONLY REAL EXPERIENCE | pop |
+| 20-22s | Generic bullet versus tailored bullet. | side_by_side: GENERIC "Did reports for the team" vs TAILORED "Built weekly Excel reports for 4 managers", zoom 1.12x to 1.0x | SAME JOB, BETTER WORDS | whoosh |
+| 22-27s | Last, ask what you're missing, so you can be honest in the interview. | numbered_point, zoom 1.0x to 1.12x | 4: KNOW YOUR GAPS | pop |
+| 27-30s | Prompt's in the description. Comment RESUME for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "RESUME" | ding |
 
-**Copy-paste asset (Repurpose prompt):**
+**Copy-paste asset (Resume tailoring prompt):**
 
 ```
-Here is my blog post: (paste). Turn it into 5 posts:
-1) LinkedIn: a story-style post, 120 words, one lesson.
-2) Instagram caption: 3 short lines + a question.
-3) X / Threads: one punchy line under 200 characters.
-4) Facebook: friendly, ends with a question for business owners.
-5) Email newsletter intro: 60 words, links to the post.
-Use only ideas from the post. Keep my tone: (describe).
+Act as a recruiter for this job. Job ad: (paste the job ad). My resume: (paste your resume, without your address or phone number).
+1) List the 8 skills and keywords this job cares about most.
+2) Rewrite my summary and 5 bullet points to match them, using ONLY experience I actually have. Never invent anything.
+3) List any requirement I don't meet, so I can mention it honestly or skip this job.
 ```
 
 **YouTube description:**
 
 ```
-Turn one blog post into five platform-native social posts with one prompt. Copy it below; works in Claude, ChatGPT or Gemini.
+Tailor your resume to any job ad in two minutes with one AI prompt: find the keywords, rewrite your bullets with real experience only, and spot your gaps. Prompt below.
 
-Copy-paste prompt: Repurpose prompt
-Here is my blog post: (paste). Turn it into 5 posts:
-1) LinkedIn: a story-style post, 120 words, one lesson.
-2) Instagram caption: 3 short lines + a question.
-3) X / Threads: one punchy line under 200 characters.
-4) Facebook: friendly, ends with a question for business owners.
-5) Email newsletter intro: 60 words, links to the post.
-Use only ideas from the post. Keep my tone: (describe).
+Copy-paste prompt: Resume tailoring prompt
+Act as a recruiter for this job. Job ad: (paste the job ad). My resume: (paste your resume, without your address or phone number).
+1) List the 8 skills and keywords this job cares about most.
+2) Rewrite my summary and 5 bullet points to match them, using ONLY experience I actually have. Never invent anything.
+3) List any requirement I don't meet, so I can mention it honestly or skip this job.
 
-Which platform do you struggle to post on?
+Which job are you applying for next?
 
 New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
@@ -58,57 +52,48 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 **YouTube pinned comment (pin it in Studio once the Short is public):**
 
 ```
-Repurpose prompt:
-Here is my blog post: (paste). Turn it into 5 posts:
-1) LinkedIn: a story-style post, 120 words, one lesson.
-2) Instagram caption: 3 short lines + a question.
-3) X / Threads: one punchy line under 200 characters.
-4) Facebook: friendly, ends with a question for business owners.
-5) Email newsletter intro: 60 words, links to the post.
-Use only ideas from the post. Keep my tone: (describe).
+Resume tailoring prompt:
+Act as a recruiter for this job. Job ad: (paste the job ad). My resume: (paste your resume, without your address or phone number).
+1) List the 8 skills and keywords this job cares about most.
+2) Rewrite my summary and 5 bullet points to match them, using ONLY experience I actually have. Never invent anything.
+3) List any requirement I don't meet, so I can mention it honestly or skip this job.
 
-Which platform do you struggle to post on?
+Which job are you applying for next?
 ```
 
 **Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
-One blog post is five posts you haven't written.
+Recruiters skim your resume for about six seconds. Make them count.
 
-Comment REPURPOSE and I'll DM you the repurpose prompt. Or copy it right here:
+Comment RESUME and I'll DM you the resume tailoring prompt. Or copy it right here:
 
-Here is my blog post: (paste). Turn it into 5 posts:
-1) LinkedIn: a story-style post, 120 words, one lesson.
-2) Instagram caption: 3 short lines + a question.
-3) X / Threads: one punchy line under 200 characters.
-4) Facebook: friendly, ends with a question for business owners.
-5) Email newsletter intro: 60 words, links to the post.
-Use only ideas from the post. Keep my tone: (describe).
+Act as a recruiter for this job. Job ad: (paste the job ad). My resume: (paste your resume, without your address or phone number).
+1) List the 8 skills and keywords this job cares about most.
+2) Rewrite my summary and 5 bullet points to match them, using ONLY experience I actually have. Never invent anything.
+3) List any requirement I don't meet, so I can mention it honestly or skip this job.
 
-Which platform do you struggle to post on?
+Which job are you applying for next?
 
 Made with AI: script, voice and Nexo the robot host are AI-generated.
 #AI #AItools #automation #productivity
 ```
 
-**ManyChat (Instagram, keyword REPURPOSE): public reply to the comment:**
+**ManyChat (Instagram, keyword RESUME): public reply to the comment:**
 
 ```
-Sent! Check your DMs for the repurpose prompt.
+Sent! Check your DMs for the resume tailoring prompt.
 ```
 
 **ManyChat DM:**
 
 ```
-Here's the repurpose prompt from the video:
+Here's the resume tailoring prompt from the video:
 
-Here is my blog post: (paste). Turn it into 5 posts:
-1) LinkedIn: a story-style post, 120 words, one lesson.
-2) Instagram caption: 3 short lines + a question.
-3) X / Threads: one punchy line under 200 characters.
-4) Facebook: friendly, ends with a question for business owners.
-5) Email newsletter intro: 60 words, links to the post.
-Use only ideas from the post. Keep my tone: (describe).
+Act as a recruiter for this job. Job ad: (paste the job ad). My resume: (paste your resume, without your address or phone number).
+1) List the 8 skills and keywords this job cares about most.
+2) Rewrite my summary and 5 bullet points to match them, using ONLY experience I actually have. Never invent anything.
+3) List any requirement I don't meet, so I can mention it honestly or skip this job.
 
 Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
 ```
@@ -116,11 +101,11 @@ Replace the (brackets) with your details. Full walkthroughs: https://www.youtube
 **Facebook Reel caption:**
 
 ```
-Small business owners: one blog post can feed your social pages for a week.
+Recruiters skim your resume for about six seconds. Tailor it to the job in two minutes.
 
-Grab the repurpose prompt in the first comment.
+Grab the resume tailoring prompt in the first comment.
 
-Which platform do you struggle to post on?
+Which job are you applying for next?
 
 Made with AI: script, voice and Nexo the robot host are AI-generated.
 ```
@@ -128,15 +113,12 @@ Made with AI: script, voice and Nexo the robot host are AI-generated.
 **Facebook first comment:**
 
 ```
-Repurpose prompt:
+Resume tailoring prompt:
 
-Here is my blog post: (paste). Turn it into 5 posts:
-1) LinkedIn: a story-style post, 120 words, one lesson.
-2) Instagram caption: 3 short lines + a question.
-3) X / Threads: one punchy line under 200 characters.
-4) Facebook: friendly, ends with a question for business owners.
-5) Email newsletter intro: 60 words, links to the post.
-Use only ideas from the post. Keep my tone: (describe).
+Act as a recruiter for this job. Job ad: (paste the job ad). My resume: (paste your resume, without your address or phone number).
+1) List the 8 skills and keywords this job cares about most.
+2) Rewrite my summary and 5 bullet points to match them, using ONLY experience I actually have. Never invent anything.
+3) List any requirement I don't meet, so I can mention it honestly or skip this job.
 
 More like this: https://www.youtube.com/@AInAutomate
 ```

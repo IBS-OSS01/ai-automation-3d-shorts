@@ -43,7 +43,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: SCREEN DEMO (Gmail): output (AI-draft-ready) Do you deliver Saturdays? (question, normal); output (AI-draft-ready) My order was damaged (complaint, HIGH); output Draft: Hi! We deliver to Northgate on Tuesdays and Fridays. Want me to book Friday?]  
   [ON-SCREEN TEXT] THE RESULT
 - **[0:17]** [VOICEOVER] The golden rule of this build: it never sends anything by itself. It drafts, sorts and flags. You stay the one who presses send on every single customer email. That's what makes it safe to use with real customers.  
-  [VISUAL: CALLOUT: Never auto-send: It drafts, sorts and flags. You press send on every customer email.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] THE GOLDEN RULE
 - **[0:30]** [VOICEOVER] Five parts. Make watches your customer emails. An AI step sorts and drafts. A router splits urgent from normal. Gmail saves a draft and a label. And urgent ones send you an alert.  
   [VISUAL: DIAGRAM: Watch inbox > AI sorts + drafts > Router > Save draft > Urgent alert]  
@@ -100,7 +100,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: SCREEN DEMO (Make): click; click; type Label: Customers; type Criteria: only new emails]  
   [ON-SCREEN TEXT] 2: WATCH EMAILS
 - **[3:02]** [VOICEOVER] Make will ask for permission to read your Gmail. That's needed for this to work, so connect only the account you need, and if you ever stop using the scenario, remove the connection in your Google account settings.  
-  [VISUAL: CALLOUT: Connect only what's needed: Make needs Gmail access. Connect only this account, and remove it if you stop.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] PERMISSIONS
 - **[3:15]** [VOICEOVER] Test the module by sending yourself a fake customer email to your contact address. Run the module once, and you should see the email's subject, sender and text appear as data in Make.  
   [VISUAL: SCREEN DEMO (Make): click; output 1 email: Subject: Do you deliver Saturdays?; output Text: Hi, do you deliver to Northgate on Saturdays? Thanks, Sam]  
@@ -178,7 +178,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: SCREEN DEMO (Gmail): output Drafts: 4 | Labels: AI-draft-ready x4; output Alerts: 2 (complaint, refund); output Spam: no draft created]  
   [ON-SCREEN TEXT] CHECK THE RESULTS
 - **[6:49]** [VOICEOVER] If a draft is wrong, look at why. Missing fact: add it to the FAQ in the prompt. Wrong tone: add an example reply. Wrong category: make your category definitions clearer.  
-  [VISUAL: CALLOUT: Find the cause: Missing fact: FAQ. Wrong tone: an example reply. Wrong category: clearer definitions.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] FIX WHAT'S WRONG
 
 #### Schedule it and go live

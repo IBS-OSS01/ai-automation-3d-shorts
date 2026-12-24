@@ -4,7 +4,7 @@
    "chapter": "Your documents, answering back",
    "start_sec": 0.0,
    "end_sec": 4.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "ASK YOUR DOCS",
    "sfx_cue": "whoosh"
   },
@@ -20,7 +20,7 @@
    "chapter": "Your documents, answering back",
    "start_sec": 18.6,
    "end_sec": 33.6,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "WHY NOTEBOOKLM",
    "sfx_cue": "none"
   },
@@ -52,7 +52,7 @@
    "chapter": "What NotebookLM is good for",
    "start_sec": 70.2,
    "end_sec": 80.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "A FAST RESEARCH ASSISTANT",
    "sfx_cue": "none"
   },
@@ -84,7 +84,7 @@
    "chapter": "Before you add anything",
    "start_sec": 117.8,
    "end_sec": 125.4,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "WORK ACCOUNT? ASK FIRST",
    "sfx_cue": "pop"
   },
@@ -116,7 +116,7 @@
    "chapter": "Step 1: create a notebook",
    "start_sec": 161.6,
    "end_sec": 171.1,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "ONE TOPIC EACH",
    "sfx_cue": "none"
   },
@@ -132,7 +132,7 @@
    "chapter": "Step 1: create a notebook",
    "start_sec": 178.9,
    "end_sec": 183.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "NAME IT NOW",
    "sfx_cue": "none"
   },
@@ -164,7 +164,7 @@
    "chapter": "Step 2: add your sources",
    "start_sec": 217.8,
    "end_sec": 228.3,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "TYPED DOCS WORK BEST",
    "sfx_cue": "none"
   },
@@ -196,7 +196,7 @@
    "chapter": "Step 3: ask good questions",
    "start_sec": 262.6,
    "end_sec": 268.5,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "ASK WHAT DISAGREES",
    "sfx_cue": "pop"
   },
@@ -228,7 +228,7 @@
    "chapter": "Step 4: check the citations",
    "start_sec": 300.8,
    "end_sec": 310.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "MAKE CLICKING A HABIT",
    "sfx_cue": "none"
   },
@@ -252,7 +252,7 @@
    "chapter": "Step 5: create a team briefing",
    "start_sec": 336.1,
    "end_sec": 345.2,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "READ BEFORE SHARING",
    "sfx_cue": "none"
   },
@@ -260,7 +260,7 @@
    "chapter": "Step 5: create a team briefing",
    "start_sec": 345.2,
    "end_sec": 350.8,
-   "visual_type": "nexo",
+   "visual_type": "callout",
    "on_screen_text": "THE BRIEFING NOBODY WROTE",
    "sfx_cue": "none"
   },
@@ -268,7 +268,7 @@
    "chapter": "Step 6: listen with an Audio Overview",
    "start_sec": 350.8,
    "end_sec": 361.9,
-   "visual_type": "callout",
+   "visual_type": "nexo",
    "on_screen_text": "6: AUDIO OVERVIEW",
    "sfx_cue": "whoosh"
   },
@@ -292,7 +292,7 @@
    "chapter": "Step 6: listen with an Audio Overview",
    "start_sec": 386.4,
    "end_sec": 392.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "ENJOY, THEN CHECK",
    "sfx_cue": "pop"
   },
@@ -324,7 +324,7 @@
    "chapter": "Step 7: quizzes for your team",
    "start_sec": 427.9,
    "end_sec": 435.8,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "TRAINING IN 10 MINUTES",
    "sfx_cue": "none"
   },
@@ -348,7 +348,7 @@
    "chapter": "Three business notebooks to build",
    "start_sec": 461.5,
    "end_sec": 466.5,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "OUT OF YOUR HEAD",
    "sfx_cue": "none"
   },
@@ -380,7 +380,7 @@
    "chapter": "Sharing and keeping it current",
    "start_sec": 502.4,
    "end_sec": 509.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "REMOVE OLD VERSIONS",
    "sfx_cue": "pop"
   },
@@ -412,7 +412,7 @@
    "chapter": "Five mistakes to avoid",
    "start_sec": 549.0,
    "end_sec": 556.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "HONEST BEATS CONFIDENT",
    "sfx_cue": "none"
   },
@@ -444,7 +444,7 @@
    "chapter": "A real example, start to finish",
    "start_sec": 588.9,
    "end_sec": 597.1,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "PREPARED IN ONE EVENING",
    "sfx_cue": "pop"
   },
@@ -460,7 +460,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 608.9,
    "end_sec": 618.7,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "YES: CLICK THE CITATIONS",
    "sfx_cue": "none"
   },
@@ -476,7 +476,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 630.7,
    "end_sec": 640.5,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "OTHER LANGUAGES",
    "sfx_cue": "none"
   },

@@ -105,28 +105,28 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: SCREEN DEMO (ChatGPT): type How did you get +32% for March?; output March $5,410 (cell C4) vs February $4,100 (cell C3): (5,410 - 4,100) / 4,100 = 32%]  
   [ON-SCREEN TEXT] SHOW THE WORKING
 - **[3:46]** [VOICEOVER] For serious spreadsheet work, the winner is the one whose numbers you can verify fastest. Ask it to show the exact cells or the calculation it used. Then you can check it in seconds.  
-  [VISUAL: CALLOUT: Verify fast: Ask it to show the cells or calculation it used, so you can check in seconds.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] ASK FOR THE WORKING
 
 #### Job 4: long PDFs
 
 - **[3:57]** [VOICEOVER] Job four: long documents. Contracts, reports, manuals, the forty-page PDF nobody wants to read. All three can take uploaded files, and how much they can read at once depends on the model and your plan, so check each help page for file limits.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: Upload and ask: All three read uploaded PDFs. How much at once depends on the model and plan.]  
   [ON-SCREEN TEXT] JOB 4: LONG PDFs
 - **[4:12]** [VOICEOVER] The test: upload a ten-page PDF and ask for five bullets, then three questions you should ask. The questions are the clever part. They show whether the assistant really understood the document.  
   [VISUAL: SCREEN DEMO (Claude): type (supplier_terms.pdf) Summarise in 5 bullets, then 3 questions I should ask.; output Questions: 1) Who pays return shipping? 2) What happens after the 12-month term? 3) Can prices change mid-contract?]  
   [ON-SCREEN TEXT] THE PDF TEST
 - **[4:22]** [VOICEOVER] For contracts and anything legal, use the summary to know what to look at, then read those parts yourself or ask a professional. An AI summary is a map, not a lawyer.  
-  [VISUAL: CALLOUT: Contracts: Use AI to find what matters, then read it yourself or ask a professional.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] A MAP, NOT A LAWYER
 - **[4:33]** [VOICEOVER] And remember, Google's NotebookLM is another free option built just for asking questions about your documents, with answers that point to the exact passage. I'll cover it next week.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: NOTEBOOKLM: NEXT WEEK: And remember, Google's NotebookLM is another free option built just for asking questions about your documents, with answers that point to the exact passage. I'l]  
   [ON-SCREEN TEXT] NOTEBOOKLM: NEXT WEEK
 
 #### Job 5: research
 
 - **[4:43]** [VOICEOVER] Job five: research. All three can search the web and give answers with sources, and each has a deeper research mode that reads many pages and writes a report. Names and limits differ by plan, so check the feature pages.  
-  [VISUAL: CALLOUT: Web + deep research: All three can search with sources, and each has a deeper research mode on some plans.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] JOB 5: RESEARCH
 - **[4:56]** [VOICEOVER] The test: ask what a small business in your field should know about a topic, and ask for sources. Then click two of the sources. Do they exist, and do they say what the answer claims?  
   [VISUAL: SCREEN DEMO (Gemini): type What should a small bakery know about food labelling rules in the UK? Give sources.; output Key points: allergen labelling, ingredients list... Sources: (links to official guidance)]  

@@ -4,7 +4,7 @@
    "chapter": "Your AI, finally briefed",
    "start_sec": 0.0,
    "end_sec": 5.3,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "BRIEF IT ONCE",
    "sfx_cue": "whoosh"
   },
@@ -52,7 +52,7 @@
    "chapter": "What a Claude Project is",
    "start_sec": 71.2,
    "end_sec": 84.5,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "CHECK YOUR PLAN",
    "sfx_cue": "none"
   },
@@ -60,7 +60,7 @@
    "chapter": "What a Claude Project is",
    "start_sec": 84.5,
    "end_sec": 94.7,
-   "visual_type": "nexo",
+   "visual_type": "callout",
    "on_screen_text": "AN ONBOARDING PACK",
    "sfx_cue": "none"
   },
@@ -68,7 +68,7 @@
    "chapter": "Gather your five files",
    "start_sec": 94.7,
    "end_sec": 107.4,
-   "visual_type": "callout",
+   "visual_type": "nexo",
    "on_screen_text": "THE ONBOARDING PACK",
    "sfx_cue": "whoosh"
   },
@@ -84,7 +84,7 @@
    "chapter": "Gather your five files",
    "start_sec": 120.8,
    "end_sec": 131.5,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "EXAMPLES ARE EVERYTHING",
    "sfx_cue": "pop"
   },
@@ -108,7 +108,7 @@
    "chapter": "Step 1: create the project",
    "start_sec": 153.1,
    "end_sec": 161.3,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "NAME IT BY THE JOB",
    "sfx_cue": "none"
   },
@@ -148,7 +148,7 @@
    "chapter": "Step 2: write the instructions",
    "start_sec": 203.7,
    "end_sec": 215.5,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "THE KEY LINE",
    "sfx_cue": "none"
   },
@@ -164,7 +164,7 @@
    "chapter": "Step 2: write the instructions",
    "start_sec": 228.2,
    "end_sec": 232.8,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "CLEAR BEATS LONG",
    "sfx_cue": "none"
   },
@@ -196,7 +196,7 @@
    "chapter": "Step 3: add your files",
    "start_sec": 265.2,
    "end_sec": 272.7,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "TIDY FILES, FEWER FIXES",
    "sfx_cue": "pop"
   },
@@ -244,7 +244,7 @@
    "chapter": "Fix what's off",
    "start_sec": 330.2,
    "end_sec": 340.9,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "ONE CHANGE AT A TIME",
    "sfx_cue": "none"
   },
@@ -260,7 +260,7 @@
    "chapter": "Fix what's off",
    "start_sec": 353.3,
    "end_sec": 358.3,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "IT STARTS TO SOUND LIKE YOU",
    "sfx_cue": "none"
   },
@@ -300,7 +300,7 @@
    "chapter": "Save your best prompts",
    "start_sec": 405.6,
    "end_sec": 417.4,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "SAVE WINNING PROMPTS",
    "sfx_cue": "whoosh"
   },
@@ -324,7 +324,7 @@
    "chapter": "Save your best prompts",
    "start_sec": 438.6,
    "end_sec": 445.5,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "WRITE BADLY, FAST",
    "sfx_cue": "pop"
   },
@@ -356,7 +356,7 @@
    "chapter": "Ask it to ask you",
    "start_sec": 482.0,
    "end_sec": 490.5,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "GOOD ASSISTANTS ASK",
    "sfx_cue": "pop"
   },
@@ -380,7 +380,7 @@
    "chapter": "Keep the project improving",
    "start_sec": 516.3,
    "end_sec": 526.4,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "6 MINUTES A MONTH",
    "sfx_cue": "none"
   },
@@ -404,7 +404,7 @@
    "chapter": "Using it with a team",
    "start_sec": 549.9,
    "end_sec": 560.4,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "SHARE THE TEMPLATE",
    "sfx_cue": "none"
   },
@@ -428,7 +428,7 @@
    "chapter": "Stay safe and accurate",
    "start_sec": 584.9,
    "end_sec": 593.7,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "CHECK BEFORE YOU SEND",
    "sfx_cue": "none"
   },
@@ -436,7 +436,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 593.7,
    "end_sec": 604.5,
-   "visual_type": "nexo",
+   "visual_type": "callout",
    "on_screen_text": "WHICH PLANS?",
    "sfx_cue": "whoosh"
   },
@@ -444,7 +444,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 604.5,
    "end_sec": 615.9,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "WHAT TO ADD",
    "sfx_cue": "none"
   },
@@ -452,7 +452,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 615.9,
    "end_sec": 626.4,
-   "visual_type": "nexo",
+   "visual_type": "callout",
    "on_screen_text": "SHARE WITH YOUR TEAM",
    "sfx_cue": "none"
   },
@@ -460,7 +460,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 626.4,
    "end_sec": 637.1,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "GENERIC? ADD EXAMPLES",
    "sfx_cue": "none"
   },
@@ -468,7 +468,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 637.1,
    "end_sec": 661.2,
-   "visual_type": "nexo",
+   "visual_type": "callout",
    "on_screen_text": "KEEP A CHANGELOG",
    "sfx_cue": "none"
   },

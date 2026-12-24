@@ -43,7 +43,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: SCREEN DEMO (NotebookLM): type What does our supplier contract say about late deliveries?; output Late deliveries over 5 days allow a 10% credit (1). You must report it within 48 hours (2).; click]  
   [ON-SCREEN TEXT] THE RESULT
 - **[0:19]** [VOICEOVER] The tool is NotebookLM, from Google. What makes it different from a normal chatbot is that it's built to answer from the sources you give it, and it shows you where each answer came from. That makes it much easier to trust, and to check.  
-  [VISUAL: CALLOUT: Answers from your sources: Built to answer from the sources you add, with citations showing where each answer came from.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] WHY NOTEBOOKLM
 - **[0:34]** [VOICEOVER] We'll go step by step. Create a notebook. Add sources. Ask good questions. Check the citations. Then create useful things from your documents: briefings, audio overviews and quizzes for your team.  
   [VISUAL: DIAGRAM: Notebook > Sources > Ask > Check > Create]  
@@ -88,7 +88,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: SCREEN DEMO (NotebookLM): click; output Untitled notebook: Add sources to get started]  
   [ON-SCREEN TEXT] 1: NEW NOTEBOOK
 - **[2:42]** [VOICEOVER] One notebook per topic works best. For example, one for supplier contracts, one for your staff handbook, one for a project. Mixing unrelated documents makes answers less focused.  
-  [VISUAL: CALLOUT: Focused notebooks: One notebook per topic: contracts, handbook, a project. Don't mix unrelated files.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] ONE TOPIC EACH
 - **[2:51]** [VOICEOVER] Give it a clear name at the top, like Supplier contracts 2027, so you can find it later when you have ten notebooks.  
   [VISUAL: SCREEN DEMO (NotebookLM): type Supplier contracts 2027; output Notebook renamed]  
@@ -151,16 +151,16 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: SCREEN DEMO (NotebookLM): type Draft a one-page briefing for my team comparing the three supplier contracts, with a table of key differences.; output BRIEFING: Supplier contracts. Payment terms: A 30d, B 60d, C 30d. Notice periods...]  
   [ON-SCREEN TEXT] BRIEFING IN ACTION
 - **[5:36]** [VOICEOVER] Before you share it, read it against the sources, just like a colleague's draft. It's a first draft that saves you an hour, not a final document.  
-  [VISUAL: CALLOUT: First draft: Read the briefing against the sources before sharing. It's a draft that saves an hour.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] READ BEFORE SHARING
 - **[5:45]** [VOICEOVER] A briefing nobody had time to write is now on the meeting table. That's the win.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: THE BRIEFING NOBODY WROTE: A briefing nobody had time to write is now on the meeting table. That's the win.]  
   [ON-SCREEN TEXT] THE BRIEFING NOBODY WROTE
 
 #### Step 6: listen with an Audio Overview
 
 - **[5:51]** [VOICEOVER] Next, the feature that went viral: Audio Overview. NotebookLM can turn your sources into a podcast-style conversation between two AI hosts, which you can listen to on your commute or while you walk.  
-  [VISUAL: CALLOUT: Your docs as audio: Turn your sources into a podcast-style conversation you can listen to anywhere.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] 6: AUDIO OVERVIEW
 - **[6:02]** [VOICEOVER] In the Studio panel, choose Audio Overview. Before you generate it, you can customise it, telling it what to focus on, like the three key decisions for a small business owner.  
   [VISUAL: SCREEN DEMO (NotebookLM): click; click; type Focus on the 3 key decisions for a small business owner.; click]  
