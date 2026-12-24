@@ -433,6 +433,44 @@
       "comment_question": "Which weekly job would you hand to a routine first?",
       "featured_tool": "Google Workspace",
       "publish_at": "2026-12-23T16:00:00Z"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": 1,
+      "title": "Your first AI agent needs only 3 things",
+      "topic": null,
+      "format": null,
+      "look": {
+        "seed": 33948772,
+        "env": "studio",
+        "theme": "ocean",
+        "set": "arches",
+        "bits": "torus",
+        "outfit": "bowtie",
+        "body": [
+          0.18,
+          0.19,
+          0.24
+        ],
+        "floor": "dots",
+        "camera": "orbit_left",
+        "chords": 1,
+        "beat": 0.524,
+        "robot_x": -0.6
+      },
+      "hook": "Every useful AI agent has three parts. Most skip one.",
+      "asset": {
+        "kind": "prompt",
+        "title": "Agent setup template",
+        "text": "ROLE: You are the friendly (job title, e.g. customer helper) for (business name).\nKNOWLEDGE: Answer only from the attached (FAQ / price list / policies).\nRULES:\n1) If the answer isn't in the file, say \"Let me check with the team\" and ask for their email.\n2) Never promise refunds, discounts or delivery dates.\n3) Keep replies under (60) words.\nTONE: (warm, simple, no jargon)."
+      },
+      "featured_tool": "Gemini",
+      "comment_keyword": "AGENT",
+      "qa_failed": true,
+      "qa_errors": [
+        "outro is 3.9 s (max 3.5 s)"
+      ],
+      "publish_at": "2026-12-24T14:00:00Z"
     }
   ]
 }
