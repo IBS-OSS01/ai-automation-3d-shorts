@@ -18,6 +18,10 @@ on:
         description: "Optional ready-made script, e.g. samples/ai_automations.json"
         required: false
         default: ""
+      publish_at:
+        description: "Exact UTC publish time chosen by the keeper (e.g. 2026-12-24T14:00:00Z); blank = work it out"
+        required: false
+        default: ""
       slot:
         description: "Which publish time: 1 (12 AM ET), 2 (8 AM ET) or 3 (4 PM ET). Blank = next one due"
         required: false
@@ -61,6 +65,10 @@ jobs:
               echo "another run is busy, skipping"; echo "skip=true" >> "$GITHUB_OUTPUT"; exit 0
             fi
             python3 tools/due_slot.py
+          elif [ -n "${{ inputs.publish_at }}" ]; then
+            # the keeper already picked the slot (it can be a catch-up of one missed earlier today)
+            printf "slot=0\npublish_at=%s\nskip=false\n" "${{ inputs.publish_at }}" >> "$GITHUB_OUTPUT"
+            echo "slot picked by the keeper: ${{ inputs.publish_at }}"
           else
             python3 tools/due_slot.py --manual --slot "${{ inputs.slot }}"
           fi
