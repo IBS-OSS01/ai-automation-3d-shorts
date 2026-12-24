@@ -30,7 +30,9 @@
   "hook": "Your messy notes are hiding a to-do list.",
   "kw": "TASKS",
   "offer": "Free: notes-to-tasks prompt",
-  "short_style": "AI vision inspection (warehouse thread), if on main by 25 Dec 12:00 UTC; else Sun 27"
+  "short_style": "AI vision inspection 3D (warehouse thread)",
+  "script": "samples/vision_inspection.json",
+  "spare": "content/day_03_short.json (messy notes, unpinned)"
  },
  {
   "day": 4,

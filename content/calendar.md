@@ -10,7 +10,7 @@ Vertical look (from 24 Dec, after Sandeep asked for more animated, machine-style
 |---|---|---|---|---|---|---|---|---|
 | 1 | Thu 24 Dec | Short+Reel+FB | Nexo (already scheduled) | - | Your first AI agent needs only 3 things | Every useful AI agent has three parts. | AGENT | Free: agent setup template (teases Fri long video) |
 | 2 | Fri 25 Dec | Long + trailer (Short+Reel+FB) | flow 3D production line | A | Build Your First No-Code AI Agent in 15 Minutes | This free AI agent answers customer questions for you. | AGENT | Free: Gem instructions template + FAQ sheet |
-| 3 | Sat 26 Dec | Short+Reel+FB | AI vision inspection (warehouse thread) if ready by 25 Dec 12:00 UTC, else this flow Short | - | Turn messy notes into a to-do list | Your messy notes are hiding a to-do list. | TASKS | Free: notes-to-tasks prompt |
+| 3 | Sat 26 Dec | Short+Reel+FB | AI vision inspection 3D (warehouse thread, samples/vision_inspection.json); the messy-notes Short below is a spare | - | Turn messy notes into a to-do list | Your messy notes are hiding a to-do list. | TASKS | Free: notes-to-tasks prompt |
 | 4 | Sun 27 Dec | Short+Reel+FB | flow 3D production line | - | Plan your 2027 with one AI prompt | One prompt turns vague goals into a weekly plan. | GOALS | Free: goal-to-plan prompt |
 | 5 | Mon 28 Dec | Long + trailer (Short+Reel+FB) | flow 3D production line | C | Turn Messy Meeting Notes Into an Action Plan With AI | Every meeting ends with a mess. Here's the fix. | ACTION | Free: meeting-to-action prompt sheet |
 | 6 | Tue 29 Dec | Short+Reel+FB | robot 3D (warehouse thread): AMR robots moving shelves | - | Stop AI training on your chats in 20 seconds | Your AI chats may be training the model. | PRIVATE | Free: settings checklist for ChatGPT, Gemini, Claude |
