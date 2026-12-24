@@ -1,0 +1,922 @@
+{
+  "pillar": "C",
+  "scene": "robots",
+  "lead_in": 0.4,
+  "topic": "Which warehouse robot does which job: pallet shuttle, AGV, AMR and humanoid, and what people still do",
+  "titles": [
+    "4 Warehouse Robots in 3D: Who Really Does the Work?",
+    "AGV vs AMR vs Shuttle vs Humanoid, Explained in 3D",
+    "Inside a Robot Warehouse: What People Still Do"
+  ],
+  "thumbnail": {
+    "words": "WHICH ROBOT WINS?",
+    "accent": "yellow",
+    "shot": "place",
+    "moment": 0.5,
+    "layout": "Humanoid putting a blue tote on a conveyor on the left, WHICH ROBOT WINS? in yellow and white on the right"
+  },
+  "voice_rate": "-2%",
+  "featured_tool": null,
+  "asset": {
+    "kind": "prompt_sheet",
+    "title": "Warehouse robot planner prompt",
+    "text": "Act as a warehouse automation engineer. Tell me which robot fits which job in my building, and how many I need.\n\nMy numbers\n- Building: (size in m2), (number) aisles, narrowest aisle (m)\n- What I move: (pallets, shelves, totes or single items), heaviest load (kg)\n- Trips in my busiest hour: (number) for each kind of load\n- Distance of a normal trip: (metres), one way\n- Waiting time at each end: (seconds)\n- Products: (number), with expiry dates (yes or no)\n- What people do today: (list each job and the hours a day)\n- What often blocks the floor: (boxes, pallets, people)\n\nDo this\n1) Put every job into one group: pallet storage, pallet transport, bringing items to people, tote handling, picking single items.\n2) For each group, compare pallet shuttle, AGV, AMR, humanoid, fixed conveyor and a person. Say which fits and why.\n3) Work out one full trip in seconds: driving + lifting + waiting. Use a careful average speed, not the top speed.\n4) Trips an hour for one robot = 3600 / seconds for one trip. Take off 10 percent for charging.\n5) Robots needed = my trips in the busiest hour / trips for one robot. Round up and add 1 spare.\n6) Show what happens if one robot, one lift or one charger stops.\n7) List the jobs that should stay with people, and why.\n8) List 8 questions I must ask a supplier, including a test on my own floor with my own goods, and the safety rules for people nearby.\n\nShow every calculation, and mark every number you assumed."
+  },
+  "chapters": [
+    {
+      "title": "Four robots, one warehouse",
+      "beats": [
+        {
+          "say": "Everyone films the humanoid. The robots under the shelves carry far more weight.",
+          "visual": "machine",
+          "shot": "place",
+          "text": "Which robot wins?"
+        },
+        {
+          "say": "Here are the four robots you'll meet. A pallet shuttle, an AGV, an AMR, and a humanoid. By the end, you'll know which one does which job, and why no single one of them can run a warehouse.",
+          "visual": "machine",
+          "shot": "team",
+          "text": "Four robots, four jobs"
+        },
+        {
+          "say": "You'll learn three things. How a pallet moves through the building without a driver, where each robot gets stuck, and how to work out how many robots you need. At the end there's a free planner prompt, so you don't have to start from an empty page.",
+          "visual": "diagram",
+          "text": "What you'll learn",
+          "diagram": {
+            "nodes": [
+              "Follow one pallet",
+              "See where each robot fails",
+              "Count the robots you need"
+            ],
+            "caption": "Free robot planner at the end"
+          }
+        }
+      ]
+    },
+    {
+      "title": "The whole building in one view",
+      "beats": [
+        {
+          "say": "This is the building. Tall racks at the back for full pallets. A field of shelves in the middle for single items. And people, who are still very much here.",
+          "visual": "machine",
+          "shot": "hall",
+          "text": "One building"
+        },
+        {
+          "say": "From above, you can see the pattern. Pallets come out at the top right. The blue dashed line is where the AGV drives. The small white squares are shelves, and each one can be picked up and moved.",
+          "visual": "machine",
+          "shot": "over",
+          "text": "From above"
+        },
+        {
+          "say": "Goods pass from one machine to the next. The shuttle gets the pallet, the AGV drives it, the AMR brings single items, and a humanoid or a person handles the boxes. Most of the trouble happens at those handovers.",
+          "visual": "diagram",
+          "text": "Four handovers",
+          "diagram": {
+            "nodes": [
+              "Pallet shuttle",
+              "AGV",
+              "AMR",
+              "Humanoid or person"
+            ],
+            "caption": "Every handover has to be planned"
+          }
+        },
+        {
+          "say": "One honest note. This is a model I built for this video. The figures come from makers' published pages, and I'll tell you when a number is a company's own claim.",
+          "visual": "callout",
+          "text": "This is a model",
+          "callout": {
+            "title": "This is a model",
+            "body": "An original 3D model with makers' published figures. It is not a real site or one maker's product."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Robot 1: the pallet shuttle",
+      "beats": [
+        {
+          "say": "A normal forklift needs an aisle for every rack. Here, the pallets stand one behind the other, in lanes nine pallets deep. That saves a lot of floor. But no person and no forklift can get in there.",
+          "visual": "machine",
+          "shot": "rack",
+          "text": "Deep lanes, no aisles"
+        },
+        {
+          "say": "So a flat robot goes in instead. It's only as high as a shoebox, and it drives on rails underneath the stored pallets, right to the one it needs.",
+          "visual": "machine",
+          "shot": "lane",
+          "text": "Under the pallets",
+          "stat": {
+            "big": "1.5 m/s",
+            "small": "with a full pallet"
+          }
+        },
+        {
+          "say": "Then it stops, lifts the pallet a few centimetres off the rails, and carries it out. One maker rates its shuttle for fifteen hundred kilos. That's about the weight of a car.",
+          "visual": "machine",
+          "shot": "under",
+          "text": "It lifts, then leaves",
+          "stat": {
+            "big": "1,500 kg",
+            "small": "on one flat robot"
+          }
+        },
+        {
+          "say": "This one is a four-way shuttle. At the end of the lane, it switches to a second set of wheels and drives sideways. So one robot can serve every lane on its level.",
+          "visual": "machine",
+          "shot": "cross",
+          "text": "Four directions"
+        },
+        {
+          "say": "A lift takes the pallet down. The shuttle stays up there and is already on its way to the next job. A conveyor brings the pallet to the edge, and there the shuttle's world ends.",
+          "visual": "machine",
+          "shot": "lift",
+          "text": "Down to the floor"
+        },
+        {
+          "say": "There are two kinds. The simpler one only drives in and out, and a forklift has to move it to the next lane. The four-way one changes lanes by itself, and if one stops, another can take a different way round.",
+          "visual": "table",
+          "text": "Two kinds of shuttle",
+          "table": {
+            "columns": [
+              "",
+              "Two-way",
+              "Four-way"
+            ],
+            "rows": [
+              [
+                "Moves",
+                "In and out",
+                "Also sideways"
+              ],
+              [
+                "Changes lanes",
+                "A forklift moves it",
+                "By itself"
+              ],
+              [
+                "One stops",
+                "That lane waits",
+                "Others pass"
+              ],
+              [
+                "Good for",
+                "Few products",
+                "Many products"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Now, here's the mistake that costs people money. In a lane with one open side, the last pallet in is the first one out. If you store food with a date on it, the oldest pallet gets stuck at the back.",
+          "visual": "callout",
+          "text": "Last in, first out",
+          "callout": {
+            "title": "Last in, first out",
+            "body": "With one open side, the pallet at the front blocks the one behind it."
+          }
+        }
+      ]
+    },
+    {
+      "title": "How fast is one shuttle?",
+      "beats": [
+        {
+          "say": "Let's do some maths. One maker lists one and a half metres a second empty, and half of that with a load. For a lane twenty metres deep, that's thirteen seconds in, twenty-seven out, and about four seconds to lift and set down.",
+          "visual": "diagram",
+          "text": "One trip, 20 metres deep",
+          "diagram": {
+            "nodes": [
+              "13 s in, empty",
+              "2 s to lift",
+              "27 s out, loaded",
+              "2 s to set down"
+            ],
+            "caption": "13 + 2 + 27 + 2 = 44 seconds"
+          }
+        },
+        {
+          "say": "Forty-four seconds. So on paper, one shuttle brings out about eighty pallets an hour. In real life it's less, because it also has to change lanes, wait for the lift, and charge.",
+          "visual": "machine",
+          "shot": "under",
+          "text": "About 80 an hour, on paper",
+          "at": 1.6,
+          "stat": {
+            "big": "44 s",
+            "small": "for one pallet"
+          }
+        },
+        {
+          "say": "And look at the lift. Every level shares it. You can add more shuttles, but if they all wait for the same lift, you've only built a more expensive queue.",
+          "visual": "machine",
+          "shot": "aisle",
+          "text": "The lift is the queue",
+          "at": 8.0
+        }
+      ]
+    },
+    {
+      "title": "Robot 2: the AGV",
+      "beats": [
+        {
+          "say": "Our yellow pallet is at the edge, and here comes the AGV. That stands for automated guided vehicle. It backs up, puts its forks under the pallet, and lifts. Nobody is sitting on it, because there's no seat.",
+          "visual": "machine",
+          "shot": "agvpick",
+          "text": "No driver"
+        },
+        {
+          "say": "It doesn't choose where to go. Somebody planned this route. Older ones follow a wire or a tape in the floor. This type uses a laser, and finds its place from reflectors on the poles along the way.",
+          "visual": "machine",
+          "shot": "agv",
+          "text": "It follows a planned route",
+          "stat": {
+            "big": "7 km/h",
+            "small": "a fast walk"
+          }
+        },
+        {
+          "say": "And this is what it's good at. The same trip, with the same pallet size, to the same place, all day and all night. One maker's truck carries fifteen hundred kilos and lifts it up to six metres.",
+          "visual": "machine",
+          "shot": "agvdrop",
+          "text": "Same place, every time"
+        },
+        {
+          "say": "So far, this looks perfect. But real floors are messy. What happens if somebody leaves a box right on that blue line?",
+          "visual": "nexo",
+          "shot": "nexo_rack",
+          "text": "What if something is in the way?"
+        }
+      ]
+    },
+    {
+      "title": "One box on the floor: AGV against AMR",
+      "beats": [
+        {
+          "say": "Let's test it. On one side is the AGV, on its planned route. On the other side is an AMR, an autonomous mobile robot. Both have a box in their way.",
+          "visual": "machine",
+          "shot": "both",
+          "text": "The same box, twice"
+        },
+        {
+          "say": "The AGV sees the box and stops in time. That's exactly what it should do. But then it just waits. It could wait for ten seconds, or for the whole lunch break.",
+          "visual": "machine",
+          "shot": "stop",
+          "text": "The AGV stops"
+        },
+        {
+          "say": "The AMR sees the same box, checks its map, and plans a new way around it. It loses a few seconds, and nobody has to come.",
+          "visual": "machine",
+          "shot": "around",
+          "text": "The AMR goes around"
+        },
+        {
+          "say": "And over here? A person has to walk over, pick up the box, and carry it away. So one forgotten carton stops a machine, and takes somebody away from their own work.",
+          "visual": "machine",
+          "shot": "clear",
+          "text": "A person fixes it"
+        },
+        {
+          "say": "Only then does the AGV drive on. It isn't stupid. It's predictable, and near heavy pallets, predictable is often exactly what you want.",
+          "visual": "machine",
+          "shot": "go",
+          "text": "And it drives on"
+        },
+        {
+          "say": "So here's the difference in one table. The AGV follows a planned route and waits. The AMR chooses its own way. But careful, makers don't always use these names the same way. Ask what it does when something blocks it.",
+          "visual": "table",
+          "text": "AGV or AMR?",
+          "table": {
+            "columns": [
+              "",
+              "AGV",
+              "AMR"
+            ],
+            "rows": [
+              [
+                "Route",
+                "Planned in advance",
+                "Chosen on the way"
+              ],
+              [
+                "Box in the way",
+                "Stops and waits",
+                "Goes around"
+              ],
+              [
+                "Best at",
+                "Same heavy trip",
+                "Changing trips"
+              ],
+              [
+                "Watch out for",
+                "Boxes left out",
+                "Narrow, busy aisles"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Robot 3: the shelf that comes to you",
+      "beats": [
+        {
+          "say": "Here's the job that eats the day. Somebody walks to a shelf, takes one item, and walks to the next. Researchers say that this travel is often the biggest part of the picking time.",
+          "visual": "machine",
+          "shot": "walker",
+          "text": "Why people walk"
+        },
+        {
+          "say": "One clothing company says its pickers used to walk forty thousand steps a day. That isn't picking. That's a long hike, with a cart.",
+          "visual": "machine",
+          "shot": "steps",
+          "text": "40,000 steps",
+          "stat": {
+            "big": "40,000",
+            "small": "steps in one day"
+          }
+        },
+        {
+          "say": "So turn it around. This flat AMR drives under a shelf, and a round plate pushes the whole thing up by about five centimetres.",
+          "visual": "machine",
+          "shot": "podlift",
+          "text": "So move the shelf",
+          "stat": {
+            "big": "1,000 kg",
+            "small": "shelf and everything on it"
+          }
+        },
+        {
+          "say": "And now the shelf drives to the person. One maker's robot carries a thousand kilos at up to two metres a second. That's faster than you walk.",
+          "visual": "machine",
+          "shot": "carry",
+          "text": "The shelf drives off"
+        },
+        {
+          "say": "At the station, the person only turns, takes the item, and puts it in a box. A screen or a light usually shows which one. Then the shelf leaves, and the next one is already waiting.",
+          "visual": "machine",
+          "shot": "station",
+          "text": "The person picks"
+        },
+        {
+          "say": "The same clothing company says the steps fell from forty thousand to seven thousand, and each person got twice as much done. That's a figure the robot maker published, so treat it as a good case, not as a promise.",
+          "visual": "table",
+          "text": "One company's result",
+          "table": {
+            "columns": [
+              "",
+              "Before",
+              "After"
+            ],
+            "rows": [
+              [
+                "Steps a day",
+                "40,000",
+                "7,000"
+              ],
+              [
+                "Output per person",
+                "1x",
+                "2x"
+              ],
+              [
+                "Robots",
+                "0",
+                "88, then 30 more"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "And did you see the small codes on the floor? Many of these shelf robots read them to know where they are. So they're sold as AMRs, but they work on a fixed grid, in an area where people don't walk.",
+          "visual": "machine",
+          "shot": "field",
+          "text": "Not completely free"
+        }
+      ]
+    },
+    {
+      "title": "Traffic, charging and shelves that move",
+      "beats": [
+        {
+          "say": "With three robots, this is easy. With three hundred, it's a traffic problem. One program decides who goes first, which way, and which shelf comes next.",
+          "visual": "machine",
+          "shot": "traffic",
+          "text": "Like a chessboard"
+        },
+        {
+          "say": "An order comes in. The software finds the shelf, picks a free robot that's close, reserves the way so nobody crashes, and sends it. The robot itself only follows, and watches for surprises.",
+          "visual": "diagram",
+          "text": "How the software thinks",
+          "diagram": {
+            "nodes": [
+              "Order comes in",
+              "Find the shelf",
+              "Choose the nearest free robot",
+              "Reserve the way",
+              "Send it"
+            ],
+            "caption": "No robot decides this alone"
+          }
+        },
+        {
+          "say": "It gets better every day too. After picking, a shelf doesn't have to go back to its old place. The popular ones can park closer to the people, so the next trip is shorter.",
+          "visual": "machine",
+          "shot": "carry",
+          "text": "Popular shelves move closer",
+          "at": 17.0,
+          "rate": 0.6
+        },
+        {
+          "say": "Robots also need a break. One maker says ten minutes on the charger gives one and a half to two hours of work. So they charge in short breaks, when there's less to do.",
+          "visual": "machine",
+          "shot": "charge",
+          "text": "Ten minutes, then back",
+          "stat": {
+            "big": "10 min",
+            "small": "for 1.5 to 2 hours"
+          }
+        },
+        {
+          "say": "When one is full, it leaves, and the next one takes its place. Forget this in your plan, and your twenty robots are really only eighteen.",
+          "visual": "machine",
+          "shot": "charge2",
+          "text": "One leaves, one arrives"
+        }
+      ]
+    },
+    {
+      "title": "Robot 4: the humanoid",
+      "beats": [
+        {
+          "say": "And now the one everybody films. This humanoid stands between two machines that were never made for each other. A mobile robot brings the totes. A conveyor takes them away. Somebody has to do the bit in between.",
+          "visual": "machine",
+          "shot": "totes",
+          "text": "Now the famous one"
+        },
+        {
+          "say": "It looks at the tote, reaches in with both arms, and lifts it off the rack. That sounds simple. But it has to keep its balance while the weight in its hands changes.",
+          "visual": "machine",
+          "shot": "grip",
+          "text": "Two hands, one tote",
+          "at": 0.0,
+          "rate": 0.2
+        },
+        {
+          "say": "Then it turns, takes a few steps, and keeps the tote close to its body. You do this without thinking. For a robot on two legs, this is the hard part.",
+          "visual": "machine",
+          "shot": "walk",
+          "text": "A few steps"
+        },
+        {
+          "say": "And it puts the tote down on the moving line. Pick, walk, place. Then the same again, thousands of times.",
+          "visual": "machine",
+          "shot": "place",
+          "text": "Down on the belt"
+        },
+        {
+          "say": "And yes, this is real. The maker of a humanoid called Digit says that it moved more than a hundred thousand totes in one working warehouse in Georgia. That job was this one. Totes off a mobile robot, onto a conveyor.",
+          "visual": "callout",
+          "text": "100,000 totes",
+          "callout": {
+            "title": "100,000 totes",
+            "body": "That's what one humanoid maker reported from a real warehouse in Georgia, USA, in November 2025."
+          }
+        }
+      ]
+    },
+    {
+      "title": "What the humanoid can't do yet",
+      "beats": [
+        {
+          "say": "Now here's the part most videos leave out. How much work is a hundred thousand totes, really?",
+          "visual": "nexo",
+          "shot": "nexo_hum",
+          "text": "Now the part they leave out"
+        },
+        {
+          "say": "The commercial deal started in June 2024, and that number came about seventeen months later. That's roughly two hundred totes a day. The company hasn't said how many robots or working days, so this is only my rough maths. But it isn't a robot takeover.",
+          "visual": "diagram",
+          "text": "My rough maths",
+          "diagram": {
+            "nodes": [
+              "100,000 totes",
+              "About 17 months",
+              "About 500 days",
+              "About 200 totes a day"
+            ],
+            "caption": "The number of robots and working days isn't public"
+          }
+        },
+        {
+          "say": "See the yellow lines around it? The maker says today's version works inside a safety barrier. The next one is designed to work near people, and it's planned for general sale by the end of 2027.",
+          "visual": "machine",
+          "shot": "totes",
+          "text": "Behind a barrier",
+          "at": 9.0
+        },
+        {
+          "say": "So why use legs at all? Because the building can stay as it is. If the job never changes, a conveyor or a fixed arm is usually faster. If the job may move next year, a robot that can walk there starts to make sense.",
+          "visual": "table",
+          "text": "Humanoid or fixed machine?",
+          "table": {
+            "columns": [
+              "",
+              "Humanoid",
+              "Conveyor or arm"
+            ],
+            "rows": [
+              [
+                "Change the building",
+                "Very little",
+                "A lot"
+              ],
+              [
+                "Change the job",
+                "New training",
+                "New machine"
+              ],
+              [
+                "Speed",
+                "Slower",
+                "Faster"
+              ],
+              [
+                "Best when",
+                "The job may move",
+                "The job never moves"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "Where the handovers break",
+      "beats": [
+        {
+          "say": "Remember the four handovers from the start? Each robot can be perfect, and the building can still stand still. So let's look at the places where one passes the job to the next.",
+          "visual": "nexo",
+          "shot": "nexo_team",
+          "text": "Remember the handovers?"
+        },
+        {
+          "say": "First, the pallet itself. A person doesn't care about a loose board. But a shuttle runs under that board, deep inside a rack where nobody can walk. So good sites check each pallet before it goes in.",
+          "visual": "machine",
+          "shot": "lift",
+          "text": "A broken pallet",
+          "at": 11.2,
+          "rate": 0.7
+        },
+        {
+          "say": "Second, the position. If a pallet sits crooked on the conveyor, the forks don't fit. A driver would simply steer a little. Many automatic trucks stop and call for help.",
+          "visual": "machine",
+          "shot": "agvpick",
+          "text": "Five centimetres off",
+          "at": 15.0,
+          "rate": 0.7
+        },
+        {
+          "say": "Every handover needs a small plan. Check pallets before the rack. Use guides that push them straight. Keep one or two shelves waiting at each person. And keep the drop zone clear. None of that looks good in a video, but it keeps the building moving.",
+          "visual": "table",
+          "text": "Plan for each handover",
+          "table": {
+            "columns": [
+              "Handover",
+              "What helps"
+            ],
+            "rows": [
+              [
+                "Into the rack",
+                "Check pallets first"
+              ],
+              [
+                "Shuttle to AGV",
+                "Guides that centre it"
+              ],
+              [
+                "AMR to person",
+                "A short queue of shelves"
+              ],
+              [
+                "Tote to conveyor",
+                "A clear drop zone"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "title": "So who does the work?",
+      "beats": [
+        {
+          "say": "Let's put them side by side. Here's the question from the start. Which robot wins? Take a guess before you see the table.",
+          "visual": "machine",
+          "shot": "team2",
+          "text": "One job each"
+        },
+        {
+          "say": "Each one wins its own job, and loses the other three. The shuttle can't leave its rack. The AGV can't go around. The AMR needs a clear floor. And the humanoid carries about twenty kilos, not fifteen hundred.",
+          "visual": "table",
+          "text": "Four robots compared",
+          "table": {
+            "columns": [
+              "Robot",
+              "Moves",
+              "Up to",
+              "Stuck when"
+            ],
+            "rows": [
+              [
+                "Shuttle",
+                "Pallets",
+                "1,500 kg",
+                "Lift is busy"
+              ],
+              [
+                "AGV",
+                "Pallets",
+                "1,500 kg",
+                "Path blocked"
+              ],
+              [
+                "AMR",
+                "Shelves",
+                "1,000 kg",
+                "Grid is full"
+              ],
+              [
+                "Humanoid",
+                "Totes",
+                "About 20 kg",
+                "Job changes"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "And people? They still pick the single items here, because soft bags, tiny boxes and shiny wrapping are hard for a robot hand. Robot arms are getting better at this, but many sites still use people.",
+          "visual": "machine",
+          "shot": "station",
+          "text": "What people still do",
+          "at": 10.2
+        },
+        {
+          "say": "They clear the floor, fix the jams, check the damaged boxes, and decide what happens when the plan is wrong. Robots took the walking and the lifting. The surprises are still ours.",
+          "visual": "machine",
+          "shot": "clear",
+          "text": "And the surprises",
+          "at": 8.0
+        },
+        {
+          "say": "So here's a rule you can use. Automate the trip first, not the hand. A long, heavy, boring trip is easy for a robot. Picking one sock out of a full box is not.",
+          "visual": "callout",
+          "text": "Automate the trip first",
+          "callout": {
+            "title": "Automate the trip first",
+            "body": "The long, boring, heavy trip is the easiest to automate. The clever hand movement is the hardest."
+          }
+        }
+      ]
+    },
+    {
+      "title": "How many robots do you need?",
+      "beats": [
+        {
+          "say": "Now let's use this for your own warehouse. Most people ask what a robot costs. First ask how many trips you need in your busiest hour.",
+          "visual": "nexo",
+          "shot": "nexo_field",
+          "text": "Now your own building"
+        },
+        {
+          "say": "Take one shelf trip. Say eighty seconds of driving, ten to lift and lower, and thirty while the person picks. That's two minutes. So one robot makes thirty trips an hour, if nothing ever goes wrong.",
+          "visual": "diagram",
+          "text": "One trip of an AMR",
+          "diagram": {
+            "nodes": [
+              "80 s driving",
+              "10 s lift and lower",
+              "30 s at the person",
+              "= 120 seconds"
+            ],
+            "caption": "3,600 / 120 = 30 trips an hour"
+          }
+        },
+        {
+          "say": "But it also has to charge, so take off ten percent. That leaves twenty-seven. If your busiest hour needs two hundred shelf trips, you need seven point four robots. You can't buy point four, so it's eight. And one more for the day when one breaks.",
+          "visual": "diagram",
+          "text": "Now the real number",
+          "diagram": {
+            "nodes": [
+              "30 trips an hour",
+              "Minus 10% charging",
+              "= 27 trips",
+              "200 trips needed",
+              "= 8 robots"
+            ],
+            "caption": "200 / 27 = 7.4, so you need 8"
+          }
+        },
+        {
+          "say": "Measure three things before you call a supplier. The distance of a normal trip, the trips in your busiest hour, and the seconds a robot waits at each end. The waiting surprises almost everyone.",
+          "visual": "machine",
+          "shot": "field",
+          "text": "Measure these first",
+          "at": 9.0
+        },
+        {
+          "say": "Or let AI do the first draft. Paste this prompt with your own numbers. It tells you which robot fits which trip, how many you need, and which jobs should stay with people. The full text is free in the description.",
+          "visual": "screen",
+          "text": "Free robot planner",
+          "screen": {
+            "app": "AI assistant",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Act as a warehouse automation engineer. Busiest hour: 200 shelf trips. One trip: 120 seconds. Charging: 10 percent..."
+              },
+              {
+                "do": "output",
+                "text": "Robot type: shelf-carrying AMR. The trips change with every order, so a planned route doesn't fit."
+              },
+              {
+                "do": "output",
+                "text": "3,600 / 120 = 30 trips. Minus 10 percent = 27. 200 / 27 = 7.4, so 8 robots plus 1 spare."
+              },
+              {
+                "do": "output",
+                "text": "Keep with people: single-item picking, damaged goods, blocked floors."
+              }
+            ]
+          }
+        },
+        {
+          "say": "One rule though. Make it show every calculation, and check it yourself. Then ask the supplier for a test in your building, with your floor and your goods. A demo hall is always clean.",
+          "visual": "callout",
+          "text": "Always check the answer",
+          "callout": {
+            "title": "Always check the answer",
+            "body": "AI can get sums wrong. Ask it to show each step, and ask the supplier for a test with your own goods."
+          }
+        }
+      ]
+    },
+    {
+      "title": "What to watch next",
+      "beats": [
+        {
+          "say": "So robots don't do all the work yet. Each one does one job really well, and people hold it together. That's what a robot warehouse looks like today.",
+          "visual": "machine",
+          "shot": "hall",
+          "text": "One job each",
+          "at": 20.0
+        },
+        {
+          "say": "Next, see a machine that handles up to ten thousand parcels an hour without any robot at all. My short video about it is linked in the description. It pulls a whole pile of parcels apart, using only small belts.",
+          "visual": "machine",
+          "shot": "team",
+          "text": "Next: the parcel machine",
+          "at": 5.0
+        },
+        {
+          "say": "And tell me in the comments. Which of these four should I take apart next?",
+          "visual": "nexo",
+          "shot": "nexo_team",
+          "text": "Which robot next?"
+        }
+      ]
+    }
+  ],
+  "next_video_hint": {
+    "title": "This machine untangles 10,000 parcels an hour",
+    "youtube_id": "CQQMzfIqVRo",
+    "playlist": null
+  },
+  "description": "Meet four warehouse robots in 3D: a four-way pallet shuttle, an AGV, a shelf-carrying AMR and a humanoid. See how each one works, where it gets stuck, what people still do, and how to work out how many robots you need with a free planner prompt. The warehouse is an original, simplified model and not a real site or any maker's product. Figures are makers' published values, and company claims are named as claims.",
+  "tags": [
+    "warehouse robots",
+    "AGV vs AMR",
+    "pallet shuttle",
+    "autonomous mobile robot",
+    "humanoid robot warehouse",
+    "warehouse automation",
+    "goods to person",
+    "logistics automation",
+    "automated guided vehicle",
+    "robot warehouse"
+  ],
+  "comment_question": "Which of these four robots should I take apart next?",
+  "sources": [
+    "https://interlakemecalux.com/automated-storage-retrieval-systems-asrs/pallet-shuttle",
+    "https://www.ssi-schaefer.com/resource/blob/2008638/206ca186151c27aec247b3289ab6f7e3/ssi-pallet-roaming-shuttle-factsheet-apac-data.pdf",
+    "https://www.dematic.com/en-gb/solutions/pallet-shuttle",
+    "https://www.jungheinrich.co.uk/automation/mobile-robots/eks-215a-990468",
+    "https://mobile-industrial-robots.com/blog/agv-vs-amr-whats-the-difference",
+    "https://www.geekplus.com/hubfs/P-series-2.pdf?hsLang=en",
+    "https://www.geekplus.com/case-studies/ariat",
+    "https://pure.eur.nl/ws/portalfiles/portal/46713708/DesignandControl_2007.pdf",
+    "https://www.agilityrobotics.com/content/digit-moves-over-100k-totes",
+    "https://investors.gxo.com/news-releases/news-release-details/gxo-signs-industry-first-multi-year-agreement-agility-robotics",
+    "https://automate.org/robotics/industry-insights/agility-robotics-ceo-on-the-realities-of-real-world-humanoid-deployment",
+    "https://www.robotics247.com/article/agility-robotics-debuts-digit-5-humanoid-robot-for-cooperatively-safe-work-at-scale"
+  ],
+  "trailer": {
+    "title": "4 warehouse robots, and what each one can't do",
+    "topic": "what four warehouse robots do and where each one gets stuck",
+    "scene": "robots",
+    "lead_in": 0.3,
+    "comment_keyword": "PLAN",
+    "beats": [
+      {
+        "say": "The famous humanoid carries the least of these four robots.",
+        "visual": "closeup",
+        "shot": "place",
+        "text": "It carries the least",
+        "sfx": "bass"
+      },
+      {
+        "say": "This shuttle moves fifteen hundred kilos inside a rack.",
+        "visual": "closeup",
+        "shot": "lane",
+        "text": "Shuttle: 1,500 kg",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "But it can't leave the rails.",
+        "visual": "closeup",
+        "shot": "cross",
+        "text": "Stuck on rails",
+        "sfx": "pop"
+      },
+      {
+        "say": "The AGV drives a pallet along a planned route.",
+        "visual": "closeup",
+        "shot": "agv",
+        "text": "AGV: planned route",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "Put one box in the way, and it just waits.",
+        "visual": "closeup",
+        "shot": "stop",
+        "text": "One box stops it",
+        "sfx": "bass",
+        "at": 3.5
+      },
+      {
+        "say": "The AMR goes around, and carries a whole shelf.",
+        "visual": "closeup",
+        "shot": "around",
+        "text": "AMR: goes around",
+        "sfx": "whoosh",
+        "at": 5.0
+      },
+      {
+        "say": "The humanoid moves totes. About twenty kilos at a time.",
+        "visual": "closeup",
+        "shot": "totes",
+        "text": "Humanoid: about 20 kg",
+        "sfx": "pop"
+      },
+      {
+        "say": "And a person still picks the single items.",
+        "visual": "closeup",
+        "shot": "station",
+        "text": "People still pick",
+        "sfx": "ding"
+      },
+      {
+        "say": "So don't ask which robot wins. Ask which trip you want to stop walking.",
+        "visual": "closeup",
+        "shot": "carry",
+        "text": "Pick the trip first",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "Free robot planner below. Comment PLAN.",
+        "visual": "closeup",
+        "shot": "nexo_team",
+        "text": "Comment PLAN",
+        "sfx": "ding",
+        "end": true
+      }
+    ],
+    "asset": {
+      "kind": "prompt",
+      "title": "Warehouse robot planner prompt",
+      "text": "Act as a warehouse automation engineer. Tell me which robot fits which job in my building, and how many I need.\n\nMy numbers\n- Building: (size in m2), (number) aisles, narrowest aisle (m)\n- What I move: (pallets, shelves, totes or single items), heaviest load (kg)\n- Trips in my busiest hour: (number) for each kind of load\n- Distance of a normal trip: (metres), one way\n- Waiting time at each end: (seconds)\n- Products: (number), with expiry dates (yes or no)\n- What people do today: (list each job and the hours a day)\n- What often blocks the floor: (boxes, pallets, people)\n\nDo this\n1) Put every job into one group: pallet storage, pallet transport, bringing items to people, tote handling, picking single items.\n2) For each group, compare pallet shuttle, AGV, AMR, humanoid, fixed conveyor and a person. Say which fits and why.\n3) Work out one full trip in seconds: driving + lifting + waiting. Use a careful average speed, not the top speed.\n4) Trips an hour for one robot = 3600 / seconds for one trip. Take off 10 percent for charging.\n5) Robots needed = my trips in the busiest hour / trips for one robot. Round up and add 1 spare.\n6) Show what happens if one robot, one lift or one charger stops.\n7) List the jobs that should stay with people, and why.\n8) List 8 questions I must ask a supplier, including a test on my own floor with my own goods, and the safety rules for people nearby.\n\nShow every calculation, and mark every number you assumed."
+    },
+    "comment_question": "Which warehouse robot should I take apart next?",
+    "description": "Four warehouse robots in 3D: pallet shuttle, AGV, AMR and humanoid, and where each one gets stuck. Original, simplified models with makers' published figures.",
+    "tags": [
+      "warehouse robots",
+      "AGV vs AMR",
+      "pallet shuttle",
+      "humanoid robot",
+      "warehouse automation",
+      "logistics automation"
+    ]
+  }
+}
