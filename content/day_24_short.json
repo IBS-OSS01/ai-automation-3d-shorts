@@ -11,13 +11,15 @@
       "say": "This free tool turns your PDF into a podcast.",
       "visual": "closeup",
       "text": "PDF INTO PODCAST",
-      "sfx": "bass"
+      "sfx": "bass",
+      "shot": "overview"
     },
     {
       "say": "It's Google's NotebookLM. The feature is Audio Overview.",
       "visual": "wide",
       "text": "NOTEBOOKLM AUDIO OVERVIEW",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "input"
     },
     {
       "say": "Create a notebook and upload your PDF.",
@@ -25,7 +27,8 @@
       "text": "1: UPLOAD YOUR PDF",
       "sfx": "pop",
       "tag": "1",
-      "headline": "Upload"
+      "headline": "Upload",
+      "shot": "ai"
     },
     {
       "say": "Tell it what to focus on before you generate.",
@@ -36,7 +39,8 @@
         "app": "NotebookLM",
         "typed": "Customise: focus on the 3 key decisions for a small business owner.",
         "reply": "Generating Audio Overview: two AI hosts discuss your document..."
-      }
+      },
+      "shot": "panel"
     },
     {
       "say": "Two AI hosts talk through your document.",
@@ -44,7 +48,8 @@
       "text": "3: LISTEN ANYWHERE",
       "sfx": "pop",
       "tag": "3",
-      "headline": "Listen"
+      "headline": "Listen",
+      "shot": "split"
     },
     {
       "say": "Reading forty pages, or listening on your commute?",
@@ -56,25 +61,29 @@
         "left": "40 pages at your desk",
         "right_label": "LISTEN",
         "right": "A short audio summary on your commute"
-      }
+      },
+      "shot": "panel"
     },
     {
       "say": "Check key facts against the original. It can slip.",
       "visual": "overlay",
       "text": "CHECK KEY FACTS",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "panel"
     },
     {
       "say": "Only upload documents you're allowed to share.",
       "visual": "wide",
       "text": "ONLY SHAREABLE DOCS",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "output"
     },
     {
       "say": "Monday: the full NotebookLM tutorial on our channel.",
       "visual": "closeup",
       "text": "FULL TUTORIAL MONDAY",
-      "sfx": "ding"
+      "sfx": "ding",
+      "shot": "follow"
     }
   ],
   "comment_keyword": "AUDIO",
@@ -86,5 +95,15 @@
     "PDF to podcast",
     "Google AI tools",
     "AI study tools"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+    "input": "PDFS",
+    "ai": "AI",
+    "outputs": [
+      "PODCAST",
+      "SUMMARY"
+    ],
+    "item": "PDF"
+  }
 }

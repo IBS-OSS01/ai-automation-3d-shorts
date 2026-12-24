@@ -15,13 +15,15 @@
     "say": "Draft every customer reply before you open the inbox.",
     "visual": "closeup",
     "text": "REPLIES DRAFTED FOR YOU",
-    "sfx": "bass"
+    "sfx": "bass",
+    "shot": "overview"
    },
    {
     "say": "Make reads new emails, AI drafts, you just check and send.",
     "visual": "wide",
     "text": "MAKE + AI + YOU",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "input"
    },
    {
     "say": "Each email gets a category and an urgency.",
@@ -29,7 +31,8 @@
     "text": "1: SORTED + RATED",
     "sfx": "pop",
     "tag": "1",
-    "headline": "Sorted"
+    "headline": "Sorted",
+    "shot": "ai"
    },
    {
     "say": "Then a short draft reply, from your own FAQ only.",
@@ -40,7 +43,8 @@
      "app": "Gmail",
      "typed": "Customer: Do you deliver to Northgate on Saturdays?",
      "reply": "Draft: Hi! We deliver to Northgate on Tuesdays and Fridays. Want me to book Friday?"
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "It saves a draft. It never sends on its own.",
@@ -48,7 +52,8 @@
     "text": "3: DRAFTS, NEVER SENT",
     "sfx": "pop",
     "tag": "3",
-    "headline": "Drafts only"
+    "headline": "Drafts only",
+    "shot": "split"
    },
    {
     "say": "You go from writing every reply to checking them.",
@@ -60,19 +65,22 @@
      "left": "Open, think, type, send x 20",
      "right_label": "CHECK",
      "right": "Read draft, tweak, send x 20"
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Complaints get flagged, so you handle those personally.",
     "visual": "overlay",
     "text": "COMPLAINTS: YOU",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "panel"
    },
    {
     "say": "Full build, with the AI prompt, on our channel.",
     "visual": "wide",
     "text": "FULL BUILD ON CHANNEL",
-    "sfx": "ding"
+    "sfx": "ding",
+    "shot": "nexo"
    }
   ],
   "comment_keyword": "REPLY",
@@ -84,7 +92,17 @@
    "AI email replies",
    "automation for small business",
    "Gmail AI drafts"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+   "input": "INBOX",
+   "ai": "AI",
+   "outputs": [
+    "DRAFT",
+    "YOU"
+   ],
+   "item": "EMAIL"
+  }
  },
  "long": {
   "pillar": "C",
@@ -1141,13 +1159,15 @@
      "say": "Draft every customer reply before you open the inbox.",
      "visual": "closeup",
      "text": "REPLIES DRAFTED FOR YOU",
-     "sfx": "bass"
+     "sfx": "bass",
+     "shot": "overview"
     },
     {
      "say": "Make reads new emails, AI drafts, you just check and send.",
      "visual": "wide",
      "text": "MAKE + AI + YOU",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "input"
     },
     {
      "say": "Each email gets a category and an urgency.",
@@ -1155,7 +1175,8 @@
      "text": "1: SORTED + RATED",
      "sfx": "pop",
      "tag": "1",
-     "headline": "Sorted"
+     "headline": "Sorted",
+     "shot": "ai"
     },
     {
      "say": "Then a short draft reply, from your own FAQ only.",
@@ -1166,7 +1187,8 @@
       "app": "Gmail",
       "typed": "Customer: Do you deliver to Northgate on Saturdays?",
       "reply": "Draft: Hi! We deliver to Northgate on Tuesdays and Fridays. Want me to book Friday?"
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "It saves a draft. It never sends on its own.",
@@ -1174,7 +1196,8 @@
      "text": "3: DRAFTS, NEVER SENT",
      "sfx": "pop",
      "tag": "3",
-     "headline": "Drafts only"
+     "headline": "Drafts only",
+     "shot": "split"
     },
     {
      "say": "You go from writing every reply to checking them.",
@@ -1186,19 +1209,22 @@
       "left": "Open, think, type, send x 20",
       "right_label": "CHECK",
       "right": "Read draft, tweak, send x 20"
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "Complaints get flagged, so you handle those personally.",
      "visual": "overlay",
      "text": "COMPLAINTS: YOU",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "panel"
     },
     {
      "say": "Full build, with the AI prompt, on our channel.",
      "visual": "wide",
      "text": "FULL BUILD ON CHANNEL",
-     "sfx": "ding"
+     "sfx": "ding",
+     "shot": "nexo"
     }
    ],
    "comment_keyword": "REPLY",
@@ -1210,7 +1236,17 @@
     "AI email replies",
     "automation for small business",
     "Gmail AI drafts"
-   ]
+   ],
+   "scene": "flow",
+   "flow": {
+    "input": "INBOX",
+    "ai": "AI",
+    "outputs": [
+     "DRAFT",
+     "YOU"
+    ],
+    "item": "EMAIL"
+   }
   }
  },
  "related": "This long video (the trailer's Related video)",

@@ -15,13 +15,15 @@
     "say": "Every meeting ends in a mess. Here's the fix.",
     "visual": "closeup",
     "text": "MEETING MESS? FIXED",
-    "sfx": "bass"
+    "sfx": "bass",
+    "shot": "overview"
    },
    {
     "say": "Notes everywhere, nobody sure who does what by when.",
     "visual": "wide",
     "text": "WHO DOES WHAT?",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "input"
    },
    {
     "say": "Paste your notes with this prompt. Any AI assistant.",
@@ -32,7 +34,8 @@
      "app": "ChatGPT",
      "typed": "Here are my meeting notes. Give me decisions, actions with owner and due date, and open questions.",
      "reply": "ACTIONS: Send quote (Ana, Thu). Book venue (Raj, ?). OPEN: Who approves the budget?"
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Every task gets an owner and a date, or a question mark.",
@@ -40,7 +43,8 @@
     "text": "1: OWNER + DATE",
     "sfx": "pop",
     "tag": "1",
-    "headline": "No guessing"
+    "headline": "No guessing",
+    "shot": "ai"
    },
    {
     "say": "Missing info gets flagged, never invented.",
@@ -52,7 +56,8 @@
      "left": "Owner: Raj (guessed)",
      "right_label": "FLAG",
      "right": "Owner: ? (not said in meeting)"
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Then it drafts the follow-up email for you to check.",
@@ -60,19 +65,22 @@
     "text": "3: FOLLOW-UP DRAFTED",
     "sfx": "pop",
     "tag": "3",
-    "headline": "Follow-up email"
+    "headline": "Follow-up email",
+    "shot": "split"
    },
    {
     "say": "Five minutes after the meeting, everyone knows the plan.",
     "visual": "overlay",
     "text": "PLAN SENT IN 5 MIN",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "panel"
    },
    {
     "say": "The full workflow, plus the automatic version, is on our channel.",
     "visual": "wide",
     "text": "FULL VIDEO ON CHANNEL",
-    "sfx": "ding"
+    "sfx": "ding",
+    "shot": "nexo"
    }
   ],
   "comment_keyword": "ACTION",
@@ -84,7 +92,18 @@
    "meeting minutes ChatGPT",
    "AI productivity",
    "follow up email AI"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+   "input": "NOTES",
+   "ai": "AI",
+   "outputs": [
+    "DECISIONS",
+    "ACTIONS",
+    "QUESTIONS"
+   ],
+   "item": "NOTE"
+  }
  },
  "long": {
   "pillar": "C",
@@ -1076,13 +1095,15 @@
      "say": "Every meeting ends in a mess. Here's the fix.",
      "visual": "closeup",
      "text": "MEETING MESS? FIXED",
-     "sfx": "bass"
+     "sfx": "bass",
+     "shot": "overview"
     },
     {
      "say": "Notes everywhere, nobody sure who does what by when.",
      "visual": "wide",
      "text": "WHO DOES WHAT?",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "input"
     },
     {
      "say": "Paste your notes with this prompt. Any AI assistant.",
@@ -1093,7 +1114,8 @@
       "app": "ChatGPT",
       "typed": "Here are my meeting notes. Give me decisions, actions with owner and due date, and open questions.",
       "reply": "ACTIONS: Send quote (Ana, Thu). Book venue (Raj, ?). OPEN: Who approves the budget?"
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "Every task gets an owner and a date, or a question mark.",
@@ -1101,7 +1123,8 @@
      "text": "1: OWNER + DATE",
      "sfx": "pop",
      "tag": "1",
-     "headline": "No guessing"
+     "headline": "No guessing",
+     "shot": "ai"
     },
     {
      "say": "Missing info gets flagged, never invented.",
@@ -1113,7 +1136,8 @@
       "left": "Owner: Raj (guessed)",
       "right_label": "FLAG",
       "right": "Owner: ? (not said in meeting)"
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "Then it drafts the follow-up email for you to check.",
@@ -1121,19 +1145,22 @@
      "text": "3: FOLLOW-UP DRAFTED",
      "sfx": "pop",
      "tag": "3",
-     "headline": "Follow-up email"
+     "headline": "Follow-up email",
+     "shot": "split"
     },
     {
      "say": "Five minutes after the meeting, everyone knows the plan.",
      "visual": "overlay",
      "text": "PLAN SENT IN 5 MIN",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "panel"
     },
     {
      "say": "The full workflow, plus the automatic version, is on our channel.",
      "visual": "wide",
      "text": "FULL VIDEO ON CHANNEL",
-     "sfx": "ding"
+     "sfx": "ding",
+     "shot": "nexo"
     }
    ],
    "comment_keyword": "ACTION",
@@ -1145,7 +1172,18 @@
     "meeting minutes ChatGPT",
     "AI productivity",
     "follow up email AI"
-   ]
+   ],
+   "scene": "flow",
+   "flow": {
+    "input": "NOTES",
+    "ai": "AI",
+    "outputs": [
+     "DECISIONS",
+     "ACTIONS",
+     "QUESTIONS"
+    ],
+    "item": "NOTE"
+   }
   }
  },
  "related": "This long video (the trailer's Related video)",

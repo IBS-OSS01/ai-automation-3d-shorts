@@ -15,13 +15,15 @@
     "say": "One idea on Monday becomes a full week of posts.",
     "visual": "closeup",
     "text": "1 IDEA = 7 DAYS",
-    "sfx": "bass"
+    "sfx": "bass",
+    "shot": "overview"
    },
    {
     "say": "Most people write every single post from scratch. That's the slow way.",
     "visual": "wide",
     "text": "STOP STARTING FROM ZERO",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "input"
    },
    {
     "say": "Write one idea, with a real example from your own work.",
@@ -29,7 +31,8 @@
     "text": "1: ONE REAL IDEA",
     "sfx": "pop",
     "tag": "1",
-    "headline": "One idea"
+    "headline": "One idea",
+    "shot": "ai"
    },
    {
     "say": "Then one prompt turns it into six formats.",
@@ -40,7 +43,8 @@
      "app": "AI assistant",
      "typed": "One idea, six formats: post, tips, carousel, poll, email, recap.",
      "reply": "Post (150 words), 3 tips, 6 slides, 1 poll, email, Saturday recap: ready to review."
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "You review every post, add one real detail, then schedule the week.",
@@ -48,7 +52,8 @@
     "text": "3: YOU APPROVE",
     "sfx": "pop",
     "tag": "3",
-    "headline": "You approve"
+    "headline": "You approve",
+    "shot": "split"
    },
    {
     "say": "Seven blank pages, or one idea reused well?",
@@ -60,13 +65,15 @@
      "left": "7 posts from scratch",
      "right_label": "SYSTEM",
      "right": "1 idea, 6 formats"
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "The full content system is on our channel now.",
     "visual": "wide",
     "text": "FULL SYSTEM ON CHANNEL",
-    "sfx": "ding"
+    "sfx": "ding",
+    "shot": "nexo"
    }
   ],
   "comment_keyword": "POSTS",
@@ -78,7 +85,19 @@
    "AI for social media",
    "content calendar",
    "Make automation"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+   "input": "IDEA",
+   "ai": "AI",
+   "outputs": [
+    "POST",
+    "TIPS",
+    "EMAIL",
+    "POLL"
+   ],
+   "item": "IDEA"
+  }
  },
  "long": {
   "pillar": "C",
@@ -1014,13 +1033,15 @@
      "say": "One idea on Monday becomes a full week of posts.",
      "visual": "closeup",
      "text": "1 IDEA = 7 DAYS",
-     "sfx": "bass"
+     "sfx": "bass",
+     "shot": "overview"
     },
     {
      "say": "Most people write every single post from scratch. That's the slow way.",
      "visual": "wide",
      "text": "STOP STARTING FROM ZERO",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "input"
     },
     {
      "say": "Write one idea, with a real example from your own work.",
@@ -1028,7 +1049,8 @@
      "text": "1: ONE REAL IDEA",
      "sfx": "pop",
      "tag": "1",
-     "headline": "One idea"
+     "headline": "One idea",
+     "shot": "ai"
     },
     {
      "say": "Then one prompt turns it into six formats.",
@@ -1039,7 +1061,8 @@
       "app": "AI assistant",
       "typed": "One idea, six formats: post, tips, carousel, poll, email, recap.",
       "reply": "Post (150 words), 3 tips, 6 slides, 1 poll, email, Saturday recap: ready to review."
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "You review every post, add one real detail, then schedule the week.",
@@ -1047,7 +1070,8 @@
      "text": "3: YOU APPROVE",
      "sfx": "pop",
      "tag": "3",
-     "headline": "You approve"
+     "headline": "You approve",
+     "shot": "split"
     },
     {
      "say": "Seven blank pages, or one idea reused well?",
@@ -1059,13 +1083,15 @@
       "left": "7 posts from scratch",
       "right_label": "SYSTEM",
       "right": "1 idea, 6 formats"
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "The full content system is on our channel now.",
      "visual": "wide",
      "text": "FULL SYSTEM ON CHANNEL",
-     "sfx": "ding"
+     "sfx": "ding",
+     "shot": "nexo"
     }
    ],
    "comment_keyword": "POSTS",
@@ -1077,7 +1103,19 @@
     "AI for social media",
     "content calendar",
     "Make automation"
-   ]
+   ],
+   "scene": "flow",
+   "flow": {
+    "input": "IDEA",
+    "ai": "AI",
+    "outputs": [
+     "POST",
+     "TIPS",
+     "EMAIL",
+     "POLL"
+    ],
+    "item": "IDEA"
+   }
   }
  },
  "related": "This long video (the trailer's Related video)",

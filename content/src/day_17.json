@@ -15,13 +15,15 @@
     "say": "One blog post is five posts you haven't written.",
     "visual": "closeup",
     "text": "1 POST = 5 POSTS",
-    "sfx": "bass"
+    "sfx": "bass",
+    "shot": "overview"
    },
    {
     "say": "You did the hard thinking once. Reuse it everywhere.",
     "visual": "wide",
     "text": "THINK ONCE, POST 5X",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "input"
    },
    {
     "say": "Paste your post with this prompt.",
@@ -32,7 +34,8 @@
      "app": "Claude",
      "typed": "Turn this blog post into 5 posts: LinkedIn, Instagram, Threads, Facebook, newsletter. Use only ideas from the post.",
      "reply": "LINKEDIN: Last spring I nearly lost my biggest client. Here's the one email that saved it..."
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Each platform gets its own length and style.",
@@ -40,7 +43,8 @@
     "text": "1: EACH PLATFORM'S STYLE",
     "sfx": "pop",
     "tag": "1",
-    "headline": "Native style"
+    "headline": "Native style",
+    "shot": "ai"
    },
    {
     "say": "Copy-pasting the same text everywhere looks lazy.",
@@ -52,7 +56,8 @@
      "left": "Same paragraph on every app",
      "right_label": "NATIVE",
      "right": "Story on LinkedIn, one-liner on Threads"
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Only ideas from your post. No made-up claims.",
@@ -60,25 +65,29 @@
     "text": "2: ONLY YOUR IDEAS",
     "sfx": "pop",
     "tag": "2",
-    "headline": "Your ideas only"
+    "headline": "Your ideas only",
+    "shot": "split"
    },
    {
     "say": "Add your tone, so it still sounds like you.",
     "visual": "overlay",
     "text": "3: KEEP YOUR TONE",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "panel"
    },
    {
     "say": "Schedule one a day. A full week from one post.",
     "visual": "wide",
     "text": "A WEEK FROM ONE POST",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "output"
    },
    {
     "say": "Write once. Post all week.",
     "visual": "closeup",
     "text": "WRITE ONCE. POST ALL WEEK.",
-    "sfx": "ding"
+    "sfx": "ding",
+    "shot": "follow"
    }
   ],
   "comment_keyword": "REPURPOSE",
@@ -90,7 +99,19 @@
    "Claude prompt",
    "content marketing AI",
    "LinkedIn post AI"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+   "input": "BLOG",
+   "ai": "AI",
+   "outputs": [
+    "LINKEDIN",
+    "THREAD",
+    "EMAIL",
+    "CAROUSEL"
+   ],
+   "item": "POST"
+  }
  },
  "fb_hook": "Small business owners: one blog post can feed your social pages for a week."
 }

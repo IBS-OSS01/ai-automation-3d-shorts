@@ -11,13 +11,15 @@
       "say": "Your calendar already knows your best month.",
       "visual": "closeup",
       "text": "YOUR BEST MONTH?",
-      "sfx": "bass"
+      "sfx": "bass",
+      "shot": "overview"
     },
     {
       "say": "Before you plan next year, look back for two minutes.",
       "visual": "wide",
       "text": "LOOK BACK FIRST",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "input"
     },
     {
       "say": "Copy your calendar highlights and finished projects.",
@@ -25,7 +27,8 @@
       "text": "1: GRAB YOUR HIGHLIGHTS",
       "sfx": "pop",
       "tag": "1",
-      "headline": "Gather facts"
+      "headline": "Gather facts",
+      "shot": "ai"
     },
     {
       "say": "Paste them with this prompt. No memory needed.",
@@ -36,13 +39,15 @@
         "app": "Gemini",
         "typed": "Here's what happened this year: (highlights). Give me my 3 biggest wins and my most productive month.",
         "reply": "Biggest wins: launched the website, 40 new clients, hired help. Best month: March, fewer meetings."
-      }
+      },
+      "shot": "panel"
     },
     {
       "say": "Then it shows what drained your time for nothing.",
       "visual": "overlay",
       "text": "WHAT DRAINED YOU",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "panel"
     },
     {
       "say": "Gut feeling versus what your year really shows.",
@@ -54,7 +59,8 @@
         "left": "This year felt slow.",
         "right_label": "FACTS",
         "right": "You finished 12 projects. March was your peak."
-      }
+      },
+      "shot": "panel"
     },
     {
       "say": "End with one habit to keep and one to drop.",
@@ -62,19 +68,22 @@
       "text": "3: KEEP ONE, DROP ONE",
       "sfx": "pop",
       "tag": "3",
-      "headline": "Keep and drop"
+      "headline": "Keep and drop",
+      "shot": "split"
     },
     {
       "say": "Use only facts you paste in, so it can't invent wins.",
       "visual": "overlay",
       "text": "ONLY YOUR FACTS",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "panel"
     },
     {
       "say": "Best two minutes you'll spend this New Year's Eve.",
       "visual": "wide",
       "text": "HAPPY NEW YEAR",
-      "sfx": "ding"
+      "sfx": "ding",
+      "shot": "nexo"
     }
   ],
   "comment_keyword": "REVIEW",
@@ -86,5 +95,16 @@
     "Gemini prompt",
     "New Year planning",
     "productivity review"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+    "input": "CALENDAR",
+    "ai": "AI",
+    "outputs": [
+      "WINS",
+      "LESSONS",
+      "NEXT YEAR"
+    ],
+    "item": "MONTH"
+  }
 }

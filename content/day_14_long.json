@@ -983,13 +983,15 @@
         "say": "Three automation tools. One question decides it.",
         "visual": "closeup",
         "text": "ONE QUESTION DECIDES",
-        "sfx": "bass"
+        "sfx": "bass",
+        "shot": "overview"
       },
       {
         "say": "Zapier, Make and n8n all connect your apps. Here's how to choose.",
         "visual": "wide",
         "text": "ZAPIER vs MAKE vs n8n",
-        "sfx": "whoosh"
+        "sfx": "whoosh",
+        "shot": "input"
       },
       {
         "say": "Want it simple, with tons of ready-made apps? Zapier.",
@@ -997,13 +999,15 @@
         "text": "1: SIMPLE: ZAPIER",
         "sfx": "pop",
         "tag": "1",
-        "headline": "Simplest"
+        "headline": "Simplest",
+        "shot": "ai"
       },
       {
         "say": "Want visual branches and fine control? Make.",
         "visual": "overlay",
         "text": "2: VISUAL: MAKE",
-        "sfx": "whoosh"
+        "sfx": "whoosh",
+        "shot": "panel"
       },
       {
         "say": "Want to self-host, or write a little code? n8n.",
@@ -1011,7 +1015,8 @@
         "text": "3: SELF-HOST: n8n",
         "sfx": "pop",
         "tag": "3",
-        "headline": "Self-host"
+        "headline": "Self-host",
+        "shot": "split"
       },
       {
         "say": "And price them at your real volume, not the headline.",
@@ -1023,19 +1028,22 @@
           "left": "Starts at a low monthly price",
           "right_label": "REAL",
           "right": "Runs x steps per month, on each pricing page"
-        }
+        },
+        "shot": "panel"
       },
       {
         "say": "Build the same small test on your top two.",
         "visual": "wide",
         "text": "TEST YOUR TOP TWO",
-        "sfx": "whoosh"
+        "sfx": "whoosh",
+        "shot": "output"
       },
       {
         "say": "Full side-by-side, with a decision sheet, on our channel.",
         "visual": "closeup",
         "text": "FULL COMPARISON ON CHANNEL",
-        "sfx": "ding"
+        "sfx": "ding",
+        "shot": "follow"
       }
     ],
     "comment_keyword": "PICK",
@@ -1047,7 +1055,18 @@
       "Zapier vs n8n",
       "best automation tool",
       "no code automation"
-    ]
+    ],
+    "scene": "flow",
+    "flow": {
+      "input": "TASKS",
+      "ai": "PICK",
+      "outputs": [
+        "ZAPIER",
+        "MAKE",
+        "N8N"
+      ],
+      "item": "TASK"
+    }
   },
   "words": 2052
 }

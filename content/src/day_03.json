@@ -15,13 +15,15 @@
     "say": "Your messy notes are hiding a to-do list.",
     "visual": "closeup",
     "text": "NOTES = HIDDEN TASKS",
-    "sfx": "bass"
+    "sfx": "bass",
+    "shot": "overview"
    },
    {
     "say": "Bullet scraps, half sentences, arrows everywhere. Sound familiar?",
     "visual": "wide",
     "text": "SOUND FAMILIAR?",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "input"
    },
    {
     "say": "Asking AI to summarise gives you a shorter mess.",
@@ -33,7 +35,8 @@
      "left": "Summary: discussed launch, budget, Sam's idea",
      "right_label": "STRONG",
      "right": "Today: Email Sam the budget. Fri: Book launch venue."
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Paste this prompt, then dump your notes underneath.",
@@ -44,7 +47,8 @@
      "app": "ChatGPT",
      "typed": "Turn these notes into a to-do list. Start each task with a verb, add an owner and a due date if mentioned.",
      "reply": "TODAY: Email Sam the budget. THIS WEEK: Book venue (me, Fri). QUESTION: Who approves the flyer?"
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Every task starts with a verb. Instantly doable.",
@@ -52,13 +56,15 @@
     "text": "1: START WITH A VERB",
     "sfx": "pop",
     "tag": "1",
-    "headline": "Verbs first"
+    "headline": "Verbs first",
+    "shot": "ai"
    },
    {
     "say": "Owners and dates get pulled out for you.",
     "visual": "overlay",
     "text": "OWNERS + DATES",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "panel"
    },
    {
     "say": "Unclear bits become questions, not guesses.",
@@ -66,13 +72,15 @@
     "text": "3: QUESTIONS, NOT GUESSES",
     "sfx": "pop",
     "tag": "3",
-    "headline": "No guessing"
+    "headline": "No guessing",
+    "shot": "split"
    },
    {
     "say": "Works in ChatGPT, Gemini or Claude. Same prompt.",
     "visual": "wide",
     "text": "ANY AI ASSISTANT",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "output"
    },
    {
     "say": "Paste the result into your notes app or task manager.",
@@ -80,13 +88,15 @@
     "text": "PASTE INTO YOUR APP",
     "sfx": "whoosh",
     "tag": "4",
-    "headline": "Use it"
+    "headline": "Use it",
+    "shot": "follow"
    },
    {
     "say": "Messy in, clear plan out. Every single time.",
     "visual": "closeup",
     "text": "MESSY IN, PLAN OUT",
-    "sfx": "ding"
+    "sfx": "ding",
+    "shot": "input"
    }
   ],
   "comment_keyword": "TASKS",
@@ -98,7 +108,18 @@
    "organise notes with AI",
    "AI productivity",
    "meeting notes to tasks"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+   "input": "NOTES",
+   "ai": "AI",
+   "outputs": [
+    "TODAY",
+    "THIS WEEK",
+    "LATER"
+   ],
+   "item": "NOTE"
+  }
  },
  "fb_hook": "Busy owners lose tasks in messy notes. This one prompt turns them into a clear plan."
 }

@@ -11,13 +11,15 @@
       "say": "This tool connects your apps without writing code.",
       "visual": "closeup",
       "text": "APPS, CONNECTED",
-      "sfx": "bass"
+      "sfx": "bass",
+      "shot": "overview"
     },
     {
       "say": "It's called n8n. Think: when this happens, do that.",
       "visual": "wide",
       "text": "WHEN THIS, DO THAT",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "input"
     },
     {
       "say": "A trigger starts it. Like a new form entry.",
@@ -25,13 +27,15 @@
       "text": "1: THE TRIGGER",
       "sfx": "pop",
       "tag": "1",
-      "headline": "Trigger"
+      "headline": "Trigger",
+      "shot": "ai"
     },
     {
       "say": "Then actions run: send an email, add a sheet row.",
       "visual": "overlay",
       "text": "2: THE ACTIONS",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "panel"
     },
     {
       "say": "Add an AI step in the middle to summarise or sort.",
@@ -39,7 +43,8 @@
       "text": "3: ADD AN AI STEP",
       "sfx": "pop",
       "tag": "3",
-      "headline": "AI step"
+      "headline": "AI step",
+      "shot": "split"
     },
     {
       "say": "Here's a starter idea you can build in an evening.",
@@ -50,7 +55,8 @@
         "app": "n8n",
         "typed": "Trigger: new form entry > AI: summarise in 2 lines > Gmail: send to me",
         "reply": "New lead: Maria, bakery owner, wants a quote for 200 cupcakes by Friday."
-      }
+      },
+      "shot": "panel"
     },
     {
       "say": "You can use n8n's cloud, or host it yourself.",
@@ -62,19 +68,22 @@
         "left": "n8n Cloud: no setup",
         "right_label": "SELF-HOST",
         "right": "Self-hosted: your own server"
-      }
+      },
+      "shot": "panel"
     },
     {
       "say": "Start tiny: one trigger, one action. Then grow it.",
       "visual": "wide",
       "text": "START TINY",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "output"
     },
     {
       "say": "Tomorrow, I build this whole workflow with you.",
       "visual": "closeup",
       "text": "FULL BUILD TOMORROW",
-      "sfx": "ding"
+      "sfx": "ding",
+      "shot": "follow"
     }
   ],
   "comment_keyword": "FLOW",
@@ -86,5 +95,16 @@
     "what is n8n",
     "no code automation",
     "AI automation for beginners"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+    "input": "APPS",
+    "ai": "N8N",
+    "outputs": [
+      "SHEET",
+      "EMAIL",
+      "CHAT"
+    ],
+    "item": "EVENT"
+  }
 }

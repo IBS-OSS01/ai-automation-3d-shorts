@@ -15,13 +15,15 @@
     "say": "Seven days of posts. One prompt. Five minutes.",
     "visual": "closeup",
     "text": "A WEEK OF POSTS",
-    "sfx": "bass"
+    "sfx": "bass",
+    "shot": "overview"
    },
    {
     "say": "Most small businesses post when they remember. Then stop.",
     "visual": "wide",
     "text": "POSTING WHEN YOU REMEMBER?",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "input"
    },
    {
     "say": "Give it your business and one theme for the week.",
@@ -32,7 +34,8 @@
      "app": "ChatGPT",
      "typed": "My business: dog grooming in Leeds. Theme: winter paw care. Plan 7 days of posts, 4 helpful, 2 personal, 1 offer.",
      "reply": "MON (tip): 3 signs your dog's paws need winter care... SAT (offer): paw balm treatment, this week only."
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Each day gets a hook, the post and an image idea.",
@@ -40,13 +43,15 @@
     "text": "1: HOOK + POST + IMAGE",
     "sfx": "pop",
     "tag": "1",
-    "headline": "Ready to post"
+    "headline": "Ready to post",
+    "shot": "ai"
    },
    {
     "say": "Four helpful, two personal, one offer. Not salesy.",
     "visual": "overlay",
     "text": "2: THE 4-2-1 MIX",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "panel"
    },
    {
     "say": "Only facts you give it. No made-up claims.",
@@ -54,7 +59,8 @@
     "text": "3: ONLY YOUR FACTS",
     "sfx": "pop",
     "tag": "3",
-    "headline": "Your facts"
+    "headline": "Your facts",
+    "shot": "split"
    },
    {
     "say": "Here's what consistent looks like.",
@@ -66,19 +72,22 @@
      "left": "Posted twice in December",
      "right_label": "PLANNED",
      "right": "Posted every day this week"
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Batch it Sunday night. Schedule it. Relax.",
     "visual": "wide",
     "text": "BATCH ON SUNDAY",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "output"
    },
    {
     "say": "Tomorrow: turn this into a full content system.",
     "visual": "closeup",
     "text": "FULL SYSTEM TOMORROW",
-    "sfx": "ding"
+    "sfx": "ding",
+    "shot": "follow"
    }
   ],
   "comment_keyword": "WEEK",
@@ -90,7 +99,18 @@
    "ChatGPT social media",
    "small business marketing",
    "AI content ideas"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+   "input": "IDEAS",
+   "ai": "AI",
+   "outputs": [
+    "MON",
+    "WED",
+    "FRI"
+   ],
+   "item": "POST"
+  }
  },
  "fb_hook": "No time for social media? Plan your whole week of posts in five minutes."
 }

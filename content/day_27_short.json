@@ -11,13 +11,15 @@
       "say": "If it's only in your head, it isn't a process.",
       "visual": "closeup",
       "text": "IN YOUR HEAD = NO PROCESS",
-      "sfx": "bass"
+      "sfx": "bass",
+      "shot": "overview"
     },
     {
       "say": "And nobody else can do it when you're away.",
       "visual": "wide",
       "text": "NOBODY CAN COVER YOU",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "input"
     },
     {
       "say": "Describe how you do the task, messily. Just talk.",
@@ -28,7 +30,8 @@
         "app": "Gemini",
         "typed": "Turn this into a one-page SOP with numbered steps. Ask me 3 questions if a step is unclear.",
         "reply": "SOP: Closing the shop. 1) Count the till. 2) Lock the back door. Question: who sets the alarm?"
-      }
+      },
+      "shot": "panel"
     },
     {
       "say": "You get numbered steps, each starting with a verb.",
@@ -36,13 +39,15 @@
       "text": "1: NUMBERED STEPS",
       "sfx": "pop",
       "tag": "1",
-      "headline": "Clear steps"
+      "headline": "Clear steps",
+      "shot": "ai"
     },
     {
       "say": "Plus the common mistakes, and who to ask.",
       "visual": "overlay",
       "text": "2: MISTAKES + WHO TO ASK",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "panel"
     },
     {
       "say": "It asks questions instead of inventing steps.",
@@ -50,7 +55,8 @@
       "text": "3: NO INVENTED STEPS",
       "sfx": "pop",
       "tag": "3",
-      "headline": "No invented steps"
+      "headline": "No invented steps",
+      "shot": "split"
     },
     {
       "say": "From voice note to something a new hire can follow.",
@@ -62,19 +68,22 @@
         "left": "uh so first I do the till then lock up I think",
         "right_label": "SOP",
         "right": "1) Count the till. 2) Lock the back door. 3) Set the alarm."
-      }
+      },
+      "shot": "panel"
     },
     {
       "say": "Do one task a week. Your business gets easier to run.",
       "visual": "wide",
       "text": "ONE SOP A WEEK",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "output"
     },
     {
       "say": "Write it once. Never explain it again.",
       "visual": "closeup",
       "text": "NEVER EXPLAIN IT AGAIN",
-      "sfx": "ding"
+      "sfx": "ding",
+      "shot": "follow"
     }
   ],
   "comment_keyword": "SOP",
@@ -86,5 +95,15 @@
     "AI for small business",
     "Gemini prompt",
     "business systems"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+    "input": "STEPS",
+    "ai": "AI",
+    "outputs": [
+      "SOP",
+      "CHECKLIST"
+    ],
+    "item": "STEP"
+  }
 }
