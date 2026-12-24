@@ -107,6 +107,8 @@
           "visual": "machine",
           "shot": "lane",
           "text": "Under the pallets",
+          "at": 0.0,
+          "rate": 0.6,
           "stat": {
             "big": "1.5 m/s",
             "small": "with a full pallet"
@@ -126,7 +128,9 @@
           "say": "This one is a four-way shuttle. At the end of the lane, it switches to a second set of wheels and drives sideways. So one robot can serve every lane on its level.",
           "visual": "machine",
           "shot": "cross",
-          "text": "Four directions"
+          "text": "Four directions",
+          "at": 6.0,
+          "rate": 0.5
         },
         {
           "say": "A lift takes the pallet down. The shuttle stays up there and is already on its way to the next job. A conveyor brings the pallet to the edge, and there the shuttle's world ends.",
@@ -223,7 +227,9 @@
           "say": "Our yellow pallet is at the edge, and here comes the AGV. That stands for automated guided vehicle. It backs up, puts its forks under the pallet, and lifts. Nobody is sitting on it, because there's no seat.",
           "visual": "machine",
           "shot": "agvpick",
-          "text": "No driver"
+          "text": "No driver",
+          "at": 13.2,
+          "rate": 0.5
         },
         {
           "say": "It doesn't choose where to go. Somebody planned this route. Older ones follow a wire or a tape in the floor. This type uses a laser, and finds its place from reflectors on the poles along the way.",
@@ -239,7 +245,9 @@
           "say": "And this is what it's good at. The same trip, with the same pallet size, to the same place, all day and all night. One maker's truck carries fifteen hundred kilos and lifts it up to six metres.",
           "visual": "machine",
           "shot": "agvdrop",
-          "text": "Same place, every time"
+          "text": "Same place, every time",
+          "at": 25.0,
+          "rate": 0.6
         },
         {
           "say": "So far, this looks perfect. But real floors are messy. What happens if somebody leaves a box right on that blue line?",
@@ -567,15 +575,15 @@
           "shot": "lift",
           "text": "A broken pallet",
           "at": 11.2,
-          "rate": 0.7
+          "rate": 0.4
         },
         {
           "say": "Second, the position. If a pallet sits crooked on the conveyor, the forks don't fit. A driver would simply steer a little. Many automatic trucks stop and call for help.",
           "visual": "machine",
           "shot": "agvpick",
           "text": "Five centimetres off",
-          "at": 15.0,
-          "rate": 0.7
+          "at": 13.4,
+          "rate": 0.42
         },
         {
           "say": "Every handover needs a small plan. Check pallets before the rack. Use guides that push them straight. Keep one or two shelves waiting at each person. And keep the drop zone clear. None of that looks good in a video, but it keeps the building moving.",
@@ -661,14 +669,16 @@
           "visual": "machine",
           "shot": "station",
           "text": "What people still do",
-          "at": 10.2
+          "at": 9.4,
+          "rate": 0.45
         },
         {
           "say": "They clear the floor, fix the jams, check the damaged boxes, and decide what happens when the plan is wrong. Robots took the walking and the lifting. The surprises are still ours.",
           "visual": "machine",
           "shot": "clear",
           "text": "And the surprises",
-          "at": 8.0
+          "at": 8.0,
+          "rate": 0.7
         },
         {
           "say": "So here's a rule you can use. Automate the trip first, not the hand. A long, heavy, boring trip is easy for a robot. Picking one sock out of a full box is not.",
