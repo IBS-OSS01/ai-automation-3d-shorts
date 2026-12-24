@@ -95,10 +95,17 @@ def voice_and_timeline(script, work, mode, look=None):
     for i, (kind, line, p) in enumerate(lines):
         wp = tts(line, os.path.join(work, f"v{i}.wav"), mode)
         env, dur = E.wav_env(wp, fps=30)
+        if kind == "cta" and portrait and dur + GAP + 0.4 > 3.3:
+            # QA rule: the Short's outro is at most 3.5 s. A long ending line is swapped for the shortest ask.
+            kw = (script.get("comment_keyword") or "").strip().upper()
+            line = f"Comment {kw} for more." if kw else "Follow for more."
+            wp = tts(line, os.path.join(work, f"v{i}.wav"), mode)
+            env, dur = E.wav_env(wp, fps=30)
+            print(f"  ending shortened to fit 3.5 s: {line}")
         segs.append(dict(kind=kind, t0=t, t1=t + dur, env=env, words=E.word_times(line, t, dur), point=p))
         clips.append((t, read(wp)))
         t += dur + GAP + float((p or {}).get("hold", 0))  # tutorials: time to copy a prompt
-    total = t + (0.5 if portrait else 1.6)
+    total = t + (0.4 if portrait else 1.6)
     for a, b in zip(segs, segs[1:]):
         a["t_next"] = b["t0"]
     env = np.zeros(int(total * 30) + 2)
