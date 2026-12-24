@@ -1,0 +1,44 @@
+name: Social posting check
+
+# Checks, without posting anything, whether the YouTube, Facebook and Instagram connections can publish now.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -q requests
+      - name: Check
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_APP_ID: ${{ secrets.FB_APP_ID }}
+          FB_APP_SECRET: ${{ secrets.FB_APP_SECRET }}
+        run: |
+          python - <<'PY'
+          import os, requests, sys
+          sys.path.insert(0, ".")
+          r = requests.post("https://oauth2.googleapis.com/token", data={
+              "client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+              "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=20)
+          print("YOUTUBE:", "OK, can upload" if r.ok else f"FAIL {r.status_code} {r.text[:200]}")
+          from agent import facebook, instagram
+          print("FACEBOOK:", facebook.token_status())
+          try:
+              print("INSTAGRAM:", instagram.check())
+          except Exception as e:
+              print("INSTAGRAM: FAIL", str(e)[:300])
+          PY
