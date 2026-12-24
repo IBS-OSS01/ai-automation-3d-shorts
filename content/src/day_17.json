@@ -3,115 +3,103 @@
  "date": "2027-01-09",
  "weekday": "Sat",
  "short": {
-  "title": "Turn one blog post into five social posts",
-  "featured_tool": "Claude",
+  "title": "Tailor your resume to any job in 2 minutes",
+  "featured_tool": "",
+  "scene": "flow",
+  "flow": {
+   "input": "JOB AD",
+   "ai": "AI",
+   "outputs": [
+    "SKILLS",
+    "RESUME",
+    "GAPS"
+   ],
+   "item": "LINE"
+  },
   "asset": {
    "kind": "prompt",
-   "title": "Repurpose prompt",
-   "text": "Here is my blog post: (paste). Turn it into 5 posts:\n1) LinkedIn: a story-style post, 120 words, one lesson.\n2) Instagram caption: 3 short lines + a question.\n3) X / Threads: one punchy line under 200 characters.\n4) Facebook: friendly, ends with a question for business owners.\n5) Email newsletter intro: 60 words, links to the post.\nUse only ideas from the post. Keep my tone: (describe)."
+   "title": "Resume tailoring prompt",
+   "text": "Act as a recruiter for this job. Job ad: (paste the job ad). My resume: (paste your resume, without your address or phone number).\n1) List the 8 skills and keywords this job cares about most.\n2) Rewrite my summary and 5 bullet points to match them, using ONLY experience I actually have. Never invent anything.\n3) List any requirement I don't meet, so I can mention it honestly or skip this job."
   },
   "beats": [
    {
-    "say": "One blog post is five posts you haven't written.",
+    "say": "Recruiters skim your resume for about six seconds. Make them count.",
     "visual": "closeup",
-    "text": "1 POST = 5 POSTS",
+    "text": "6 SECONDS TO IMPRESS",
     "sfx": "bass",
     "shot": "overview"
    },
    {
-    "say": "You did the hard thinking once. Reuse it everywhere.",
+    "say": "One generic resume for every job gets ignored. Tailor it in two minutes.",
     "visual": "wide",
-    "text": "THINK ONCE, POST 5X",
+    "text": "ONE RESUME, EVERY JOB?",
     "sfx": "whoosh",
     "shot": "input"
    },
    {
-    "say": "Paste your post with this prompt.",
-    "visual": "demo",
-    "text": "PASTE + PROMPT",
-    "sfx": "click",
-    "demo": {
-     "app": "Claude",
-     "typed": "Turn this blog post into 5 posts: LinkedIn, Instagram, Threads, Facebook, newsletter. Use only ideas from the post.",
-     "reply": "LINKEDIN: Last spring I nearly lost my biggest client. Here's the one email that saved it..."
-    },
-    "shot": "panel"
-   },
-   {
-    "say": "Each platform gets its own length and style.",
+    "say": "Paste the job ad and your resume, minus your address and phone number.",
     "visual": "point",
-    "text": "1: EACH PLATFORM'S STYLE",
+    "text": "1: JOB AD + RESUME",
     "sfx": "pop",
     "tag": "1",
-    "headline": "Native style",
+    "headline": "Paste both",
     "shot": "ai"
    },
    {
-    "say": "Copy-pasting the same text everywhere looks lazy.",
-    "visual": "compare",
-    "text": "SAME vs NATIVE",
-    "sfx": "whoosh",
-    "compare": {
-     "left_label": "SAME",
-     "left": "Same paragraph on every app",
-     "right_label": "NATIVE",
-     "right": "Story on LinkedIn, one-liner on Threads"
+    "say": "Ask it to pull the skills this job really wants.",
+    "visual": "demo",
+    "text": "2: FIND THE KEYWORDS",
+    "sfx": "click",
+    "demo": {
+     "app": "AI assistant",
+     "typed": "List the 8 skills this job cares about most.",
+     "reply": "Excel reporting, stakeholder updates, budgeting, SQL basics..."
     },
     "shot": "panel"
    },
    {
-    "say": "Only ideas from your post. No made-up claims.",
+    "say": "Then rewrite your summary and bullets to match, using only real experience.",
     "visual": "point",
-    "text": "2: ONLY YOUR IDEAS",
+    "text": "3: ONLY REAL EXPERIENCE",
     "sfx": "pop",
-    "tag": "2",
-    "headline": "Your ideas only",
+    "tag": "3",
+    "headline": "Match, don't invent",
     "shot": "split"
    },
    {
-    "say": "Add your tone, so it still sounds like you.",
-    "visual": "overlay",
-    "text": "3: KEEP YOUR TONE",
+    "say": "Generic bullet versus tailored bullet.",
+    "visual": "compare",
+    "text": "SAME JOB, BETTER WORDS",
     "sfx": "whoosh",
+    "compare": {
+     "left_label": "GENERIC",
+     "left": "Did reports for the team",
+     "right_label": "TAILORED",
+     "right": "Built weekly Excel reports for 4 managers"
+    },
     "shot": "panel"
    },
    {
-    "say": "Schedule one a day. A full week from one post.",
-    "visual": "wide",
-    "text": "A WEEK FROM ONE POST",
-    "sfx": "whoosh",
+    "say": "Last, ask what you're missing, so you can be honest in the interview.",
+    "visual": "point",
+    "text": "4: KNOW YOUR GAPS",
+    "sfx": "pop",
+    "tag": "4",
+    "headline": "Check the gaps",
     "shot": "output"
-   },
-   {
-    "say": "Write once. Post all week.",
-    "visual": "closeup",
-    "text": "WRITE ONCE. POST ALL WEEK.",
-    "sfx": "ding",
-    "shot": "follow"
    }
   ],
-  "comment_keyword": "REPURPOSE",
-  "comment_question": "Which platform do you struggle to post on?",
-  "description": "Turn one blog post into five platform-native social posts with one prompt. Copy it below; works in Claude, ChatGPT or Gemini.",
+  "comment_keyword": "RESUME",
+  "comment_question": "Which job are you applying for next?",
+  "description": "Tailor your resume to any job ad in two minutes with one AI prompt: find the keywords, rewrite your bullets with real experience only, and spot your gaps. Prompt below.",
   "tags": [
-   "repurpose content",
-   "AI social media posts",
-   "Claude prompt",
-   "content marketing AI",
-   "LinkedIn post AI"
-  ],
-  "scene": "flow",
-  "flow": {
-   "input": "BLOG",
-   "ai": "AI",
-   "outputs": [
-    "LINKEDIN",
-    "THREAD",
-    "EMAIL",
-    "CAROUSEL"
-   ],
-   "item": "POST"
-  }
+   "AI resume",
+   "resume tips",
+   "ChatGPT resume",
+   "job search",
+   "AI for jobs"
+  ]
  },
- "fb_hook": "Small business owners: one blog post can feed your social pages for a week."
+ "fb_hook": "Recruiters skim your resume for about six seconds. Tailor it to the job in two minutes.",
+ "related": "Ace your job interview with AI (https://youtu.be/UQbNQlD_Dis)"
 }

@@ -30,7 +30,7 @@
   "hook": "Your messy notes are hiding a to-do list.",
   "kw": "TASKS",
   "offer": "Free: notes-to-tasks prompt",
-  "short_style": "flow 3D production line"
+  "short_style": "AI vision inspection (warehouse thread), if on main by 25 Dec 12:00 UTC; else Sun 27"
  },
  {
   "day": 4,
@@ -196,11 +196,12 @@
   "date": "2027-01-09",
   "kind": "short",
   "pillar": "-",
-  "title": "Turn one blog post into five social posts",
-  "hook": "One blog post is five posts you haven't written.",
-  "kw": "REPURPOSE",
-  "offer": "Free: repurpose prompt",
-  "short_style": "flow 3D production line"
+  "title": "Tailor your resume to any job in 2 minutes",
+  "hook": "Recruiters skim your resume for about six seconds. Make them count.",
+  "kw": "RESUME",
+  "offer": "Free: resume tailoring prompt",
+  "short_style": "flow 3D production line",
+  "note": "Sandeep asked 2026-12-24 (follows the job interview Short, 444 views)"
  },
  {
   "day": 18,
