@@ -58,16 +58,16 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: TABLE:  | Normal chat | Project chat / Knows your instructions | No | Yes; Knows your files | Only if pasted | Yes; Many chats, one brief | No | Yes]  
   [ON-SCREEN TEXT] NORMAL vs PROJECT
 - **[1:11]** [VOICEOVER] Which plans include Projects, and how many files you can add, depends on your Claude plan. Anthropic's help page lists the details, it's linked in the description. If you use ChatGPT, custom GPTs and projects work in a similar way.  
-  [VISUAL: CALLOUT: Plans differ: What's included depends on your Claude plan. Check Anthropic's help page, linked below.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] CHECK YOUR PLAN
 - **[1:25]** [VOICEOVER] Think of it as hiring an assistant and giving them a proper onboarding pack on day one. Nobody does great work without a good brief, and AI is no different.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: AN ONBOARDING PACK: Think of it as hiring an assistant and giving them a proper onboarding pack on day one. Nobody does great work without a good brief, and AI is no different.]  
   [ON-SCREEN TEXT] AN ONBOARDING PACK
 
 #### Gather your five files
 
 - **[1:35]** [VOICEOVER] Before we touch Claude, let's gather the onboarding pack. Five short files are enough for most small businesses. Plain documents are fine, and shorter is better. Claude works best with clear, focused files, not your entire hard drive.  
-  [VISUAL: CALLOUT: 5 short files: Five focused documents beat a hundred random ones.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] THE ONBOARDING PACK
 - **[1:47]** [VOICEOVER] Here are the five files. One page about your business. Your products or services with prices. Your policies, like returns, delivery and booking. Five examples of your best writing. And a list of words you use and words you avoid.  
   [VISUAL: TABLE: File | What's in it / About us | 1 page: who, what, for whom; Products + prices | Exact names and prices; Policies | Returns, delivery, booking; Best writing | 5 real examples; Words | Use / avoid list]  
@@ -103,7 +103,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: TABLE: Section | Job / Voice | How it sounds; Never | What it must avoid; Always | Use the files exactly; Formats | Length per type; Ask questions | No guessing on long pieces]  
   [ON-SCREEN TEXT] WHAT EACH PART DOES
 - **[3:24]** [VOICEOVER] The most important line is the always rule: use prices, policies and product names exactly as written in the files, and if something isn't there, ask me. That one line is what stops made-up facts.  
-  [VISUAL: CALLOUT: Use the files, or ask: Use prices and policies exactly as written. If missing, ask me. That stops made-up facts.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] THE KEY LINE
 - **[3:35]** [VOICEOVER] Here's an example of a filled-in formats section. Emails under a hundred and twenty words. Social posts under eighty words, ending with a question. Product descriptions as one benefit line and three bullets. Clear limits give consistent results.  
   [VISUAL: SCREEN DEMO (Claude): type FORMATS: emails under 120 words; social posts under 80 words with one question;; type product descriptions: 1 benefit line + 3 bullets.]  
@@ -235,25 +235,25 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] CHECK YOUR SETTINGS
 - **[9:45]** [VOICEOVER] Fast is great. Fast and accurate is a business. Check before you send, every time, and your customers will never know how much time you saved.  
-  [VISUAL: CALLOUT: CHECK BEFORE YOU SEND: Fast is great. Fast and accurate is a business. Check before you send, every time, and your customers will never know how much time you saved.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] CHECK BEFORE YOU SEND
 
 #### Your questions, then the recap
 
 - **[9:54]** [VOICEOVER] Quick questions about Claude Projects. First: which plans have Projects? Projects have been part of Claude's paid plans, but features change, so check Anthropic's help pages for what your plan includes today.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: Check the help pages: Projects have been on paid plans. Check Anthropic's help pages for your plan.]  
   [ON-SCREEN TEXT] WHICH PLANS?
 - **[10:04]** [VOICEOVER] Second: what should go in the project knowledge? Your style guide, a few of your best real examples, product facts and policies. Leave out anything private you wouldn't want the whole team to see.  
-  [VISUAL: CALLOUT: WHAT TO ADD: Second: what should go in the project knowledge? Your style guide, a few of your best real examples, product facts and policies. Leave out anything private you ]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] WHAT TO ADD
 - **[10:16]** [VOICEOVER] Third: can my team share one project? On team plans, projects can be shared with colleagues, so everyone writes with the same voice and facts. Check your plan's sharing options first.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: Same voice for everyone: On team plans, a shared project gives everyone the same voice and facts.]  
   [ON-SCREEN TEXT] SHARE WITH YOUR TEAM
 - **[10:26]** [VOICEOVER] Fourth: why does it still sometimes sound generic? Usually because the examples are thin. Add two or three more real examples of writing you love, and tell it exactly what to avoid.  
-  [VISUAL: CALLOUT: GENERIC? ADD EXAMPLES: Fourth: why does it still sometimes sound generic? Usually because the examples are thin. Add two or three more real examples of writing you love, and tell it e]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] GENERIC? ADD EXAMPLES
 - **[10:37]** [VOICEOVER] And a final tip: keep a short changelog at the top of your instructions. When you change a rule, write the date and why. When the team asks why it writes a certain way, the answer is right there. And every few weeks, read back ten recent drafts. If they all start the same way, add a rule to vary the openings. Small tweaks like that keep the writing sounding fresh and human.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: Date and reason: Note each instruction change with a date and reason.]  
   [ON-SCREEN TEXT] KEEP A CHANGELOG
 - **[11:01]** [VOICEOVER] Let's recap. Gather five short files. Create the project. Paste and fill in the instructions template. Add your files. Test with a reply, a post and a trick question. Fix one thing at a time. Then use it every day.  
   [VISUAL: DIAGRAM: 5 files > Project > Instructions > Upload > Test > Use daily]  

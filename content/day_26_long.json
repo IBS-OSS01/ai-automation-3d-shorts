@@ -38,8 +38,9 @@
       "beats": [
         {
           "say": "Ask your own documents questions, and get answers with sources you can check.",
-          "visual": "nexo",
-          "text": "ASK YOUR DOCS"
+          "visual": "machine",
+          "text": "ASK YOUR DOCS",
+          "shot": "overview"
         },
         {
           "say": "Here's what we'll set up. You add your contracts, policies or reports to a notebook, ask a plain question, and get an answer with little numbered citations. Click a number, and it shows you the exact passage. This is an example screen.",
@@ -65,12 +66,13 @@
         },
         {
           "say": "The tool is NotebookLM, from Google. What makes it different from a normal chatbot is that it's built to answer from the sources you give it, and it shows you where each answer came from. That makes it much easier to trust, and to check.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "WHY NOTEBOOKLM",
           "callout": {
             "title": "Answers from your sources",
             "body": "Built to answer from the sources you add, with citations showing where each answer came from."
-          }
+          },
+          "shot": "follow"
         },
         {
           "say": "We'll go step by step. Create a notebook. Add sources. Ask good questions. Check the citations. Then create useful things from your documents: briefings, audio overviews and quizzes for your team.",
@@ -136,8 +138,9 @@
         },
         {
           "say": "Think of it as a very fast research assistant who has read every page, and always tells you which page. You still make the decision. It just saves you the reading.",
-          "visual": "nexo",
-          "text": "A FAST RESEARCH ASSISTANT"
+          "visual": "machine",
+          "text": "A FAST RESEARCH ASSISTANT",
+          "shot": "follow"
         },
         {
           "say": "It's available free with a Google account, with higher limits on some paid Google plans. Limits like how many sources per notebook depend on your plan, so check Google's help page, linked in the description.",
@@ -146,7 +149,8 @@
           "callout": {
             "title": "Plans and limits",
             "body": "Free with a Google account; higher limits on some paid plans. Check Google's help page."
-          }
+          },
+          "shot": "ai"
         }
       ]
     },
@@ -189,9 +193,10 @@
         },
         {
           "say": "If you're on a Google Workspace work account, your admin may already have rules for NotebookLM. Ask first, it takes a minute.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "WORK ACCOUNT? ASK FIRST",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "ai"
         },
         {
           "say": "And if you're not sure about a document, there's an easy middle path. Copy only the sections you need into a new document, remove names, emails and account numbers, and add that instead. You still get great answers, with far less risk.",
@@ -200,7 +205,8 @@
           "callout": {
             "title": "Trim it first",
             "body": "Copy only the sections you need, remove names, emails and account numbers, then add that."
-          }
+          },
+          "shot": "split"
         },
         {
           "say": "Check Google's privacy information for NotebookLM too, so you know how your sources are handled. It's linked in the description, and it's worth a two-minute read before you rely on it for work.",
@@ -236,12 +242,13 @@
         },
         {
           "say": "One notebook per topic works best. For example, one for supplier contracts, one for your staff handbook, one for a project. Mixing unrelated documents makes answers less focused.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "ONE TOPIC EACH",
           "callout": {
             "title": "Focused notebooks",
             "body": "One notebook per topic: contracts, handbook, a project. Don't mix unrelated files."
-          }
+          },
+          "shot": "output"
         },
         {
           "say": "Give it a clear name at the top, like Supplier contracts 2027, so you can find it later when you have ten notebooks.",
@@ -263,8 +270,9 @@
         },
         {
           "say": "Ten seconds naming it now saves you hunting for it in three months.",
-          "visual": "nexo",
-          "text": "NAME IT NOW"
+          "visual": "machine",
+          "text": "NAME IT NOW",
+          "shot": "split"
         }
       ]
     },
@@ -337,8 +345,9 @@
         },
         {
           "say": "Typed documents work best. Scans and photos can be hit and miss. If a scan matters, run it through a text scanner first, or ask the sender for the original file.",
-          "visual": "nexo",
-          "text": "TYPED DOCS WORK BEST"
+          "visual": "machine",
+          "text": "TYPED DOCS WORK BEST",
+          "shot": "output"
         }
       ]
     },
@@ -412,9 +421,10 @@
         },
         {
           "say": "Here's the trick most people miss: ask if the sources disagree. It finds contradictions humans skim past.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "ASK WHAT DISAGREES",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "input"
         }
       ]
     },
@@ -428,7 +438,8 @@
           "callout": {
             "title": "Click the numbers",
             "body": "Every number links to the exact passage. For anything important, read the original."
-          }
+          },
+          "shot": "input"
         },
         {
           "say": "Here's what clicking a citation looks like. The source opens on the side with the passage highlighted. Now you can see whether the answer says exactly what the document says.",
@@ -472,8 +483,9 @@
         },
         {
           "say": "Sourced answers are only safe if you actually look at the sources. Make clicking a habit, especially for numbers, dates and anything you'll sign or send to a customer.",
-          "visual": "nexo",
-          "text": "MAKE CLICKING A HABIT"
+          "visual": "machine",
+          "text": "MAKE CLICKING A HABIT",
+          "shot": "follow"
         }
       ]
     },
@@ -509,17 +521,23 @@
         },
         {
           "say": "Before you share it, read it against the sources, just like a colleague's draft. It's a first draft that saves you an hour, not a final document.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "READ BEFORE SHARING",
           "callout": {
             "title": "First draft",
             "body": "Read the briefing against the sources before sharing. It's a draft that saves an hour."
-          }
+          },
+          "shot": "follow"
         },
         {
           "say": "A briefing nobody had time to write is now on the meeting table. That's the win.",
-          "visual": "nexo",
-          "text": "THE BRIEFING NOBODY WROTE"
+          "visual": "callout",
+          "text": "THE BRIEFING NOBODY WROTE",
+          "shot": "ai",
+          "callout": {
+            "title": "THE BRIEFING NOBODY WROTE",
+            "body": "A briefing nobody had time to write is now on the meeting table. That's the win."
+          }
         }
       ]
     },
@@ -528,7 +546,7 @@
       "beats": [
         {
           "say": "Next, the feature that went viral: Audio Overview. NotebookLM can turn your sources into a podcast-style conversation between two AI hosts, which you can listen to on your commute or while you walk.",
-          "visual": "callout",
+          "visual": "nexo",
           "text": "6: AUDIO OVERVIEW",
           "callout": {
             "title": "Your docs as audio",
@@ -588,9 +606,10 @@
         },
         {
           "say": "The hosts are AI, and they can occasionally get a detail wrong. Enjoy the overview, check the details.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "ENJOY, THEN CHECK",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "split"
         }
       ]
     },
@@ -635,8 +654,9 @@
         },
         {
           "say": "Training that used to take an hour of your time now takes ten minutes of theirs, and you know exactly what they understood.",
-          "visual": "nexo",
-          "text": "TRAINING IN 10 MINUTES"
+          "visual": "machine",
+          "text": "TRAINING IN 10 MINUTES",
+          "shot": "output"
         }
       ]
     },
@@ -683,8 +703,9 @@
         },
         {
           "say": "Three notebooks, one afternoon, and your business knowledge stops living only in your head.",
-          "visual": "nexo",
-          "text": "OUT OF YOUR HEAD"
+          "visual": "machine",
+          "text": "OUT OF YOUR HEAD",
+          "shot": "input"
         },
         {
           "say": "Start with the notebook that answers the question you get asked most. For most small businesses, that's the customer notebook. You'll feel the time saving on day one, and that makes it easy to build the other two.",
@@ -736,9 +757,10 @@
         },
         {
           "say": "Here's the mistake to avoid: leaving last year's version in. Always remove the old file when you add the new one.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "REMOVE OLD VERSIONS",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "follow"
         }
       ]
     },
@@ -807,8 +829,9 @@
         },
         {
           "say": "An honest not in the sources is worth more than a confident guess. It tells you exactly what to ask your supplier.",
-          "visual": "nexo",
-          "text": "HONEST BEATS CONFIDENT"
+          "visual": "machine",
+          "text": "HONEST BEATS CONFIDENT",
+          "shot": "ai"
         }
       ]
     },
@@ -866,9 +889,10 @@
         },
         {
           "say": "You still decide, and for big contracts you still ask a professional. But you walk in prepared, in one evening instead of a weekend.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "PREPARED IN ONE EVENING",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "split"
         }
       ]
     },
@@ -886,8 +910,9 @@
         },
         {
           "say": "Second: can it get things wrong? Yes, like any AI. That's why the citations matter so much. For anything important, click the number and read the original passage yourself.",
-          "visual": "nexo",
-          "text": "YES: CLICK THE CITATIONS"
+          "visual": "machine",
+          "text": "YES: CLICK THE CITATIONS",
+          "shot": "output"
         },
         {
           "say": "Third: how many documents can I add? There's a limit per notebook, and it depends on your plan. For most business notebooks, a focused set of documents on one topic works better than dumping everything in.",
@@ -900,8 +925,9 @@
         },
         {
           "say": "Fourth: does it work in other languages? NotebookLM supports many languages for sources and answers. Check the help page for the current list if your documents aren't in English.",
-          "visual": "nexo",
-          "text": "OTHER LANGUAGES"
+          "visual": "machine",
+          "text": "OTHER LANGUAGES",
+          "shot": "input"
         },
         {
           "say": "And a final tip: save your best questions as notes inside the notebook. Next time a colleague asks, you'll have the answer and the source ready in seconds. Over a few months, that notebook becomes your team's go-to answer book, with every answer linked to the document it came from, so nobody has to dig through folders again. Share the notebook link in your team chat so everyone knows where to ask first.",
@@ -1046,6 +1072,16 @@
       ],
       "item": "QUESTION"
     }
+  },
+  "scene": "flow",
+  "flow": {
+    "input": "DOCS",
+    "ai": "NOTEBOOK",
+    "outputs": [
+      "ANSWER",
+      "SOURCE"
+    ],
+    "item": "QUESTION"
   },
   "words": 2056
 }

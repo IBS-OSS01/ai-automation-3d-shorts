@@ -85,7 +85,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: SCREEN DEMO (Make): click; click; type Filter: Paid? equals No; output 3 rows found]  
   [ON-SCREEN TEXT] 2: SEARCH UNPAID
 - **[2:30]** [VOICEOVER] If you join Make through the link in the description, that's an affiliate link, so I may earn a small commission at no extra cost to you. The free plan is a good place to try this, check Make's pricing page for its current limits.  
-  [VISUAL: CALLOUT: Affiliate link: Make link in the description is an affiliate link. Try the free plan first; check current limits.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] ABOUT THE LINK
 - **[2:45]** [VOICEOVER] Next, add a step that works out how many days late each invoice is. In Make you can do this with a set variable tool and a date formula: today minus the due date, in days. Here's an example result.  
   [VISUAL: SCREEN DEMO (Make): click; type days_overdue = dateDifference(now; Due date; days); output Ana: 8 days | Lee: 24 days]  
@@ -103,7 +103,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: TABLE: Route | Days late | Last reminder / 1: Friendly | 3 to 9 | less than 3; 2: Firmer | 10 to 20 | less than 10; 3: Final | 21 or more | less than 21]  
   [ON-SCREEN TEXT] THE 3 FILTERS
 - **[3:38]** [VOICEOVER] The last reminder check is the clever bit. It means each stage is sent exactly once. Even if the scenario runs every day for a month, Ana gets one friendly email, one firmer one, and one final one. Never ten.  
-  [VISUAL: CALLOUT: No repeats: The last-reminder check means each stage sends exactly once, even if it runs daily.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] EXACTLY ONCE
 
 #### Step 4: the emails
@@ -145,7 +145,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: TABLE: Check | Expected / First run | 3 different emails; Sheet | 3 / 10 / 21 filled in; Second run | No emails at all]  
   [ON-SCREEN TEXT] WHAT TO CHECK
 - **[5:36]** [VOICEOVER] If the second run sends anything, a filter is wrong. Open the scenario's history, find which route fired, and fix that filter. It's always quicker to find it now than after a client gets two reminders.  
-  [VISUAL: CALLOUT: Fix the filter: Second run sent something? Check the route's filter in the history and fix it now.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] IF IT REPEATS
 
 #### Step 7: schedule it

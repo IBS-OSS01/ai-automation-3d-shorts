@@ -64,7 +64,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 #### Step 1: the idea bank
 
 - **[1:21]** [VOICEOVER] Step one is an idea bank. This is just a list of ideas worth posting about. The best ideas come from real things: questions customers ask, mistakes you see, results you've had, and lessons from your work.  
-  [VISUAL: CALLOUT: Real sources only: Customer questions, common mistakes, real results and lessons from your work.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] 1: IDEA BANK
 - **[1:34]** [VOICEOVER] Here are four places to find ideas every week. Your inbox: what did customers ask? Your work: what went wrong or right? Your industry news: what changed? And your comments: what are people confused about?  
   [VISUAL: TABLE: Source | Ask yourself / Inbox | What did customers ask?; Your work | What went right or wrong?; Industry news | What changed this week?; Comments | What confuses people?]  
@@ -187,13 +187,13 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] AFFILIATE DISCLOSURE
 - **[7:30]** [VOICEOVER] Start manual for two weeks. Automate only once you know the system works for you, and you know exactly which prompt gives you the best drafts.  
-  [VISUAL: CALLOUT: MANUAL FIRST: Start manual for two weeks. Automate only once you know the system works for you, and you know exactly which prompt gives you the best drafts.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] MANUAL FIRST
 
 #### The honest time maths
 
 - **[7:39]** [VOICEOVER] Let's do the honest time maths, using example numbers, not a promise. Say writing seven posts from scratch takes you about thirty minutes each. That's around three and a half hours a week.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: Example: 7 × 30 min: Seven posts from scratch at about 30 minutes each is roughly 3.5 hours a week.]  
   [ON-SCREEN TEXT] TIME MATHS: BEFORE
 - **[7:50]** [VOICEOVER] With the system, it might look like this. Ten minutes choosing and writing the idea. Two minutes running the prompt. Ten to twenty minutes reviewing and adding your details. Ten minutes scheduling. Around forty-five minutes total. Your numbers will differ, so time yourself for two weeks.  
   [VISUAL: TABLE: Step | Example time / Idea + example | 10 min; Run prompt | 2 min; Review + details | 10-20 min; Schedule | 10 min; Total | About 45 min]  
@@ -241,16 +241,16 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] WILL I BE PUNISHED?
 - **[10:00]** [VOICEOVER] Second: should I tell people I use AI? Being open is a good habit, and some platforms have their own rules on labelling AI content. Check each platform's current policy, especially for images and video.  
-  [VISUAL: CALLOUT: BE OPEN ABOUT AI: Second: should I tell people I use AI? Being open is a good habit, and some platforms have their own rules on labelling AI content. Check each platform's curren]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] BE OPEN ABOUT AI
 - **[10:11]** [VOICEOVER] Third: how many ideas do I need? One a week is enough to start. If you have more, keep them in the idea bank. A full bank means you'll never panic on a Sunday.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: One a week: One idea a week is enough. Keep extras in the idea bank.]  
   [ON-SCREEN TEXT] HOW MANY IDEAS?
 - **[10:23]** [VOICEOVER] Fourth: which AI is best for this? Any good assistant works with the master prompt. Pick the one you like writing with, and stick with it so your drafts stay consistent.  
-  [VISUAL: CALLOUT: PICK ONE, STICK WITH IT: Fourth: which AI is best for this? Any good assistant works with the master prompt. Pick the one you like writing with, and stick with it so your drafts stay co]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] PICK ONE, STICK WITH IT
 - **[10:33]** [VOICEOVER] And a final tip: batch your reviews. Review the whole week's posts in one sitting, with a coffee, instead of a little every day. It's faster, and the posts sound more consistent. Then spend the rest of the week replying to comments instead of writing posts. Conversations with real people grow an account far faster than one extra post ever will.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: One sitting: Review the whole week in one sitting. Faster and more consistent.]  
   [ON-SCREEN TEXT] BATCH YOUR REVIEWS
 - **[10:53]** [VOICEOVER] Let's recap. Find one real idea with an example. Put it in the sheet. Run the master prompt. Review with the checklist. Schedule the week. Measure once a month. And automate with Make only when it's proven.  
   [VISUAL: DIAGRAM: Real idea > Sheet > Prompt > Review > Schedule > Measure]  

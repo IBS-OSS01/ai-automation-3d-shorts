@@ -8,9 +8,9 @@
   },
   "beats": [
     {
-      "say": "Every meeting ends in a mess. Here's the fix.",
+      "say": "This messy meeting note hides four tasks and one missing owner.",
       "visual": "closeup",
-      "text": "MEETING MESS? FIXED",
+      "text": "4 TASKS, 1 MISSING OWNER",
       "sfx": "bass",
       "shot": "overview"
     },

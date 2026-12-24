@@ -4,7 +4,7 @@
    "chapter": "The five-minute meeting fix",
    "start_sec": 0.0,
    "end_sec": 5.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "MEETING MESS, FIXED",
    "sfx_cue": "whoosh"
   },
@@ -36,7 +36,7 @@
    "chapter": "Why meeting notes go wrong",
    "start_sec": 49.6,
    "end_sec": 63.9,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "WHY NOTES FAIL",
    "sfx_cue": "whoosh"
   },
@@ -52,7 +52,7 @@
    "chapter": "Why meeting notes go wrong",
    "start_sec": 76.7,
    "end_sec": 84.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "DON'T ASK FOR A SUMMARY",
    "sfx_cue": "pop"
   },
@@ -84,7 +84,7 @@
    "chapter": "What you need",
    "start_sec": 119.8,
    "end_sec": 131.2,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "ASK BEFORE RECORDING",
    "sfx_cue": "none"
   },
@@ -92,7 +92,7 @@
    "chapter": "What you need",
    "start_sec": 131.2,
    "end_sec": 143.0,
-   "visual_type": "nexo",
+   "visual_type": "callout",
    "on_screen_text": "USE APPROVED TOOLS",
    "sfx_cue": "none"
   },
@@ -100,7 +100,7 @@
    "chapter": "What you need",
    "start_sec": 143.0,
    "end_sec": 148.2,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "ROUGH NOTES ARE FINE",
    "sfx_cue": "none"
   },
@@ -108,7 +108,7 @@
    "chapter": "Take notes the AI can use",
    "start_sec": 148.2,
    "end_sec": 162.6,
-   "visual_type": "nexo",
+   "visual_type": "callout",
    "on_screen_text": "BETTER NOTES, BETTER PLAN",
    "sfx_cue": "whoosh"
   },
@@ -132,7 +132,7 @@
    "chapter": "Take notes the AI can use",
    "start_sec": 189.3,
    "end_sec": 196.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "10 SECONDS, 10 MINUTES",
    "sfx_cue": "pop"
   },
@@ -180,7 +180,7 @@
    "chapter": "The follow-up email, drafted for you",
    "start_sec": 257.6,
    "end_sec": 270.6,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "QUESTIONS, NOT GUESSES",
    "sfx_cue": "none"
   },
@@ -196,7 +196,7 @@
    "chapter": "The follow-up email, drafted for you",
    "start_sec": 283.0,
    "end_sec": 290.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "SEND IT IN 5 MINUTES",
    "sfx_cue": "none"
   },
@@ -244,7 +244,7 @@
    "chapter": "Turn actions into tracked tasks",
    "start_sec": 346.1,
    "end_sec": 353.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "MAKE OVERDUE RED",
    "sfx_cue": "pop"
   },
@@ -260,7 +260,7 @@
    "chapter": "Level 3: automate it with Make",
    "start_sec": 364.4,
    "end_sec": 369.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "LEVEL 3: AUTOMATE",
    "sfx_cue": "whoosh"
   },
@@ -308,7 +308,7 @@
    "chapter": "Test the automation safely",
    "start_sec": 445.9,
    "end_sec": 458.0,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "IF IT FAILS",
    "sfx_cue": "none"
   },
@@ -316,7 +316,7 @@
    "chapter": "Test the automation safely",
    "start_sec": 458.0,
    "end_sec": 464.5,
-   "visual_type": "nexo",
+   "visual_type": "callout",
    "on_screen_text": "YOU APPROVE IT",
    "sfx_cue": "none"
   },
@@ -324,7 +324,7 @@
    "chapter": "One prompt, every kind of meeting",
    "start_sec": 464.5,
    "end_sec": 479.2,
-   "visual_type": "callout",
+   "visual_type": "nexo",
    "on_screen_text": "EVERY MEETING TYPE",
    "sfx_cue": "whoosh"
   },
@@ -348,7 +348,7 @@
    "chapter": "One prompt, every kind of meeting",
    "start_sec": 504.7,
    "end_sec": 511.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "PROMISES ON TOP",
    "sfx_cue": "none"
   },
@@ -396,7 +396,7 @@
    "chapter": "Common mistakes and fixes",
    "start_sec": 577.8,
    "end_sec": 588.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "START WITH ACTIONS",
    "sfx_cue": "none"
   },
@@ -412,7 +412,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 603.2,
    "end_sec": 616.3,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "WRONG OWNER? FIX IT FIRST",
    "sfx_cue": "none"
   },
@@ -428,7 +428,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 629.3,
    "end_sec": 640.4,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "MANUAL FIRST, THEN MAKE",
    "sfx_cue": "none"
   },
@@ -477,21 +477,21 @@
   {
    "beat": 1,
    "start_sec": 0.0,
-   "end_sec": 3.2,
+   "end_sec": 3.8,
    "camera_zoom": [
     1.0,
     1.12
    ],
    "overlay_type": "nexo_closeup",
-   "on_screen_text": "MEETING MESS? FIXED",
+   "on_screen_text": "4 TASKS, 1 MISSING OWNER",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/bass.wav"
   },
   {
    "beat": 2,
-   "start_sec": 3.2,
-   "end_sec": 6.3,
+   "start_sec": 3.8,
+   "end_sec": 7.0,
    "camera_zoom": [
     1.12,
     1.0
@@ -504,8 +504,8 @@
   },
   {
    "beat": 3,
-   "start_sec": 6.3,
-   "end_sec": 9.5,
+   "start_sec": 7.0,
+   "end_sec": 10.2,
    "camera_zoom": [
     1.0,
     1.12
@@ -518,8 +518,8 @@
   },
   {
    "beat": 4,
-   "start_sec": 9.5,
-   "end_sec": 13.6,
+   "start_sec": 10.2,
+   "end_sec": 14.3,
    "camera_zoom": [
     1.12,
     1.0
@@ -532,8 +532,8 @@
   },
   {
    "beat": 5,
-   "start_sec": 13.6,
-   "end_sec": 15.8,
+   "start_sec": 14.3,
+   "end_sec": 16.5,
    "camera_zoom": [
     1.0,
     1.12
@@ -546,8 +546,8 @@
   },
   {
    "beat": 6,
-   "start_sec": 15.8,
-   "end_sec": 19.3,
+   "start_sec": 16.5,
+   "end_sec": 20.0,
    "camera_zoom": [
     1.12,
     1.0
@@ -560,8 +560,8 @@
   },
   {
    "beat": 7,
-   "start_sec": 19.3,
-   "end_sec": 22.5,
+   "start_sec": 20.0,
+   "end_sec": 23.2,
    "camera_zoom": [
     1.0,
     1.12
@@ -574,8 +574,8 @@
   },
   {
    "beat": 8,
-   "start_sec": 22.5,
-   "end_sec": 26.3,
+   "start_sec": 23.2,
+   "end_sec": 27.0,
    "camera_zoom": [
     1.12,
     1.0
@@ -588,8 +588,8 @@
   },
   {
    "beat": 9,
-   "start_sec": 26.3,
-   "end_sec": 29.2,
+   "start_sec": 27.0,
+   "end_sec": 29.8,
    "camera_zoom": [
     1.0,
     1.12

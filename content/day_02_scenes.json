@@ -3,519 +3,519 @@
   {
    "chapter": "The agent you'll build today",
    "start_sec": 0.0,
-   "end_sec": 5.3,
-   "visual_type": "nexo",
-   "on_screen_text": "YOUR FIRST AI AGENT",
+   "end_sec": 5.6,
+   "visual_type": "machine",
+   "on_screen_text": "11 PM. ANSWER READY.",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "The agent you'll build today",
-   "start_sec": 5.3,
-   "end_sec": 19.0,
+   "start_sec": 5.6,
+   "end_sec": 19.3,
    "visual_type": "screen",
    "on_screen_text": "THE FINISHED AGENT",
    "sfx_cue": "none"
   },
   {
    "chapter": "The agent you'll build today",
-   "start_sec": 19.0,
-   "end_sec": 32.0,
-   "visual_type": "callout",
+   "start_sec": 19.3,
+   "end_sec": 32.3,
+   "visual_type": "machine",
    "on_screen_text": "15 MINUTES, NO CODE",
    "sfx_cue": "none"
   },
   {
    "chapter": "The agent you'll build today",
-   "start_sec": 32.0,
-   "end_sec": 47.7,
+   "start_sec": 32.3,
+   "end_sec": 48.0,
    "visual_type": "table",
    "on_screen_text": "WHO IT'S FOR",
    "sfx_cue": "none"
   },
   {
    "chapter": "The agent you'll build today",
-   "start_sec": 47.7,
-   "end_sec": 61.0,
+   "start_sec": 48.0,
+   "end_sec": 61.4,
    "visual_type": "diagram",
    "on_screen_text": "5 STEPS",
    "sfx_cue": "none"
   },
   {
    "chapter": "What a no-code AI agent really is",
-   "start_sec": 61.0,
-   "end_sec": 73.1,
-   "visual_type": "callout",
+   "start_sec": 61.4,
+   "end_sec": 73.4,
+   "visual_type": "machine",
    "on_screen_text": "WHAT IS AN AGENT?",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "What a no-code AI agent really is",
-   "start_sec": 73.1,
-   "end_sec": 86.5,
+   "start_sec": 73.4,
+   "end_sec": 86.8,
    "visual_type": "diagram",
    "on_screen_text": "3 PARTS",
    "sfx_cue": "none"
   },
   {
    "chapter": "What a no-code AI agent really is",
-   "start_sec": 86.5,
-   "end_sec": 99.5,
+   "start_sec": 86.8,
+   "end_sec": 99.8,
    "visual_type": "table",
    "on_screen_text": "WHY GEMS",
    "sfx_cue": "none"
   },
   {
    "chapter": "What a no-code AI agent really is",
-   "start_sec": 99.5,
-   "end_sec": 106.7,
-   "visual_type": "nexo",
-   "on_screen_text": "YOU STAY IN CHARGE",
+   "start_sec": 99.8,
+   "end_sec": 113.9,
+   "visual_type": "screen",
+   "on_screen_text": "GUESS vs FACT",
    "sfx_cue": "none"
   },
   {
    "chapter": "What you need before you start",
-   "start_sec": 106.7,
-   "end_sec": 119.1,
-   "visual_type": "callout",
+   "start_sec": 113.9,
+   "end_sec": 126.3,
+   "visual_type": "machine",
    "on_screen_text": "WHAT YOU NEED",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "What you need before you start",
-   "start_sec": 119.1,
-   "end_sec": 130.6,
+   "start_sec": 126.3,
+   "end_sec": 137.7,
    "visual_type": "table",
    "on_screen_text": "FIND REAL QUESTIONS",
    "sfx_cue": "none"
   },
   {
    "chapter": "What you need before you start",
-   "start_sec": 130.6,
-   "end_sec": 141.3,
+   "start_sec": 137.7,
+   "end_sec": 148.5,
    "visual_type": "screen",
    "on_screen_text": "LET AI LIST THEM",
    "sfx_cue": "none"
   },
   {
    "chapter": "What you need before you start",
-   "start_sec": 141.3,
-   "end_sec": 148.9,
-   "visual_type": "nexo",
-   "on_screen_text": "DON'T SKIP THIS",
-   "sfx_cue": "pop"
+   "start_sec": 148.5,
+   "end_sec": 163.8,
+   "visual_type": "table",
+   "on_screen_text": "GAPS BECOME PROMISES",
+   "sfx_cue": "none"
   },
   {
    "chapter": "What you need before you start",
-   "start_sec": 148.9,
-   "end_sec": 158.0,
-   "visual_type": "callout",
+   "start_sec": 163.8,
+   "end_sec": 173.0,
+   "visual_type": "machine",
    "on_screen_text": "FACTS FIRST",
    "sfx_cue": "none"
   },
   {
    "chapter": "Step 1: write your FAQ sheet",
-   "start_sec": 158.0,
-   "end_sec": 171.1,
+   "start_sec": 173.0,
+   "end_sec": 186.0,
    "visual_type": "screen",
    "on_screen_text": "1: WRITE YOUR FAQ",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Step 1: write your FAQ sheet",
-   "start_sec": 171.1,
-   "end_sec": 180.2,
-   "visual_type": "callout",
+   "start_sec": 186.0,
+   "end_sec": 195.2,
+   "visual_type": "machine",
    "on_screen_text": "BE EXACT",
    "sfx_cue": "none"
   },
   {
    "chapter": "Step 1: write your FAQ sheet",
-   "start_sec": 180.2,
-   "end_sec": 193.3,
+   "start_sec": 195.2,
+   "end_sec": 208.2,
    "visual_type": "table",
    "on_screen_text": "WEAK vs STRONG",
    "sfx_cue": "none"
   },
   {
    "chapter": "Step 1: write your FAQ sheet",
-   "start_sec": 193.3,
-   "end_sec": 198.6,
-   "visual_type": "nexo",
-   "on_screen_text": "ADD THE HARD ONES",
+   "start_sec": 208.2,
+   "end_sec": 220.3,
+   "visual_type": "screen",
+   "on_screen_text": "YOUR 3 WORST QUESTIONS",
    "sfx_cue": "none"
   },
   {
    "chapter": "Step 2: create your Gem",
-   "start_sec": 198.6,
-   "end_sec": 211.9,
-   "visual_type": "screen",
+   "start_sec": 220.3,
+   "end_sec": 233.7,
+   "visual_type": "callout",
    "on_screen_text": "2: CREATE THE GEM",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Step 2: create your Gem",
-   "start_sec": 211.9,
-   "end_sec": 228.2,
+   "start_sec": 233.7,
+   "end_sec": 249.9,
    "visual_type": "table",
    "on_screen_text": "WHO CAN USE GEMS",
    "sfx_cue": "none"
   },
   {
    "chapter": "Step 2: create your Gem",
-   "start_sec": 228.2,
-   "end_sec": 237.4,
-   "visual_type": "callout",
+   "start_sec": 249.9,
+   "end_sec": 259.1,
+   "visual_type": "machine",
    "on_screen_text": "NAME IT CLEARLY",
    "sfx_cue": "none"
   },
   {
    "chapter": "Step 2: create your Gem",
-   "start_sec": 237.4,
-   "end_sec": 249.1,
+   "start_sec": 259.1,
+   "end_sec": 270.9,
    "visual_type": "diagram",
    "on_screen_text": "THE GEM EDITOR",
    "sfx_cue": "none"
   },
   {
    "chapter": "Step 3: give it rules (the template)",
-   "start_sec": 249.1,
-   "end_sec": 258.3,
+   "start_sec": 270.9,
+   "end_sec": 280.0,
    "visual_type": "screen",
    "on_screen_text": "3: PASTE THE RULES",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Step 3: give it rules (the template)",
-   "start_sec": 258.3,
-   "end_sec": 270.4,
+   "start_sec": 280.0,
+   "end_sec": 292.1,
    "visual_type": "table",
    "on_screen_text": "WHAT EACH RULE DOES",
    "sfx_cue": "none"
   },
   {
    "chapter": "Step 3: give it rules (the template)",
-   "start_sec": 270.4,
-   "end_sec": 276.9,
-   "visual_type": "nexo",
+   "start_sec": 292.1,
+   "end_sec": 304.8,
+   "visual_type": "screen",
    "on_screen_text": "THE ESCAPE LINE",
    "sfx_cue": "none"
   },
   {
    "chapter": "Step 3: give it rules (the template)",
-   "start_sec": 276.9,
-   "end_sec": 286.1,
-   "visual_type": "callout",
+   "start_sec": 304.8,
+   "end_sec": 314.0,
+   "visual_type": "machine",
    "on_screen_text": "UPSET CUSTOMERS",
    "sfx_cue": "none"
   },
   {
    "chapter": "Step 4: attach your FAQ as knowledge",
-   "start_sec": 286.1,
-   "end_sec": 297.2,
+   "start_sec": 314.0,
+   "end_sec": 325.1,
    "visual_type": "screen",
    "on_screen_text": "4: ATTACH THE FAQ",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Step 4: attach your FAQ as knowledge",
-   "start_sec": 297.2,
-   "end_sec": 308.0,
-   "visual_type": "callout",
+   "start_sec": 325.1,
+   "end_sec": 335.8,
+   "visual_type": "machine",
    "on_screen_text": "ONE SOURCE OF TRUTH",
    "sfx_cue": "none"
   },
   {
    "chapter": "Step 4: attach your FAQ as knowledge",
-   "start_sec": 308.0,
-   "end_sec": 322.6,
+   "start_sec": 335.8,
+   "end_sec": 350.5,
    "visual_type": "screen",
    "on_screen_text": "CHECK THE FILE WORKS",
    "sfx_cue": "none"
   },
   {
    "chapter": "Step 4: attach your FAQ as knowledge",
-   "start_sec": 322.6,
-   "end_sec": 328.5,
-   "visual_type": "nexo",
-   "on_screen_text": "PUBLIC FACTS ONLY",
-   "sfx_cue": "pop"
+   "start_sec": 350.5,
+   "end_sec": 361.0,
+   "visual_type": "table",
+   "on_screen_text": "WHAT GOES IN THE FILE",
+   "sfx_cue": "none"
   },
   {
    "chapter": "Step 5: test it like a real customer",
-   "start_sec": 328.5,
-   "end_sec": 338.3,
+   "start_sec": 361.0,
+   "end_sec": 370.8,
    "visual_type": "screen",
    "on_screen_text": "5: TEST IT",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Step 5: test it like a real customer",
-   "start_sec": 338.3,
-   "end_sec": 349.1,
+   "start_sec": 370.8,
+   "end_sec": 381.6,
    "visual_type": "callout",
    "on_screen_text": "TRY TO BREAK IT",
    "sfx_cue": "none"
   },
   {
    "chapter": "Step 5: test it like a real customer",
-   "start_sec": 349.1,
-   "end_sec": 359.9,
+   "start_sec": 381.6,
+   "end_sec": 392.3,
    "visual_type": "table",
    "on_screen_text": "YOUR TEST SCORECARD",
    "sfx_cue": "none"
   },
   {
    "chapter": "Step 5: test it like a real customer",
-   "start_sec": 359.9,
-   "end_sec": 373.6,
-   "visual_type": "callout",
+   "start_sec": 392.3,
+   "end_sec": 406.0,
+   "visual_type": "machine",
    "on_screen_text": "ONE-WORD DIAGNOSIS",
    "sfx_cue": "none"
   },
   {
    "chapter": "Step 5: test it like a real customer",
-   "start_sec": 373.6,
-   "end_sec": 378.2,
-   "visual_type": "nexo",
-   "on_screen_text": "TEST BEFORE YOU TRUST",
+   "start_sec": 406.0,
+   "end_sec": 418.4,
+   "visual_type": "table",
+   "on_screen_text": "10 TESTS, 2 FIXES",
    "sfx_cue": "none"
   },
   {
    "chapter": "Fix the three most common problems",
-   "start_sec": 378.2,
-   "end_sec": 384.1,
-   "visual_type": "callout",
+   "start_sec": 418.4,
+   "end_sec": 428.9,
+   "visual_type": "machine",
    "on_screen_text": "3 COMMON PROBLEMS",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Fix the three most common problems",
-   "start_sec": 384.1,
-   "end_sec": 395.6,
+   "start_sec": 428.9,
+   "end_sec": 440.3,
    "visual_type": "table",
    "on_screen_text": "PROBLEMS 1 AND 2",
    "sfx_cue": "none"
   },
   {
    "chapter": "Fix the three most common problems",
-   "start_sec": 395.6,
-   "end_sec": 409.6,
+   "start_sec": 440.3,
+   "end_sec": 454.3,
    "visual_type": "callout",
    "on_screen_text": "PROBLEM 3",
    "sfx_cue": "none"
   },
   {
    "chapter": "Fix the three most common problems",
-   "start_sec": 409.6,
-   "end_sec": 418.4,
-   "visual_type": "nexo",
+   "start_sec": 454.3,
+   "end_sec": 463.2,
+   "visual_type": "machine",
    "on_screen_text": "FIX THE SOURCE",
    "sfx_cue": "none"
   },
   {
    "chapter": "Make it sound like you",
-   "start_sec": 418.4,
-   "end_sec": 434.4,
+   "start_sec": 463.2,
+   "end_sec": 479.1,
    "visual_type": "callout",
    "on_screen_text": "SOUND LIKE YOU",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Make it sound like you",
-   "start_sec": 434.4,
-   "end_sec": 446.5,
+   "start_sec": 479.1,
+   "end_sec": 491.2,
    "visual_type": "screen",
    "on_screen_text": "ADD YOUR EXAMPLES",
    "sfx_cue": "none"
   },
   {
    "chapter": "Make it sound like you",
-   "start_sec": 446.5,
-   "end_sec": 458.5,
+   "start_sec": 491.2,
+   "end_sec": 503.3,
    "visual_type": "table",
    "on_screen_text": "STIFF vs HUMAN",
    "sfx_cue": "none"
   },
   {
    "chapter": "Make it sound like you",
-   "start_sec": 458.5,
-   "end_sec": 464.8,
-   "visual_type": "nexo",
-   "on_screen_text": "SHOW YOUR BEST",
-   "sfx_cue": "pop"
+   "start_sec": 503.3,
+   "end_sec": 513.7,
+   "visual_type": "screen",
+   "on_screen_text": "BEFORE AND AFTER",
+   "sfx_cue": "none"
   },
   {
    "chapter": "Handle the tricky questions",
-   "start_sec": 464.8,
-   "end_sec": 480.4,
-   "visual_type": "callout",
+   "start_sec": 513.7,
+   "end_sec": 529.4,
+   "visual_type": "machine",
    "on_screen_text": "THE TRICKY ONES",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Handle the tricky questions",
-   "start_sec": 480.4,
-   "end_sec": 495.1,
+   "start_sec": 529.4,
+   "end_sec": 544.1,
    "visual_type": "table",
    "on_screen_text": "THE ROUTING TABLE",
    "sfx_cue": "none"
   },
   {
    "chapter": "Handle the tricky questions",
-   "start_sec": 495.1,
-   "end_sec": 507.2,
+   "start_sec": 544.1,
+   "end_sec": 556.1,
    "visual_type": "screen",
    "on_screen_text": "TEST A COMPLAINT",
    "sfx_cue": "none"
   },
   {
    "chapter": "Handle the tricky questions",
-   "start_sec": 507.2,
-   "end_sec": 513.1,
-   "visual_type": "nexo",
-   "on_screen_text": "YOUR CALL, NOT THE AI'S",
+   "start_sec": 556.1,
+   "end_sec": 564.0,
+   "visual_type": "table",
+   "on_screen_text": "HARD MESSAGES, ROUTED",
    "sfx_cue": "none"
   },
   {
    "chapter": "Use it every day in two minutes",
-   "start_sec": 513.1,
-   "end_sec": 525.5,
+   "start_sec": 564.0,
+   "end_sec": 576.4,
    "visual_type": "diagram",
    "on_screen_text": "THE DAILY ROUTINE",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Use it every day in two minutes",
-   "start_sec": 525.5,
-   "end_sec": 539.5,
+   "start_sec": 576.4,
+   "end_sec": 590.4,
    "visual_type": "table",
    "on_screen_text": "THE TIME MATH",
    "sfx_cue": "none"
   },
   {
    "chapter": "Use it every day in two minutes",
-   "start_sec": 539.5,
-   "end_sec": 549.6,
+   "start_sec": 590.4,
+   "end_sec": 600.5,
    "visual_type": "callout",
    "on_screen_text": "MAKE MORE GEMS",
    "sfx_cue": "none"
   },
   {
    "chapter": "Keep it fresh every month",
-   "start_sec": 549.6,
-   "end_sec": 562.7,
-   "visual_type": "nexo",
+   "start_sec": 600.5,
+   "end_sec": 613.6,
+   "visual_type": "machine",
    "on_screen_text": "MONTHLY CHECK-UP",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Keep it fresh every month",
-   "start_sec": 562.7,
-   "end_sec": 575.1,
+   "start_sec": 613.6,
+   "end_sec": 626.0,
    "visual_type": "table",
    "on_screen_text": "THE CHECK-UP LIST",
    "sfx_cue": "none"
   },
   {
    "chapter": "Keep it fresh every month",
-   "start_sec": 575.1,
-   "end_sec": 581.3,
-   "visual_type": "nexo",
-   "on_screen_text": "SET A REMINDER",
+   "start_sec": 626.0,
+   "end_sec": 632.9,
+   "visual_type": "callout",
+   "on_screen_text": "FIRST OF THE MONTH",
    "sfx_cue": "none"
   },
   {
    "chapter": "Stay safe with your agent",
-   "start_sec": 581.3,
-   "end_sec": 593.1,
+   "start_sec": 632.9,
+   "end_sec": 644.6,
    "visual_type": "table",
    "on_screen_text": "SAFETY RULES",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Stay safe with your agent",
-   "start_sec": 593.1,
-   "end_sec": 602.9,
+   "start_sec": 644.6,
+   "end_sec": 654.4,
    "visual_type": "callout",
    "on_screen_text": "CHECK YOUR SETTINGS",
    "sfx_cue": "none"
   },
   {
    "chapter": "Stay safe with your agent",
-   "start_sec": 602.9,
-   "end_sec": 609.8,
-   "visual_type": "nexo",
-   "on_screen_text": "ASK FIRST AT WORK",
+   "start_sec": 654.4,
+   "end_sec": 665.5,
+   "visual_type": "machine",
+   "on_screen_text": "ASK IT FIRST",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 609.8,
-   "end_sec": 625.1,
+   "start_sec": 665.5,
+   "end_sec": 680.9,
    "visual_type": "callout",
    "on_screen_text": "DO I NEED TO PAY?",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 625.1,
-   "end_sec": 636.8,
-   "visual_type": "nexo",
+   "start_sec": 680.9,
+   "end_sec": 692.6,
+   "visual_type": "machine",
    "on_screen_text": "IT DRAFTS, YOU SEND",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 636.8,
-   "end_sec": 650.5,
+   "start_sec": 692.6,
+   "end_sec": 706.3,
    "visual_type": "callout",
    "on_screen_text": "NOT IN THE FAQ?",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 650.5,
-   "end_sec": 662.3,
-   "visual_type": "nexo",
-   "on_screen_text": "UPDATE IT THE SAME DAY",
+   "start_sec": 706.3,
+   "end_sec": 718.1,
+   "visual_type": "machine",
+   "on_screen_text": "UPDATE THE SAME DAY",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 662.3,
-   "end_sec": 674.0,
+   "start_sec": 718.1,
+   "end_sec": 729.8,
    "visual_type": "callout",
    "on_screen_text": "THE WEEKLY FIX LIST",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 674.0,
-   "end_sec": 683.8,
+   "start_sec": 729.8,
+   "end_sec": 739.6,
    "visual_type": "diagram",
    "on_screen_text": "THE RECAP",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 683.8,
-   "end_sec": 698.5,
+   "start_sec": 739.6,
+   "end_sec": 754.3,
    "visual_type": "table",
    "on_screen_text": "YOUR WEEK 1 PLAN",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 698.5,
-   "end_sec": 706.7,
-   "visual_type": "callout",
+   "start_sec": 754.3,
+   "end_sec": 762.5,
+   "visual_type": "machine",
    "on_screen_text": "TEMPLATE IN DESCRIPTION",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 706.7,
-   "end_sec": 719.7,
+   "start_sec": 762.5,
+   "end_sec": 775.5,
    "visual_type": "nexo",
    "on_screen_text": "BUILD IT TONIGHT",
    "sfx_cue": "none"
@@ -525,21 +525,21 @@
   {
    "beat": 1,
    "start_sec": 0.0,
-   "end_sec": 2.8,
+   "end_sec": 3.8,
    "camera_zoom": [
     1.0,
     1.12
    ],
    "overlay_type": "nexo_closeup",
-   "on_screen_text": "FREE CUSTOMER AGENT",
+   "on_screen_text": "11 PM. ANSWERED.",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/bass.wav"
   },
   {
    "beat": 2,
-   "start_sec": 2.8,
-   "end_sec": 6.3,
+   "start_sec": 3.8,
+   "end_sec": 7.3,
    "camera_zoom": [
     1.12,
     1.0
@@ -552,8 +552,8 @@
   },
   {
    "beat": 3,
-   "start_sec": 6.3,
-   "end_sec": 9.8,
+   "start_sec": 7.3,
+   "end_sec": 10.8,
    "camera_zoom": [
     1.0,
     1.12
@@ -566,8 +566,8 @@
   },
   {
    "beat": 4,
-   "start_sec": 9.8,
-   "end_sec": 13.0,
+   "start_sec": 10.8,
+   "end_sec": 14.0,
    "camera_zoom": [
     1.12,
     1.0
@@ -580,8 +580,8 @@
   },
   {
    "beat": 5,
-   "start_sec": 13.0,
-   "end_sec": 15.8,
+   "start_sec": 14.0,
+   "end_sec": 16.8,
    "camera_zoom": [
     1.0,
     1.12
@@ -594,8 +594,8 @@
   },
   {
    "beat": 6,
-   "start_sec": 15.8,
-   "end_sec": 19.0,
+   "start_sec": 16.8,
+   "end_sec": 20.0,
    "camera_zoom": [
     1.12,
     1.0
@@ -608,8 +608,8 @@
   },
   {
    "beat": 7,
-   "start_sec": 19.0,
-   "end_sec": 23.2,
+   "start_sec": 20.0,
+   "end_sec": 24.1,
    "camera_zoom": [
     1.0,
     1.12
@@ -622,8 +622,8 @@
   },
   {
    "beat": 8,
-   "start_sec": 23.2,
-   "end_sec": 26.6,
+   "start_sec": 24.1,
+   "end_sec": 27.6,
    "camera_zoom": [
     1.12,
     1.0
@@ -636,8 +636,8 @@
   },
   {
    "beat": 9,
-   "start_sec": 26.6,
-   "end_sec": 29.5,
+   "start_sec": 27.6,
+   "end_sec": 30.5,
    "camera_zoom": [
     1.0,
     1.12

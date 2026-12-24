@@ -67,10 +67,10 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 #### Meet the contenders
 
 - **[1:28]** [VOICEOVER] Notion AI is built into Notion. It can write and edit on any page, summarise, and, depending on your plan, answer questions across your workspace and connected apps. Notion also offers AI meeting notes features on some plans.  
-  [VISUAL: CALLOUT: Inside Notion: Writes and edits on pages, summarises, and on some plans answers questions across your workspace.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] NOTION AI
 - **[1:41]** [VOICEOVER] Gemini in Google Docs is built into Google Workspace. It can help you write, summarise and refine documents, and Gemini also works across Gmail, Drive and Meet, where on some plans it can take meeting notes for you.  
-  [VISUAL: NEXO (presenter cutaway)]  
+  [VISUAL: CALLOUT: Inside Google Workspace: Helps write and summarise in Docs, and works across Gmail, Drive and Meet on supported plans.]  
   [ON-SCREEN TEXT] GEMINI IN DOCS
 - **[1:53]** [VOICEOVER] Here's the quick map. Notion AI lives where your pages and databases live. Gemini lives where your Docs, Drive files, email and video calls live. Which side your team is on matters more than any single feature.  
   [VISUAL: TABLE:  | Notion AI | Gemini in Docs / Lives in | Notion pages, databases | Docs, Drive, Gmail, Meet; Best for | Teams organised in Notion | Teams on Google Workspace; Search across | Workspace (plan-dependent) | Drive & Gmail (plan-dependent)]  

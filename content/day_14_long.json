@@ -41,8 +41,9 @@
       "beats": [
         {
           "say": "Three automation tools, one question decides which is right for you. Let's find yours.",
-          "visual": "nexo",
-          "text": "WHICH ONE IS YOURS?"
+          "visual": "machine",
+          "text": "WHICH ONE IS YOURS?",
+          "shot": "overview"
         },
         {
           "say": "Zapier, Make and n8n all do the same basic job: they connect your apps so that work happens automatically. When a form comes in, add a row. When an invoice is due, send a reminder. The difference is how they do it, and who they suit.",
@@ -51,7 +52,8 @@
           "callout": {
             "title": "What they all do",
             "body": "Connect your apps so work happens automatically. The difference is how, and who they suit."
-          }
+          },
+          "shot": "ai"
         },
         {
           "say": "How I compared them: only using each company's own documentation and pricing pages, as of this video. No made-up speed tests or scores. Features and prices change often, so check the official pages, linked in the description, before you decide.",
@@ -64,12 +66,13 @@
         },
         {
           "say": "One more honest note. I have an affiliate link for Make, and I don't have one for the others. So take that into account, and use the decision sheet, which scores the tools on your needs, not mine.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "FULL DISCLOSURE",
           "callout": {
             "title": "Affiliate note",
             "body": "I have an affiliate link for Make only. Use the decision sheet to score tools on your own needs."
-          }
+          },
+          "shot": "split"
         }
       ]
     },
@@ -112,9 +115,10 @@
         },
         {
           "say": "But the quick answer can be wrong for your business. So let's go through the six things that actually decide it.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "NOW THE REAL ANSWER",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "follow"
         },
         {
           "say": "Here are the six deciders. How fast you can set up. Whether your apps are supported. How much logic you need. Whether you need to control where data lives. What it really costs at your volume. And how much help is available.",
@@ -243,12 +247,13 @@
       "beats": [
         {
           "say": "Decider two is the one people forget: are your apps supported? An automation tool is only useful if it connects to the exact apps you use, and with the actions you need, not just the app name.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "YOUR APPS",
           "callout": {
             "title": "Check every app",
             "body": "Check that each app you use is supported, with the exact trigger or action you need."
-          }
+          },
+          "shot": "output"
         },
         {
           "say": "All three publish their app lists. Zapier is known for an especially large catalogue of ready-made integrations. Make and n8n also cover the popular apps, and both offer an HTTP step to connect to apps that have an API but no ready-made module.",
@@ -303,8 +308,9 @@
         },
         {
           "say": "If one of your must-have apps is missing from a tool, that tool is out. Simple as that.",
-          "visual": "nexo",
-          "text": "MISSING APP = OUT"
+          "visual": "machine",
+          "text": "MISSING APP = OUT",
+          "shot": "ai"
         }
       ]
     },
@@ -362,9 +368,10 @@
         },
         {
           "say": "Ask yourself honestly: do my automations need branches today? If not, simple is a feature, not a weakness.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "SIMPLE IS A FEATURE",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "split"
         }
       ]
     },
@@ -378,7 +385,8 @@
           "callout": {
             "title": "Cloud or your server",
             "body": "Zapier and Make run in their cloud. n8n can run in its cloud or on your own server."
-          }
+          },
+          "shot": "input"
         },
         {
           "say": "Self-hosting gives you control, but it also gives you work: updates, backups, security and keeping it running. For most small businesses, a well-known cloud service is the simpler, safer choice unless you have a specific reason.",
@@ -421,12 +429,13 @@
       "beats": [
         {
           "say": "Decider five is cost, and this is where people get caught out. The headline price is not your price. Each tool counts usage differently, so the same automation can cost very different amounts depending on how many steps it has and how often it runs.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "REAL COST",
           "callout": {
             "title": "Headline is not your price",
             "body": "Each tool counts usage differently. Your price depends on steps per run and runs per month."
-          }
+          },
+          "shot": "follow"
         },
         {
           "say": "Here's how each one counts, according to their pricing pages. Zapier counts tasks, which are mostly the action steps that run. Make counts operations, which it has been moving to credits, for each module that runs. n8n Cloud counts executions, meaning whole workflow runs.",
@@ -486,8 +495,9 @@
         },
         {
           "say": "Those counts are rough, and the rules have details, so always check the latest pricing page. But the method will save you from a nasty surprise.",
-          "visual": "nexo",
-          "text": "CHECK THE LATEST PAGE"
+          "visual": "machine",
+          "text": "CHECK THE LATEST PAGE",
+          "shot": "output"
         }
       ]
     },
@@ -530,9 +540,10 @@
         },
         {
           "say": "Here's a sneaky test: search your exact problem plus each tool's name. The tool with the most helpful answers is often the one you'll get unstuck with fastest.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "THE SEARCH TEST",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "input"
         }
       ]
     },
@@ -546,7 +557,8 @@
           "callout": {
             "title": "AI steps everywhere",
             "body": "All three can add AI steps that summarise, sort or draft. AI features change fast, so check each product page."
-          }
+          },
+          "shot": "ai"
         },
         {
           "say": "Broadly, from their own pages: Zapier offers AI steps and AI-assisted building, plus agent features. Make has AI modules and AI agent features on its canvas. n8n has AI agent and model nodes that let you build more custom AI workflows.",
@@ -647,8 +659,9 @@
         },
         {
           "say": "Notice none of them chose based on which one is best. There is no best. There's only best for you, for the apps you use, the logic you need and the volume you run.",
-          "visual": "nexo",
-          "text": "NO BEST, ONLY BEST FOR YOU"
+          "visual": "machine",
+          "text": "NO BEST, ONLY BEST FOR YOU",
+          "shot": "follow"
         }
       ]
     },
@@ -662,7 +675,8 @@
           "callout": {
             "title": "The reliable way",
             "body": "Build the same small automation on your top two tools. Time it and note what confused you."
-          }
+          },
+          "shot": "split"
         },
         {
           "say": "Use the same test on both, so it's fair. A new form entry, an AI step that summarises it, and an email to you. It's the workflow from Monday's n8n video, so you can compare directly.",
@@ -760,9 +774,10 @@
         },
         {
           "say": "A one-page list of your automations is the most underrated document in any small business.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "LIST YOUR AUTOMATIONS",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "ai"
         },
         {
           "say": "And give each automation a clear name in the tool itself, like invoice reminders, day ten. Clear names make it easy to find, fix or switch off the right one in a hurry.",
@@ -818,8 +833,9 @@
         },
         {
           "say": "Never switch everything in one weekend. One at a time, side by side, and nothing falls through the cracks.",
-          "visual": "nexo",
-          "text": "ONE AT A TIME"
+          "visual": "machine",
+          "text": "ONE AT A TIME",
+          "shot": "split"
         },
         {
           "say": "And keep your prompts and logic written down outside the tool, in a simple doc. If you ever switch, the hard thinking is already done. Only the clicks change.",
@@ -871,8 +887,9 @@
         },
         {
           "say": "The best automation tool is the one that's actually running your boring tasks by next Friday.",
-          "visual": "nexo",
-          "text": "RUNNING BY FRIDAY"
+          "visual": "machine",
+          "text": "RUNNING BY FRIDAY",
+          "shot": "output"
         }
       ]
     },
@@ -890,8 +907,9 @@
         },
         {
           "say": "Second: is the free plan enough? For learning and one or two small automations, often yes. Check each tool's current plan page, because limits on runs, steps and users change.",
-          "visual": "nexo",
-          "text": "FREE PLANS FOR LEARNING"
+          "visual": "machine",
+          "text": "FREE PLANS FOR LEARNING",
+          "shot": "input"
         },
         {
           "say": "Third: which one is best for AI? All three can call AI models in their workflows. The difference is more about how you like to build and how you pay, than about the AI itself.",
@@ -904,8 +922,9 @@
         },
         {
           "say": "Fourth: what about my data? Check where each tool stores data and what its business plans offer. If you need full control, self-hosted n8n is the option to look at.",
-          "visual": "nexo",
-          "text": "DATA CONTROL? LOOK AT N8N"
+          "visual": "machine",
+          "text": "DATA CONTROL? LOOK AT N8N",
+          "shot": "follow"
         },
         {
           "say": "And my honest tip: build the same small automation in two of them over a weekend. You'll know within an hour which one feels right for you, and that matters more than any comparison chart. Whichever you choose, write down why you chose it. When your needs change in a year, you'll know exactly what to re-check before deciding whether to stay or move.",
@@ -1067,6 +1086,17 @@
       ],
       "item": "TASK"
     }
+  },
+  "scene": "flow",
+  "flow": {
+    "input": "TASKS",
+    "ai": "PICK",
+    "outputs": [
+      "ZAPIER",
+      "MAKE",
+      "N8N"
+    ],
+    "item": "TASK"
   },
   "words": 2052
 }

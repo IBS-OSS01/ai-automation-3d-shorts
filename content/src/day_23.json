@@ -144,8 +144,9 @@
     "beats": [
      {
       "say": "Imagine opening your inbox and every customer reply is already drafted, waiting for your okay.",
-      "visual": "nexo",
-      "text": "INBOX, PRE-DRAFTED"
+      "visual": "machine",
+      "text": "INBOX, PRE-DRAFTED",
+      "shot": "overview"
      },
      {
       "say": "Here's the result. Every new customer email gets a label, a category and a drafted reply sitting in Gmail's drafts. You read it, tweak a word if needed, and press send. This is an example screen.",
@@ -171,12 +172,13 @@
      },
      {
       "say": "The golden rule of this build: it never sends anything by itself. It drafts, sorts and flags. You stay the one who presses send on every single customer email. That's what makes it safe to use with real customers.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "THE GOLDEN RULE",
       "callout": {
        "title": "Never auto-send",
        "body": "It drafts, sorts and flags. You press send on every customer email."
-      }
+      },
+      "shot": "input"
      },
      {
       "say": "Five parts. Make watches your customer emails. An AI step sorts and drafts. A router splits urgent from normal. Gmail saves a draft and a label. And urgent ones send you an alert.",
@@ -238,18 +240,20 @@
      },
      {
       "say": "Here's the mistake people make with AI customer service: removing the human completely. Customers can tell when nobody's really there, and they rarely forgive it.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "KEEP THE HUMAN",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "follow"
      },
      {
       "say": "Checking a good draft takes about thirty seconds. Writing from scratch often takes five minutes. That gap, multiplied by every email, is where your time comes back.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "30 SECONDS vs 5 MINUTES",
       "callout": {
        "title": "Where time comes back",
        "body": "Checking a draft: about 30 seconds. Writing from scratch: about 5 minutes."
-      }
+      },
+      "shot": "follow"
      }
     ]
    },
@@ -296,17 +300,19 @@
      },
      {
       "say": "Your FAQ is the most important part. It's a short document with your hours, prices, delivery areas, return policy and how to contact a person. If you made one for the Gem video, reuse it.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "YOUR FAQ",
       "callout": {
        "title": "The AI's only facts",
        "body": "Hours, prices, delivery, returns and contact details. Reuse the one from the Gem video."
-      }
+      },
+      "shot": "ai"
      },
      {
       "say": "No FAQ, no automation. The AI must never guess your prices or policies. Ten minutes writing it now saves every customer from a wrong answer later.",
-      "visual": "nexo",
-      "text": "NO FAQ, NO GO"
+      "visual": "machine",
+      "text": "NO FAQ, NO GO",
+      "shot": "ai"
      }
     ]
    },
@@ -375,9 +381,10 @@
      },
      {
       "say": "Draw the line first, then automate inside it. Never point an automation at your whole inbox.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "DRAW THE LINE FIRST",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "split"
      }
     ]
    },
@@ -412,12 +419,13 @@
      },
      {
       "say": "Make will ask for permission to read your Gmail. That's needed for this to work, so connect only the account you need, and if you ever stop using the scenario, remove the connection in your Google account settings.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "PERMISSIONS",
       "callout": {
        "title": "Connect only what's needed",
        "body": "Make needs Gmail access. Connect only this account, and remove it if you stop."
-      }
+      },
+      "shot": "split"
      },
      {
       "say": "Test the module by sending yourself a fake customer email to your contact address. Run the module once, and you should see the email's subject, sender and text appear as data in Make.",
@@ -443,8 +451,9 @@
      },
      {
       "say": "Every next step uses that data. If this step looks right, the rest gets easy. If it's empty, check the label name is exactly right, capital letters included.",
-      "visual": "nexo",
-      "text": "GOOD DATA, EASY STEPS"
+      "visual": "machine",
+      "text": "GOOD DATA, EASY STEPS",
+      "shot": "output"
      }
     ]
    },
@@ -591,9 +600,10 @@
      },
      {
       "say": "Define urgent in your own words. The AI will follow your definition far better than its own. A florist's urgent is very different from an accountant's.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "DEFINE URGENT",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "input"
      }
     ]
    },
@@ -650,17 +660,19 @@
      },
      {
       "say": "Double-check the module before you go any further. If it says send an email, change it. The whole point of this build is that a human sends every reply. One wrong module breaks that promise.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "DRAFT, NOT SEND",
       "callout": {
        "title": "Check the module",
        "body": "If the module says Send an email, swap it for Create a draft."
-      }
+      },
+      "shot": "output"
      },
      {
       "say": "I'll say it one more time because it matters most: drafts only. Always. A draft that's slightly off costs you ten seconds. A sent email that's wrong can cost you a customer.",
-      "visual": "nexo",
-      "text": "DRAFTS ONLY. ALWAYS."
+      "visual": "machine",
+      "text": "DRAFTS ONLY. ALWAYS.",
+      "shot": "follow"
      }
     ]
    },
@@ -691,8 +703,9 @@
      },
      {
       "say": "Tip: give the alert a sound on your phone that's different from normal email. Urgent should feel urgent.",
-      "visual": "nexo",
-      "text": "MAKE URGENT FEEL URGENT"
+      "visual": "machine",
+      "text": "MAKE URGENT FEEL URGENT",
+      "shot": "ai"
      },
      {
       "say": "This is the only email the automation sends, and it only ever goes to you. Urgent customer issues get your attention within minutes instead of sitting in a pile until tomorrow.",
@@ -735,9 +748,10 @@
     "beats": [
      {
       "say": "Now, before any real customer email goes through this, we test it with fake ones. Five minutes.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "TEST FIRST",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "split"
      },
      {
       "say": "Send yourself five test emails: a simple question, an order, a complaint, a refund request, and an obvious spam message. Then check what the automation did with each one.",
@@ -796,12 +810,13 @@
      },
      {
       "say": "If a draft is wrong, look at why. Missing fact: add it to the FAQ in the prompt. Wrong tone: add an example reply. Wrong category: make your category definitions clearer.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "FIX WHAT'S WRONG",
       "callout": {
        "title": "Find the cause",
        "body": "Missing fact: FAQ. Wrong tone: an example reply. Wrong category: clearer definitions."
-      }
+      },
+      "shot": "input"
      }
     ]
    },
@@ -866,8 +881,9 @@
      },
      {
       "say": "From now on, your mornings start with checking drafts instead of writing from scratch. Watch the first few days closely, then relax as you learn to trust it.",
-      "visual": "nexo",
-      "text": "CHECK, DON'T WRITE"
+      "visual": "machine",
+      "text": "CHECK, DON'T WRITE",
+      "shot": "output"
      }
     ]
    },
@@ -919,8 +935,9 @@
      },
      {
       "say": "And the bonus nobody measures: customers get answers sooner. On a busy day, the drafts are ready while you're still having your coffee.",
-      "visual": "nexo",
-      "text": "ANSWERS SOONER"
+      "visual": "machine",
+      "text": "ANSWERS SOONER",
+      "shot": "input"
      },
      {
       "say": "Your numbers will be different, so measure your own for a week before and after. And remember, the time saved is only real if the drafts are good, so keep improving the FAQ.",
@@ -994,9 +1011,10 @@
      },
      {
       "say": "Ten minutes a week of tuning, and after a month, many drafts need only tiny edits. That's when this automation really starts paying you back every single day.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "TEN MINUTES A WEEK",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "follow"
      }
     ]
    },
@@ -1043,8 +1061,9 @@
      },
      {
       "say": "Good automation is invisible to customers. They just notice you reply faster and kinder, and they tell their friends about the business that always answers.",
-      "visual": "nexo",
-      "text": "FASTER AND KINDER"
+      "visual": "machine",
+      "text": "FASTER AND KINDER",
+      "shot": "ai"
      }
     ]
    },
@@ -1062,8 +1081,9 @@
      },
      {
       "say": "Second: what if a draft is wrong? Then you fix it or delete it. Nothing goes out without you. And add the correct answer to your FAQ, so the next draft gets it right.",
-      "visual": "nexo",
-      "text": "WRONG DRAFT? FIX THE FAQ"
+      "visual": "machine",
+      "text": "WRONG DRAFT? FIX THE FAQ",
+      "shot": "split"
      },
      {
       "say": "Third: does it work with Outlook as well as Gmail? Make connects to several email services, including Microsoft 365 email, so the same idea works. The module names are just slightly different.",
@@ -1076,8 +1096,9 @@
      },
      {
       "say": "Fourth: what about complaints or angry emails? Filter them out, or label them for you to answer personally. Upset customers deserve a real person from the very first reply.",
-      "visual": "nexo",
-      "text": "COMPLAINTS: YOU REPLY"
+      "visual": "machine",
+      "text": "COMPLAINTS: YOU REPLY",
+      "shot": "output"
      },
      {
       "say": "And a final tip: check the drafts folder twice a day at fixed times, say ten and four. Customers get fast replies, and you're not checking email every five minutes. Outside those times, turn notifications off. Your customers still get replies within hours, and you get long stretches of focused work back, which is worth as much as the time saved.",
@@ -1247,6 +1268,16 @@
     ],
     "item": "EMAIL"
    }
+  },
+  "scene": "flow",
+  "flow": {
+   "input": "INBOX",
+   "ai": "AI",
+   "outputs": [
+    "DRAFT",
+    "YOU"
+   ],
+   "item": "EMAIL"
   }
  },
  "related": "This long video (the trailer's Related video)",

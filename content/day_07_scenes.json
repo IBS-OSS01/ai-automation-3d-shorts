@@ -4,7 +4,7 @@
    "chapter": "Five habits that leak your data",
    "start_sec": 0.0,
    "end_sec": 5.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "5 HABITS, 5 FIXES",
    "sfx_cue": "whoosh"
   },
@@ -20,7 +20,7 @@
    "chapter": "Five habits that leak your data",
    "start_sec": 19.9,
    "end_sec": 35.6,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "NOT A SCARY VIDEO",
    "sfx_cue": "none"
   },
@@ -52,7 +52,7 @@
    "chapter": "What happens to what you type",
    "start_sec": 78.3,
    "end_sec": 85.8,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "TREAT IT LIKE EMAIL",
    "sfx_cue": "pop"
   },
@@ -84,7 +84,7 @@
    "chapter": "Mistake 1: pasting real customer details",
    "start_sec": 130.5,
    "end_sec": 136.4,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "SAME QUALITY REPLY",
    "sfx_cue": "none"
   },
@@ -124,7 +124,7 @@
    "chapter": "Mistake 2: never checking your settings",
    "start_sec": 189.9,
    "end_sec": 204.2,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "MISTAKE 2",
    "sfx_cue": "whoosh"
   },
@@ -172,7 +172,7 @@
    "chapter": "Use temporary chats for sensitive one-offs",
    "start_sec": 274.0,
    "end_sec": 281.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "GOOD HABIT, NOT A SHIELD",
    "sfx_cue": "pop"
   },
@@ -204,7 +204,7 @@
    "chapter": "Mistake 3: sharing chat links",
    "start_sec": 321.0,
    "end_sec": 330.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "SHARE THE ANSWER ONLY",
    "sfx_cue": "none"
   },
@@ -228,7 +228,7 @@
    "chapter": "Mistake 4: connecting too much",
    "start_sec": 357.3,
    "end_sec": 367.1,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "WHAT COULD IT READ?",
    "sfx_cue": "pop"
   },
@@ -244,7 +244,7 @@
    "chapter": "Mistake 5: skipping your company's rules",
    "start_sec": 379.1,
    "end_sec": 395.4,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "MISTAKE 5",
    "sfx_cue": "whoosh"
   },
@@ -268,7 +268,7 @@
    "chapter": "Mistake 5: skipping your company's rules",
    "start_sec": 421.2,
    "end_sec": 428.1,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "YOU WRITE THE PAGE",
    "sfx_cue": "pop"
   },
@@ -300,7 +300,7 @@
    "chapter": "Write your one-page team AI policy",
    "start_sec": 469.5,
    "end_sec": 473.8,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "ONE PAGE WINS",
    "sfx_cue": "none"
   },
@@ -332,7 +332,7 @@
    "chapter": "Files, screenshots and voice",
    "start_sec": 510.7,
    "end_sec": 515.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "30-SECOND INSURANCE",
    "sfx_cue": "none"
   },
@@ -388,7 +388,7 @@
    "chapter": "Your safe AI routine",
    "start_sec": 585.1,
    "end_sec": 596.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "FIRST MONDAY, 5 MIN",
    "sfx_cue": "none"
   },
@@ -404,7 +404,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 610.9,
    "end_sec": 620.7,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "THE STRANGER TEST",
    "sfx_cue": "none"
   },
@@ -420,7 +420,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 636.0,
    "end_sec": 646.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "BUSINESS PLANS DIFFER",
    "sfx_cue": "none"
   },

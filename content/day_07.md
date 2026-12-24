@@ -42,7 +42,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: TABLE: # | Mistake / 1 | Pasting real customer details; 2 | Never checking settings; 3 | Sharing chat links; 4 | Too much app access; 5 | Skipping company rules]  
   [ON-SCREEN TEXT] THE 5 MISTAKES
 - **[0:20]** [VOICEOVER] A quick promise before we start. This isn't a scary video, and it isn't legal advice. AI tools are worth using at work. These are simple good habits, the same way you lock your laptop when you walk away, so you can keep using AI with confidence.  
-  [VISUAL: CALLOUT: Good habits, not fear: Simple habits so you can keep using AI at work with confidence. General tips, not legal advice.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] NOT A SCARY VIDEO
 - **[0:36]** [VOICEOVER] For each mistake, you'll get the why, the fix, and where to find the setting. And at the end, a one-page checklist you can share with your whole team. It's free in the description.  
   [VISUAL: DIAGRAM: The why > The fix > The setting > Team checklist]  
@@ -93,7 +93,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 #### Mistake 2: never checking your settings
 
 - **[3:10]** [VOICEOVER] Mistake two: never opening the settings. Most AI apps give you controls over whether your chats are kept in history and whether they can be used to improve models. Many people have never looked, and some of these can be on by default.  
-  [VISUAL: CALLOUT: Settings never checked: Chat history and model-training controls exist in most AI apps. Many people have never opened them.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] MISTAKE 2
 - **[3:24]** [VOICEOVER] In ChatGPT, open Settings, then Data controls. There's a setting about improving the model for everyone. Switch it off if you don't want your chats used for training. OpenAI's help page explains exactly what it covers.  
   [VISUAL: SCREEN DEMO (ChatGPT): click; click; output Improve the model for everyone: Off]  
@@ -150,7 +150,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 #### Mistake 5: skipping your company's rules
 
 - **[6:19]** [VOICEOVER] Mistake five: skipping your company's AI rules. Lots of companies now have an approved AI tool, often on a business plan with stricter defaults, and a short policy on what data can go into it. Using a personal account instead can put both you and the company at risk.  
-  [VISUAL: CALLOUT: Company rules: Use the AI tool your company approves, on your work account, and follow its data rules.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] MISTAKE 5
 - **[6:35]** [VOICEOVER] If your company has no policy yet, ask three questions. Which AI tools are we allowed to use? What data must never go into them? And who do I ask when I'm not sure? The answers fit on one page.  
   [VISUAL: TABLE: Ask | Why / Which tools are allowed? | Approved accounts; What data is off-limits? | Customers, staff, money; Who do I ask? | One clear contact]  

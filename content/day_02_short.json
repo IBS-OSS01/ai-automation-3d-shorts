@@ -8,9 +8,9 @@
   },
   "beats": [
     {
-      "say": "This free AI agent drafts your customer replies.",
+      "say": "11 PM, a customer asks a question. Your agent answers it.",
       "visual": "closeup",
-      "text": "FREE CUSTOMER AGENT",
+      "text": "11 PM. ANSWERED.",
       "sfx": "bass",
       "shot": "overview"
     },

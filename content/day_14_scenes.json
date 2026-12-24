@@ -4,7 +4,7 @@
    "chapter": "Three tools, one question",
    "start_sec": 0.0,
    "end_sec": 4.9,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "WHICH ONE IS YOURS?",
    "sfx_cue": "whoosh"
   },
@@ -28,7 +28,7 @@
    "chapter": "Three tools, one question",
    "start_sec": 33.6,
    "end_sec": 46.4,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "FULL DISCLOSURE",
    "sfx_cue": "none"
   },
@@ -52,7 +52,7 @@
    "chapter": "The quick answer",
    "start_sec": 76.3,
    "end_sec": 83.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "NOW THE REAL ANSWER",
    "sfx_cue": "pop"
   },
@@ -100,7 +100,7 @@
    "chapter": "Decider 2: your apps",
    "start_sec": 151.4,
    "end_sec": 163.8,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "YOUR APPS",
    "sfx_cue": "whoosh"
   },
@@ -124,7 +124,7 @@
    "chapter": "Decider 2: your apps",
    "start_sec": 188.6,
    "end_sec": 194.8,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "MISSING APP = OUT",
    "sfx_cue": "none"
   },
@@ -156,7 +156,7 @@
    "chapter": "Decider 3: logic and complexity",
    "start_sec": 235.3,
    "end_sec": 241.5,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "SIMPLE IS A FEATURE",
    "sfx_cue": "pop"
   },
@@ -188,7 +188,7 @@
    "chapter": "Decider 5: what it really costs",
    "start_sec": 277.7,
    "end_sec": 292.7,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "REAL COST",
    "sfx_cue": "whoosh"
   },
@@ -212,7 +212,7 @@
    "chapter": "Decider 5: what it really costs",
    "start_sec": 320.8,
    "end_sec": 329.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "CHECK THE LATEST PAGE",
    "sfx_cue": "none"
   },
@@ -236,7 +236,7 @@
    "chapter": "Decider 6: help and learning",
    "start_sec": 355.7,
    "end_sec": 365.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "THE SEARCH TEST",
    "sfx_cue": "pop"
   },
@@ -284,7 +284,7 @@
    "chapter": "Three example businesses",
    "start_sec": 433.0,
    "end_sec": 444.5,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "NO BEST, ONLY BEST FOR YOU",
    "sfx_cue": "none"
   },
@@ -332,7 +332,7 @@
    "chapter": "Using more than one tool",
    "start_sec": 507.4,
    "end_sec": 512.7,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "LIST YOUR AUTOMATIONS",
    "sfx_cue": "pop"
   },
@@ -364,7 +364,7 @@
    "chapter": "If you need to switch later",
    "start_sec": 548.9,
    "end_sec": 555.5,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "ONE AT A TIME",
    "sfx_cue": "none"
   },
@@ -396,7 +396,7 @@
    "chapter": "Mistakes when choosing",
    "start_sec": 587.8,
    "end_sec": 593.4,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "RUNNING BY FRIDAY",
    "sfx_cue": "none"
   },
@@ -412,7 +412,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 604.5,
    "end_sec": 614.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "FREE PLANS FOR LEARNING",
    "sfx_cue": "none"
   },
@@ -428,7 +428,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 626.4,
    "end_sec": 636.5,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "DATA CONTROL? LOOK AT N8N",
    "sfx_cue": "none"
   },

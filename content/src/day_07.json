@@ -143,8 +143,9 @@
     "beats": [
      {
       "say": "These five everyday habits quietly put your work data at risk, and each fix takes minutes.",
-      "visual": "nexo",
-      "text": "5 HABITS, 5 FIXES"
+      "visual": "machine",
+      "text": "5 HABITS, 5 FIXES",
+      "shot": "overview"
      },
      {
       "say": "Here's the list we'll fix today. Pasting real customer details. Never checking your settings. Sharing chat links. Connecting apps with too much access. And skipping your company's AI rules. You've probably done at least one of these this week. Most of us have.",
@@ -181,12 +182,13 @@
      },
      {
       "say": "A quick promise before we start. This isn't a scary video, and it isn't legal advice. AI tools are worth using at work. These are simple good habits, the same way you lock your laptop when you walk away, so you can keep using AI with confidence.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "NOT A SCARY VIDEO",
       "callout": {
        "title": "Good habits, not fear",
        "body": "Simple habits so you can keep using AI at work with confidence. General tips, not legal advice."
-      }
+      },
+      "shot": "split"
      },
      {
       "say": "For each mistake, you'll get the why, the fix, and where to find the setting. And at the end, a one-page checklist you can share with your whole team. It's free in the description.",
@@ -243,9 +245,10 @@
      },
      {
       "say": "So the rule of thumb is simple: treat any AI chat like an email to a stranger, until you've checked the settings.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "TREAT IT LIKE EMAIL",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "follow"
      }
     ]
    },
@@ -254,12 +257,13 @@
     "beats": [
      {
       "say": "Mistake one is the most common. You want help replying to a customer, so you paste the whole email thread: their name, email address, phone number, order number, maybe even their home address. The AI doesn't need any of that to write a good reply.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "MISTAKE 1",
       "callout": {
        "title": "Real customer details",
        "body": "Names, emails, phones, addresses and account numbers. The AI almost never needs them."
-      }
+      },
+      "shot": "output"
      },
      {
       "say": "Here's what to remove every time, and what to put instead. Replace the name with customer one. The email with email one. The order number with order one. The reply comes back just as good, and you put the real details back in yourself.",
@@ -314,8 +318,9 @@
      },
      {
       "say": "The AI writes the same quality reply for customer one as it does for Maria Lopez. Promise.",
-      "visual": "nexo",
-      "text": "SAME QUALITY REPLY"
+      "visual": "machine",
+      "text": "SAME QUALITY REPLY",
+      "shot": "ai"
      }
     ]
    },
@@ -403,12 +408,13 @@
     "beats": [
      {
       "say": "Mistake two: never opening the settings. Most AI apps give you controls over whether your chats are kept in history and whether they can be used to improve models. Many people have never looked, and some of these can be on by default.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "MISTAKE 2",
       "callout": {
        "title": "Settings never checked",
        "body": "Chat history and model-training controls exist in most AI apps. Many people have never opened them."
-      }
+      },
+      "shot": "input"
      },
      {
       "say": "In ChatGPT, open Settings, then Data controls. There's a setting about improving the model for everyone. Switch it off if you don't want your chats used for training. OpenAI's help page explains exactly what it covers.",
@@ -524,9 +530,10 @@
      },
      {
       "say": "Note that temporary doesn't mean invisible. Some providers keep chats briefly for safety checks. It's a good habit, not a magic shield.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "GOOD HABIT, NOT A SHIELD",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "split"
      }
     ]
    },
@@ -535,12 +542,13 @@
     "beats": [
      {
       "say": "Mistake three: sharing a chat link. It's handy, you click share, copy the link, and send it to a colleague. But in most apps, anyone who has that link can open the chat, including everything you pasted into it.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "MISTAKE 3",
       "callout": {
        "title": "Shared chat links",
        "body": "Anyone with the link can usually open the chat, including everything pasted into it."
-      }
+      },
+      "shot": "follow"
      },
      {
       "say": "The fix is two parts. Before you share, read the whole chat and remove anything sensitive. And every few months, review your old shared links. In ChatGPT, they're listed under Data controls, where you can delete them.",
@@ -595,8 +603,9 @@
      },
      {
       "say": "A safer habit: instead of sharing the chat, copy just the final answer into an email or doc. Your colleague needs the answer, not the whole conversation.",
-      "visual": "nexo",
-      "text": "SHARE THE ANSWER ONLY"
+      "visual": "machine",
+      "text": "SHARE THE ANSWER ONLY",
+      "shot": "output"
      }
     ]
    },
@@ -643,9 +652,10 @@
      },
      {
       "say": "Here's a question to ask before every connection: what's the worst thing this could read? If the answer is my whole inbox, make sure the task is worth it.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "WHAT COULD IT READ?",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "input"
      },
      {
       "say": "Each app lists its connections in its settings, usually under a name like apps, connectors or extensions. Open it, look at the list, and remove anything you don't recognise or no longer use. Here's an example.",
@@ -676,12 +686,13 @@
     "beats": [
      {
       "say": "Mistake five: skipping your company's AI rules. Lots of companies now have an approved AI tool, often on a business plan with stricter defaults, and a short policy on what data can go into it. Using a personal account instead can put both you and the company at risk.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "MISTAKE 5",
       "callout": {
        "title": "Company rules",
        "body": "Use the AI tool your company approves, on your work account, and follow its data rules."
-      }
+      },
+      "shot": "ai"
      },
      {
       "say": "If your company has no policy yet, ask three questions. Which AI tools are we allowed to use? What data must never go into them? And who do I ask when I'm not sure? The answers fit on one page.",
@@ -728,9 +739,10 @@
      },
      {
       "say": "If you run the business, you are the company. That one page is your job, and it takes ten minutes.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "YOU WRITE THE PAGE",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "follow"
      }
     ]
    },
@@ -799,8 +811,9 @@
      },
      {
       "say": "A one-page policy everyone actually reads beats a twenty-page policy nobody opens.",
-      "visual": "nexo",
-      "text": "ONE PAGE WINS"
+      "visual": "machine",
+      "text": "ONE PAGE WINS",
+      "shot": "ai"
      }
     ]
    },
@@ -809,12 +822,13 @@
     "beats": [
      {
       "say": "A quick bonus mistake: uploading files and screenshots without looking. A screenshot of a spreadsheet can show columns you forgot were there. A document can contain comments, tracked changes or a hidden sheet with someone's salary.",
-      "visual": "callout",
+      "visual": "machine",
       "text": "BONUS: FILES",
       "callout": {
        "title": "Look before you upload",
        "body": "Screenshots show more than you think. Documents can hold comments, tracked changes and hidden sheets."
-      }
+      },
+      "shot": "split"
      },
      {
       "say": "Here's a quick pre-upload check. Crop screenshots to just what's needed. Accept or remove tracked changes and comments. Delete hidden sheets or tabs. And when you can, paste only the few lines that matter instead of the whole file.",
@@ -856,8 +870,9 @@
      },
      {
       "say": "Thirty seconds of checking before an upload is the cheapest insurance you'll ever buy.",
-      "visual": "nexo",
-      "text": "30-SECOND INSURANCE"
+      "visual": "machine",
+      "text": "30-SECOND INSURANCE",
+      "shot": "split"
      }
     ]
    },
@@ -866,9 +881,10 @@
     "beats": [
      {
       "say": "Now, what if you've already pasted something you shouldn't have? Don't panic. Here's what to do.",
-      "visual": "nexo",
+      "visual": "machine",
       "text": "ALREADY DID IT?",
-      "interrupt": true
+      "interrupt": true,
+      "shot": "output"
      },
      {
       "say": "First, delete the chat from your history. Second, if you shared a link to it, delete the shared link. Third, if it was work data, tell the right person at work, usually your manager or IT, so they can decide if anything else is needed.",
@@ -967,8 +983,9 @@
      },
      {
       "say": "Put it in your calendar for the first Monday of every month. Five minutes, and you're done. If you manage a team, do it together in your next team meeting the first time.",
-      "visual": "nexo",
-      "text": "FIRST MONDAY, 5 MIN"
+      "visual": "machine",
+      "text": "FIRST MONDAY, 5 MIN",
+      "shot": "input"
      }
     ]
    },
@@ -986,8 +1003,9 @@
      },
      {
       "say": "Second: what counts as sensitive? A good rule: anything you wouldn't put in an email to a stranger. Customer details, staff records, passwords, financial data and anything marked confidential.",
-      "visual": "nexo",
-      "text": "THE STRANGER TEST"
+      "visual": "machine",
+      "text": "THE STRANGER TEST",
+      "shot": "follow"
      },
      {
       "say": "Third: if I already pasted something I shouldn't have, what now? Delete that chat from your history, check the tool's help page for how deleted chats are handled, and tell your manager or IT if it was customer or staff data. Telling early is always better.",
@@ -1000,8 +1018,9 @@
      },
      {
       "say": "Fourth: are business versions of AI tools different? Often, yes. Business and enterprise plans usually offer stronger data controls. Check the tool's own business privacy page, not a blog post.",
-      "visual": "nexo",
-      "text": "BUSINESS PLANS DIFFER"
+      "visual": "machine",
+      "text": "BUSINESS PLANS DIFFER",
+      "shot": "ai"
      },
      {
       "say": "And one habit that fixes most mistakes: pause for two seconds before you press enter and ask, would I be fine if my boss saw this? If not, remove the sensitive parts first.",
@@ -1160,6 +1179,16 @@
     ],
     "item": "PROMPT"
    }
+  },
+  "scene": "flow",
+  "flow": {
+   "input": "PROMPTS",
+   "ai": "CHECK",
+   "outputs": [
+    "SAFE",
+    "REMOVE"
+   ],
+   "item": "PROMPT"
   }
  },
  "related": "This long video (the trailer's Related video)",

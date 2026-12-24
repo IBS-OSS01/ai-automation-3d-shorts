@@ -46,7 +46,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] HOW I COMPARED
 - **[0:34]** [VOICEOVER] One more honest note. I have an affiliate link for Make, and I don't have one for the others. So take that into account, and use the decision sheet, which scores the tools on your needs, not mine.  
-  [VISUAL: CALLOUT: Affiliate note: I have an affiliate link for Make only. Use the decision sheet to score tools on your own needs.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] FULL DISCLOSURE
 
 #### The quick answer
@@ -82,7 +82,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 #### Decider 2: your apps
 
 - **[2:31]** [VOICEOVER] Decider two is the one people forget: are your apps supported? An automation tool is only useful if it connects to the exact apps you use, and with the actions you need, not just the app name.  
-  [VISUAL: CALLOUT: Check every app: Check that each app you use is supported, with the exact trigger or action you need.]  
+  [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] YOUR APPS
 - **[2:44]** [VOICEOVER] All three publish their app lists. Zapier is known for an especially large catalogue of ready-made integrations. Make and n8n also cover the popular apps, and both offer an HTTP step to connect to apps that have an API but no ready-made module.  
   [VISUAL: TABLE: Tool | Where to check | If missing / Zapier | Zapier app directory | Webhooks (plan-dependent); Make | Make integrations page | HTTP module; n8n | n8n integrations page | HTTP Request node]  

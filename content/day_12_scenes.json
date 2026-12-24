@@ -4,7 +4,7 @@
    "chapter": "What you'll build today",
    "start_sec": 0.0,
    "end_sec": 5.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "LEADS ON AUTOPILOT",
    "sfx_cue": "whoosh"
   },
@@ -28,7 +28,7 @@
    "chapter": "What you'll build today",
    "start_sec": 33.6,
    "end_sec": 46.4,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "BEGINNER FRIENDLY",
    "sfx_cue": "none"
   },
@@ -36,7 +36,7 @@
    "chapter": "What n8n is, in plain words",
    "start_sec": 46.4,
    "end_sec": 60.7,
-   "visual_type": "nexo",
+   "visual_type": "callout",
    "on_screen_text": "WHAT IS n8n?",
    "sfx_cue": "whoosh"
   },
@@ -68,7 +68,7 @@
    "chapter": "What n8n is, in plain words",
    "start_sec": 102.1,
    "end_sec": 108.4,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "NO BAD HABITS",
    "sfx_cue": "none"
   },
@@ -84,7 +84,7 @@
    "chapter": "Before you start",
    "start_sec": 122.4,
    "end_sec": 138.0,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "ABOUT API KEYS",
    "sfx_cue": "none"
   },
@@ -92,7 +92,7 @@
    "chapter": "Before you start",
    "start_sec": 138.0,
    "end_sec": 151.7,
-   "visual_type": "nexo",
+   "visual_type": "callout",
    "on_screen_text": "CHECK WHAT'S BUILT IN",
    "sfx_cue": "none"
   },
@@ -100,7 +100,7 @@
    "chapter": "Before you start",
    "start_sec": 151.7,
    "end_sec": 158.9,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "KEYS STAY SECRET",
    "sfx_cue": "pop"
   },
@@ -116,7 +116,7 @@
    "chapter": "Step 1: create the workflow",
    "start_sec": 172.6,
    "end_sec": 186.0,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "READING THE CANVAS",
    "sfx_cue": "none"
   },
@@ -124,7 +124,7 @@
    "chapter": "Step 1: create the workflow",
    "start_sec": 186.0,
    "end_sec": 192.6,
-   "visual_type": "nexo",
+   "visual_type": "callout",
    "on_screen_text": "ONE STEP AT A TIME",
    "sfx_cue": "none"
   },
@@ -180,7 +180,7 @@
    "chapter": "Step 3: connect your AI",
    "start_sec": 271.8,
    "end_sec": 283.6,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "IF IT FAILS",
    "sfx_cue": "none"
   },
@@ -212,7 +212,7 @@
    "chapter": "Step 4: write the AI prompt",
    "start_sec": 325.6,
    "end_sec": 333.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "DEFINE URGENT",
    "sfx_cue": "pop"
   },
@@ -284,7 +284,7 @@
    "chapter": "Switch it on",
    "start_sec": 432.4,
    "end_sec": 441.2,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "IT'S LIVE",
    "sfx_cue": "none"
   },
@@ -308,7 +308,7 @@
    "chapter": "Check it's working",
    "start_sec": 466.7,
    "end_sec": 473.9,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "SHARE PRODUCTION LINK",
    "sfx_cue": "pop"
   },
@@ -340,7 +340,7 @@
    "chapter": "Reuse the pattern everywhere",
    "start_sec": 512.4,
    "end_sec": 526.1,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "THE PATTERN",
    "sfx_cue": "whoosh"
   },
@@ -364,7 +364,7 @@
    "chapter": "Reuse the pattern everywhere",
    "start_sec": 548.6,
    "end_sec": 554.8,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "PICK ONE FOR NEXT WEEK",
    "sfx_cue": "pop"
   },
@@ -380,7 +380,7 @@
    "chapter": "What it costs and saves",
    "start_sec": 571.8,
    "end_sec": 582.2,
-   "visual_type": "callout",
+   "visual_type": "machine",
    "on_screen_text": "MEASURE YOURS",
    "sfx_cue": "none"
   },
@@ -388,7 +388,7 @@
    "chapter": "What it costs and saves",
    "start_sec": 582.2,
    "end_sec": 588.5,
-   "visual_type": "nexo",
+   "visual_type": "callout",
    "on_screen_text": "FASTER = MORE JOBS",
    "sfx_cue": "none"
   },
@@ -396,7 +396,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 588.5,
    "end_sec": 600.2,
-   "visual_type": "callout",
+   "visual_type": "nexo",
    "on_screen_text": "DO I NEED TO CODE?",
    "sfx_cue": "whoosh"
   },
@@ -404,7 +404,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 600.2,
    "end_sec": 610.0,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "START WITH CLOUD",
    "sfx_cue": "none"
   },
@@ -420,7 +420,7 @@
    "chapter": "Your questions, then the recap",
    "start_sec": 622.4,
    "end_sec": 633.5,
-   "visual_type": "nexo",
+   "visual_type": "machine",
    "on_screen_text": "NEXT: ONE BORING TASK",
    "sfx_cue": "none"
   },

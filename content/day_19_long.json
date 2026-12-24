@@ -38,8 +38,9 @@
       "beats": [
         {
           "say": "Stop re-explaining your business to AI every day. Brief it once, properly, in twenty minutes.",
-          "visual": "nexo",
-          "text": "BRIEF IT ONCE"
+          "visual": "machine",
+          "text": "BRIEF IT ONCE",
+          "shot": "overview"
         },
         {
           "say": "Here's the everyday problem. Every new chat starts from zero. You explain what your business does, your prices, your tone, and you paste the same examples again. Then tomorrow, you do it all over again. It's slow, and the results still drift.",
@@ -48,7 +49,8 @@
           "callout": {
             "title": "Every chat starts from zero",
             "body": "You re-explain your business, prices and tone in every new chat. Slow, and results drift."
-          }
+          },
+          "shot": "output"
         },
         {
           "say": "Here's what we'll build: a Claude Project that already knows your business. You ask for a customer reply, and it uses your real delivery days, your prices and your tone without being told. This is an example screen.",
@@ -127,17 +129,23 @@
         },
         {
           "say": "Which plans include Projects, and how many files you can add, depends on your Claude plan. Anthropic's help page lists the details, it's linked in the description. If you use ChatGPT, custom GPTs and projects work in a similar way.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "CHECK YOUR PLAN",
           "callout": {
             "title": "Plans differ",
             "body": "What's included depends on your Claude plan. Check Anthropic's help page, linked below."
-          }
+          },
+          "shot": "input"
         },
         {
           "say": "Think of it as hiring an assistant and giving them a proper onboarding pack on day one. Nobody does great work without a good brief, and AI is no different.",
-          "visual": "nexo",
-          "text": "AN ONBOARDING PACK"
+          "visual": "callout",
+          "text": "AN ONBOARDING PACK",
+          "shot": "follow",
+          "callout": {
+            "title": "AN ONBOARDING PACK",
+            "body": "Think of it as hiring an assistant and giving them a proper onboarding pack on day one. Nobody does great work without a good brief, and AI is no different."
+          }
         }
       ]
     },
@@ -146,7 +154,7 @@
       "beats": [
         {
           "say": "Before we touch Claude, let's gather the onboarding pack. Five short files are enough for most small businesses. Plain documents are fine, and shorter is better. Claude works best with clear, focused files, not your entire hard drive.",
-          "visual": "callout",
+          "visual": "nexo",
           "text": "THE ONBOARDING PACK",
           "callout": {
             "title": "5 short files",
@@ -188,9 +196,10 @@
         },
         {
           "say": "Here's the mistake that ruins most AI writing: no examples. Your best five pieces of writing are worth more than any instruction you could ever type, because they show instead of tell.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "EXAMPLES ARE EVERYTHING",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "ai"
         },
         {
           "say": "Keep private things out of these files: customer names, staff details, bank details, passwords. Only put in what you'd be happy to show a new employee on their first day.",
@@ -199,7 +208,8 @@
           "callout": {
             "title": "First-day test",
             "body": "Only include what you'd show a new employee on day one. No customer or staff details."
-          }
+          },
+          "shot": "follow"
         }
       ]
     },
@@ -234,8 +244,9 @@
         },
         {
           "say": "Naming tip: name it by the job, not the tool. Writing assistant is much clearer than Claude test two when you have five projects.",
-          "visual": "nexo",
-          "text": "NAME IT BY THE JOB"
+          "visual": "machine",
+          "text": "NAME IT BY THE JOB",
+          "shot": "split"
         },
         {
           "say": "One project per job keeps things clean. You might later make a second project for, say, planning, or for one big client. But start with one: your everyday writing assistant.",
@@ -330,12 +341,13 @@
         },
         {
           "say": "The most important line is the always rule: use prices, policies and product names exactly as written in the files, and if something isn't there, ask me. That one line is what stops made-up facts.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "THE KEY LINE",
           "callout": {
             "title": "Use the files, or ask",
             "body": "Use prices and policies exactly as written. If missing, ask me. That stops made-up facts."
-          }
+          },
+          "shot": "ai"
         },
         {
           "say": "Here's an example of a filled-in formats section. Emails under a hundred and twenty words. Social posts under eighty words, ending with a question. Product descriptions as one benefit line and three bullets. Clear limits give consistent results.",
@@ -357,8 +369,9 @@
         },
         {
           "say": "Instructions are like a job description. Clear and short beats long and vague.",
-          "visual": "nexo",
-          "text": "CLEAR BEATS LONG"
+          "visual": "machine",
+          "text": "CLEAR BEATS LONG",
+          "shot": "output"
         }
       ]
     },
@@ -427,9 +440,10 @@
         },
         {
           "say": "Ten minutes of tidy files saves hours of correcting answers later. If a new employee would understand the file, so will Claude.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "TIDY FILES, FEWER FIXES",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "input"
         }
       ]
     },
@@ -567,12 +581,13 @@
         },
         {
           "say": "Change one thing at a time, then re-test the same question. If you change five things at once, you won't know which one worked, and you'll end up with long, messy instructions.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "ONE CHANGE AT A TIME",
           "callout": {
             "title": "Re-test the same question",
             "body": "Change one thing, then ask the same test question again."
-          }
+          },
+          "shot": "split"
         },
         {
           "say": "Here's an example fix in action. The Instagram captions came out too formal, so we add two casual examples to the best-writing file and ask the same question again. Notice how the tone loosens up straight away.",
@@ -594,8 +609,9 @@
         },
         {
           "say": "After two or three rounds of fixes, most projects sound remarkably like their owners.",
-          "visual": "nexo",
-          "text": "IT STARTS TO SOUND LIKE YOU"
+          "visual": "machine",
+          "text": "IT STARTS TO SOUND LIKE YOU",
+          "shot": "follow"
         }
       ]
     },
@@ -682,12 +698,13 @@
       "beats": [
         {
           "say": "As you go, you'll find prompts that work brilliantly. Save them. Keep a small prompt list in a doc, or even inside the project's files, so you can reuse them with one copy and paste.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "SAVE WINNING PROMPTS",
           "callout": {
             "title": "Build a prompt list",
             "body": "Keep the prompts that work in a doc or project file, ready to copy."
-          }
+          },
+          "shot": "output"
         },
         {
           "say": "Here are three starter prompts from the template. Reply to this customer email. Write three Instagram captions about a topic. And rewrite this in our voice. Those three alone cover most small business writing.",
@@ -734,9 +751,10 @@
         },
         {
           "say": "The rewrite prompt is the secret weapon. Write it badly, fast, and let the project make it sound like you.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "WRITE BADLY, FAST",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "ai"
         }
       ]
     },
@@ -801,9 +819,10 @@
         },
         {
           "say": "Good assistants ask before they write. Make yours a good one, and answer its questions in a few words each. Short answers are perfectly fine.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "GOOD ASSISTANTS ASK",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "split"
         }
       ]
     },
@@ -850,8 +869,9 @@
         },
         {
           "say": "Six minutes a month keeps your assistant sharp all year. Put it in your calendar now, on the first working day of every month, right next to your invoice check.",
-          "visual": "nexo",
-          "text": "6 MINUTES A MONTH"
+          "visual": "machine",
+          "text": "6 MINUTES A MONTH",
+          "shot": "output"
         }
       ]
     },
@@ -894,8 +914,9 @@
         },
         {
           "say": "And if sharing isn't on your plan, share the instructions template and files instead. Everyone can make their own copy in minutes, and you keep one master version of each file.",
-          "visual": "nexo",
-          "text": "SHARE THE TEMPLATE"
+          "visual": "machine",
+          "text": "SHARE THE TEMPLATE",
+          "shot": "input"
         }
       ]
     },
@@ -922,12 +943,9 @@
         },
         {
           "say": "Fast is great. Fast and accurate is a business. Check before you send, every time, and your customers will never know how much time you saved.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "CHECK BEFORE YOU SEND",
-          "callout": {
-            "title": "CHECK BEFORE YOU SEND",
-            "body": "Fast is great. Fast and accurate is a business. Check before you send, every time, and your customers will never know how much time you saved."
-          }
+          "shot": "follow"
         }
       ]
     },
@@ -936,7 +954,7 @@
       "beats": [
         {
           "say": "Quick questions about Claude Projects. First: which plans have Projects? Projects have been part of Claude's paid plans, but features change, so check Anthropic's help pages for what your plan includes today.",
-          "visual": "nexo",
+          "visual": "callout",
           "text": "WHICH PLANS?",
           "callout": {
             "title": "Check the help pages",
@@ -945,16 +963,13 @@
         },
         {
           "say": "Second: what should go in the project knowledge? Your style guide, a few of your best real examples, product facts and policies. Leave out anything private you wouldn't want the whole team to see.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "WHAT TO ADD",
-          "callout": {
-            "title": "WHAT TO ADD",
-            "body": "Second: what should go in the project knowledge? Your style guide, a few of your best real examples, product facts and policies. Leave out anything private you "
-          }
+          "shot": "ai"
         },
         {
           "say": "Third: can my team share one project? On team plans, projects can be shared with colleagues, so everyone writes with the same voice and facts. Check your plan's sharing options first.",
-          "visual": "nexo",
+          "visual": "callout",
           "text": "SHARE WITH YOUR TEAM",
           "callout": {
             "title": "Same voice for everyone",
@@ -963,16 +978,13 @@
         },
         {
           "say": "Fourth: why does it still sometimes sound generic? Usually because the examples are thin. Add two or three more real examples of writing you love, and tell it exactly what to avoid.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "GENERIC? ADD EXAMPLES",
-          "callout": {
-            "title": "GENERIC? ADD EXAMPLES",
-            "body": "Fourth: why does it still sometimes sound generic? Usually because the examples are thin. Add two or three more real examples of writing you love, and tell it e"
-          }
+          "shot": "split"
         },
         {
           "say": "And a final tip: keep a short changelog at the top of your instructions. When you change a rule, write the date and why. When the team asks why it writes a certain way, the answer is right there. And every few weeks, read back ten recent drafts. If they all start the same way, add a rule to vary the openings. Small tweaks like that keep the writing sounding fresh and human.",
-          "visual": "nexo",
+          "visual": "callout",
           "text": "KEEP A CHANGELOG",
           "callout": {
             "title": "Date and reason",
@@ -1112,6 +1124,17 @@
       ],
       "item": "REQUEST"
     }
+  },
+  "scene": "flow",
+  "flow": {
+    "input": "REQUESTS",
+    "ai": "PROJECT",
+    "outputs": [
+      "EMAIL",
+      "POST",
+      "REPLY"
+    ],
+    "item": "REQUEST"
   },
   "words": 2057
 }

@@ -39,8 +39,9 @@
       "beats": [
         {
           "say": "Late invoices, chased automatically and politely, while you get on with the real work.",
-          "visual": "nexo",
-          "text": "INVOICES ON AUTOPILOT"
+          "visual": "machine",
+          "text": "INVOICES ON AUTOPILOT",
+          "shot": "overview"
         },
         {
           "say": "Here's the problem. Most late payments aren't bad clients, they're busy ones. The invoice got buried. A polite reminder at the right time usually fixes it. But sending those reminders yourself is awkward, so it gets delayed, and the money stays out longer.",
@@ -49,7 +50,8 @@
           "callout": {
             "title": "Busy, not bad",
             "body": "Most late payers are busy, not bad. A polite reminder at the right time usually works."
-          }
+          },
+          "shot": "split"
         },
         {
           "say": "Here's what we'll build. Every morning, an automation checks a simple sheet of invoices. Anything overdue gets the right polite email for how late it is, and the sheet is updated so nobody gets the same reminder twice. This is an example of the sheet.",
@@ -132,9 +134,10 @@
         },
         {
           "say": "Here's the mistake people make: one generic reminder sent every week. It gets ignored. Stages work because each one feels personal and timely.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "STAGES BEAT SPAM",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "follow"
         },
         {
           "say": "You can change the days to suit your business. Some use day one, seven and fourteen. The important part is having a plan, writing it down, and letting the system follow it every single time.",
@@ -143,7 +146,8 @@
           "callout": {
             "title": "Adjust to fit",
             "body": "Day 1, 7 and 14 works too. What matters is a written plan the system follows every time."
-          }
+          },
+          "shot": "output"
         }
       ]
     },
@@ -208,8 +212,9 @@
         },
         {
           "say": "Your one daily job from now on: when someone pays, change no to yes. That's it. Some invoicing tools can even update that for you, but a quick manual tick works perfectly well.",
-          "visual": "nexo",
-          "text": "YOUR ONLY JOB: YES"
+          "visual": "machine",
+          "text": "YOUR ONLY JOB: YES",
+          "shot": "ai"
         }
       ]
     },
@@ -244,12 +249,13 @@
         },
         {
           "say": "If you join Make through the link in the description, that's an affiliate link, so I may earn a small commission at no extra cost to you. The free plan is a good place to try this, check Make's pricing page for its current limits.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "ABOUT THE LINK",
           "callout": {
             "title": "Affiliate link",
             "body": "Make link in the description is an affiliate link. Try the free plan first; check current limits."
-          }
+          },
+          "shot": "input"
         },
         {
           "say": "Next, add a step that works out how many days late each invoice is. In Make you can do this with a set variable tool and a date formula: today minus the due date, in days. Here's an example result.",
@@ -336,12 +342,13 @@
         },
         {
           "say": "The last reminder check is the clever bit. It means each stage is sent exactly once. Even if the scenario runs every day for a month, Ana gets one friendly email, one firmer one, and one final one. Never ten.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "EXACTLY ONCE",
           "callout": {
             "title": "No repeats",
             "body": "The last-reminder check means each stage sends exactly once, even if it runs daily."
-          }
+          },
+          "shot": "follow"
         }
       ]
     },
@@ -423,8 +430,9 @@
         },
         {
           "say": "That last line, tell me if there's an issue, is magic. It turns silence into a conversation. Often the client was waiting on a purchase order or a missing detail, and one reply sorts it out.",
-          "visual": "nexo",
-          "text": "TURN SILENCE INTO TALK"
+          "visual": "machine",
+          "text": "TURN SILENCE INTO TALK",
+          "shot": "split"
         }
       ]
     },
@@ -468,8 +476,9 @@
         },
         {
           "say": "The sheet is now your simple accounts dashboard. Unpaid, how late, and what was sent. All in one place.",
-          "visual": "nexo",
-          "text": "YOUR MINI DASHBOARD"
+          "visual": "machine",
+          "text": "YOUR MINI DASHBOARD",
+          "shot": "output"
         }
       ]
     },
@@ -481,6 +490,7 @@
           "visual": "callout",
           "text": "TEST FIRST. ALWAYS.",
           "interrupt": true,
+          "shot": "input",
           "callout": {
             "title": "TEST FIRST. ALWAYS.",
             "body": "Now, before this goes anywhere near a real client, we test it. This step is not optional."
@@ -535,12 +545,13 @@
         },
         {
           "say": "If the second run sends anything, a filter is wrong. Open the scenario's history, find which route fired, and fix that filter. It's always quicker to find it now than after a client gets two reminders.",
-          "visual": "callout",
+          "visual": "machine",
           "text": "IF IT REPEATS",
           "callout": {
             "title": "Fix the filter",
             "body": "Second run sent something? Check the route's filter in the history and fix it now."
-          }
+          },
+          "shot": "ai"
         }
       ]
     },
@@ -580,8 +591,9 @@
         },
         {
           "say": "And that's it. From tomorrow, your invoices chase themselves. You'll still see every email in your Gmail sent folder, so you always know exactly what each client received and when.",
-          "visual": "nexo",
-          "text": "THEY CHASE THEMSELVES"
+          "visual": "machine",
+          "text": "THEY CHASE THEMSELVES",
+          "shot": "follow"
         }
       ]
     },
@@ -595,7 +607,8 @@
           "callout": {
             "title": "Add a payment link",
             "body": "Add a payment link column. The easier it is to pay, the faster people pay."
-          }
+          },
+          "shot": "split"
         },
         {
           "say": "Here's what to include in every reminder so the client can act in seconds: the invoice number, the amount, the original due date, the payment link, and your name. Anything they'd need to look up is a reason to put it off.",
@@ -650,9 +663,10 @@
         },
         {
           "say": "Every extra step between reading and paying costs you days. Remove them all.",
-          "visual": "nexo",
+          "visual": "machine",
           "text": "REMOVE EVERY STEP",
-          "interrupt": true
+          "interrupt": true,
+          "shot": "ai"
         }
       ]
     },
@@ -769,8 +783,9 @@
         },
         {
           "say": "Five minutes on Monday morning, and you always know exactly where your money is, and who to call before the week gets busy.",
-          "visual": "nexo",
-          "text": "KNOW WHERE YOUR MONEY IS"
+          "visual": "machine",
+          "text": "KNOW WHERE YOUR MONEY IS",
+          "shot": "split"
         }
       ]
     },
@@ -813,8 +828,9 @@
         },
         {
           "say": "Automate the routine, keep the relationships. That's the whole philosophy. The system sends the reminders, and you make the phone calls that actually matter.",
-          "visual": "nexo",
-          "text": "ROUTINE vs RELATIONSHIPS"
+          "visual": "machine",
+          "text": "ROUTINE vs RELATIONSHIPS",
+          "shot": "output"
         }
       ]
     },
@@ -861,8 +877,9 @@
         },
         {
           "say": "Even one invoice paid two weeks sooner can matter more than the time saved. For a small business, cash in the bank this month is what keeps everything else running.",
-          "visual": "nexo",
-          "text": "PAID SOONER"
+          "visual": "machine",
+          "text": "PAID SOONER",
+          "shot": "input"
         }
       ]
     },
@@ -880,8 +897,9 @@
         },
         {
           "say": "Second: what if a client has already paid? That's exactly why the scenario checks the Paid column before every reminder. Update it the day money arrives, and no paid client gets chased.",
-          "visual": "nexo",
-          "text": "MARK IT PAID SAME DAY"
+          "visual": "machine",
+          "text": "MARK IT PAID SAME DAY",
+          "shot": "follow"
         },
         {
           "say": "Third: can it work with my accounting software? Make connects with many accounting and invoicing apps, so you may be able to read invoices directly instead of using a sheet. Check Make's app list for yours.",
@@ -894,8 +912,9 @@
         },
         {
           "say": "Fourth: when should I call instead? If an invoice is more than a few weeks late after the reminders, pick up the phone. Automation handles the routine, you handle the relationships.",
-          "visual": "nexo",
-          "text": "LATE? PICK UP THE PHONE"
+          "visual": "machine",
+          "text": "LATE? PICK UP THE PHONE",
+          "shot": "ai"
         },
         {
           "say": "And a final tip: send the first reminder a few days before the due date, not after. A friendly heads-up that payment is coming due gets many invoices paid on time without ever feeling like chasing. And keep the tone warm in every message. A reminder that says thanks for your business, here's a quick note that the invoice is due soon, protects the relationship while it gets you paid.",
@@ -1069,6 +1088,16 @@
       ],
       "item": "INVOICE"
     }
+  },
+  "scene": "flow",
+  "flow": {
+    "input": "INVOICES",
+    "ai": "CHECK",
+    "outputs": [
+      "REMIND",
+      "PAID"
+    ],
+    "item": "INVOICE"
   },
   "words": 2059
 }
