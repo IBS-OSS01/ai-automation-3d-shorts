@@ -8,9 +8,9 @@
   },
   "beats": [
     {
-      "say": "Your team's notes live in one of two places.",
+      "say": "Same messy notes, two AI tools. Watch what each one does.",
       "visual": "closeup",
-      "text": "NOTION OR GOOGLE DOCS?",
+      "text": "SAME NOTES, TWO TOOLS",
       "sfx": "bass",
       "shot": "overview"
     },

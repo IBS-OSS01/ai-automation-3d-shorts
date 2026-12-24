@@ -333,7 +333,7 @@ Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may
 What's the longest a client has made you wait for payment?
 ```
 
-## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 27 s, 77 words)
+## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 29 s, 82 words)
 
 **Title:** Late invoices, chased automatically  
 **Comment keyword:** PAID  
@@ -343,15 +343,15 @@ What's the longest a client has made you wait for payment?
 
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
 |---|---|---|---|---|
-| 0-2s | Late invoices, chased automatically. Politely. | nexo_closeup, zoom 1.0x to 1.12x | INVOICES CHASED FOR YOU | bass |
-| 2-5s | One Google Sheet, one Make scenario, three polite emails. | nexo_wide, zoom 1.12x to 1.0x | SHEET + MAKE + EMAIL | whoosh |
-| 5-8s | Every morning, Make checks which invoices are unpaid. | numbered_point, zoom 1.0x to 1.12x | 1: DAILY CHECK | pop |
-| 8-11s | Three days late? A friendly reminder goes out. | text_overlay, zoom 1.12x to 1.0x | DAY 3: FRIENDLY | whoosh |
-| 11-14s | Ten days? Firmer. Twenty-one? It asks for a date. | numbered_point, zoom 1.0x to 1.12x | 2: DAY 10 + DAY 21 | pop |
-| 14-17s | Then it marks the sheet, so nobody gets it twice. | screen_mockup: types "Invoice 104 | Ana | $850 | Due Jan 2 | Paid? No | Last reminder: 10", reply "Updated: Last reminder = 10. Next check tomorrow 9:00.", zoom 1.12x to 1.0x | 3: MARKS THE SHEET | click |
-| 17-21s | You stop being the bad guy. The system does it. | side_by_side: YOU "You, awkwardly, every week" vs SYSTEM "A polite system, every morning", zoom 1.0x to 1.12x | YOU vs SYSTEM | whoosh |
-| 21-24s | Full build, with all three templates, on our channel. | nexo_wide, zoom 1.12x to 1.0x | FULL BUILD ON CHANNEL | ding |
-| 24-27s | Steps are in the description. Comment PAID for more. | comment_keyword_card, zoom 1.0x to 1.12x | COMMENT "PAID" | ding |
+| 0-4s | Invoice three days late. The polite reminder already went out. | nexo_closeup, zoom 1.0x to 1.12x | REMINDER: ALREADY SENT | bass |
+| 4-7s | One Google Sheet, one Make scenario, three polite emails. | nexo_wide, zoom 1.12x to 1.0x | SHEET + MAKE + EMAIL | whoosh |
+| 7-10s | Every morning, Make checks which invoices are unpaid. | numbered_point, zoom 1.0x to 1.12x | 1: DAILY CHECK | pop |
+| 10-12s | Three days late? A friendly reminder goes out. | text_overlay, zoom 1.12x to 1.0x | DAY 3: FRIENDLY | whoosh |
+| 12-16s | Ten days? Firmer. Twenty-one? It asks for a date. | numbered_point, zoom 1.0x to 1.12x | 2: DAY 10 + DAY 21 | pop |
+| 16-19s | Then it marks the sheet, so nobody gets it twice. | screen_mockup: types "Invoice 104 | Ana | $850 | Due Jan 2 | Paid? No | Last reminder: 10", reply "Updated: Last reminder = 10. Next check tomorrow 9:00.", zoom 1.12x to 1.0x | 3: MARKS THE SHEET | click |
+| 19-22s | You stop being the bad guy. The system does it. | side_by_side: YOU "You, awkwardly, every week" vs SYSTEM "A polite system, every morning", zoom 1.0x to 1.12x | YOU vs SYSTEM | whoosh |
+| 22-26s | Full build, with all three templates, on our channel. | nexo_wide, zoom 1.12x to 1.0x | FULL BUILD ON CHANNEL | ding |
+| 26-29s | Steps are in the description. Comment PAID for more. | comment_keyword_card, zoom 1.0x to 1.12x | COMMENT "PAID" | ding |
 
 **Copy-paste asset (Invoice reminder kit):**
 
@@ -411,7 +411,7 @@ How many unpaid invoices do you have right now?
 **Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
-Late invoices, chased automatically. Politely.
+Invoice three days late. The polite reminder already went out.
 
 Comment PAID and I'll DM you the invoice reminder kit. Or copy it right here:
 

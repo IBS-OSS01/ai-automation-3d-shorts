@@ -12,9 +12,9 @@
   },
   "beats": [
    {
-    "say": "Stop re-explaining your business to AI every day.",
+    "say": "Same request, two answers. Only one knows your business.",
     "visual": "closeup",
-    "text": "STOP RE-EXPLAINING",
+    "text": "ONLY ONE KNOWS YOU",
     "sfx": "bass",
     "shot": "overview"
    },
@@ -1123,9 +1123,9 @@
    },
    "beats": [
     {
-     "say": "Stop re-explaining your business to AI every day.",
+     "say": "Same request, two answers. Only one knows your business.",
      "visual": "closeup",
-     "text": "STOP RE-EXPLAINING",
+     "text": "ONLY ONE KNOWS YOU",
      "sfx": "bass",
      "shot": "overview"
     },

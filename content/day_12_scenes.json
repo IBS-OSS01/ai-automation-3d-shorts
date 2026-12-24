@@ -461,21 +461,21 @@
   {
    "beat": 1,
    "start_sec": 0.0,
-   "end_sec": 2.8,
+   "end_sec": 4.1,
    "camera_zoom": [
     1.0,
     1.12
    ],
    "overlay_type": "nexo_closeup",
-   "on_screen_text": "LEADS ON AUTOPILOT",
+   "on_screen_text": "WORTH A CALL?",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/bass.wav"
   },
   {
    "beat": 2,
-   "start_sec": 2.8,
-   "end_sec": 6.0,
+   "start_sec": 4.1,
+   "end_sec": 7.3,
    "camera_zoom": [
     1.12,
     1.0
@@ -488,8 +488,8 @@
   },
   {
    "beat": 3,
-   "start_sec": 6.0,
-   "end_sec": 9.2,
+   "start_sec": 7.3,
+   "end_sec": 10.5,
    "camera_zoom": [
     1.0,
     1.12
@@ -502,8 +502,8 @@
   },
   {
    "beat": 4,
-   "start_sec": 9.2,
-   "end_sec": 12.7,
+   "start_sec": 10.5,
+   "end_sec": 14.0,
    "camera_zoom": [
     1.12,
     1.0
@@ -516,8 +516,8 @@
   },
   {
    "beat": 5,
-   "start_sec": 12.7,
-   "end_sec": 15.8,
+   "start_sec": 14.0,
+   "end_sec": 17.1,
    "camera_zoom": [
     1.0,
     1.12
@@ -530,8 +530,8 @@
   },
   {
    "beat": 6,
-   "start_sec": 15.8,
-   "end_sec": 19.3,
+   "start_sec": 17.1,
+   "end_sec": 20.6,
    "camera_zoom": [
     1.12,
     1.0
@@ -544,8 +544,8 @@
   },
   {
    "beat": 7,
-   "start_sec": 19.3,
-   "end_sec": 22.8,
+   "start_sec": 20.6,
+   "end_sec": 24.1,
    "camera_zoom": [
     1.0,
     1.12
@@ -558,8 +558,8 @@
   },
   {
    "beat": 8,
-   "start_sec": 22.8,
-   "end_sec": 26.3,
+   "start_sec": 24.1,
+   "end_sec": 27.6,
    "camera_zoom": [
     1.12,
     1.0
@@ -572,8 +572,8 @@
   },
   {
    "beat": 9,
-   "start_sec": 26.3,
-   "end_sec": 29.5,
+   "start_sec": 27.6,
+   "end_sec": 30.8,
    "camera_zoom": [
     1.0,
     1.12

@@ -8,9 +8,9 @@
   },
   "beats": [
     {
-      "say": "Ask your own documents questions. Get sourced answers.",
+      "say": "I asked forty pages one question. It answered with the page number.",
       "visual": "closeup",
-      "text": "YOUR DOCS, ANSWERING",
+      "text": "ANSWER + PAGE NUMBER",
       "sfx": "bass",
       "shot": "overview"
     },

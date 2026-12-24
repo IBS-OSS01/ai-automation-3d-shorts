@@ -140,7 +140,7 @@
   "kind": "long",
   "pillar": "A",
   "title": "n8n for Beginners: Build Your First AI Workflow",
-  "hook": "Every new form lead, summarised and emailed to you.",
+  "hook": "New lead arrives. Ten seconds later, you know if it's worth calling.",
   "kw": "FLOW",
   "offer": "n8n (affiliate once approved) + workflow checklist",
   "short_style": "flow 3D production line"
@@ -188,7 +188,7 @@
   "kind": "long",
   "pillar": "C",
   "title": "Automate Invoice Reminders and Get Paid Faster",
-  "hook": "Late invoices, chased automatically. Politely.",
+  "hook": "Invoice three days late. The polite reminder already went out.",
   "kw": "PAID",
   "offer": "Make (affiliate once approved) + reminder templates",
   "short_style": "flow 3D production line"
@@ -210,10 +210,10 @@
   "date": "2027-01-10",
   "kind": "short",
   "pillar": "-",
-  "title": "Teach AI your brand voice once",
-  "hook": "AI sounds generic because you never taught it.",
-  "kw": "VOICE",
-  "offer": "Free: brand voice brief template",
+  "title": "Let AI judge your homepage in 5 seconds",
+  "hook": "Most visitors decide in seconds whether to stay. Test yours with AI.",
+  "kw": "HOMEPAGE",
+  "offer": "Free: 5-second homepage test prompt",
   "short_style": "flow 3D production line"
  },
  {
@@ -222,7 +222,7 @@
   "kind": "long",
   "pillar": "A",
   "title": "Claude Projects Tutorial: Your Business Writing Assistant",
-  "hook": "Stop re-explaining your business to AI every day.",
+  "hook": "Same request, two answers. Only one knows your business.",
   "kw": "VOICE",
   "offer": "Free: project instructions template",
   "short_style": "flow 3D production line"
@@ -270,7 +270,7 @@
   "kind": "long",
   "pillar": "C",
   "title": "Answer Customer Emails Faster With AI (You Approve Each)",
-  "hook": "Draft every customer reply before you open the inbox.",
+  "hook": "This customer email got a draft reply before I opened it.",
   "kw": "REPLY",
   "offer": "Make (affiliate once approved) + reply prompt sheet",
   "short_style": "flow 3D production line"
@@ -303,7 +303,7 @@
   "kind": "long",
   "pillar": "A",
   "title": "NotebookLM Tutorial: Make Your Documents Answer Questions",
-  "hook": "Ask your own documents questions and get sourced answers.",
+  "hook": "I asked forty pages one question. It answered with the page number.",
   "kw": "NOTEBOOK",
   "offer": "Free: NotebookLM question pack",
   "short_style": "flow 3D production line"
@@ -327,7 +327,7 @@
   "kind": "long",
   "pillar": "B",
   "title": "Notion AI vs Gemini in Google Docs for Team Notes",
-  "hook": "Your team's notes live in one of two places.",
+  "hook": "Same messy notes, two AI tools. Watch what each one does.",
   "kw": "NOTES",
   "offer": "Notion (affiliate once approved) + team notes template",
   "short_style": "flow 3D production line"
@@ -351,7 +351,7 @@
   "kind": "long",
   "pillar": "C",
   "title": "One Idea, a Week of Posts: An AI Content System",
-  "hook": "One idea on Monday becomes a full week of posts.",
+  "hook": "One true story from Monday. Six posts by Saturday.",
   "kw": "POSTS",
   "offer": "Make (affiliate once approved) + content system sheet",
   "short_style": "flow 3D production line"

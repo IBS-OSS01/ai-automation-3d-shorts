@@ -8,9 +8,9 @@
   },
   "beats": [
     {
-      "say": "One idea on Monday becomes a full week of posts.",
+      "say": "One true story from Monday. Six posts by Saturday.",
       "visual": "closeup",
-      "text": "1 IDEA = 7 DAYS",
+      "text": "1 STORY, 6 POSTS",
       "sfx": "bass",
       "shot": "overview"
     },

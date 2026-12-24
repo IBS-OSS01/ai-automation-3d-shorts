@@ -517,21 +517,21 @@
   {
    "beat": 1,
    "start_sec": 0.0,
-   "end_sec": 2.8,
+   "end_sec": 4.1,
    "camera_zoom": [
     1.0,
     1.12
    ],
    "overlay_type": "nexo_closeup",
-   "on_screen_text": "YOUR DOCS, ANSWERING",
+   "on_screen_text": "ANSWER + PAGE NUMBER",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/bass.wav"
   },
   {
    "beat": 2,
-   "start_sec": 2.8,
-   "end_sec": 5.7,
+   "start_sec": 4.1,
+   "end_sec": 7.0,
    "camera_zoom": [
     1.12,
     1.0
@@ -544,8 +544,8 @@
   },
   {
    "beat": 3,
-   "start_sec": 5.7,
-   "end_sec": 8.9,
+   "start_sec": 7.0,
+   "end_sec": 10.2,
    "camera_zoom": [
     1.0,
     1.12
@@ -558,8 +558,8 @@
   },
   {
    "beat": 4,
-   "start_sec": 8.9,
-   "end_sec": 12.0,
+   "start_sec": 10.2,
+   "end_sec": 13.3,
    "camera_zoom": [
     1.12,
     1.0
@@ -572,8 +572,8 @@
   },
   {
    "beat": 5,
-   "start_sec": 12.0,
-   "end_sec": 15.5,
+   "start_sec": 13.3,
+   "end_sec": 16.8,
    "camera_zoom": [
     1.0,
     1.12
@@ -586,8 +586,8 @@
   },
   {
    "beat": 6,
-   "start_sec": 15.5,
-   "end_sec": 18.0,
+   "start_sec": 16.8,
+   "end_sec": 19.3,
    "camera_zoom": [
     1.12,
     1.0
@@ -600,8 +600,8 @@
   },
   {
    "beat": 7,
-   "start_sec": 18.0,
-   "end_sec": 20.6,
+   "start_sec": 19.3,
+   "end_sec": 21.9,
    "camera_zoom": [
     1.0,
     1.12
@@ -614,8 +614,8 @@
   },
   {
    "beat": 8,
-   "start_sec": 20.6,
-   "end_sec": 23.7,
+   "start_sec": 21.9,
+   "end_sec": 25.0,
    "camera_zoom": [
     1.12,
     1.0
@@ -628,8 +628,8 @@
   },
   {
    "beat": 9,
-   "start_sec": 23.7,
-   "end_sec": 26.6,
+   "start_sec": 25.0,
+   "end_sec": 27.9,
    "camera_zoom": [
     1.0,
     1.12
