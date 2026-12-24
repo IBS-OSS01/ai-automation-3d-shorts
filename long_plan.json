@@ -16,8 +16,8 @@
     },
     "2027-01-01": {
         "script": "samples/long_parcel_warehouse.json",
-        "approved": false,
-        "note": "Parcel warehouse video, Sandeep checks the machines first"
+        "approved": true,
+        "note": "Parcel warehouse video, released by Sandeep on 2026-12-24"
     },
     "2027-01-04": {
         "script": "content/day_12_long.json",
