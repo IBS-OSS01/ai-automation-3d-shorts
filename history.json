@@ -505,6 +505,44 @@
       "comment_question": null,
       "series": "Quick AI Tips",
       "publish_at": "2026-12-25T14:00:00Z"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": 1,
+      "title": "Your first AI agent needs only 3 things",
+      "topic": null,
+      "format": null,
+      "look": {
+        "seed": 67685240,
+        "env": "studio",
+        "theme": "ocean",
+        "set": "screens",
+        "bits": "sphere",
+        "outfit": "cap",
+        "body": [
+          0.18,
+          0.19,
+          0.24
+        ],
+        "floor": "rings",
+        "camera": "orbit_left",
+        "chords": 3,
+        "beat": 0.578,
+        "robot_x": 0.0
+      },
+      "hook": "Every useful AI agent has three parts. Most skip one.",
+      "asset": {
+        "kind": "prompt",
+        "title": "Agent setup template",
+        "text": "ROLE: You are the friendly (job title, e.g. customer helper) for (business name).\nKNOWLEDGE: Answer only from the attached (FAQ / price list / policies).\nRULES:\n1) If the answer isn't in the file, say \"Let me check with the team\" and ask for their email.\n2) Never promise refunds, discounts or delivery dates.\n3) Keep replies under (60) words.\nTONE: (warm, simple, no jargon)."
+      },
+      "featured_tool": "Gemini",
+      "comment_keyword": "AGENT",
+      "youtube_id": "whFsPSQoq3s",
+      "privacy": "public",
+      "comment_question": "What job would you give your first AI agent?",
+      "series": "Quick AI Tips",
+      "publish_at": "2026-12-24T14:00:00Z"
     }
   ]
 }

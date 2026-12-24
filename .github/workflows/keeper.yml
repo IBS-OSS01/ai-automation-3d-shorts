@@ -40,7 +40,9 @@ jobs:
               if grep -q "skip=false" /tmp/due; then
                 SLOT=$(( $(grep '^slot=' /tmp/due | cut -d= -f2) + 1 ))
                 echo "$(date -u +%H:%M) starting the Daily workflow for slot $SLOT"
-                gh api -X POST "repos/$REPO/actions/workflows/daily.yml/dispatches" -f ref=main -f "inputs[slot]=$SLOT" || true
+                PUB=$(grep '^publish_at=' /tmp/due | cut -d= -f2)
+                gh api -X POST "repos/$REPO/actions/workflows/daily.yml/dispatches" -f ref=main -f "inputs[slot]=$SLOT" \
+                  -f "inputs[publish_at]=$PUB" || true
                 sleep 120
               fi
             else

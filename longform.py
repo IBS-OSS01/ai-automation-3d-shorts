@@ -46,7 +46,7 @@ def flatten(raw):
             beats.append(b)
     titles = raw.get("titles") or [raw.get("title", "AI tutorial")]
     return {"title": titles[0], "beats": beats, "aspect": "landscape", "hook": beats[0]["say"],
-            "cta_card": ["", ""], "scene": raw.get("scene"), "lead_in": raw.get("lead_in", 1.0), "description": raw.get("description", ""), "tags": raw.get("tags", [])}
+            "cta_card": ["", ""], "scene": raw.get("scene"), "flow": raw.get("flow"), "lead_in": raw.get("lead_in", 1.0), "description": raw.get("description", ""), "tags": raw.get("tags", [])}
 
 
 def screen_sfx(tl, mix_path):
