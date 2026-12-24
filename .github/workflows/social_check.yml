@@ -36,6 +36,14 @@ jobs:
               "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}, timeout=20)
           print("YOUTUBE:", "OK, can upload" if r.ok else f"FAIL {r.status_code} {r.text[:200]}")
           from agent import facebook, instagram
+          import hashlib
+          tok = os.environ.get("FB_PAGE_TOKEN", "").strip()
+          print("TOKEN: length", len(tok), "fingerprint", hashlib.sha256(tok.encode()).hexdigest()[:8],
+                "spaces/newlines inside:", any(c.isspace() for c in tok))
+          app = f"{os.environ.get('FB_APP_ID','').strip()}|{os.environ.get('FB_APP_SECRET','').strip()}"
+          d = requests.get("https://graph.facebook.com/v25.0/debug_token", params={"input_token": tok, "access_token": app}, timeout=30).json().get("data", {})
+          print("TOKEN INFO: type", d.get("type"), "valid", d.get("is_valid"), "expires_at", d.get("expires_at"),
+                "scopes", d.get("scopes"), "profile", d.get("profile_id"), "error", (d.get("error") or {}).get("message"))
           print("FACEBOOK:", facebook.token_status())
           try:
               print("INSTAGRAM:", instagram.check())
