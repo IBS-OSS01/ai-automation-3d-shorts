@@ -58,6 +58,24 @@ def caption(title, description, hashtags=None):
     return (f"{title}\n\n" + "\n".join(keep).strip() + f"\n\n{tags}").strip()[:2200]
 
 
+_PAGE_TOKEN = {}
+
+
+def page_token():
+    """The Page token to post with. FB_PAGE_TOKEN may hold a Page token, or a system user token (never expires,
+    survives password changes): then the Page's own token is fetched from it once per run."""
+    if "t" in _PAGE_TOKEN:
+        return _PAGE_TOKEN["t"]
+    page, tok = os.environ["FB_PAGE_ID"].strip(), os.environ["FB_PAGE_TOKEN"].strip()
+    try:
+        r = requests.get(f"{GRAPH}/{page}", params={"fields": "access_token", "access_token": tok}, timeout=60)
+        derived = r.json().get("access_token") if r.ok else None
+    except Exception:
+        derived = None
+    _PAGE_TOKEN["t"] = derived or tok
+    return _PAGE_TOKEN["t"]
+
+
 def post_reel(video_path, title, description, publish_at=None, draft=False):
     """Upload a Reel. publish_at: UTC 'YYYY-MM-DDTHH:MM:SSZ' to schedule, else publish now.
     draft=True uploads it as an unpublished draft (for tests; find it in Meta Business Suite).
@@ -65,7 +83,7 @@ def post_reel(video_path, title, description, publish_at=None, draft=False):
     if not enabled():
         print("  (Facebook not set up, skipping Reel)")
         return None, "not set up"
-    page, token = os.environ["FB_PAGE_ID"].strip(), os.environ["FB_PAGE_TOKEN"].strip()
+    page, token = os.environ["FB_PAGE_ID"].strip(), page_token()
     try:
         r = requests.post(f"{GRAPH}/{page}/video_reels", data={"upload_phase": "start", "access_token": token}, timeout=60)
         if not r.ok:
@@ -112,7 +130,7 @@ def check():
     """Confirm the token works for the Page. Returns (ok, text)."""
     if not enabled():
         return False, "FB_PAGE_ID / FB_PAGE_TOKEN secrets are missing"
-    page, token = os.environ["FB_PAGE_ID"].strip(), os.environ["FB_PAGE_TOKEN"].strip()
+    page, token = os.environ["FB_PAGE_ID"].strip(), page_token()
     r = requests.get(f"{GRAPH}/{page}", params={"fields": "id,name,username,link,about,description,category,website,cover{source},picture{url,width}",
                                                "access_token": token}, timeout=60)
     if not r.ok:
@@ -171,7 +189,11 @@ def token_status(warn_days=14):
         problems.append(f"Meta's 90-day data access ends {when}: re-run get_facebook_token.py before then "
                         "(Instagram lookups can stop; setting the IG_USER_ID secret avoids that lookup)")
         level = "fail" if (dax - now) / day < 2 else max(level, "warn", key=["ok", "warn", "fail"].index)
-    if d.get("type") and d["type"] != "PAGE":
+    if d.get("type") == "SYSTEM_USER":
+        if page_token() == token:
+            problems.append("system user token can't get the Page's token: assign the Page to the system user")
+            level = max(level, "warn", key=["ok", "warn", "fail"].index)
+    elif d.get("type") and d["type"] != "PAGE":
         problems.append(f"token type is {d['type']}, not PAGE")
         level = max(level, "warn", key=["ok", "warn", "fail"].index)
     missing = NEEDED_SCOPES - set(d.get("scopes") or [])

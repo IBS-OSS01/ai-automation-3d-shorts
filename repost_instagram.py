@@ -30,7 +30,7 @@ def main():
     entry = next((v for v in hist["videos"] if v.get("youtube_id") == a.youtube_id), None)
     if entry is None:
         sys.exit(f"{a.youtube_id} is not in history.json")
-    if entry.get("instagram_id"):
+    if entry.get("instagram_id") and (entry.get("facebook_id") or not facebook.enabled()):
         print("already on Instagram:", entry.get("instagram_url"))
         return
     nb = a.not_before or entry.get("publish_at") or ""
@@ -41,16 +41,32 @@ def main():
             time.sleep(wait)
     sc = json.load(open(a.script, encoding="utf-8"))
     title, desc, _ = growth.metadata(sc, growth.load())
-    ig_id, info = instagram.post_reel(a.video, instagram.caption(facebook.caption(title, desc, [])))
-    if not ig_id:
-        telegram(f"Instagram re-post failed for {title}: {info}")
-        sys.exit(info)
+    upd, msgs = {}, []
+    if not entry.get("facebook_id") and facebook.enabled():  # Facebook Reel too, if it was missed
+        g = growth.load()
+        fb_id, fb_state = facebook.post_reel(a.video, title, facebook.caption(title, desc, g.get("fb_hashtags")))
+        if fb_id:
+            upd.update(facebook_id=fb_id, facebook_state=fb_state)
+            msgs.append(f"Facebook Reel ({fb_state}): {facebook.reel_url(fb_id)}")
+        else:
+            msgs.append(f"Facebook Reel failed: {fb_state}")
+        print(" ", msgs[-1])
+    if not entry.get("instagram_id"):
+        ig_id, info = instagram.post_reel(a.video, instagram.caption(facebook.caption(title, desc, [])))
+        if ig_id:
+            upd.update(instagram_id=ig_id, instagram_url=info)
+            msgs.append(f"Instagram Reel: {info}")
+        else:
+            msgs.append(f"Instagram Reel failed: {info}")
+        print(" ", msgs[-1])
     hist = json.load(open(hp, encoding="utf-8"))  # re-read in case another run saved meanwhile
     for v in hist["videos"]:
         if v.get("youtube_id") == a.youtube_id:
-            v.update(instagram_id=ig_id, instagram_url=info)
+            v.update(upd)
     json.dump(hist, open(hp, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
-    telegram(f"Instagram Reel posted (re-post): {title}\n{info}")
+    telegram(f"Re-post of {title}:\n" + "\n".join(msgs))
+    if not upd:
+        sys.exit("nothing was posted")
 
 
 if __name__ == "__main__":

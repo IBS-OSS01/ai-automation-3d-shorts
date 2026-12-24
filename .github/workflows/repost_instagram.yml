@@ -1,4 +1,4 @@
-name: Re-post a Short to Instagram
+name: Re-post a Short to Instagram and Facebook
 
 on:
   workflow_dispatch:
@@ -44,6 +44,8 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FB_APP_ID: ${{ secrets.FB_APP_ID }}
+          FB_APP_SECRET: ${{ secrets.FB_APP_SECRET }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python repost_instagram.py "$(find sent -name '*.mp4' | head -1)" "$(find sent -name script.json | head -1)" "${{ inputs.youtube_id }}" --not-before "${{ inputs.not_before }}"
