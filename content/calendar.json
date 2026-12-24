@@ -65,7 +65,8 @@
   "offer": "Free: settings checklist for ChatGPT, Gemini, Claude",
   "short_style": "robot 3D (warehouse thread)",
   "robot_topic": "AMR robots moving shelves",
-  "fallback": "the AI Short written for this day"
+  "fallback": "content/day_06_short.json (unpinned)",
+  "script": "samples/robot_amr_shelf.json"
  },
  {
   "day": 7,
@@ -89,7 +90,8 @@
   "offer": "Free: year-in-review prompt",
   "short_style": "robot 3D (warehouse thread)",
   "robot_topic": "Pallet shuttle in a rack (teaser for 1 Jan)",
-  "fallback": "the AI Short written for this day"
+  "fallback": "content/day_08_short.json (unpinned)",
+  "script": "samples/robot_pallet_shuttle.json"
  },
  {
   "day": 9,
@@ -113,7 +115,8 @@
   "offer": "Free: interview-me prompt",
   "short_style": "robot 3D (warehouse thread)",
   "robot_topic": "AGV next to AMR at an obstacle",
-  "fallback": "the AI Short written for this day"
+  "fallback": "content/day_10_short.json (unpinned)",
+  "script": "samples/robot_agv_vs_amr.json"
  },
  {
   "day": 11,
@@ -126,7 +129,8 @@
   "offer": "n8n (affiliate once approved) + starter checklist",
   "short_style": "robot 3D (warehouse thread)",
   "robot_topic": "What a humanoid really does in a warehouse",
-  "fallback": "the AI Short written for this day"
+  "fallback": "content/day_11_short.json (unpinned)",
+  "script": "samples/robot_humanoid.json"
  },
  {
   "day": 12,
