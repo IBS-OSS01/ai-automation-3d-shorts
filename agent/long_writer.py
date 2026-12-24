@@ -37,7 +37,7 @@ LONG_VISUALS = {"nexo", "screen", "diagram", "table", "callout"}
 STEP_KINDS = {"click", "type", "output", "error", "fix"}
 
 LONG_RULES = """Long video rules (these replace the line-length rules above):
-- Runtime 10 to 15 minutes: 1,900 to 2,500 spoken words in total (Nexo's voice speaks about 185 words a
+- Runtime 10 to 15 minutes: 2,100 to 2,600 spoken words in total (Nexo's voice speaks about 185 words a
   minute), clear brisk teaching pace, zero fluff.
   Never "Hey guys", "welcome back" or the channel name as an intro.
 - Nexo is the presenter and guide only. Most of the video is screens, diagrams, tables and callouts.
@@ -56,8 +56,8 @@ LONG_RULES = """Long video rules (these replace the line-length rules above):
   menu name, describe the action in plain words instead. Say who can use a feature if it is limited.
 - Mark the pattern-interrupt nexo beats with "interrupt": true. One every 2 to 3 minutes, a mini hook like
   "Now, here is the mistake most people make when..." (never made-up statistics like "90% of people").
-- The video gives away ONE free asset: a copy-paste prompt sheet or checklist (max 1,500 characters, [brackets] for
-  the parts people fill in). Say it is in the description and the pinned comment.
+- The video gives away ONE free asset: a copy-paste prompt sheet or checklist (max 1,500 characters, (round brackets) for
+  the parts people fill in; never square brackets). Say it is in the description and the pinned comment.
 - Never mention affiliate or partner links. Never promise anything the video does not deliver.
 """
 
@@ -99,7 +99,7 @@ Do not repeat these earlier titles: {"; ".join(past[-40:]) or "none"}
 
 {RULES}
 {LONG_RULES}
-Plan 10 to 13 chapters of 60 to 90 seconds each (about 170 to 220 words each). Chapter 1 is the hook:
+Plan 11 to 13 chapters of 60 to 90 seconds each (about 190 to 230 words each). Chapter 1 is the hook:
 0-5 s one bold sentence (max 15 words) with the exact outcome or painful mistake, 5-15 s a preview of the finished
 result, 15-30 s the 3 steps they will learn plus a reason to stay to the end (the free asset).
 
@@ -125,7 +125,7 @@ Featured tool: {plan.get('featured_tool', '')}
 Free asset: {plan['asset']['title']}
 Full outline:
 {outline}
-Words already written: {done_words}. This chapter: about 170 to 220 words, 5 to 7 beats.
+Words already written: {done_words}. This chapter: about 190 to 230 words, 5 to 7 beats.
 Chapter {i + 1}: {ch['title']}: {ch.get('goal', '')}
 {first}
 Do not end the video in this chapter unless it is the last one; the last chapter recaps in one beat (the hand-off
@@ -165,7 +165,7 @@ def _fix_beat(b):
     return b
 
 
-def validate(pkg, min_words=1850, max_words=2700):  # ~10 to 14.5 min at 185 words a minute
+def validate(pkg, min_words=2050, max_words=2700):  # ~11 to 14.5 min at ~186 words a minute (QA gate: >= 10:00)
     """Check and repair a package in place. Raises ValueError when it can't be used."""
     chs = [c for c in pkg.get("chapters", []) if c.get("title") and c.get("beats")]
     if not 8 <= len(chs) <= 15:
@@ -249,7 +249,7 @@ def description(pkg, chapters_text="", growth_cfg=None):
     lines = [pkg.get("description", "").strip()]
     a = pkg.get("asset") or {}
     if a.get("text"):
-        lines += ["", f"FREE: {a.get('title', 'Prompt sheet')} (copy it, replace the [brackets])", a["text"].strip()]
+        lines += ["", f"FREE: {a.get('title', 'Prompt sheet')} (copy it, replace the parts in brackets)", a["text"].strip()]
     if chapters_text:
         lines += ["", "Chapters:", chapters_text.strip()]
     h = pkg.get("next_video_hint") or {}

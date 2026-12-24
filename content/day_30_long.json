@@ -1,0 +1,1017 @@
+{
+  "pillar": "C",
+  "topic": "An AI content system that turns one idea into a week of posts: sheet, master prompt, review step, optional Make automation, and honest time maths",
+  "titles": [
+    "One Idea, a Week of Posts: An AI Content System",
+    "Turn One Idea Into 7 Days of Content With AI",
+    "The AI Content System That Saves Hours Every Week"
+  ],
+  "thumbnail": {
+    "words": "1 IDEA = 7 DAYS",
+    "accent": "yellow",
+    "layout": "Left: one glowing lightbulb card. Right: seven small post cards fanning out. Big yellow 1 IDEA = 7 DAYS on #0B0F19, Nexo pointing. Small white tag CONTENT SYSTEM."
+  },
+  "featured_tool": "Make",
+  "asset": {
+    "kind": "sheet",
+    "title": "AI content system sheet + master prompt",
+    "text": "AI CONTENT SYSTEM SHEET (Google Sheet columns)\nIdea | Audience | Key point | Proof/example | Status | Mon long post | Tue short tip | Wed carousel | Thu story/poll | Fri email | Sat recap | Approved? | Posted?\n\nMASTER PROMPT (Gemini, ChatGPT or Claude):\n\"Here is one idea for (audience): (idea). Key point: (point). Real example: (example).\nWrite: 1) a LinkedIn/Facebook post (120-180 words) 2) three short tips (1-2 lines each) 3) a 6-slide carousel outline 4) a story poll question 5) a 100-word email 6) a Saturday recap.\nRules: use only the facts I gave you, no made-up numbers, plain words, no hashtags except 3 at the end of the post.\"\n\nAUTOMATION (optional, Make): Google Sheets 'Watch new rows' (Status = Ready) > AI module with the master prompt > write outputs back to the row > you review and set Approved = Yes > post manually or via your scheduler.\nRULE: a human reads every post before it goes out, and no post claims results you can't prove."
+  },
+  "comment_question": "What's one idea from your business you could turn into a week of posts?",
+  "description": "A practical AI content system for small businesses and creators: one idea with a real example, one master prompt that turns it into six formats, a Google Sheet to track it all, a human review step, and an optional Make automation. Includes honest time maths and the mistakes to avoid. Screens are mock-ups. Free sheet and prompt below.",
+  "tags": [
+    "AI content system",
+    "content repurposing",
+    "AI social media",
+    "content calendar",
+    "Make automation",
+    "small business marketing",
+    "AI for creators",
+    "content batching"
+  ],
+  "sources": [
+    "https://www.make.com/en/help/apps/productivity/google-sheets"
+  ],
+  "chapters": [
+    {
+      "title": "One idea, a whole week",
+      "beats": [
+        {
+          "say": "One idea on Monday becomes a full week of posts. Let me show you the system.",
+          "visual": "nexo",
+          "text": "1 IDEA = 7 DAYS"
+        },
+        {
+          "say": "Here's the problem most small businesses and creators have. Every day, you open a blank page and try to think of something to post. It takes ages, the quality goes up and down, and some days you just don't post at all.",
+          "visual": "callout",
+          "text": "THE BLANK PAGE",
+          "callout": {
+            "title": "Every day from zero",
+            "body": "Starting every post from scratch is slow, inconsistent, and easy to skip."
+          }
+        },
+        {
+          "say": "The fix is a system. You write one good idea, with a real example. One prompt turns it into six formats. A simple sheet tracks it. You review everything. Then you post through the week.",
+          "visual": "diagram",
+          "text": "THE SYSTEM",
+          "diagram": {
+            "nodes": [
+              "1 idea",
+              "1 prompt",
+              "6 formats",
+              "Review",
+              "Post all week"
+            ],
+            "caption": "One idea, a week of content"
+          }
+        },
+        {
+          "say": "By the end of this video, you'll have the sheet, the master prompt and the review checklist. And if you want, an optional automation with Make that fills the sheet for you. The sheet and prompt are free in the description.",
+          "visual": "callout",
+          "text": "WHAT YOU'LL GET",
+          "callout": {
+            "title": "Sheet + prompt + checklist",
+            "body": "The sheet, the master prompt, the review checklist and an optional Make automation."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Why repurposing works",
+      "beats": [
+        {
+          "say": "Here's why this works. Most of your followers don't see every post. One post reaches some people, a carousel reaches others, an email reaches a different group again. Saying one good idea in six ways means more people actually see it.",
+          "visual": "nexo",
+          "text": "WHY IT WORKS",
+          "callout": {
+            "title": "Different people, different formats",
+            "body": "Most followers miss most posts. One idea in six formats reaches more of them."
+          }
+        },
+        {
+          "say": "And repeating a good idea isn't lazy. It's how people remember you. They need to hear something a few times before it sticks, and you'll get bored of it long before they do.",
+          "visual": "callout",
+          "text": "REPETITION BUILDS MEMORY",
+          "callout": {
+            "title": "REPETITION BUILDS MEMORY",
+            "body": "And repeating a good idea isn't lazy. It's how people remember you. They need to hear something a few times before it sticks, and you'll get bored of it long be"
+          }
+        },
+        {
+          "say": "There's a catch, though. Each format must be genuinely adapted, not the same text pasted everywhere. Platforms and people both notice copy-paste content, and it performs badly. Our prompt is built to avoid that.",
+          "visual": "nexo",
+          "text": "ADAPT, DON'T PASTE",
+          "callout": {
+            "title": "Genuinely different",
+            "body": "Each format must be adapted, not the same text copied everywhere."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Step 1: the idea bank",
+      "beats": [
+        {
+          "say": "Step one is an idea bank. This is just a list of ideas worth posting about. The best ideas come from real things: questions customers ask, mistakes you see, results you've had, and lessons from your work.",
+          "visual": "callout",
+          "text": "1: IDEA BANK",
+          "callout": {
+            "title": "Real sources only",
+            "body": "Customer questions, common mistakes, real results and lessons from your work."
+          }
+        },
+        {
+          "say": "Here are four places to find ideas every week. Your inbox: what did customers ask? Your work: what went wrong or right? Your industry news: what changed? And your comments: what are people confused about?",
+          "visual": "table",
+          "text": "WHERE IDEAS COME FROM",
+          "table": {
+            "columns": [
+              "Source",
+              "Ask yourself"
+            ],
+            "rows": [
+              [
+                "Inbox",
+                "What did customers ask?"
+              ],
+              [
+                "Your work",
+                "What went right or wrong?"
+              ],
+              [
+                "Industry news",
+                "What changed this week?"
+              ],
+              [
+                "Comments",
+                "What confuses people?"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Put them straight into the sheet. One row per idea, with the audience, the key point and a real example. The example is the most important column. It's what makes the content yours. This is a mock-up.",
+          "visual": "screen",
+          "text": "ADD TO THE SHEET",
+          "screen": {
+            "app": "Google Sheets (mock-up)",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Idea: Why quotes get ignored | Audience: small trades | Point: send within 24h | Example: our 3 lost jobs in March"
+              },
+              {
+                "do": "output",
+                "text": "Row 12 added. Status: Draft"
+              }
+            ]
+          }
+        },
+        {
+          "say": "No example, no post. A real example is the difference between content people trust and content they scroll past.",
+          "visual": "nexo",
+          "text": "NO EXAMPLE, NO POST",
+          "interrupt": true
+        }
+      ]
+    },
+    {
+      "title": "Step 2: the sheet",
+      "beats": [
+        {
+          "say": "Step two is the sheet that runs everything. It's just a Google Sheet, with one row per idea and columns for each format, plus two columns that keep you safe: Approved and Posted.",
+          "visual": "callout",
+          "text": "2: THE SHEET",
+          "callout": {
+            "title": "One row per idea",
+            "body": "One row per idea, a column per format, plus Approved and Posted."
+          }
+        },
+        {
+          "say": "Here are the columns. Idea, audience, key point and example. Then the six formats: a long post, short tips, a carousel outline, a story poll, an email and a recap. Then status, approved and posted.",
+          "visual": "table",
+          "text": "THE COLUMNS",
+          "table": {
+            "columns": [
+              "Group",
+              "Columns"
+            ],
+            "rows": [
+              [
+                "Input",
+                "Idea, Audience, Key point, Example"
+              ],
+              [
+                "Outputs",
+                "Post, Tips, Carousel, Poll, Email, Recap"
+              ],
+              [
+                "Control",
+                "Status, Approved?, Posted?"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "The Approved column is the most important one. Nothing gets posted until a human sets it to yes.",
+          "visual": "nexo",
+          "text": "APPROVED = HUMAN YES"
+        },
+        {
+          "say": "The full sheet layout is in the description and the pinned comment. Make a copy, and you're set up in five minutes.",
+          "visual": "callout",
+          "text": "COPY THE SHEET",
+          "callout": {
+            "title": "5-minute setup",
+            "body": "The full sheet layout is in the description and pinned comment."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Step 3: the master prompt",
+      "beats": [
+        {
+          "say": "Step three is the master prompt. You give it one idea, the audience, the key point and the real example. It gives you six formats back. The rules at the end are what keep the output honest and useful.",
+          "visual": "nexo",
+          "text": "3: MASTER PROMPT",
+          "callout": {
+            "title": "One input, six outputs",
+            "body": "Give it the idea, audience, point and example. Get six formats back."
+          }
+        },
+        {
+          "say": "Here it is in an AI assistant. You can use Gemini, ChatGPT or Claude, they all handle this well. Paste the prompt, fill the brackets, and run it. A mock-up screen.",
+          "visual": "screen",
+          "text": "THE PROMPT IN ACTION",
+          "screen": {
+            "app": "AI assistant (mock-up)",
+            "steps": [
+              {
+                "do": "type",
+                "text": "Here is one idea for small trades: why quotes get ignored. Key point: send within 24 hours. Real example: we lost 3 jobs in March by quoting late. Write: a 150-word post, 3 tips, a 6-slide carousel outline, a poll, a 100-word email, a Saturday recap. Use only the facts I gave you."
+              },
+              {
+                "do": "output",
+                "text": "POST: In March we lost three jobs. Not on price. On speed..."
+              }
+            ]
+          }
+        },
+        {
+          "say": "Look at the rules at the end of the prompt. Use only the facts I gave you. No made-up numbers. Plain words. And only three hashtags at the end. These rules stop the AI from inventing statistics or sounding like a robot.",
+          "visual": "table",
+          "text": "THE RULES",
+          "table": {
+            "columns": [
+              "Rule",
+              "Why"
+            ],
+            "rows": [
+              [
+                "Only my facts",
+                "No invented claims"
+              ],
+              [
+                "No made-up numbers",
+                "Stay honest"
+              ],
+              [
+                "Plain words",
+                "Sound human"
+              ],
+              [
+                "3 hashtags max",
+                "Stay clean"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "That only my facts rule matters a lot. Made-up statistics in a business post can damage trust in seconds.",
+          "visual": "nexo",
+          "text": "ONLY YOUR FACTS",
+          "interrupt": true
+        }
+      ]
+    },
+    {
+      "title": "What the six formats look like",
+      "beats": [
+        {
+          "say": "Here's what comes out for one idea. A long post for LinkedIn or Facebook. Three short tips for quick posts. A six-slide carousel outline. A poll for Stories. A short email for your list. And a Saturday recap that links back to the week.",
+          "visual": "table",
+          "text": "THE 6 FORMATS",
+          "table": {
+            "columns": [
+              "Format",
+              "Where",
+              "Day"
+            ],
+            "rows": [
+              [
+                "Long post",
+                "LinkedIn / Facebook",
+                "Mon"
+              ],
+              [
+                "3 short tips",
+                "X, Threads, Shorts captions",
+                "Tue"
+              ],
+              [
+                "Carousel outline",
+                "Instagram / LinkedIn",
+                "Wed"
+              ],
+              [
+                "Story poll",
+                "Instagram / Facebook",
+                "Thu"
+              ],
+              [
+                "Email",
+                "Your list",
+                "Fri"
+              ],
+              [
+                "Recap",
+                "Any platform",
+                "Sat"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Here's a sample of the carousel outline. Slide one is the hook, slides two to five are the steps, and slide six is the takeaway. You'd design it in Canva or any tool you like. Mock-up.",
+          "visual": "screen",
+          "text": "CAROUSEL SAMPLE",
+          "screen": {
+            "app": "AI assistant (mock-up)",
+            "steps": [
+              {
+                "do": "output",
+                "text": "Slide 1: We lost 3 jobs in March. Not on price. | Slide 2: Customers pick the first good quote | Slide 3: Send within 24 hours | Slide 6: Speed is a feature."
+              }
+            ]
+          }
+        },
+        {
+          "say": "Six formats, but one consistent message. That's what makes people remember it, and it's why the same idea can carry a whole week without feeling repetitive.",
+          "visual": "nexo",
+          "text": "ONE MESSAGE, SIX WAYS"
+        }
+      ]
+    },
+    {
+      "title": "A worked example",
+      "beats": [
+        {
+          "say": "Let's run one full example, so you can see the whole week. Imagine a small bakery. The idea: why we stopped selling sourdough on Mondays. The real example: Monday loaves were left over half the time, so they moved baking to Tuesday and waste dropped.",
+          "visual": "callout",
+          "text": "THE BAKERY EXAMPLE",
+          "callout": {
+            "title": "One real story",
+            "body": "Why we stopped selling sourdough on Mondays: leftovers half the time, so baking moved to Tuesday."
+          }
+        },
+        {
+          "say": "The owner fills in one row, runs the master prompt, and gets the week back. Here's the start of the long post it drafts. Notice it only uses the facts given, with no invented percentages. Mock-up.",
+          "visual": "screen",
+          "text": "THE DRAFT",
+          "screen": {
+            "app": "AI assistant (mock-up)",
+            "steps": [
+              {
+                "do": "output",
+                "text": "POST: We used to bake sourdough every Monday. Half the time, loaves were left at closing. So we tried something simple: bake on Tuesday instead..."
+              }
+            ]
+          }
+        },
+        {
+          "say": "And here's how that one story spreads across the week. Monday, the full story. Tuesday, a tip on reducing waste. Wednesday, a carousel on how the bake schedule works. Thursday, a poll: which day do you buy bread? Friday, an email with a Tuesday offer. Saturday, a recap.",
+          "visual": "table",
+          "text": "ONE STORY, ONE WEEK",
+          "table": {
+            "columns": [
+              "Day",
+              "Post"
+            ],
+            "rows": [
+              [
+                "Mon",
+                "The story"
+              ],
+              [
+                "Tue",
+                "Waste tip"
+              ],
+              [
+                "Wed",
+                "Bake schedule carousel"
+              ],
+              [
+                "Thu",
+                "Poll: which day?"
+              ],
+              [
+                "Fri",
+                "Email + Tuesday offer"
+              ],
+              [
+                "Sat",
+                "Recap"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Notice the Thursday poll. It's not just content, it's research. The answers tell the bakery when to bake.",
+          "visual": "nexo",
+          "text": "CONTENT IS RESEARCH"
+        }
+      ]
+    },
+    {
+      "title": "Step 4: the review",
+      "beats": [
+        {
+          "say": "Step four is the step you never skip: the review. Before anything goes out, you read every piece. It takes about ten minutes per idea, and it's what keeps your content accurate, on-brand and genuinely yours.",
+          "visual": "callout",
+          "text": "4: REVIEW",
+          "callout": {
+            "title": "Ten minutes, every time",
+            "body": "Read every piece before it goes out. About ten minutes per idea."
+          }
+        },
+        {
+          "say": "Here's the five-point review checklist. Is every fact true? Does it sound like me? Is anything promised that I can't deliver? Is each format actually different? And would I be happy if a customer read it? If any answer is no, edit it.",
+          "visual": "table",
+          "text": "REVIEW CHECKLIST",
+          "table": {
+            "columns": [
+              "Check",
+              "If no"
+            ],
+            "rows": [
+              [
+                "Every fact true?",
+                "Fix or delete"
+              ],
+              [
+                "Sounds like me?",
+                "Rewrite in my words"
+              ],
+              [
+                "Any false promise?",
+                "Remove it"
+              ],
+              [
+                "Formats different?",
+                "Adapt more"
+              ],
+              [
+                "Happy if a customer reads it?",
+                "Edit"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Add one personal sentence to each long post. One real detail from your week. It turns AI-drafted into clearly yours.",
+          "visual": "nexo",
+          "text": "ADD ONE REAL DETAIL",
+          "interrupt": true
+        },
+        {
+          "say": "Once a row passes the checklist, set Approved to yes. That's your green light, and it's the only thing that lets a post move forward.",
+          "visual": "callout",
+          "text": "SET APPROVED",
+          "callout": {
+            "title": "Your green light",
+            "body": "Only after the checklist passes does a row get Approved = Yes."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Step 5: schedule the week",
+      "beats": [
+        {
+          "say": "Step five, schedule the week. You can post by hand each day, or use the scheduling built into the platforms, like Meta Business Suite for Facebook and Instagram, or LinkedIn's own scheduler. Then mark each one as posted in the sheet.",
+          "visual": "nexo",
+          "text": "5: SCHEDULE",
+          "callout": {
+            "title": "Native schedulers work",
+            "body": "Post by hand or use built-in schedulers, then mark Posted in the sheet."
+          }
+        },
+        {
+          "say": "Here's a sample week. Monday: the long post. Tuesday: tip one. Wednesday: the carousel. Thursday: the story poll. Friday: the email and tip two. Saturday: the recap. Sunday: rest, and pick next week's idea.",
+          "visual": "table",
+          "text": "SAMPLE WEEK",
+          "table": {
+            "columns": [
+              "Day",
+              "Post"
+            ],
+            "rows": [
+              [
+                "Mon",
+                "Long post"
+              ],
+              [
+                "Tue",
+                "Tip 1"
+              ],
+              [
+                "Wed",
+                "Carousel"
+              ],
+              [
+                "Thu",
+                "Story poll"
+              ],
+              [
+                "Fri",
+                "Email + tip 2"
+              ],
+              [
+                "Sat",
+                "Recap"
+              ],
+              [
+                "Sun",
+                "Pick next idea"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "Sunday is for choosing the next idea, not for writing. Ten minutes, one row, done.",
+          "visual": "nexo",
+          "text": "SUNDAY: PICK THE IDEA"
+        },
+        {
+          "say": "One more scheduling tip. Post at the times your own audience is active. Both Meta and LinkedIn show you basic audience activity in their insights. Use those, not generic best time to post lists.",
+          "visual": "callout",
+          "text": "YOUR BEST TIMES",
+          "callout": {
+            "title": "Check your insights",
+            "body": "Post when your own audience is active. Use your platform insights, not generic lists."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Optional: automate with Make",
+      "beats": [
+        {
+          "say": "Now the optional part: automation. If you'd rather not copy and paste the prompt each week, you can use Make to fill the sheet for you. When you set a row's status to Ready, Make sends it to an AI module and writes the six formats back into the row.",
+          "visual": "nexo",
+          "text": "OPTIONAL: MAKE",
+          "callout": {
+            "title": "The sheet fills itself",
+            "body": "Set a row to Ready, and Make writes the six formats back into it."
+          }
+        },
+        {
+          "say": "Here's the scenario. Google Sheets watches for new or updated rows. A filter only lets through rows with status Ready. An AI module runs the master prompt. Then Google Sheets updates the row with the outputs. You still review and approve.",
+          "visual": "diagram",
+          "text": "THE SCENARIO",
+          "diagram": {
+            "nodes": [
+              "Watch rows",
+              "Filter: Ready",
+              "AI: master prompt",
+              "Update row",
+              "You approve"
+            ],
+            "caption": "Make scenario"
+          }
+        },
+        {
+          "say": "In Make, you'd create a new scenario, add the Google Sheets module to watch rows, add a filter, then an AI module, then a Google Sheets update row module. This is a simplified mock-up of the builder.",
+          "visual": "screen",
+          "text": "BUILD IT IN MAKE",
+          "screen": {
+            "app": "Make (mock-up)",
+            "steps": [
+              {
+                "do": "click",
+                "target": "Create a new scenario"
+              },
+              {
+                "do": "click",
+                "target": "Google Sheets: Watch Rows"
+              },
+              {
+                "do": "click",
+                "target": "Filter: Status = Ready"
+              },
+              {
+                "do": "click",
+                "target": "AI module: master prompt"
+              },
+              {
+                "do": "click",
+                "target": "Google Sheets: Update a Row"
+              }
+            ]
+          }
+        },
+        {
+          "say": "Notice what's not in the scenario: posting. The automation drafts. You decide what goes live. That's deliberate.",
+          "visual": "nexo",
+          "text": "IT DRAFTS, YOU POST",
+          "interrupt": true
+        }
+      ]
+    },
+    {
+      "title": "Make setup tips",
+      "beats": [
+        {
+          "say": "A few setup tips. Start with Make's free plan to test it on two or three rows. Check the operation counts after a week, so you know what it costs at your volume. And keep the scenario off when you're not using it.",
+          "visual": "callout",
+          "text": "SETUP TIPS",
+          "callout": {
+            "title": "Test small first",
+            "body": "Test on the free plan with a few rows, check operation counts, switch it off when idle."
+          }
+        },
+        {
+          "say": "Full disclosure: the Make link in the description is an affiliate link, which means I may earn a small commission at no extra cost to you. You don't need Make for this system at all. The manual version works perfectly well.",
+          "visual": "nexo",
+          "text": "AFFILIATE DISCLOSURE",
+          "callout": {
+            "title": "Make link is affiliate",
+            "body": "The Make link is an affiliate link. The manual version of this system works fine without it."
+          }
+        },
+        {
+          "say": "Start manual for two weeks. Automate only once you know the system works for you, and you know exactly which prompt gives you the best drafts.",
+          "visual": "callout",
+          "text": "MANUAL FIRST",
+          "callout": {
+            "title": "MANUAL FIRST",
+            "body": "Start manual for two weeks. Automate only once you know the system works for you, and you know exactly which prompt gives you the best drafts."
+          }
+        }
+      ]
+    },
+    {
+      "title": "The honest time maths",
+      "beats": [
+        {
+          "say": "Let's do the honest time maths, using example numbers, not a promise. Say writing seven posts from scratch takes you about thirty minutes each. That's around three and a half hours a week.",
+          "visual": "nexo",
+          "text": "TIME MATHS: BEFORE",
+          "callout": {
+            "title": "Example: 7 × 30 min",
+            "body": "Seven posts from scratch at about 30 minutes each is roughly 3.5 hours a week."
+          }
+        },
+        {
+          "say": "With the system, it might look like this. Ten minutes choosing and writing the idea. Two minutes running the prompt. Ten to twenty minutes reviewing and adding your details. Ten minutes scheduling. Around forty-five minutes total. Your numbers will differ, so time yourself for two weeks.",
+          "visual": "table",
+          "text": "TIME MATHS: AFTER",
+          "table": {
+            "columns": [
+              "Step",
+              "Example time"
+            ],
+            "rows": [
+              [
+                "Idea + example",
+                "10 min"
+              ],
+              [
+                "Run prompt",
+                "2 min"
+              ],
+              [
+                "Review + details",
+                "10-20 min"
+              ],
+              [
+                "Schedule",
+                "10 min"
+              ],
+              [
+                "Total",
+                "About 45 min"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "In this example, that's roughly two and a half hours saved every week. Over a month, that's about ten hours. But measure your own numbers. The point is the system, not my estimate.",
+          "visual": "callout",
+          "text": "THE SAVING",
+          "callout": {
+            "title": "Example only",
+            "body": "Roughly 2.5 hours a week in this example. Measure your own before and after."
+          }
+        },
+        {
+          "say": "And consistency matters as much as time. A week of posts every week, without the daily panic.",
+          "visual": "nexo",
+          "text": "CONSISTENCY, NO PANIC"
+        },
+        {
+          "say": "Track it simply: write the minutes you spend in a column of the sheet for two weeks before and two weeks after. Then you'll know your real saving, not mine.",
+          "visual": "callout",
+          "text": "TRACK YOUR MINUTES",
+          "callout": {
+            "title": "Your real numbers",
+            "body": "Log your minutes for two weeks before and after to see your real saving."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Mistakes to avoid",
+      "beats": [
+        {
+          "say": "Here are five mistakes to avoid. Posting the same text on every platform. Skipping the review. Letting AI invent results or statistics. Using generic ideas with no real example. And automating posting before the system is proven.",
+          "visual": "table",
+          "text": "5 MISTAKES",
+          "table": {
+            "columns": [
+              "Mistake",
+              "Fix"
+            ],
+            "rows": [
+              [
+                "Same text everywhere",
+                "Adapt each format"
+              ],
+              [
+                "Skipping review",
+                "Checklist every time"
+              ],
+              [
+                "Invented results",
+                "Only my facts rule"
+              ],
+              [
+                "Generic ideas",
+                "Real example required"
+              ],
+              [
+                "Auto-posting too early",
+                "Manual first"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "The generic idea is the silent killer. Five tips for productivity has been posted a million times. Why our quotes were losing jobs, with the real numbers, has never been posted before. Specific beats generic every time.",
+          "visual": "callout",
+          "text": "SPECIFIC BEATS GENERIC",
+          "callout": {
+            "title": "Your story wins",
+            "body": "Generic tips have been posted a million times. Your specific example hasn't."
+          }
+        },
+        {
+          "say": "If an AI could write the idea without you, it's not a good enough idea. Your experience is the ingredient.",
+          "visual": "nexo",
+          "text": "YOU ARE THE INGREDIENT",
+          "interrupt": true
+        }
+      ]
+    },
+    {
+      "title": "Measure and improve",
+      "beats": [
+        {
+          "say": "Once a month, look at what worked. Which format got the most comments? Which idea got shared? Add a column to the sheet for results, and you'll quickly see patterns.",
+          "visual": "callout",
+          "text": "MEASURE MONTHLY",
+          "callout": {
+            "title": "Add a results column",
+            "body": "Track comments and shares per format, then do more of what works."
+          }
+        },
+        {
+          "say": "Here's how to use the results. If carousels win, make two a week. If emails get replies, make them longer. If polls flop, swap them for questions. The system stays the same, but the mix keeps getting better.",
+          "visual": "table",
+          "text": "IMPROVE THE MIX",
+          "table": {
+            "columns": [
+              "If",
+              "Then"
+            ],
+            "rows": [
+              [
+                "Carousels win",
+                "Two a week"
+              ],
+              [
+                "Emails get replies",
+                "Go deeper"
+              ],
+              [
+                "Polls flop",
+                "Try questions"
+              ],
+              [
+                "One idea explodes",
+                "Make a part two"
+              ]
+            ]
+          }
+        },
+        {
+          "say": "When one idea really takes off, that's your next idea: a part two. Your audience just told you what they want.",
+          "visual": "nexo",
+          "text": "PART TWO IT"
+        },
+        {
+          "say": "And keep a simple swipe file in the sheet: your ten best-performing posts. When you run the master prompt, paste one in as an example of your voice. The drafts get closer to how you actually write, week after week.",
+          "visual": "callout",
+          "text": "YOUR SWIPE FILE",
+          "callout": {
+            "title": "Teach it your voice",
+            "body": "Keep your 10 best posts in the sheet and paste one into the prompt as a voice example."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Your questions, then the recap",
+      "beats": [
+        {
+          "say": "Quick questions about the content system. First: will platforms punish AI-written posts? What platforms dislike is spammy, repetitive or misleading content. Posts you review, adapt and fill with your real examples are just good content.",
+          "visual": "nexo",
+          "text": "WILL I BE PUNISHED?",
+          "callout": {
+            "title": "Not for real, reviewed posts",
+            "body": "Platforms dislike spammy, repetitive content. Reviewed posts with real examples are fine."
+          }
+        },
+        {
+          "say": "Second: should I tell people I use AI? Being open is a good habit, and some platforms have their own rules on labelling AI content. Check each platform's current policy, especially for images and video.",
+          "visual": "callout",
+          "text": "BE OPEN ABOUT AI",
+          "callout": {
+            "title": "BE OPEN ABOUT AI",
+            "body": "Second: should I tell people I use AI? Being open is a good habit, and some platforms have their own rules on labelling AI content. Check each platform's curren"
+          }
+        },
+        {
+          "say": "Third: how many ideas do I need? One a week is enough to start. If you have more, keep them in the idea bank. A full bank means you'll never panic on a Sunday.",
+          "visual": "nexo",
+          "text": "HOW MANY IDEAS?",
+          "callout": {
+            "title": "One a week",
+            "body": "One idea a week is enough. Keep extras in the idea bank."
+          }
+        },
+        {
+          "say": "Fourth: which AI is best for this? Any good assistant works with the master prompt. Pick the one you like writing with, and stick with it so your drafts stay consistent.",
+          "visual": "callout",
+          "text": "PICK ONE, STICK WITH IT",
+          "callout": {
+            "title": "PICK ONE, STICK WITH IT",
+            "body": "Fourth: which AI is best for this? Any good assistant works with the master prompt. Pick the one you like writing with, and stick with it so your drafts stay co"
+          }
+        },
+        {
+          "say": "And a final tip: batch your reviews. Review the whole week's posts in one sitting, with a coffee, instead of a little every day. It's faster, and the posts sound more consistent. Then spend the rest of the week replying to comments instead of writing posts. Conversations with real people grow an account far faster than one extra post ever will.",
+          "visual": "nexo",
+          "text": "BATCH YOUR REVIEWS",
+          "callout": {
+            "title": "One sitting",
+            "body": "Review the whole week in one sitting. Faster and more consistent."
+          }
+        },
+        {
+          "say": "Let's recap. Find one real idea with an example. Put it in the sheet. Run the master prompt. Review with the checklist. Schedule the week. Measure once a month. And automate with Make only when it's proven.",
+          "visual": "diagram",
+          "text": "THE RECAP",
+          "diagram": {
+            "nodes": [
+              "Real idea",
+              "Sheet",
+              "Prompt",
+              "Review",
+              "Schedule",
+              "Measure"
+            ],
+            "caption": "One idea, a week of posts"
+          }
+        },
+        {
+          "say": "The full sheet layout, master prompt and review checklist are free in the description and the pinned comment. Copy them and run your first idea this Sunday.",
+          "visual": "callout",
+          "text": "FREE SHEET BELOW",
+          "callout": {
+            "title": "Sheet + prompt + checklist",
+            "body": "Free in the description and pinned comment."
+          }
+        },
+        {
+          "say": "If you want to automate other parts of your business next, we have tutorials on email replies and meeting notes on our channel too.",
+          "visual": "nexo",
+          "text": "MORE AUTOMATIONS",
+          "callout": {
+            "title": "On our channel",
+            "body": "Email replies, meeting notes and more automation tutorials on our channel."
+          }
+        },
+        {
+          "say": "One idea, one prompt, one review. Do it this Sunday, and next week you won't face a single blank page.",
+          "visual": "callout",
+          "text": "NO MORE BLANK PAGES",
+          "callout": {
+            "title": "NO MORE BLANK PAGES",
+            "body": "One idea, one prompt, one review. Do it this Sunday, and next week you won't face a single blank page."
+          }
+        }
+      ]
+    }
+  ],
+  "trailer": {
+    "title": "One idea, a week of posts",
+    "featured_tool": "Make",
+    "asset": {
+      "kind": "prompt",
+      "title": "One idea to a week of posts",
+      "text": "\"Here is one idea for (audience): (idea). Key point: (point). Real example: (example). Write: a 150-word post, 3 short tips, a 6-slide carousel outline, a story poll, a 100-word email and a Saturday recap. Use only the facts I gave you, no made-up numbers.\""
+    },
+    "beats": [
+      {
+        "say": "One idea on Monday becomes a full week of posts.",
+        "visual": "closeup",
+        "text": "1 IDEA = 7 DAYS",
+        "sfx": "bass"
+      },
+      {
+        "say": "Most people write every single post from scratch. That's the slow way.",
+        "visual": "wide",
+        "text": "STOP STARTING FROM ZERO",
+        "sfx": "whoosh"
+      },
+      {
+        "say": "Write one idea, with a real example from your own work.",
+        "visual": "point",
+        "text": "1: ONE REAL IDEA",
+        "sfx": "pop",
+        "tag": "1",
+        "headline": "One idea"
+      },
+      {
+        "say": "Then one prompt turns it into six formats.",
+        "visual": "demo",
+        "text": "2: ONE PROMPT",
+        "sfx": "click",
+        "demo": {
+          "app": "AI assistant",
+          "typed": "One idea, six formats: post, tips, carousel, poll, email, recap.",
+          "reply": "Post (150 words), 3 tips, 6 slides, 1 poll, email, Saturday recap: ready to review."
+        }
+      },
+      {
+        "say": "You review every post, add one real detail, then schedule the week.",
+        "visual": "point",
+        "text": "3: YOU APPROVE",
+        "sfx": "pop",
+        "tag": "3",
+        "headline": "You approve"
+      },
+      {
+        "say": "Seven blank pages, or one idea reused well?",
+        "visual": "compare",
+        "text": "THE DIFFERENCE",
+        "sfx": "whoosh",
+        "compare": {
+          "left_label": "SLOW",
+          "left": "7 posts from scratch",
+          "right_label": "SYSTEM",
+          "right": "1 idea, 6 formats"
+        }
+      },
+      {
+        "say": "The full content system is on our channel now.",
+        "visual": "wide",
+        "text": "FULL SYSTEM ON CHANNEL",
+        "sfx": "ding"
+      }
+    ],
+    "comment_keyword": "POSTS",
+    "comment_question": "How many hours a week do you spend writing posts?",
+    "description": "Turn one idea into a week of posts with one AI prompt and a simple sheet. Prompt below; full content system on our channel.",
+    "tags": [
+      "AI content system",
+      "content repurposing",
+      "AI for social media",
+      "content calendar",
+      "Make automation"
+    ]
+  },
+  "words": 2051
+}

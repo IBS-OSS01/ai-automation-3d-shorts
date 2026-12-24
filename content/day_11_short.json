@@ -1,0 +1,90 @@
+{
+  "title": "What n8n actually does, in 30 seconds",
+  "featured_tool": "n8n",
+  "asset": {
+    "kind": "workflow",
+    "title": "n8n starter checklist",
+    "text": "Your first n8n workflow, in 5 steps:\n1) Pick a trigger: what starts it? (a form, a new email, a schedule)\n2) Add one action: what should happen? (send email, add a row, post a message)\n3) Optional: add an AI step in the middle (summarise, sort, draft)\n4) Test it with real sample data\n5) Turn it on, and check the run history after day one\nIdea to start: new form entry > AI summary > email to me."
+  },
+  "beats": [
+    {
+      "say": "This tool connects your apps without writing code.",
+      "visual": "closeup",
+      "text": "APPS, CONNECTED",
+      "sfx": "bass"
+    },
+    {
+      "say": "It's called n8n. Think: when this happens, do that.",
+      "visual": "wide",
+      "text": "WHEN THIS, DO THAT",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "A trigger starts it. Like a new form entry.",
+      "visual": "point",
+      "text": "1: THE TRIGGER",
+      "sfx": "pop",
+      "tag": "1",
+      "headline": "Trigger"
+    },
+    {
+      "say": "Then actions run: send an email, add a sheet row.",
+      "visual": "overlay",
+      "text": "2: THE ACTIONS",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Add an AI step in the middle to summarise or sort.",
+      "visual": "point",
+      "text": "3: ADD AN AI STEP",
+      "sfx": "pop",
+      "tag": "3",
+      "headline": "AI step"
+    },
+    {
+      "say": "Here's a starter idea you can build in an evening.",
+      "visual": "demo",
+      "text": "STARTER IDEA",
+      "sfx": "click",
+      "demo": {
+        "app": "n8n",
+        "typed": "Trigger: new form entry > AI: summarise in 2 lines > Gmail: send to me",
+        "reply": "New lead: Maria, bakery owner, wants a quote for 200 cupcakes by Friday."
+      }
+    },
+    {
+      "say": "You can use n8n's cloud, or host it yourself.",
+      "visual": "compare",
+      "text": "CLOUD vs SELF-HOSTED",
+      "sfx": "whoosh",
+      "compare": {
+        "left_label": "CLOUD",
+        "left": "n8n Cloud: no setup",
+        "right_label": "SELF-HOST",
+        "right": "Self-hosted: your own server"
+      }
+    },
+    {
+      "say": "Start tiny: one trigger, one action. Then grow it.",
+      "visual": "wide",
+      "text": "START TINY",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Tomorrow, I build this whole workflow with you.",
+      "visual": "closeup",
+      "text": "FULL BUILD TOMORROW",
+      "sfx": "ding"
+    }
+  ],
+  "comment_keyword": "FLOW",
+  "comment_question": "What's one boring task you'd hand to an automation?",
+  "description": "n8n explained in 30 seconds: triggers, actions and an AI step in the middle. Starter checklist below; the full build is tomorrow on our channel.",
+  "tags": [
+    "n8n",
+    "n8n tutorial",
+    "what is n8n",
+    "no code automation",
+    "AI automation for beginners"
+  ]
+}

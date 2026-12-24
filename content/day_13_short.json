@@ -1,0 +1,79 @@
+{
+  "title": "Zapier, Make or n8n? Pick in 30 seconds",
+  "featured_tool": "Make",
+  "asset": {
+    "kind": "workflow",
+    "title": "Automation tool chooser",
+    "text": "Answer 4 questions:\n1) Do you want the most ready-made app connections and the simplest setup? Look at Zapier.\n2) Do you want a visual canvas with branches and more control per step? Look at Make.\n3) Do you want to self-host or keep data on your own server? Look at n8n.\n4) Budget: each counts usage differently (tasks, operations or credits, executions). Price your real monthly volume on each official pricing page before choosing."
+  },
+  "beats": [
+    {
+      "say": "Picking the wrong automation tool costs you months.",
+      "visual": "closeup",
+      "text": "WRONG TOOL = WASTED MONTHS",
+      "sfx": "bass"
+    },
+    {
+      "say": "Zapier, Make and n8n all connect your apps. They differ.",
+      "visual": "wide",
+      "text": "SAME JOB, DIFFERENT TOOLS",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Want the simplest setup and lots of ready apps? Zapier.",
+      "visual": "point",
+      "text": "1: SIMPLEST: ZAPIER",
+      "sfx": "pop",
+      "tag": "1",
+      "headline": "Simplest"
+    },
+    {
+      "say": "Want a visual canvas with branches and control? Make.",
+      "visual": "overlay",
+      "text": "2: VISUAL: MAKE",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Want to self-host on your own server? n8n.",
+      "visual": "point",
+      "text": "3: SELF-HOST: n8n",
+      "sfx": "pop",
+      "tag": "3",
+      "headline": "Self-host"
+    },
+    {
+      "say": "And they count usage differently, so price your real volume.",
+      "visual": "compare",
+      "text": "TASKS vs OPERATIONS",
+      "sfx": "whoosh",
+      "compare": {
+        "left_label": "ZAPIER",
+        "left": "Zapier counts tasks",
+        "right_label": "MAKE / n8n",
+        "right": "Make counts operations or credits; n8n counts executions"
+      }
+    },
+    {
+      "say": "Check each official pricing page with your real monthly numbers.",
+      "visual": "wide",
+      "text": "PRICE YOUR REAL VOLUME",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Tomorrow, the full side-by-side comparison on our channel.",
+      "visual": "closeup",
+      "text": "FULL COMPARISON TOMORROW",
+      "sfx": "ding"
+    }
+  ],
+  "comment_keyword": "PICK",
+  "comment_question": "Which one are you using right now?",
+  "description": "Zapier, Make or n8n? A 30-second way to choose, based on each tool's documented strengths. Chooser below; full comparison tomorrow on our channel.",
+  "tags": [
+    "Zapier vs Make",
+    "Make vs n8n",
+    "best automation tool",
+    "no code automation",
+    "Zapier alternative"
+  ]
+}

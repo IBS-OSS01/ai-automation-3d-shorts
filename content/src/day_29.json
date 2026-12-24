@@ -1,0 +1,96 @@
+{
+ "day": 29,
+ "date": "2027-01-21",
+ "weekday": "Thu",
+ "short": {
+  "title": "Plan a week of posts with one prompt",
+  "featured_tool": "ChatGPT",
+  "asset": {
+   "kind": "prompt",
+   "title": "Weekly content prompt",
+   "text": "My business: (what you do, for whom). This week's theme: (theme or offer).\nPlan 7 days of posts. For each day: the platform, the post type (tip, story, behind the scenes, question, offer), a hook line, the full post text under 80 words, and one image idea.\nMix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: (3 words)."
+  },
+  "beats": [
+   {
+    "say": "Seven days of posts. One prompt. Five minutes.",
+    "visual": "closeup",
+    "text": "A WEEK OF POSTS",
+    "sfx": "bass"
+   },
+   {
+    "say": "Most small businesses post when they remember. Then stop.",
+    "visual": "wide",
+    "text": "POSTING WHEN YOU REMEMBER?",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Give it your business and one theme for the week.",
+    "visual": "demo",
+    "text": "BUSINESS + THEME",
+    "sfx": "click",
+    "demo": {
+     "app": "ChatGPT",
+     "typed": "My business: dog grooming in Leeds. Theme: winter paw care. Plan 7 days of posts, 4 helpful, 2 personal, 1 offer.",
+     "reply": "MON (tip): 3 signs your dog's paws need winter care... SAT (offer): paw balm treatment, this week only."
+    }
+   },
+   {
+    "say": "Each day gets a hook, the post and an image idea.",
+    "visual": "point",
+    "text": "1: HOOK + POST + IMAGE",
+    "sfx": "pop",
+    "tag": "1",
+    "headline": "Ready to post"
+   },
+   {
+    "say": "Four helpful, two personal, one offer. Not salesy.",
+    "visual": "overlay",
+    "text": "2: THE 4-2-1 MIX",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Only facts you give it. No made-up claims.",
+    "visual": "point",
+    "text": "3: ONLY YOUR FACTS",
+    "sfx": "pop",
+    "tag": "3",
+    "headline": "Your facts"
+   },
+   {
+    "say": "Here's what consistent looks like.",
+    "visual": "compare",
+    "text": "RANDOM vs PLANNED",
+    "sfx": "whoosh",
+    "compare": {
+     "left_label": "RANDOM",
+     "left": "Posted twice in December",
+     "right_label": "PLANNED",
+     "right": "Posted every day this week"
+    }
+   },
+   {
+    "say": "Batch it Sunday night. Schedule it. Relax.",
+    "visual": "wide",
+    "text": "BATCH ON SUNDAY",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Tomorrow: turn this into a full content system.",
+    "visual": "closeup",
+    "text": "FULL SYSTEM TOMORROW",
+    "sfx": "ding"
+   }
+  ],
+  "comment_keyword": "WEEK",
+  "comment_question": "Which day of the week do you find hardest to post?",
+  "description": "Plan seven days of social posts with one prompt: hooks, full text and image ideas with a 4-2-1 mix. Copy it below; the full content system is tomorrow on our channel.",
+  "tags": [
+   "social media plan",
+   "content calendar AI",
+   "ChatGPT social media",
+   "small business marketing",
+   "AI content ideas"
+  ]
+ },
+ "fb_hook": "No time for social media? Plan your whole week of posts in five minutes."
+}

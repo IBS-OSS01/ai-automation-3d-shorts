@@ -1,0 +1,588 @@
+{
+ "long": [
+  {
+   "chapter": "What you'll build today",
+   "start_sec": 0.0,
+   "end_sec": 5.6,
+   "visual_type": "nexo",
+   "on_screen_text": "LEADS ON AUTOPILOT",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "What you'll build today",
+   "start_sec": 5.6,
+   "end_sec": 19.3,
+   "visual_type": "screen",
+   "on_screen_text": "THE FINISHED EMAIL",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What you'll build today",
+   "start_sec": 19.3,
+   "end_sec": 33.6,
+   "visual_type": "diagram",
+   "on_screen_text": "3 STEPS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What you'll build today",
+   "start_sec": 33.6,
+   "end_sec": 46.4,
+   "visual_type": "callout",
+   "on_screen_text": "BEGINNER FRIENDLY",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What n8n is, in plain words",
+   "start_sec": 46.4,
+   "end_sec": 60.7,
+   "visual_type": "nexo",
+   "on_screen_text": "WHAT IS n8n?",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "What n8n is, in plain words",
+   "start_sec": 60.7,
+   "end_sec": 73.4,
+   "visual_type": "table",
+   "on_screen_text": "TRIGGERS AND ACTIONS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What n8n is, in plain words",
+   "start_sec": 73.4,
+   "end_sec": 88.1,
+   "visual_type": "callout",
+   "on_screen_text": "CLOUD OR SELF-HOSTED",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What n8n is, in plain words",
+   "start_sec": 88.1,
+   "end_sec": 102.1,
+   "visual_type": "screen",
+   "on_screen_text": "WHAT IT LOOKS LIKE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What n8n is, in plain words",
+   "start_sec": 102.1,
+   "end_sec": 108.4,
+   "visual_type": "nexo",
+   "on_screen_text": "NO BAD HABITS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Before you start",
+   "start_sec": 108.4,
+   "end_sec": 122.4,
+   "visual_type": "table",
+   "on_screen_text": "WHAT YOU NEED",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Before you start",
+   "start_sec": 122.4,
+   "end_sec": 138.0,
+   "visual_type": "callout",
+   "on_screen_text": "ABOUT API KEYS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Before you start",
+   "start_sec": 138.0,
+   "end_sec": 151.7,
+   "visual_type": "nexo",
+   "on_screen_text": "CHECK WHAT'S BUILT IN",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Before you start",
+   "start_sec": 151.7,
+   "end_sec": 158.9,
+   "visual_type": "callout",
+   "on_screen_text": "KEYS STAY SECRET",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Step 1: create the workflow",
+   "start_sec": 158.9,
+   "end_sec": 172.6,
+   "visual_type": "screen",
+   "on_screen_text": "1: NEW WORKFLOW",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 1: create the workflow",
+   "start_sec": 172.6,
+   "end_sec": 186.0,
+   "visual_type": "callout",
+   "on_screen_text": "READING THE CANVAS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 1: create the workflow",
+   "start_sec": 186.0,
+   "end_sec": 192.6,
+   "visual_type": "nexo",
+   "on_screen_text": "ONE STEP AT A TIME",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: the form trigger",
+   "start_sec": 192.6,
+   "end_sec": 205.6,
+   "visual_type": "screen",
+   "on_screen_text": "2: FORM TRIGGER",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 2: the form trigger",
+   "start_sec": 205.6,
+   "end_sec": 218.3,
+   "visual_type": "callout",
+   "on_screen_text": "ADD THE FIELDS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: the form trigger",
+   "start_sec": 218.3,
+   "end_sec": 232.7,
+   "visual_type": "table",
+   "on_screen_text": "TWO LINKS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: the form trigger",
+   "start_sec": 232.7,
+   "end_sec": 243.8,
+   "visual_type": "callout",
+   "on_screen_text": "TEST THE FORM",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 3: connect your AI",
+   "start_sec": 243.8,
+   "end_sec": 259.8,
+   "visual_type": "screen",
+   "on_screen_text": "3: ADD AN AI STEP",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 3: connect your AI",
+   "start_sec": 259.8,
+   "end_sec": 271.8,
+   "visual_type": "callout",
+   "on_screen_text": "ADD CREDENTIALS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 3: connect your AI",
+   "start_sec": 271.8,
+   "end_sec": 283.6,
+   "visual_type": "nexo",
+   "on_screen_text": "IF IT FAILS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 4: write the AI prompt",
+   "start_sec": 283.6,
+   "end_sec": 297.3,
+   "visual_type": "screen",
+   "on_screen_text": "4: THE PROMPT",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 4: write the AI prompt",
+   "start_sec": 297.3,
+   "end_sec": 311.3,
+   "visual_type": "table",
+   "on_screen_text": "WHY EACH LINE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 4: write the AI prompt",
+   "start_sec": 311.3,
+   "end_sec": 325.6,
+   "visual_type": "screen",
+   "on_screen_text": "TEST THE AI STEP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 4: write the AI prompt",
+   "start_sec": 325.6,
+   "end_sec": 333.2,
+   "visual_type": "nexo",
+   "on_screen_text": "DEFINE URGENT",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Step 5: send it with Gmail",
+   "start_sec": 333.2,
+   "end_sec": 343.6,
+   "visual_type": "screen",
+   "on_screen_text": "5: GMAIL",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 5: send it with Gmail",
+   "start_sec": 343.6,
+   "end_sec": 358.0,
+   "visual_type": "callout",
+   "on_screen_text": "BUILD THE EMAIL",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 5: send it with Gmail",
+   "start_sec": 358.0,
+   "end_sec": 368.8,
+   "visual_type": "nexo",
+   "on_screen_text": "MINIMAL ACCESS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Test the whole workflow",
+   "start_sec": 368.8,
+   "end_sec": 380.2,
+   "visual_type": "screen",
+   "on_screen_text": "TEST END TO END",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Test the whole workflow",
+   "start_sec": 380.2,
+   "end_sec": 393.2,
+   "visual_type": "callout",
+   "on_screen_text": "CHECK YOUR INBOX",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Test the whole workflow",
+   "start_sec": 393.2,
+   "end_sec": 407.6,
+   "visual_type": "table",
+   "on_screen_text": "3 TEST LEADS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Switch it on",
+   "start_sec": 407.6,
+   "end_sec": 420.6,
+   "visual_type": "screen",
+   "on_screen_text": "SWITCH IT ON",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Switch it on",
+   "start_sec": 420.6,
+   "end_sec": 432.4,
+   "visual_type": "table",
+   "on_screen_text": "SHARE THE LINK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Switch it on",
+   "start_sec": 432.4,
+   "end_sec": 441.2,
+   "visual_type": "nexo",
+   "on_screen_text": "IT'S LIVE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Check it's working",
+   "start_sec": 441.2,
+   "end_sec": 453.9,
+   "visual_type": "callout",
+   "on_screen_text": "CHECK EXECUTIONS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Check it's working",
+   "start_sec": 453.9,
+   "end_sec": 466.7,
+   "visual_type": "table",
+   "on_screen_text": "COMMON FAILURES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Check it's working",
+   "start_sec": 466.7,
+   "end_sec": 473.9,
+   "visual_type": "nexo",
+   "on_screen_text": "SHARE PRODUCTION LINK",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Make it better in week two",
+   "start_sec": 473.9,
+   "end_sec": 489.2,
+   "visual_type": "table",
+   "on_screen_text": "3 EASY UPGRADES",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Make it better in week two",
+   "start_sec": 489.2,
+   "end_sec": 500.6,
+   "visual_type": "diagram",
+   "on_screen_text": "THE UPGRADED FLOW",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Make it better in week two",
+   "start_sec": 500.6,
+   "end_sec": 512.4,
+   "visual_type": "callout",
+   "on_screen_text": "ONE UPGRADE AT A TIME",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Reuse the pattern everywhere",
+   "start_sec": 512.4,
+   "end_sec": 526.1,
+   "visual_type": "nexo",
+   "on_screen_text": "THE PATTERN",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Reuse the pattern everywhere",
+   "start_sec": 526.1,
+   "end_sec": 539.1,
+   "visual_type": "table",
+   "on_screen_text": "SAME BLOCKS, NEW JOBS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Reuse the pattern everywhere",
+   "start_sec": 539.1,
+   "end_sec": 548.6,
+   "visual_type": "callout",
+   "on_screen_text": "HUMANS DECIDE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Reuse the pattern everywhere",
+   "start_sec": 548.6,
+   "end_sec": 554.8,
+   "visual_type": "nexo",
+   "on_screen_text": "PICK ONE FOR NEXT WEEK",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "What it costs and saves",
+   "start_sec": 554.8,
+   "end_sec": 571.8,
+   "visual_type": "table",
+   "on_screen_text": "COST vs TIME",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "What it costs and saves",
+   "start_sec": 571.8,
+   "end_sec": 582.2,
+   "visual_type": "callout",
+   "on_screen_text": "MEASURE YOURS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What it costs and saves",
+   "start_sec": 582.2,
+   "end_sec": 588.5,
+   "visual_type": "nexo",
+   "on_screen_text": "FASTER = MORE JOBS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 588.5,
+   "end_sec": 600.2,
+   "visual_type": "callout",
+   "on_screen_text": "DO I NEED TO CODE?",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 600.2,
+   "end_sec": 610.0,
+   "visual_type": "nexo",
+   "on_screen_text": "START WITH CLOUD",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 610.0,
+   "end_sec": 622.4,
+   "visual_type": "callout",
+   "on_screen_text": "WHEN IT FAILS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 622.4,
+   "end_sec": 633.5,
+   "visual_type": "nexo",
+   "on_screen_text": "NEXT: ONE BORING TASK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 633.5,
+   "end_sec": 654.4,
+   "visual_type": "callout",
+   "on_screen_text": "NAME YOUR NODES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 654.4,
+   "end_sec": 666.8,
+   "visual_type": "diagram",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 666.8,
+   "end_sec": 680.1,
+   "visual_type": "callout",
+   "on_screen_text": "CHECKLIST IN DESCRIPTION",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 680.1,
+   "end_sec": 691.9,
+   "visual_type": "nexo",
+   "on_screen_text": "BUILD IT THIS WEEKEND",
+   "sfx_cue": "none"
+  }
+ ],
+ "short": [
+  {
+   "beat": 1,
+   "start_sec": 0.0,
+   "end_sec": 2.8,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "LEADS ON AUTOPILOT",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/bass.wav"
+  },
+  {
+   "beat": 2,
+   "start_sec": 2.8,
+   "end_sec": 6.0,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "3 STEPS IN n8n",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 3,
+   "start_sec": 6.0,
+   "end_sec": 9.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "1: FORM CATCHES LEAD",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 4,
+   "start_sec": 9.2,
+   "end_sec": 12.7,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "screen_mockup",
+   "on_screen_text": "2: AI SUMMARY",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/click.wav"
+  },
+  {
+   "beat": 5,
+   "start_sec": 12.7,
+   "end_sec": 15.8,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "3: EMAIL TO YOU",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 15.8,
+   "end_sec": 19.3,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "side_by_side",
+   "on_screen_text": "BEFORE vs AFTER",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 7,
+   "start_sec": 19.3,
+   "end_sec": 22.8,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "text_overlay",
+   "on_screen_text": "TEST, THEN SWITCH ON",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 8,
+   "start_sec": 22.8,
+   "end_sec": 26.3,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "FULL BUILD ON CHANNEL",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/ding.wav"
+  },
+  {
+   "beat": 9,
+   "start_sec": 26.3,
+   "end_sec": 29.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "comment_keyword_card",
+   "on_screen_text": "COMMENT \"FLOW\"",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/ding.wav"
+  }
+ ]
+}

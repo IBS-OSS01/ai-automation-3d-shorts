@@ -1,0 +1,84 @@
+{
+  "title": "Teach AI your brand voice once",
+  "featured_tool": "Claude",
+  "asset": {
+    "kind": "prompt",
+    "title": "Brand voice brief",
+    "text": "BRAND VOICE BRIEF (paste at the start of a chat, or save in a Claude Project / custom GPT / Gem):\nWe are (business), we help (who) with (what).\nOur voice is: (3 words, e.g. warm, direct, practical).\nWe always: (e.g. use short sentences, say \"you\", give one clear next step).\nWe never: (e.g. use jargon, exclamation marks, hype words like revolutionary).\nWords we use: (list). Words we avoid: (list).\nExample of our writing: (paste 2-3 real sentences you wrote)."
+  },
+  "beats": [
+    {
+      "say": "AI sounds generic because you never taught it.",
+      "visual": "closeup",
+      "text": "GENERIC AI? HERE'S WHY",
+      "sfx": "bass"
+    },
+    {
+      "say": "It doesn't know your voice. So it uses everyone's.",
+      "visual": "wide",
+      "text": "IT USES EVERYONE'S VOICE",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Describe your voice in three words.",
+      "visual": "point",
+      "text": "1: THREE WORDS",
+      "sfx": "pop",
+      "tag": "1",
+      "headline": "3 words"
+    },
+    {
+      "say": "Then list what you always do, and never do.",
+      "visual": "overlay",
+      "text": "2: ALWAYS / NEVER",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Then paste two real sentences you wrote.",
+      "visual": "point",
+      "text": "3: REAL EXAMPLES",
+      "sfx": "pop",
+      "tag": "3",
+      "headline": "Real examples"
+    },
+    {
+      "say": "Watch the same request with and without the brief.",
+      "visual": "compare",
+      "text": "GENERIC vs YOURS",
+      "sfx": "whoosh",
+      "compare": {
+        "left_label": "GENERIC",
+        "left": "Unlock your potential with our revolutionary service!",
+        "right_label": "YOURS",
+        "right": "We'll fix your website this week. You'll see the difference Monday."
+      }
+    },
+    {
+      "say": "Save it once in a Claude Project, then reuse it.",
+      "visual": "demo",
+      "text": "SAVE IT ONCE",
+      "sfx": "click",
+      "demo": {
+        "app": "Claude",
+        "typed": "Project instructions: (brand voice brief). Write a post about our January opening hours.",
+        "reply": "New year, same friendly faces. We're open 8 to 6 from Monday. Pop in and say hi."
+      }
+    },
+    {
+      "say": "Tomorrow: the full Claude Projects setup, step by step.",
+      "visual": "wide",
+      "text": "FULL SETUP TOMORROW",
+      "sfx": "ding"
+    }
+  ],
+  "comment_keyword": "VOICE",
+  "comment_question": "Describe your brand voice in three words.",
+  "description": "Make AI write in your brand voice with a short brief you write once. Template below; the full Claude Projects setup is tomorrow on our channel.",
+  "tags": [
+    "brand voice AI",
+    "Claude Projects",
+    "AI writing in your voice",
+    "ChatGPT brand voice",
+    "AI for small business marketing"
+  ]
+}

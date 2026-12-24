@@ -1,0 +1,144 @@
+{
+ "short": [
+  {
+   "beat": 1,
+   "start_sec": 0.0,
+   "end_sec": 3.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "YOUR CHATS = TRAINING?",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/bass.wav"
+  },
+  {
+   "beat": 2,
+   "start_sec": 3.2,
+   "end_sec": 6.7,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "IT'S OFTEN ON BY DEFAULT",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 3,
+   "start_sec": 6.7,
+   "end_sec": 9.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "screen_mockup",
+   "on_screen_text": "CHATGPT: DATA CONTROLS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/click.wav"
+  },
+  {
+   "beat": 4,
+   "start_sec": 9.2,
+   "end_sec": 12.0,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "2: GEMINI ACTIVITY",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 5,
+   "start_sec": 12.0,
+   "end_sec": 15.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "3: CLAUDE PRIVACY",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 15.2,
+   "end_sec": 18.4,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "side_by_side",
+   "on_screen_text": "BEFORE vs AFTER",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 7,
+   "start_sec": 18.4,
+   "end_sec": 21.9,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "text_overlay",
+   "on_screen_text": "WORK ACCOUNT? ASK IT",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 8,
+   "start_sec": 21.9,
+   "end_sec": 25.4,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "NEVER PASTE PASSWORDS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 9,
+   "start_sec": 25.4,
+   "end_sec": 28.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "20 SECONDS EACH",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/ding.wav"
+  },
+  {
+   "beat": 10,
+   "start_sec": 28.2,
+   "end_sec": 31.4,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "comment_keyword_card",
+   "on_screen_text": "COMMENT \"PRIVATE\"",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/ding.wav"
+  }
+ ]
+}

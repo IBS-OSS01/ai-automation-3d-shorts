@@ -1,0 +1,1138 @@
+{
+ "day": 16,
+ "date": "2027-01-08",
+ "weekday": "Fri",
+ "short": {
+  "title": "Late invoices, chased automatically",
+  "featured_tool": "Make",
+  "asset": {
+   "kind": "workflow",
+   "title": "Invoice reminder kit",
+   "text": "1) Google Sheet: Invoice | Client | Email | Amount | Due | Paid? | Last reminder\n2) Make: run daily at 9:00\n3) Search rows where Paid? = No\n4) Router: day 3 friendly, day 10 firmer, day 21 final\n5) Gmail: send the matching template\n6) Update row: Last reminder\nTest with your own email first."
+  },
+  "beats": [
+   {
+    "say": "Late invoices, chased automatically. Politely.",
+    "visual": "closeup",
+    "text": "INVOICES CHASED FOR YOU",
+    "sfx": "bass"
+   },
+   {
+    "say": "One Google Sheet, one Make scenario, three polite emails.",
+    "visual": "wide",
+    "text": "SHEET + MAKE + EMAIL",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Every morning, Make checks which invoices are unpaid.",
+    "visual": "point",
+    "text": "1: DAILY CHECK",
+    "sfx": "pop",
+    "tag": "1",
+    "headline": "Daily check"
+   },
+   {
+    "say": "Three days late? A friendly reminder goes out.",
+    "visual": "overlay",
+    "text": "DAY 3: FRIENDLY",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Ten days? Firmer. Twenty-one? It asks for a date.",
+    "visual": "point",
+    "text": "2: DAY 10 + DAY 21",
+    "sfx": "pop",
+    "tag": "2",
+    "headline": "Escalates politely"
+   },
+   {
+    "say": "Then it marks the sheet, so nobody gets it twice.",
+    "visual": "demo",
+    "text": "3: MARKS THE SHEET",
+    "sfx": "click",
+    "demo": {
+     "app": "Google Sheets",
+     "typed": "Invoice 104 | Ana | $850 | Due Jan 2 | Paid? No | Last reminder: 10",
+     "reply": "Updated: Last reminder = 10. Next check tomorrow 9:00."
+    }
+   },
+   {
+    "say": "You stop being the bad guy. The system does it.",
+    "visual": "compare",
+    "text": "YOU vs SYSTEM",
+    "sfx": "whoosh",
+    "compare": {
+     "left_label": "YOU",
+     "left": "You, awkwardly, every week",
+     "right_label": "SYSTEM",
+     "right": "A polite system, every morning"
+    }
+   },
+   {
+    "say": "Full build, with all three templates, on our channel.",
+    "visual": "wide",
+    "text": "FULL BUILD ON CHANNEL",
+    "sfx": "ding"
+   }
+  ],
+  "comment_keyword": "PAID",
+  "comment_question": "How many unpaid invoices do you have right now?",
+  "description": "Automate polite invoice reminders with Make, Google Sheets and Gmail: friendly on day 3, firmer on day 10, a final ask on day 21. Kit below; full build on our channel.",
+  "tags": [
+   "invoice reminder automation",
+   "Make.com tutorial",
+   "late payment reminder",
+   "automation for freelancers",
+   "get paid faster"
+  ]
+ },
+ "long": {
+  "pillar": "C",
+  "topic": "Automate invoice reminders and get paid faster: Make + Google Sheets + Gmail, three polite reminder stages, with an honest time-saved example",
+  "titles": [
+   "Automate Invoice Reminders and Get Paid Faster",
+   "Stop Chasing Late Payments (Make Automation)",
+   "Get Paid On Time Without the Awkward Emails"
+  ],
+  "thumbnail": {
+   "words": "GET PAID FASTER",
+   "accent": "yellow",
+   "layout": "Left: an invoice with a red OVERDUE stamp turning into a green PAID stamp. Right: big yellow GET PAID FASTER on #0B0F19, Nexo holding a coin."
+  },
+  "featured_tool": "Make",
+  "asset": {
+   "kind": "checklist",
+   "title": "Invoice reminder kit (sheet, scenario, 3 templates)",
+   "text": "INVOICE REMINDER KIT (Make + Google Sheets + Gmail)\nSHEET COLUMNS: Invoice no | Client | Email | Amount | Due date | Paid? (Yes/No) | Last reminder (0/3/10/21)\n\nMAKE SCENARIO (runs once a day):\n1) Schedule: every day at 9:00\n2) Google Sheets: Search rows where Paid? = No\n3) Set a variable: days overdue = today minus Due date\n4) Router with 3 routes + filters: 3-9 days and Last reminder < 3 > friendly; 10-20 days and < 10 > firmer; 21+ days and < 21 > final\n5) Gmail: Send an email (the matching template)\n6) Google Sheets: Update row, Last reminder = 3 / 10 / 21\n\nTEMPLATES:\nDAY 3: Hi (Client), a friendly reminder that invoice (no) for (amount) was due on (date). Here's the payment link: (link). Thanks so much!\nDAY 10: Hi (Client), following up on invoice (no) for (amount), now 10 days overdue. Could you let me know when we can expect payment? Link: (link).\nDAY 21: Hi (Client), invoice (no) for (amount) is now 3 weeks overdue. Please reply with a payment date, or let me know if there's an issue I can help with.\n\nSAFETY: test with your own email first; stop the scenario for any client you're talking to directly; never automate threats or fees."
+  },
+  "comment_question": "What's the longest a client has made you wait for payment?",
+  "description": "A practical business automation: polite invoice reminders that send themselves. A Google Sheet tracks invoices, a Make scenario checks every morning, and Gmail sends a friendly reminder on day 3, a firmer one on day 10 and a final ask on day 21, then marks the sheet. Free kit with the sheet layout, scenario steps and all three email templates below.",
+  "tags": [
+   "invoice reminder automation",
+   "Make.com tutorial",
+   "Make scenario",
+   "late payment email",
+   "automation for small business",
+   "Google Sheets automation",
+   "freelancer invoices",
+   "accounts receivable automation"
+  ],
+  "sources": [
+   "https://www.make.com/en/help/tools/router",
+   "https://www.make.com/en/integrations/google-sheets"
+  ],
+  "chapters": [
+   {
+    "title": "The money you're leaving waiting",
+    "beats": [
+     {
+      "say": "Late invoices, chased automatically and politely, while you get on with the real work.",
+      "visual": "nexo",
+      "text": "INVOICES ON AUTOPILOT"
+     },
+     {
+      "say": "Here's the problem. Most late payments aren't bad clients, they're busy ones. The invoice got buried. A polite reminder at the right time usually fixes it. But sending those reminders yourself is awkward, so it gets delayed, and the money stays out longer.",
+      "visual": "callout",
+      "text": "THE REAL PROBLEM",
+      "callout": {
+       "title": "Busy, not bad",
+       "body": "Most late payers are busy, not bad. A polite reminder at the right time usually works."
+      }
+     },
+     {
+      "say": "Here's what we'll build. Every morning, an automation checks a simple sheet of invoices. Anything overdue gets the right polite email for how late it is, and the sheet is updated so nobody gets the same reminder twice. This is an example of the sheet.",
+      "visual": "screen",
+      "text": "WHAT WE'LL BUILD",
+      "screen": {
+       "app": "Google Sheets",
+       "steps": [
+        {
+         "do": "output",
+         "text": "104 | Ana | $850 | Due Jan 2 | Paid? No | Last reminder: 3"
+        },
+        {
+         "do": "output",
+         "text": "105 | Tom | $400 | Due Jan 10 | Paid? Yes | -"
+        },
+        {
+         "do": "output",
+         "text": "106 | Lee | $1,200 | Due Dec 20 | Paid? No | Last reminder: 10"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Three parts. A Google Sheet that lists your invoices. A Make scenario that runs every morning. And Gmail, which sends the right reminder. Plus three ready-made email templates, free in the description.",
+      "visual": "diagram",
+      "text": "3 PARTS",
+      "diagram": {
+       "nodes": [
+        "Google Sheet",
+        "Make scenario",
+        "Gmail",
+        "3 templates"
+       ],
+       "caption": "The whole system"
+      }
+     }
+    ]
+   },
+   {
+    "title": "The three reminder stages",
+    "beats": [
+     {
+      "say": "First, the reminder plan, because the automation just follows it. Day three after the due date: a friendly nudge with the payment link. Day ten: a firmer follow-up asking when to expect payment. Day twenty-one: a polite final reminder asking for a date.",
+      "visual": "table",
+      "text": "THE 3 STAGES",
+      "table": {
+       "columns": [
+        "When",
+        "Tone",
+        "Ask"
+       ],
+       "rows": [
+        [
+         "Day 3",
+         "Friendly",
+         "Here's the link"
+        ],
+        [
+         "Day 10",
+         "Firmer",
+         "When can we expect it?"
+        ],
+        [
+         "Day 21",
+         "Final, still polite",
+         "Please reply with a date"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Notice what's not in there: threats, late fees or angry words. The automation should never escalate beyond polite. Anything beyond day twenty-one is a personal conversation, from you, not a robot.",
+      "visual": "callout",
+      "text": "NEVER ESCALATE",
+      "callout": {
+       "title": "Robots stay polite",
+       "body": "No threats, fees or anger in automated emails. After day 21, it's a personal conversation."
+      }
+     },
+     {
+      "say": "Here's the mistake people make: one generic reminder sent every week. It gets ignored. Stages work because each one feels personal and timely.",
+      "visual": "nexo",
+      "text": "STAGES BEAT SPAM",
+      "interrupt": true
+     },
+     {
+      "say": "You can change the days to suit your business. Some use day one, seven and fourteen. The important part is having a plan, writing it down, and letting the system follow it every single time.",
+      "visual": "callout",
+      "text": "YOUR OWN DAYS",
+      "callout": {
+       "title": "Adjust to fit",
+       "body": "Day 1, 7 and 14 works too. What matters is a written plan the system follows every time."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Step 1: the invoice sheet",
+    "beats": [
+     {
+      "say": "Create a Google Sheet called Invoices. Add these columns in the first row: invoice number, client, email, amount, due date, paid, and last reminder. Keep the names exactly like this, because Make will look for them.",
+      "visual": "screen",
+      "text": "1: THE SHEET",
+      "screen": {
+       "app": "Google Sheets",
+       "steps": [
+        {
+         "do": "type",
+         "text": "Invoice no | Client | Email | Amount | Due date | Paid? | Last reminder"
+        },
+        {
+         "do": "type",
+         "text": "104 | Ana Studio | ana@example.com | 850 | 2027-01-02 | No | 0"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Here's what each column does. The due date is what the automation counts from. Paid tells it to stop. And last reminder remembers which stage was sent, so the same email never goes out twice.",
+      "visual": "table",
+      "text": "WHY EACH COLUMN",
+      "table": {
+       "columns": [
+        "Column",
+        "Job"
+       ],
+       "rows": [
+        [
+         "Due date",
+         "Counting starts here"
+        ],
+        [
+         "Paid?",
+         "Yes stops all reminders"
+        ],
+        [
+         "Last reminder",
+         "0, 3, 10 or 21: no repeats"
+        ],
+        [
+         "Email",
+         "Where reminders go"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Use a proper date format in the due date column, and set the paid column to a simple yes or no. Clean data is the difference between an automation that works and one that sends the wrong email.",
+      "visual": "callout",
+      "text": "CLEAN DATA",
+      "callout": {
+       "title": "Dates and yes/no",
+       "body": "Use real dates and a plain Yes/No in Paid?. Messy cells cause wrong emails."
+      }
+     },
+     {
+      "say": "Your one daily job from now on: when someone pays, change no to yes. That's it. Some invoicing tools can even update that for you, but a quick manual tick works perfectly well.",
+      "visual": "nexo",
+      "text": "YOUR ONLY JOB: YES"
+     }
+    ]
+   },
+   {
+    "title": "Step 2: create the Make scenario",
+    "beats": [
+     {
+      "say": "Now log in to Make and create a new scenario. Add your first module: Google Sheets, then search rows. Connect your Google account, choose the Invoices sheet, and add a filter so it only finds rows where paid is no.",
+      "visual": "screen",
+      "text": "2: SEARCH UNPAID",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Create a new scenario"
+        },
+        {
+         "do": "click",
+         "target": "Google Sheets: Search Rows"
+        },
+        {
+         "do": "type",
+         "text": "Filter: Paid? equals No"
+        },
+        {
+         "do": "output",
+         "text": "3 rows found"
+        }
+       ]
+      }
+     },
+     {
+      "say": "If you join Make through the link in the description, that's an affiliate link, so I may earn a small commission at no extra cost to you. The free plan is a good place to try this, check Make's pricing page for its current limits.",
+      "visual": "callout",
+      "text": "ABOUT THE LINK",
+      "callout": {
+       "title": "Affiliate link",
+       "body": "Make link in the description is an affiliate link. Try the free plan first; check current limits."
+      }
+     },
+     {
+      "say": "Next, add a step that works out how many days late each invoice is. In Make you can do this with a set variable tool and a date formula: today minus the due date, in days. Here's an example result.",
+      "visual": "screen",
+      "text": "COUNT DAYS LATE",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Tools: Set variable"
+        },
+        {
+         "do": "type",
+         "text": "days_overdue = dateDifference(now; Due date; days)"
+        },
+        {
+         "do": "output",
+         "text": "Ana: 8 days | Lee: 24 days"
+        }
+       ]
+      }
+     },
+     {
+      "say": "The exact formula name can differ slightly, and Make's help pages show the date functions. If it's fiddly, there's an easier trick: add a days-overdue column in the sheet with a simple formula, and let Make just read it.",
+      "visual": "callout",
+      "text": "EASIER TRICK",
+      "callout": {
+       "title": "Let the sheet count",
+       "body": "Add a days-overdue column in the sheet with =TODAY()-E2, and Make just reads it."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Step 3: the router and filters",
+    "beats": [
+     {
+      "say": "Now add a router. It splits the flow into three routes, one for each reminder stage. On each route, add a filter that checks two things: how many days late, and which reminder was last sent.",
+      "visual": "screen",
+      "text": "3: THE ROUTER",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Flow control: Router"
+        },
+        {
+         "do": "output",
+         "text": "Route 1: friendly / Route 2: firmer / Route 3: final"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Here are the three filters. Route one: three to nine days late, and last reminder less than three. Route two: ten to twenty days, and last reminder less than ten. Route three: twenty-one days or more, and last reminder less than twenty-one.",
+      "visual": "table",
+      "text": "THE 3 FILTERS",
+      "table": {
+       "columns": [
+        "Route",
+        "Days late",
+        "Last reminder"
+       ],
+       "rows": [
+        [
+         "1: Friendly",
+         "3 to 9",
+         "less than 3"
+        ],
+        [
+         "2: Firmer",
+         "10 to 20",
+         "less than 10"
+        ],
+        [
+         "3: Final",
+         "21 or more",
+         "less than 21"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "The last reminder check is the clever bit. It means each stage is sent exactly once. Even if the scenario runs every day for a month, Ana gets one friendly email, one firmer one, and one final one. Never ten.",
+      "visual": "callout",
+      "text": "EXACTLY ONCE",
+      "callout": {
+       "title": "No repeats",
+       "body": "The last-reminder check means each stage sends exactly once, even if it runs daily."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Step 4: the emails",
+    "beats": [
+     {
+      "say": "At the end of each route, add a Gmail module that sends an email. Map the client's email address from the sheet, and paste the matching template from the description into the subject and body, with the invoice fields dragged in.",
+      "visual": "screen",
+      "text": "4: SEND THE EMAIL",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Gmail: Send an email"
+        },
+        {
+         "do": "type",
+         "text": "To: {{Email}}"
+        },
+        {
+         "do": "type",
+         "text": "Subject: Friendly reminder: invoice {{Invoice no}}"
+        },
+        {
+         "do": "type",
+         "text": "Body: Hi {{Client}}, a friendly reminder that invoice {{Invoice no}} for {{Amount}}..."
+        }
+       ]
+      }
+     },
+     {
+      "say": "Here's the friendly day-three email as the client sees it. Short, warm, the amount, the date and the payment link. Nothing that makes them feel accused. Most clients just pay it.",
+      "visual": "screen",
+      "text": "WHAT THE CLIENT SEES",
+      "screen": {
+       "app": "Gmail",
+       "steps": [
+        {
+         "do": "output",
+         "text": "Subject: Friendly reminder: invoice 104"
+        },
+        {
+         "do": "output",
+         "text": "Hi Ana, a friendly reminder that invoice 104 for $850 was due on 2 January. Here's the payment link. Thanks so much!"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Here are the three templates side by side. Each one adds a little more clarity, but never pressure. You'll find all three in the free kit, ready to paste.",
+      "visual": "table",
+      "text": "THE 3 TEMPLATES",
+      "table": {
+       "columns": [
+        "Stage",
+        "Key line"
+       ],
+       "rows": [
+        [
+         "Day 3",
+         "A friendly reminder... here's the link"
+        ],
+        [
+         "Day 10",
+         "Could you let me know when to expect payment?"
+        ],
+        [
+         "Day 21",
+         "Please reply with a payment date, or tell me if there's an issue"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "That last line, tell me if there's an issue, is magic. It turns silence into a conversation. Often the client was waiting on a purchase order or a missing detail, and one reply sorts it out.",
+      "visual": "nexo",
+      "text": "TURN SILENCE INTO TALK"
+     }
+    ]
+   },
+   {
+    "title": "Step 5: update the sheet",
+    "beats": [
+     {
+      "say": "After each email, add one more module: Google Sheets, update a row. Set the last reminder column to three, ten or twenty-one, depending on the route. This is what stops repeats.",
+      "visual": "screen",
+      "text": "5: UPDATE THE ROW",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Google Sheets: Update a Row"
+        },
+        {
+         "do": "type",
+         "text": "Row: {{row number}}"
+        },
+        {
+         "do": "type",
+         "text": "Last reminder: 3"
+        },
+        {
+         "do": "output",
+         "text": "Row 2 updated"
+        }
+       ]
+      }
+     },
+     {
+      "say": "You can also add a notes column and have Make write the date the reminder went out. Then you have a full history for each invoice, which is handy if a client ever says they never heard from you.",
+      "visual": "callout",
+      "text": "KEEP A HISTORY",
+      "callout": {
+       "title": "Optional notes column",
+       "body": "Add a column for the date each reminder was sent. Handy history for every invoice."
+      }
+     },
+     {
+      "say": "The sheet is now your simple accounts dashboard. Unpaid, how late, and what was sent. All in one place.",
+      "visual": "nexo",
+      "text": "YOUR MINI DASHBOARD"
+     }
+    ]
+   },
+   {
+    "title": "Step 6: test it safely",
+    "beats": [
+     {
+      "say": "Now, before this goes anywhere near a real client, we test it. This step is not optional.",
+      "visual": "nexo",
+      "text": "TEST FIRST. ALWAYS.",
+      "interrupt": true
+     },
+     {
+      "say": "Add three fake invoices with your own email address: one five days late, one twelve days late, and one thirty days late. Then click run once in Make and watch what happens.",
+      "visual": "screen",
+      "text": "TEST WITH YOURSELF",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "type",
+         "text": "Test rows: you@yourbusiness.com, due 5, 12 and 30 days ago"
+        },
+        {
+         "do": "click",
+         "target": "Run once"
+        },
+        {
+         "do": "output",
+         "text": "Route 1: 1 email | Route 2: 1 email | Route 3: 1 email"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Check your inbox and the sheet. You should get three different emails, one of each stage, and the sheet should show three, ten and twenty-one. Then run it again. This time, nothing should send.",
+      "visual": "table",
+      "text": "WHAT TO CHECK",
+      "table": {
+       "columns": [
+        "Check",
+        "Expected"
+       ],
+       "rows": [
+        [
+         "First run",
+         "3 different emails"
+        ],
+        [
+         "Sheet",
+         "3 / 10 / 21 filled in"
+        ],
+        [
+         "Second run",
+         "No emails at all"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "If the second run sends anything, a filter is wrong. Open the scenario's history, find which route fired, and fix that filter. It's always quicker to find it now than after a client gets two reminders.",
+      "visual": "callout",
+      "text": "IF IT REPEATS",
+      "callout": {
+       "title": "Fix the filter",
+       "body": "Second run sent something? Check the route's filter in the history and fix it now."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Step 7: schedule it",
+    "beats": [
+     {
+      "say": "When the test passes, delete the fake rows and set the schedule. In the scenario settings, choose to run it once a day, at nine in the morning, so reminders arrive during working hours. Then switch it on.",
+      "visual": "screen",
+      "text": "7: SCHEDULE IT",
+      "screen": {
+       "app": "Make",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Schedule settings"
+        },
+        {
+         "do": "type",
+         "text": "Run scenario: Every day at 09:00"
+        },
+        {
+         "do": "click",
+         "target": "Switch on"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Nine in the morning on weekdays is a good default. Reminders that arrive at three in the morning feel automated, and those that land at nine feel like someone's at their desk. Small detail, real difference.",
+      "visual": "callout",
+      "text": "TIMING MATTERS",
+      "callout": {
+       "title": "Send at 9 AM",
+       "body": "Weekday mornings feel human. 3 AM emails feel like a robot."
+      }
+     },
+     {
+      "say": "And that's it. From tomorrow, your invoices chase themselves. You'll still see every email in your Gmail sent folder, so you always know exactly what each client received and when.",
+      "visual": "nexo",
+      "text": "THEY CHASE THEMSELVES"
+     }
+    ]
+   },
+   {
+    "title": "Make paying effortless",
+    "beats": [
+     {
+      "say": "The easier it is to pay, the faster people pay. So every reminder should include a payment link, not just bank details. Most invoicing and payment tools can create a link for each invoice, so add a payment link column to your sheet.",
+      "visual": "callout",
+      "text": "ONE-CLICK PAYING",
+      "callout": {
+       "title": "Add a payment link",
+       "body": "Add a payment link column. The easier it is to pay, the faster people pay."
+      }
+     },
+     {
+      "say": "Here's what to include in every reminder so the client can act in seconds: the invoice number, the amount, the original due date, the payment link, and your name. Anything they'd need to look up is a reason to put it off.",
+      "visual": "table",
+      "text": "WHAT TO INCLUDE",
+      "table": {
+       "columns": [
+        "Include",
+        "Why"
+       ],
+       "rows": [
+        [
+         "Invoice number",
+         "They can find it"
+        ],
+        [
+         "Amount",
+         "No need to open it"
+        ],
+        [
+         "Due date",
+         "Clear and factual"
+        ],
+        [
+         "Payment link",
+         "Pay in one click"
+        ],
+        [
+         "Your name",
+         "A real person"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Here's the improved day-three email with the payment link button. The client reads it on their phone, taps the link, and pays. No logging in to anything, no searching for bank details.",
+      "visual": "screen",
+      "text": "PAY ON THE PHONE",
+      "screen": {
+       "app": "Gmail",
+       "steps": [
+        {
+         "do": "output",
+         "text": "Hi Ana, a friendly reminder: invoice 104, $850, due 2 January."
+        },
+        {
+         "do": "output",
+         "text": "Pay here in one click: (payment link)  Thanks so much, Sam"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Every extra step between reading and paying costs you days. Remove them all.",
+      "visual": "nexo",
+      "text": "REMOVE EVERY STEP",
+      "interrupt": true
+     }
+    ]
+   },
+   {
+    "title": "Common errors and quick fixes",
+    "beats": [
+     {
+      "say": "Here are the errors you're most likely to hit, and the fix for each. No rows found: the paid column has a typo, like yes with a space. Wrong days late: the due date is text, not a real date. Gmail failed: reconnect your Google account.",
+      "visual": "table",
+      "text": "COMMON ERRORS",
+      "table": {
+       "columns": [
+        "Error",
+        "Fix"
+       ],
+       "rows": [
+        [
+         "No rows found",
+         "Check Paid? spelling exactly"
+        ],
+        [
+         "Wrong days late",
+         "Make due date a real date"
+        ],
+        [
+         "Gmail failed",
+         "Reconnect Google"
+        ],
+        [
+         "Sends twice",
+         "Check Last reminder filter"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Make keeps a history of every run, with the data each module saw. When something looks wrong, open the history, click the module, and look at the data. The answer is almost always right there.",
+      "visual": "callout",
+      "text": "USE THE HISTORY",
+      "callout": {
+       "title": "The data never lies",
+       "body": "Open the run history and click a module to see exactly what data it saw."
+      }
+     },
+     {
+      "say": "You can also add an error alert: if any module fails, Make can notify you by email. That way, you hear about a problem the same day, instead of discovering a month later that no reminders went out.",
+      "visual": "callout",
+      "text": "ADD AN ERROR ALERT",
+      "callout": {
+       "title": "Know the same day",
+       "body": "Set an alert so any failed run emails you the same day."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Bonus: a weekly cash summary",
+    "beats": [
+     {
+      "say": "Here's a bonus that business owners love. Add a second small scenario that runs every Monday morning and emails you a summary: how many invoices are unpaid, the total amount, and which ones are the most overdue.",
+      "visual": "callout",
+      "text": "BONUS: MONDAY SUMMARY",
+      "callout": {
+       "title": "Know your numbers",
+       "body": "Every Monday: unpaid count, total owed and the most overdue invoices, in your inbox."
+      }
+     },
+     {
+      "say": "It's the same search rows module, followed by a step that adds up the amounts, and a Gmail step to you. Here's an example of what the Monday email looks like.",
+      "visual": "screen",
+      "text": "THE MONDAY EMAIL",
+      "screen": {
+       "app": "Gmail",
+       "steps": [
+        {
+         "do": "output",
+         "text": "Subject: Cash check: 4 unpaid invoices, $3,150"
+        },
+        {
+         "do": "output",
+         "text": "Most overdue: Lee, $1,200, 24 days (final reminder sent)"
+        },
+        {
+         "do": "output",
+         "text": "Ana, $850, 8 days (friendly reminder sent)"
+        }
+       ]
+      }
+     },
+     {
+      "say": "If you want, add an AI step that turns the numbers into a short plain-English note, like the two clients you should call personally this week. Just make sure it only uses the numbers from the sheet.",
+      "visual": "table",
+      "text": "OPTIONAL AI NOTE",
+      "table": {
+       "columns": [
+        "Input",
+        "AI writes"
+       ],
+       "rows": [
+        [
+         "Unpaid list",
+         "Who to call this week"
+        ],
+        [
+         "Totals",
+         "One-line cash summary"
+        ],
+        [
+         "Rule",
+         "Only use the sheet's numbers"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Five minutes on Monday morning, and you always know exactly where your money is, and who to call before the week gets busy.",
+      "visual": "nexo",
+      "text": "KNOW WHERE YOUR MONEY IS"
+     }
+    ]
+   },
+   {
+    "title": "Keep the human touch",
+    "beats": [
+     {
+      "say": "Automation handles the routine, but some situations need you. A long-standing client going through a rough patch. A dispute about the work. A client you're already talking to on the phone. For those, stop the automation for that invoice.",
+      "visual": "callout",
+      "text": "KNOW WHEN TO STOP",
+      "callout": {
+       "title": "Human situations",
+       "body": "Disputes, rough patches or ongoing calls: pause reminders for that invoice."
+      }
+     },
+     {
+      "say": "The easiest way is a pause column. Add a column called hold, and a filter that skips any row where hold is yes. Then you can pause any single client in one click, without touching the scenario.",
+      "visual": "table",
+      "text": "THE HOLD COLUMN",
+      "table": {
+       "columns": [
+        "Column",
+        "Effect"
+       ],
+       "rows": [
+        [
+         "Hold? = Yes",
+         "Skips that invoice"
+        ],
+        [
+         "Hold? = No",
+         "Normal reminders"
+        ],
+        [
+         "Paid? = Yes",
+         "Stops for good"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Automate the routine, keep the relationships. That's the whole philosophy. The system sends the reminders, and you make the phone calls that actually matter.",
+      "visual": "nexo",
+      "text": "ROUTINE vs RELATIONSHIPS"
+     }
+    ]
+   },
+   {
+    "title": "The time and money maths",
+    "beats": [
+     {
+      "say": "Let's be honest about the payoff, with an example. If you send around twenty reminders a month and each takes ten minutes to look up, write and send, that's over three hours. With the automation, it's close to zero.",
+      "visual": "table",
+      "text": "TIME SAVED",
+      "table": {
+       "columns": [
+        "",
+        "Example"
+       ],
+       "rows": [
+        [
+         "Reminders a month",
+         "20"
+        ],
+        [
+         "By hand",
+         "10 min each"
+        ],
+        [
+         "Total by hand",
+         "About 3.3 hours"
+        ],
+        [
+         "With automation",
+         "Near zero"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "The bigger win is often cash flow. Reminders that go out on time, every time, tend to get invoices paid sooner. Your results depend on your clients, so track your average days to payment before and after.",
+      "visual": "callout",
+      "text": "CASH FLOW",
+      "callout": {
+       "title": "Measure it",
+       "body": "Track average days to payment before and after. On-time reminders usually help cash flow."
+      }
+     },
+     {
+      "say": "Even one invoice paid two weeks sooner can matter more than the time saved. For a small business, cash in the bank this month is what keeps everything else running.",
+      "visual": "nexo",
+      "text": "PAID SOONER"
+     }
+    ]
+   },
+   {
+    "title": "Your questions, then the recap",
+    "beats": [
+     {
+      "say": "Quick questions about invoice reminders. First: won't automatic reminders annoy my clients? Not when they're polite, well timed and correct. Most clients appreciate a friendly nudge. What annoys people is a wrong reminder, which is why the paid check matters.",
+      "visual": "callout",
+      "text": "WILL IT ANNOY CLIENTS?",
+      "callout": {
+       "title": "Not if it's polite and right",
+       "body": "Polite, well-timed, correct reminders rarely annoy. Wrong ones do, so check paid status first."
+      }
+     },
+     {
+      "say": "Second: what if a client has already paid? That's exactly why the scenario checks the Paid column before every reminder. Update it the day money arrives, and no paid client gets chased.",
+      "visual": "nexo",
+      "text": "MARK IT PAID SAME DAY"
+     },
+     {
+      "say": "Third: can it work with my accounting software? Make connects with many accounting and invoicing apps, so you may be able to read invoices directly instead of using a sheet. Check Make's app list for yours.",
+      "visual": "callout",
+      "text": "YOUR ACCOUNTING APP",
+      "callout": {
+       "title": "Check Make's app list",
+       "body": "Make connects to many invoicing apps. Check whether yours is on the list."
+      }
+     },
+     {
+      "say": "Fourth: when should I call instead? If an invoice is more than a few weeks late after the reminders, pick up the phone. Automation handles the routine, you handle the relationships.",
+      "visual": "nexo",
+      "text": "LATE? PICK UP THE PHONE"
+     },
+     {
+      "say": "And a final tip: send the first reminder a few days before the due date, not after. A friendly heads-up that payment is coming due gets many invoices paid on time without ever feeling like chasing. And keep the tone warm in every message. A reminder that says thanks for your business, here's a quick note that the invoice is due soon, protects the relationship while it gets you paid.",
+      "visual": "callout",
+      "text": "REMIND BEFORE IT'S LATE",
+      "callout": {
+       "title": "A friendly heads-up",
+       "body": "A reminder before the due date often gets paid on time, with no chasing."
+      }
+     },
+     {
+      "say": "Let's recap. A Google Sheet with invoices. A Make scenario that searches unpaid rows, works out days late, and routes to three stages. Gmail sends the email. The sheet is updated. Tested, scheduled for nine every morning.",
+      "visual": "diagram",
+      "text": "THE RECAP",
+      "diagram": {
+       "nodes": [
+        "Sheet",
+        "Search unpaid",
+        "Router",
+        "Gmail",
+        "Update row",
+        "Daily 9 AM"
+       ],
+       "caption": "Invoices on autopilot"
+      }
+     },
+     {
+      "say": "The full kit is free in the description and the pinned comment: the sheet columns, every scenario step and all three email templates. Copy it, change the brackets, and build it this week.",
+      "visual": "callout",
+      "text": "KIT IN DESCRIPTION",
+      "callout": {
+       "title": "Free kit",
+       "body": "Sheet layout, scenario steps and 3 templates. In the description and the pinned comment."
+      }
+     },
+     {
+      "say": "Here's your plan for this week. Today, set up the sheet and add your open invoices. Tomorrow, build the scenario and test it with your own email. Then schedule it, and next Monday, set up the weekly cash summary.",
+      "visual": "table",
+      "text": "YOUR WEEK",
+      "table": {
+       "columns": [
+        "When",
+        "Do this"
+       ],
+       "rows": [
+        [
+         "Today",
+         "Sheet + open invoices"
+        ],
+        [
+         "Tomorrow",
+         "Build and test the scenario"
+        ],
+        [
+         "Then",
+         "Schedule for 9 AM"
+        ],
+        [
+         "Next Monday",
+         "Add the cash summary"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Build it once, and you'll never write an awkward chase email again. Your future self will say thank you.",
+      "visual": "nexo",
+      "text": "NEVER CHASE AGAIN"
+     }
+    ]
+   }
+  ],
+  "trailer": {
+   "title": "Late invoices, chased automatically",
+   "featured_tool": "Make",
+   "asset": {
+    "kind": "workflow",
+    "title": "Invoice reminder kit",
+    "text": "1) Google Sheet: Invoice | Client | Email | Amount | Due | Paid? | Last reminder\n2) Make: run daily at 9:00\n3) Search rows where Paid? = No\n4) Router: day 3 friendly, day 10 firmer, day 21 final\n5) Gmail: send the matching template\n6) Update row: Last reminder\nTest with your own email first."
+   },
+   "beats": [
+    {
+     "say": "Late invoices, chased automatically. Politely.",
+     "visual": "closeup",
+     "text": "INVOICES CHASED FOR YOU",
+     "sfx": "bass"
+    },
+    {
+     "say": "One Google Sheet, one Make scenario, three polite emails.",
+     "visual": "wide",
+     "text": "SHEET + MAKE + EMAIL",
+     "sfx": "whoosh"
+    },
+    {
+     "say": "Every morning, Make checks which invoices are unpaid.",
+     "visual": "point",
+     "text": "1: DAILY CHECK",
+     "sfx": "pop",
+     "tag": "1",
+     "headline": "Daily check"
+    },
+    {
+     "say": "Three days late? A friendly reminder goes out.",
+     "visual": "overlay",
+     "text": "DAY 3: FRIENDLY",
+     "sfx": "whoosh"
+    },
+    {
+     "say": "Ten days? Firmer. Twenty-one? It asks for a date.",
+     "visual": "point",
+     "text": "2: DAY 10 + DAY 21",
+     "sfx": "pop",
+     "tag": "2",
+     "headline": "Escalates politely"
+    },
+    {
+     "say": "Then it marks the sheet, so nobody gets it twice.",
+     "visual": "demo",
+     "text": "3: MARKS THE SHEET",
+     "sfx": "click",
+     "demo": {
+      "app": "Google Sheets",
+      "typed": "Invoice 104 | Ana | $850 | Due Jan 2 | Paid? No | Last reminder: 10",
+      "reply": "Updated: Last reminder = 10. Next check tomorrow 9:00."
+     }
+    },
+    {
+     "say": "You stop being the bad guy. The system does it.",
+     "visual": "compare",
+     "text": "YOU vs SYSTEM",
+     "sfx": "whoosh",
+     "compare": {
+      "left_label": "YOU",
+      "left": "You, awkwardly, every week",
+      "right_label": "SYSTEM",
+      "right": "A polite system, every morning"
+     }
+    },
+    {
+     "say": "Full build, with all three templates, on our channel.",
+     "visual": "wide",
+     "text": "FULL BUILD ON CHANNEL",
+     "sfx": "ding"
+    }
+   ],
+   "comment_keyword": "PAID",
+   "comment_question": "How many unpaid invoices do you have right now?",
+   "description": "Automate polite invoice reminders with Make, Google Sheets and Gmail: friendly on day 3, firmer on day 10, a final ask on day 21. Kit below; full build on our channel.",
+   "tags": [
+    "invoice reminder automation",
+    "Make.com tutorial",
+    "late payment reminder",
+    "automation for freelancers",
+    "get paid faster"
+   ]
+  }
+ },
+ "related": "This long video (the trailer's Related video)",
+ "fb_hook": "Small business owners: late invoices hurt cash flow. Here's a polite system that chases them for you."
+}

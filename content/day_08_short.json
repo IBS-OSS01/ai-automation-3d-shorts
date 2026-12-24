@@ -1,0 +1,90 @@
+{
+  "title": "Review your whole year with one prompt",
+  "featured_tool": "Gemini",
+  "asset": {
+    "kind": "prompt",
+    "title": "Year-in-review prompt",
+    "text": "Here is my list of what happened this year: (paste calendar highlights, finished projects, wins, problems). Give me: 1) my 3 biggest wins, 2) the month I got the most done and why, 3) 2 things that drained time for little result, 4) one habit to keep and one to drop in 2027. Use only what I gave you."
+  },
+  "beats": [
+    {
+      "say": "Your calendar already knows your best month.",
+      "visual": "closeup",
+      "text": "YOUR BEST MONTH?",
+      "sfx": "bass"
+    },
+    {
+      "say": "Before you plan next year, look back for two minutes.",
+      "visual": "wide",
+      "text": "LOOK BACK FIRST",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Copy your calendar highlights and finished projects.",
+      "visual": "point",
+      "text": "1: GRAB YOUR HIGHLIGHTS",
+      "sfx": "pop",
+      "tag": "1",
+      "headline": "Gather facts"
+    },
+    {
+      "say": "Paste them with this prompt. No memory needed.",
+      "visual": "demo",
+      "text": "PASTE + PROMPT",
+      "sfx": "click",
+      "demo": {
+        "app": "Gemini",
+        "typed": "Here's what happened this year: (highlights). Give me my 3 biggest wins and my most productive month.",
+        "reply": "Biggest wins: launched the website, 40 new clients, hired help. Best month: March, fewer meetings."
+      }
+    },
+    {
+      "say": "Then it shows what drained your time for nothing.",
+      "visual": "overlay",
+      "text": "WHAT DRAINED YOU",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Gut feeling versus what your year really shows.",
+      "visual": "compare",
+      "text": "FEELING vs FACTS",
+      "sfx": "whoosh",
+      "compare": {
+        "left_label": "FEELING",
+        "left": "This year felt slow.",
+        "right_label": "FACTS",
+        "right": "You finished 12 projects. March was your peak."
+      }
+    },
+    {
+      "say": "End with one habit to keep and one to drop.",
+      "visual": "point",
+      "text": "3: KEEP ONE, DROP ONE",
+      "sfx": "pop",
+      "tag": "3",
+      "headline": "Keep and drop"
+    },
+    {
+      "say": "Use only facts you paste in, so it can't invent wins.",
+      "visual": "overlay",
+      "text": "ONLY YOUR FACTS",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Best two minutes you'll spend this New Year's Eve.",
+      "visual": "wide",
+      "text": "HAPPY NEW YEAR",
+      "sfx": "ding"
+    }
+  ],
+  "comment_keyword": "REVIEW",
+  "comment_question": "What was your biggest win this year?",
+  "description": "Do a two-minute year-in-review with AI: wins, your best month, what drained your time, and one habit to keep. Copy the prompt below.",
+  "tags": [
+    "year in review",
+    "AI year review prompt",
+    "Gemini prompt",
+    "New Year planning",
+    "productivity review"
+  ]
+}

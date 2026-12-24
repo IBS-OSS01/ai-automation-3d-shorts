@@ -1,0 +1,144 @@
+{
+ "short": [
+  {
+   "beat": 1,
+   "start_sec": 0.0,
+   "end_sec": 2.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "WRONG APPLICANTS?",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/bass.wav"
+  },
+  {
+   "beat": 2,
+   "start_sec": 2.5,
+   "end_sec": 5.7,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "SPECIFIC = BETTER MATCHES",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 3,
+   "start_sec": 5.7,
+   "end_sec": 7.9,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "side_by_side",
+   "on_screen_text": "VAGUE vs SPECIFIC",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 4,
+   "start_sec": 7.9,
+   "end_sec": 10.7,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "screen_mockup",
+   "on_screen_text": "PASTE THE PROMPT",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/click.wav"
+  },
+  {
+   "beat": 5,
+   "start_sec": 10.7,
+   "end_sec": 14.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "1: A REAL WEEK",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 14.2,
+   "end_sec": 17.4,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "text_overlay",
+   "on_screen_text": "2: ONLY 3 MUST-HAVES",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 7,
+   "start_sec": 17.4,
+   "end_sec": 20.6,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "3: PAY + HOURS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 8,
+   "start_sec": 20.6,
+   "end_sec": 22.4,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "INCLUSIVE WORDING",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 9,
+   "start_sec": 22.4,
+   "end_sec": 25.0,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "FASTER, BETTER HIRE",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/ding.wav"
+  },
+  {
+   "beat": 10,
+   "start_sec": 25.0,
+   "end_sec": 27.8,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "comment_keyword_card",
+   "on_screen_text": "COMMENT \"HIRE\"",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/ding.wav"
+  }
+ ]
+}

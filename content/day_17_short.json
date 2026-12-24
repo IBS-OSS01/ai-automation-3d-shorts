@@ -1,0 +1,90 @@
+{
+  "title": "Turn one blog post into five social posts",
+  "featured_tool": "Claude",
+  "asset": {
+    "kind": "prompt",
+    "title": "Repurpose prompt",
+    "text": "Here is my blog post: (paste). Turn it into 5 posts:\n1) LinkedIn: a story-style post, 120 words, one lesson.\n2) Instagram caption: 3 short lines + a question.\n3) X / Threads: one punchy line under 200 characters.\n4) Facebook: friendly, ends with a question for business owners.\n5) Email newsletter intro: 60 words, links to the post.\nUse only ideas from the post. Keep my tone: (describe)."
+  },
+  "beats": [
+    {
+      "say": "One blog post is five posts you haven't written.",
+      "visual": "closeup",
+      "text": "1 POST = 5 POSTS",
+      "sfx": "bass"
+    },
+    {
+      "say": "You did the hard thinking once. Reuse it everywhere.",
+      "visual": "wide",
+      "text": "THINK ONCE, POST 5X",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Paste your post with this prompt.",
+      "visual": "demo",
+      "text": "PASTE + PROMPT",
+      "sfx": "click",
+      "demo": {
+        "app": "Claude",
+        "typed": "Turn this blog post into 5 posts: LinkedIn, Instagram, Threads, Facebook, newsletter. Use only ideas from the post.",
+        "reply": "LINKEDIN: Last spring I nearly lost my biggest client. Here's the one email that saved it..."
+      }
+    },
+    {
+      "say": "Each platform gets its own length and style.",
+      "visual": "point",
+      "text": "1: EACH PLATFORM'S STYLE",
+      "sfx": "pop",
+      "tag": "1",
+      "headline": "Native style"
+    },
+    {
+      "say": "Copy-pasting the same text everywhere looks lazy.",
+      "visual": "compare",
+      "text": "SAME vs NATIVE",
+      "sfx": "whoosh",
+      "compare": {
+        "left_label": "SAME",
+        "left": "Same paragraph on every app",
+        "right_label": "NATIVE",
+        "right": "Story on LinkedIn, one-liner on Threads"
+      }
+    },
+    {
+      "say": "Only ideas from your post. No made-up claims.",
+      "visual": "point",
+      "text": "2: ONLY YOUR IDEAS",
+      "sfx": "pop",
+      "tag": "2",
+      "headline": "Your ideas only"
+    },
+    {
+      "say": "Add your tone, so it still sounds like you.",
+      "visual": "overlay",
+      "text": "3: KEEP YOUR TONE",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Schedule one a day. A full week from one post.",
+      "visual": "wide",
+      "text": "A WEEK FROM ONE POST",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Write once. Post all week.",
+      "visual": "closeup",
+      "text": "WRITE ONCE. POST ALL WEEK.",
+      "sfx": "ding"
+    }
+  ],
+  "comment_keyword": "REPURPOSE",
+  "comment_question": "Which platform do you struggle to post on?",
+  "description": "Turn one blog post into five platform-native social posts with one prompt. Copy it below; works in Claude, ChatGPT or Gemini.",
+  "tags": [
+    "repurpose content",
+    "AI social media posts",
+    "Claude prompt",
+    "content marketing AI",
+    "LinkedIn post AI"
+  ]
+}

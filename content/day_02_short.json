@@ -4,7 +4,7 @@
   "asset": {
     "kind": "prompt",
     "title": "Gem instructions template",
-    "text": "NAME: [Business] Helper\n\nINSTRUCTIONS:\nYou are the friendly customer helper for [business name], a [type of business] in [town].\nYour job: draft short replies to customer questions that I will check and send.\nUse ONLY the attached FAQ file. If the answer is not in it, write: \"Good question, let me check and get back to you today.\"\nNever promise refunds, discounts, delivery dates or anything about health or safety.\nKeep each reply under [60] words, warm and simple. End with one helpful next step (a link, a time, a question)."
+    "text": "NAME: (Business) Helper\n\nINSTRUCTIONS:\nYou are the friendly customer helper for (business name), a (type of business) in (town).\nYour job: draft short replies to customer questions that I will check and send.\nUse ONLY the attached FAQ file. If the answer is not in it, write: \"Good question, let me check and get back to you today.\"\nNever promise refunds, discounts, delivery dates or anything about health or safety.\nKeep each reply under (60) words, warm and simple. End with one helpful next step (a link, a time, a question)."
   },
   "beats": [
     {
@@ -69,13 +69,6 @@
       "visual": "wide",
       "text": "FULL BUILD ON CHANNEL",
       "sfx": "ding"
-    },
-    {
-      "say": "Prompt's in the description. Comment AGENT for more.",
-      "visual": "overlay",
-      "text": "COMMENT \"AGENT\"",
-      "sfx": "ding",
-      "end": true
     }
   ],
   "comment_keyword": "AGENT",
@@ -87,48 +80,5 @@
     "AI customer service",
     "AI for small business",
     "build an AI agent"
-  ],
-  "hook": "This free AI agent drafts your customer replies.",
-  "cta": "Prompt's in the description. Comment AGENT for more.",
-  "cta_card": [
-    "COMMENT \"AGENT\"",
-    "PROMPT BELOW"
-  ],
-  "points": [
-    {
-      "tag": "",
-      "headline": "BUILT FROM YOUR FAQ",
-      "say": "It's a Gemini Gem, built from your own FAQ file."
-    },
-    {
-      "tag": "1",
-      "headline": "Your facts",
-      "say": "Step one: write down your real hours, prices and policies."
-    },
-    {
-      "tag": "",
-      "headline": "2: PASTE THE RULES",
-      "say": "Step two: paste these rules into a new Gem."
-    },
-    {
-      "tag": "3",
-      "headline": "Add knowledge",
-      "say": "Step three: attach the FAQ as its knowledge."
-    },
-    {
-      "tag": "",
-      "headline": "BEFORE vs AFTER",
-      "say": "Without rules it invents. With rules, it checks first."
-    },
-    {
-      "tag": "",
-      "headline": "YOU SEND EVERY REPLY",
-      "say": "You still read and send every single reply. You stay in charge."
-    },
-    {
-      "tag": "",
-      "headline": "FULL BUILD ON CHANNEL",
-      "say": "The full fifteen-minute build is on our channel right now."
-    }
   ]
 }

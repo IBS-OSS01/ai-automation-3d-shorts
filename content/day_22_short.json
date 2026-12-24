@@ -1,0 +1,90 @@
+{
+  "title": "Reply to an angry customer without stress",
+  "featured_tool": "Claude",
+  "asset": {
+    "kind": "prompt",
+    "title": "Calm-reply prompt",
+    "text": "Here is an upset customer message: (paste, names removed). Write a reply that:\n1) Starts by acknowledging how they feel, in one sentence, without blaming them.\n2) Says sorry for the specific problem (not a generic sorry).\n3) States the facts and what we will do, by when: (your fix).\n4) Gives one direct way to reach a real person: (contact).\nUnder 90 words. Calm, warm, no excuses, no promises beyond (your fix)."
+  },
+  "beats": [
+    {
+      "say": "Never answer an angry email while you're angry.",
+      "visual": "closeup",
+      "text": "ANGRY EMAIL? WAIT.",
+      "sfx": "bass"
+    },
+    {
+      "say": "Your first draft defends. Your customer wants to feel heard.",
+      "visual": "wide",
+      "text": "THEY WANT TO BE HEARD",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Paste the message, names removed, with this prompt.",
+      "visual": "demo",
+      "text": "PASTE + PROMPT",
+      "sfx": "click",
+      "demo": {
+        "app": "Claude",
+        "typed": "Write a calm reply: acknowledge feelings, specific sorry, our fix by Friday, one contact. Under 90 words.",
+        "reply": "I'm really sorry your order arrived damaged, that's frustrating. We'll send a replacement by Friday."
+      }
+    },
+    {
+      "say": "First, acknowledge how they feel. One sentence.",
+      "visual": "point",
+      "text": "1: ACKNOWLEDGE",
+      "sfx": "pop",
+      "tag": "1",
+      "headline": "Acknowledge"
+    },
+    {
+      "say": "Then a specific sorry, not a generic one.",
+      "visual": "overlay",
+      "text": "2: A SPECIFIC SORRY",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Then the fix, with a real date.",
+      "visual": "point",
+      "text": "3: FIX + DATE",
+      "sfx": "pop",
+      "tag": "3",
+      "headline": "The fix"
+    },
+    {
+      "say": "Here's what changes when you send the calm version.",
+      "visual": "compare",
+      "text": "DEFENSIVE vs CALM",
+      "sfx": "whoosh",
+      "compare": {
+        "left_label": "DEFENSIVE",
+        "left": "As stated in our policy, damage in transit is not our fault.",
+        "right_label": "CALM",
+        "right": "So sorry it arrived damaged. A replacement ships Friday."
+      }
+    },
+    {
+      "say": "You decide the fix. AI just finds the calm words.",
+      "visual": "wide",
+      "text": "YOU DECIDE THE FIX",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Read it once, then hit send.",
+      "visual": "closeup",
+      "text": "READ ONCE, SEND",
+      "sfx": "ding"
+    }
+  ],
+  "comment_keyword": "CALM",
+  "comment_question": "What's the hardest customer message you've had to answer?",
+  "description": "Reply to an angry customer calmly and quickly with one prompt: acknowledge, apologise specifically, give the fix and a contact. Copy it below.",
+  "tags": [
+    "angry customer email",
+    "customer service AI",
+    "Claude prompt",
+    "complaint reply template",
+    "small business customer service"
+  ]
+}

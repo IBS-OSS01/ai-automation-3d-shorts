@@ -46,8 +46,8 @@ SHORT_RULES = """Short rules (these replace the line-length rules above):
   ("Did you know", "Think you need", "Have you ever"), "Hi", "Hey guys", "In this video", "Today" or the channel name.
 - ONE ASSET: the video delivers exactly one concrete thing people can use right now: an exact copy-paste prompt,
   a specific tool workflow (numbered steps), or a real before vs after. Never vague advice. Whatever the format,
-  build it around that asset. Put the full asset in "asset.text" (max 600 characters; a prompt uses [brackets]
-  for the parts people fill in).
+  build it around that asset. Put the full asset in "asset.text" (max 600 characters; a prompt uses (round brackets)
+  for the parts people fill in, never square brackets).
 - LENGTH: 7 to 11 beats, 82 to 105 spoken words in total (the fixed 3-second ending beat is added after yours).
   Brisk and energetic, no filler words ("basically", "so", "actually", "really").
 - BEATS: each beat is 2 to 4 seconds: "say" 6 to 12 words. "visual" is one of closeup, wide, demo, compare,
@@ -74,14 +74,11 @@ NEWS_FORMAT = ("AI news, explained: take ONE headline from today's list and expl
                "a niche, practical feature launch over big-company drama")
 
 
-# The ending every video gets, Shorts and long videos alike (Sandeep's ask: like, share, comment, and subscribe
-# if they liked it and don't want to miss the next update). Other video types should call end_cta() too.
+# Endings for older non-beats scripts. Long videos: like, share, comment and subscribe (Sandeep 21 Dec).
+# Shorts: one comment-keyword ask of about 3 s, nothing else (Sandeep 23 Dec). Beats scripts use ENDINGS below.
 END_ASKS = {
-    "short": [
-        "If this helped, hit like, share it with a friend, and comment below. Subscribe so you never miss the next AI update!",
-        "Like this if it helped, share it with someone who needs it, and tell me in the comments. Subscribe so you don't miss the next one!",
-        "Found it useful? Like, share and comment. And subscribe so the next AI update comes straight to you!",
-    ],
+    # Sandeep (23 Dec 2026): Shorts end in at most 3 s with ONE comment-keyword ask, never like/share/subscribe
+    "short": ["Comment {kw} for more like this."],
     "long": [
         "If this video helped you, please like it, share it with a friend or your team, and drop your answer in the comments. "
         "And if you don't want to miss the next AI update, subscribe and turn on notifications.",
@@ -89,11 +86,14 @@ END_ASKS = {
         "Subscribe so you never miss the next AI update.",
     ],
 }
-END_CARD = {"short": ["LIKE & SHARE", "COMMENT BELOW"], "long": ["LIKE & SHARE", "COMMENT BELOW"]}  # + SUBSCRIBE button
+END_CARD = {"short": ["COMMENT BELOW", "MORE TIPS DAILY"], "long": ["LIKE & SHARE", "COMMENT BELOW"]}  # + SUBSCRIBE button
 
 
-def end_cta(lead="", kind="short", rng=random):
-    """The video's last spoken line: the script's own closing line (if any) plus the standard ask."""
+def end_cta(lead="", kind="short", rng=random, kw="TIPS"):
+    """The video's last spoken line: the script's own closing line (if any) plus the standard ask.
+    Shorts: only the short keyword ask (about 3 s), never like/share/subscribe."""
+    if kind == "short":
+        return rng.choice(END_ASKS["short"]).format(kw=re.sub(r"[^A-Z]", "", str(kw).upper())[:12] or "TIPS")
     lead = re.sub(r"\s*(please\s+)?(follow|subscribe|like|share)\b.*$", "", (lead or "").strip(), flags=re.I).strip()
     if lead and lead[-1] not in ".!?":
         lead += "."
@@ -314,7 +314,7 @@ def write_script(cfg, past_titles, rng=random, recent=(), insights=None, headlin
                 raise ValueError(f"too similar to: {twin}")
             sc.update(source=src, format=fmt, topic=topic)
             if not sc.get("beats"):  # old-style script: keep the PR 6 ending
-                sc.update(cta=end_cta(sc.get("cta"), "short", rng), cta_card=END_CARD["short"])
+                sc.update(cta=end_cta(sc.get("cta"), "short", rng, sc.get("comment_keyword") or "TIPS"), cta_card=END_CARD["short"])
             print(f"  script from {src}: {sc['title']}")
             return sc
         except Exception as e:
@@ -328,7 +328,7 @@ def write_script(cfg, past_titles, rng=random, recent=(), insights=None, headlin
             if sc.get("beats") and not sc["beats"][-1].get("end"):
                 sc = _beats(sc)
             sc.update(source="builtin", format="builtin", topic=os.path.basename(path),
-                      cta=end_cta(sc.get("cta"), "short", rng), cta_card=END_CARD["short"])
+                      cta=end_cta(sc.get("cta"), "short", rng, sc.get("comment_keyword") or "TIPS"), cta_card=END_CARD["short"])
             print(f"  using ready-made script: {sc['title']}")
             return sc
     raise RuntimeError("no script writer worked today and all ready-made scripts are used")

@@ -1,0 +1,644 @@
+{
+ "long": [
+  {
+   "chapter": "Your documents, answering back",
+   "start_sec": 0.0,
+   "end_sec": 4.6,
+   "visual_type": "nexo",
+   "on_screen_text": "ASK YOUR DOCS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Your documents, answering back",
+   "start_sec": 4.6,
+   "end_sec": 18.6,
+   "visual_type": "screen",
+   "on_screen_text": "THE RESULT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your documents, answering back",
+   "start_sec": 18.6,
+   "end_sec": 33.6,
+   "visual_type": "callout",
+   "on_screen_text": "WHY NOTEBOOKLM",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your documents, answering back",
+   "start_sec": 33.6,
+   "end_sec": 44.1,
+   "visual_type": "diagram",
+   "on_screen_text": "THE PLAN",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What NotebookLM is good for",
+   "start_sec": 44.1,
+   "end_sec": 57.8,
+   "visual_type": "table",
+   "on_screen_text": "WHERE IT SHINES",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "What NotebookLM is good for",
+   "start_sec": 57.8,
+   "end_sec": 70.2,
+   "visual_type": "callout",
+   "on_screen_text": "WHAT IT'S NOT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What NotebookLM is good for",
+   "start_sec": 70.2,
+   "end_sec": 80.6,
+   "visual_type": "nexo",
+   "on_screen_text": "A FAST RESEARCH ASSISTANT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What NotebookLM is good for",
+   "start_sec": 80.6,
+   "end_sec": 92.4,
+   "visual_type": "callout",
+   "on_screen_text": "FREE TO START",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Before you add anything",
+   "start_sec": 92.4,
+   "end_sec": 106.7,
+   "visual_type": "nexo",
+   "on_screen_text": "THE ONE RULE",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Before you add anything",
+   "start_sec": 106.7,
+   "end_sec": 117.8,
+   "visual_type": "table",
+   "on_screen_text": "TRAFFIC LIGHT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Before you add anything",
+   "start_sec": 117.8,
+   "end_sec": 125.4,
+   "visual_type": "nexo",
+   "on_screen_text": "WORK ACCOUNT? ASK FIRST",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Before you add anything",
+   "start_sec": 125.4,
+   "end_sec": 139.4,
+   "visual_type": "callout",
+   "on_screen_text": "THE SAFE MIDDLE PATH",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Before you add anything",
+   "start_sec": 139.4,
+   "end_sec": 150.5,
+   "visual_type": "nexo",
+   "on_screen_text": "READ THE PRIVACY PAGE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 1: create a notebook",
+   "start_sec": 150.5,
+   "end_sec": 161.6,
+   "visual_type": "screen",
+   "on_screen_text": "1: NEW NOTEBOOK",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 1: create a notebook",
+   "start_sec": 161.6,
+   "end_sec": 171.1,
+   "visual_type": "callout",
+   "on_screen_text": "ONE TOPIC EACH",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 1: create a notebook",
+   "start_sec": 171.1,
+   "end_sec": 178.9,
+   "visual_type": "screen",
+   "on_screen_text": "NAME IT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 1: create a notebook",
+   "start_sec": 178.9,
+   "end_sec": 183.6,
+   "visual_type": "nexo",
+   "on_screen_text": "NAME IT NOW",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: add your sources",
+   "start_sec": 183.6,
+   "end_sec": 193.7,
+   "visual_type": "screen",
+   "on_screen_text": "2: ADD SOURCES",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 2: add your sources",
+   "start_sec": 193.7,
+   "end_sec": 206.1,
+   "visual_type": "table",
+   "on_screen_text": "SOURCE TYPES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: add your sources",
+   "start_sec": 206.1,
+   "end_sec": 217.8,
+   "visual_type": "callout",
+   "on_screen_text": "CHECK THE SUMMARY",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 2: add your sources",
+   "start_sec": 217.8,
+   "end_sec": 228.3,
+   "visual_type": "nexo",
+   "on_screen_text": "TYPED DOCS WORK BEST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 3: ask good questions",
+   "start_sec": 228.3,
+   "end_sec": 238.7,
+   "visual_type": "screen",
+   "on_screen_text": "3: ASK",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 3: ask good questions",
+   "start_sec": 238.7,
+   "end_sec": 252.8,
+   "visual_type": "table",
+   "on_screen_text": "4 QUESTION TYPES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 3: ask good questions",
+   "start_sec": 252.8,
+   "end_sec": 262.6,
+   "visual_type": "screen",
+   "on_screen_text": "ASK FOR QUOTES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 3: ask good questions",
+   "start_sec": 262.6,
+   "end_sec": 268.5,
+   "visual_type": "nexo",
+   "on_screen_text": "ASK WHAT DISAGREES",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Step 4: check the citations",
+   "start_sec": 268.5,
+   "end_sec": 279.6,
+   "visual_type": "callout",
+   "on_screen_text": "4: CHECK",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 4: check the citations",
+   "start_sec": 279.6,
+   "end_sec": 289.7,
+   "visual_type": "screen",
+   "on_screen_text": "CITATION IN ACTION",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 4: check the citations",
+   "start_sec": 289.7,
+   "end_sec": 300.8,
+   "visual_type": "callout",
+   "on_screen_text": "ASK IT TO CHECK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 4: check the citations",
+   "start_sec": 300.8,
+   "end_sec": 310.6,
+   "visual_type": "nexo",
+   "on_screen_text": "MAKE CLICKING A HABIT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 5: create a team briefing",
+   "start_sec": 310.6,
+   "end_sec": 323.4,
+   "visual_type": "callout",
+   "on_screen_text": "5: A BRIEFING",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 5: create a team briefing",
+   "start_sec": 323.4,
+   "end_sec": 336.1,
+   "visual_type": "screen",
+   "on_screen_text": "BRIEFING IN ACTION",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 5: create a team briefing",
+   "start_sec": 336.1,
+   "end_sec": 345.2,
+   "visual_type": "callout",
+   "on_screen_text": "READ BEFORE SHARING",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 5: create a team briefing",
+   "start_sec": 345.2,
+   "end_sec": 350.8,
+   "visual_type": "nexo",
+   "on_screen_text": "THE BRIEFING NOBODY WROTE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 6: listen with an Audio Overview",
+   "start_sec": 350.8,
+   "end_sec": 361.9,
+   "visual_type": "callout",
+   "on_screen_text": "6: AUDIO OVERVIEW",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 6: listen with an Audio Overview",
+   "start_sec": 361.9,
+   "end_sec": 372.4,
+   "visual_type": "screen",
+   "on_screen_text": "CUSTOMISE IT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 6: listen with an Audio Overview",
+   "start_sec": 372.4,
+   "end_sec": 386.4,
+   "visual_type": "table",
+   "on_screen_text": "WHEN AUDIO HELPS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 6: listen with an Audio Overview",
+   "start_sec": 386.4,
+   "end_sec": 392.6,
+   "visual_type": "nexo",
+   "on_screen_text": "ENJOY, THEN CHECK",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Step 7: quizzes for your team",
+   "start_sec": 392.6,
+   "end_sec": 405.0,
+   "visual_type": "callout",
+   "on_screen_text": "7: STAFF QUIZZES",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Step 7: quizzes for your team",
+   "start_sec": 405.0,
+   "end_sec": 416.8,
+   "visual_type": "screen",
+   "on_screen_text": "QUIZ IN ACTION",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 7: quizzes for your team",
+   "start_sec": 416.8,
+   "end_sec": 427.9,
+   "visual_type": "callout",
+   "on_screen_text": "REVIEW THE QUIZ",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Step 7: quizzes for your team",
+   "start_sec": 427.9,
+   "end_sec": 435.8,
+   "visual_type": "nexo",
+   "on_screen_text": "TRAINING IN 10 MINUTES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Three business notebooks to build",
+   "start_sec": 435.8,
+   "end_sec": 448.8,
+   "visual_type": "table",
+   "on_screen_text": "3 NOTEBOOKS TO BUILD",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Three business notebooks to build",
+   "start_sec": 448.8,
+   "end_sec": 461.5,
+   "visual_type": "callout",
+   "on_screen_text": "THE CUSTOMER NOTEBOOK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Three business notebooks to build",
+   "start_sec": 461.5,
+   "end_sec": 466.5,
+   "visual_type": "nexo",
+   "on_screen_text": "OUT OF YOUR HEAD",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Three business notebooks to build",
+   "start_sec": 466.5,
+   "end_sec": 479.2,
+   "visual_type": "callout",
+   "on_screen_text": "START WITH THE MOST ASKED",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Sharing and keeping it current",
+   "start_sec": 479.2,
+   "end_sec": 491.3,
+   "visual_type": "nexo",
+   "on_screen_text": "SHARING",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Sharing and keeping it current",
+   "start_sec": 491.3,
+   "end_sec": 502.4,
+   "visual_type": "table",
+   "on_screen_text": "KEEP IT CURRENT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Sharing and keeping it current",
+   "start_sec": 502.4,
+   "end_sec": 509.6,
+   "visual_type": "nexo",
+   "on_screen_text": "REMOVE OLD VERSIONS",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Five mistakes to avoid",
+   "start_sec": 509.6,
+   "end_sec": 522.6,
+   "visual_type": "table",
+   "on_screen_text": "5 MISTAKES",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Five mistakes to avoid",
+   "start_sec": 522.6,
+   "end_sec": 536.3,
+   "visual_type": "callout",
+   "on_screen_text": "NO CITATION? ASK AGAIN",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Five mistakes to avoid",
+   "start_sec": 536.3,
+   "end_sec": 549.0,
+   "visual_type": "screen",
+   "on_screen_text": "THE FIX PROMPT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Five mistakes to avoid",
+   "start_sec": 549.0,
+   "end_sec": 556.6,
+   "visual_type": "nexo",
+   "on_screen_text": "HONEST BEATS CONFIDENT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "A real example, start to finish",
+   "start_sec": 556.6,
+   "end_sec": 568.0,
+   "visual_type": "callout",
+   "on_screen_text": "THE SITUATION",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "A real example, start to finish",
+   "start_sec": 568.0,
+   "end_sec": 577.2,
+   "visual_type": "screen",
+   "on_screen_text": "COMPARE IN ONE ASK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "A real example, start to finish",
+   "start_sec": 577.2,
+   "end_sec": 588.9,
+   "visual_type": "callout",
+   "on_screen_text": "QUESTIONS TO ASK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "A real example, start to finish",
+   "start_sec": 588.9,
+   "end_sec": 597.1,
+   "visual_type": "nexo",
+   "on_screen_text": "PREPARED IN ONE EVENING",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 597.1,
+   "end_sec": 608.9,
+   "visual_type": "callout",
+   "on_screen_text": "IS IT FREE?",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 608.9,
+   "end_sec": 618.7,
+   "visual_type": "nexo",
+   "on_screen_text": "YES: CLICK THE CITATIONS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 618.7,
+   "end_sec": 630.7,
+   "visual_type": "callout",
+   "on_screen_text": "HOW MANY SOURCES?",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 630.7,
+   "end_sec": 640.5,
+   "visual_type": "nexo",
+   "on_screen_text": "OTHER LANGUAGES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 640.5,
+   "end_sec": 664.6,
+   "visual_type": "callout",
+   "on_screen_text": "SAVE YOUR BEST ANSWERS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 664.6,
+   "end_sec": 675.4,
+   "visual_type": "diagram",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 675.4,
+   "end_sec": 685.2,
+   "visual_type": "callout",
+   "on_screen_text": "QUESTION PACK BELOW",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 685.2,
+   "end_sec": 692.4,
+   "visual_type": "nexo",
+   "on_screen_text": "START TONIGHT",
+   "sfx_cue": "none"
+  }
+ ],
+ "short": [
+  {
+   "beat": 1,
+   "start_sec": 0.0,
+   "end_sec": 2.8,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "YOUR DOCS, ANSWERING",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/bass.wav"
+  },
+  {
+   "beat": 2,
+   "start_sec": 2.8,
+   "end_sec": 5.7,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "ONLY FROM YOUR FILES",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 3,
+   "start_sec": 5.7,
+   "end_sec": 8.9,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "1: ADD YOUR SOURCES",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 4,
+   "start_sec": 8.9,
+   "end_sec": 12.0,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "screen_mockup",
+   "on_screen_text": "2: ASK ANYTHING",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/click.wav"
+  },
+  {
+   "beat": 5,
+   "start_sec": 12.0,
+   "end_sec": 15.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "3: CLICK TO CHECK",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 15.5,
+   "end_sec": 18.0,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "side_by_side",
+   "on_screen_text": "SEARCH vs ASK",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 7,
+   "start_sec": 18.0,
+   "end_sec": 20.6,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "text_overlay",
+   "on_screen_text": "ONLY SHAREABLE DOCS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 8,
+   "start_sec": 20.6,
+   "end_sec": 23.7,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "FULL TUTORIAL ON CHANNEL",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/ding.wav"
+  },
+  {
+   "beat": 9,
+   "start_sec": 23.7,
+   "end_sec": 26.6,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "comment_keyword_card",
+   "on_screen_text": "COMMENT \"NOTEBOOK\"",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/ding.wav"
+  }
+ ]
+}

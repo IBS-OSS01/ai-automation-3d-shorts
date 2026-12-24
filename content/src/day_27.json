@@ -1,0 +1,96 @@
+{
+ "day": 27,
+ "date": "2027-01-19",
+ "weekday": "Tue",
+ "short": {
+  "title": "Turn a messy process into a one-page SOP",
+  "featured_tool": "Gemini",
+  "asset": {
+   "kind": "prompt",
+   "title": "SOP prompt",
+   "text": "I'm going to describe how I do (task), messily. Turn it into a one-page SOP:\n- Title and purpose (1 line)\n- When to do it and how long it takes\n- What you need before starting\n- Numbered steps, each starting with a verb, max 12 steps\n- Common mistakes and how to avoid them\n- Who to ask if stuck\nAsk me up to 3 questions if a step is unclear. Don't invent steps I didn't mention.\n\nMy description: (talk or type it out)"
+  },
+  "beats": [
+   {
+    "say": "If it's only in your head, it isn't a process.",
+    "visual": "closeup",
+    "text": "IN YOUR HEAD = NO PROCESS",
+    "sfx": "bass"
+   },
+   {
+    "say": "And nobody else can do it when you're away.",
+    "visual": "wide",
+    "text": "NOBODY CAN COVER YOU",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Describe how you do the task, messily. Just talk.",
+    "visual": "demo",
+    "text": "JUST DESCRIBE IT",
+    "sfx": "click",
+    "demo": {
+     "app": "Gemini",
+     "typed": "Turn this into a one-page SOP with numbered steps. Ask me 3 questions if a step is unclear.",
+     "reply": "SOP: Closing the shop. 1) Count the till. 2) Lock the back door. Question: who sets the alarm?"
+    }
+   },
+   {
+    "say": "You get numbered steps, each starting with a verb.",
+    "visual": "point",
+    "text": "1: NUMBERED STEPS",
+    "sfx": "pop",
+    "tag": "1",
+    "headline": "Clear steps"
+   },
+   {
+    "say": "Plus the common mistakes, and who to ask.",
+    "visual": "overlay",
+    "text": "2: MISTAKES + WHO TO ASK",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "It asks questions instead of inventing steps.",
+    "visual": "point",
+    "text": "3: NO INVENTED STEPS",
+    "sfx": "pop",
+    "tag": "3",
+    "headline": "No invented steps"
+   },
+   {
+    "say": "From voice note to something a new hire can follow.",
+    "visual": "compare",
+    "text": "MESSY vs SOP",
+    "sfx": "whoosh",
+    "compare": {
+     "left_label": "MESSY",
+     "left": "uh so first I do the till then lock up I think",
+     "right_label": "SOP",
+     "right": "1) Count the till. 2) Lock the back door. 3) Set the alarm."
+    }
+   },
+   {
+    "say": "Do one task a week. Your business gets easier to run.",
+    "visual": "wide",
+    "text": "ONE SOP A WEEK",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Write it once. Never explain it again.",
+    "visual": "closeup",
+    "text": "NEVER EXPLAIN IT AGAIN",
+    "sfx": "ding"
+   }
+  ],
+  "comment_keyword": "SOP",
+  "comment_question": "Which task do you explain over and over?",
+  "description": "Turn a messy explanation of any task into a clear one-page SOP with one prompt. Copy it below; works in Gemini, ChatGPT or Claude.",
+  "tags": [
+   "SOP template",
+   "standard operating procedure",
+   "AI for small business",
+   "Gemini prompt",
+   "business systems"
+  ]
+ },
+ "fb_hook": "Can your business run a day without you? Start with one SOP, written in minutes."
+}

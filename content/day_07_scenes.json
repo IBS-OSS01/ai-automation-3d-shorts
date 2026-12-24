@@ -1,0 +1,588 @@
+{
+ "long": [
+  {
+   "chapter": "Five habits that leak your data",
+   "start_sec": 0.0,
+   "end_sec": 5.6,
+   "visual_type": "nexo",
+   "on_screen_text": "5 HABITS, 5 FIXES",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Five habits that leak your data",
+   "start_sec": 5.6,
+   "end_sec": 19.9,
+   "visual_type": "table",
+   "on_screen_text": "THE 5 MISTAKES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Five habits that leak your data",
+   "start_sec": 19.9,
+   "end_sec": 35.6,
+   "visual_type": "callout",
+   "on_screen_text": "NOT A SCARY VIDEO",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Five habits that leak your data",
+   "start_sec": 35.6,
+   "end_sec": 47.0,
+   "visual_type": "diagram",
+   "on_screen_text": "WHAT YOU'LL GET",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What happens to what you type",
+   "start_sec": 47.0,
+   "end_sec": 64.6,
+   "visual_type": "callout",
+   "on_screen_text": "WHERE YOUR CHAT GOES",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "What happens to what you type",
+   "start_sec": 64.6,
+   "end_sec": 78.3,
+   "visual_type": "table",
+   "on_screen_text": "IT DEPENDS ON THE PLAN",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What happens to what you type",
+   "start_sec": 78.3,
+   "end_sec": 85.8,
+   "visual_type": "nexo",
+   "on_screen_text": "TREAT IT LIKE EMAIL",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Mistake 1: pasting real customer details",
+   "start_sec": 85.8,
+   "end_sec": 100.8,
+   "visual_type": "callout",
+   "on_screen_text": "MISTAKE 1",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Mistake 1: pasting real customer details",
+   "start_sec": 100.8,
+   "end_sec": 115.5,
+   "visual_type": "table",
+   "on_screen_text": "WHAT TO REMOVE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Mistake 1: pasting real customer details",
+   "start_sec": 115.5,
+   "end_sec": 130.5,
+   "visual_type": "screen",
+   "on_screen_text": "RAW vs CLEAN",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Mistake 1: pasting real customer details",
+   "start_sec": 130.5,
+   "end_sec": 136.4,
+   "visual_type": "nexo",
+   "on_screen_text": "SAME QUALITY REPLY",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The fix: the anonymise prompt",
+   "start_sec": 136.4,
+   "end_sec": 149.8,
+   "visual_type": "screen",
+   "on_screen_text": "THE ANONYMISE PROMPT",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "The fix: the anonymise prompt",
+   "start_sec": 149.8,
+   "end_sec": 165.4,
+   "visual_type": "callout",
+   "on_screen_text": "AN HONEST CAVEAT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The fix: the anonymise prompt",
+   "start_sec": 165.4,
+   "end_sec": 178.8,
+   "visual_type": "table",
+   "on_screen_text": "WHAT IT CATCHES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The fix: the anonymise prompt",
+   "start_sec": 178.8,
+   "end_sec": 189.9,
+   "visual_type": "screen",
+   "on_screen_text": "WORK WITH LABELS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Mistake 2: never checking your settings",
+   "start_sec": 189.9,
+   "end_sec": 204.2,
+   "visual_type": "callout",
+   "on_screen_text": "MISTAKE 2",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Mistake 2: never checking your settings",
+   "start_sec": 204.2,
+   "end_sec": 216.3,
+   "visual_type": "screen",
+   "on_screen_text": "CHATGPT: DATA CONTROLS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Mistake 2: never checking your settings",
+   "start_sec": 216.3,
+   "end_sec": 230.0,
+   "visual_type": "table",
+   "on_screen_text": "WHERE TO LOOK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Mistake 2: never checking your settings",
+   "start_sec": 230.0,
+   "end_sec": 245.0,
+   "visual_type": "screen",
+   "on_screen_text": "GEMINI AND CLAUDE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Use temporary chats for sensitive one-offs",
+   "start_sec": 245.0,
+   "end_sec": 260.3,
+   "visual_type": "callout",
+   "on_screen_text": "TEMPORARY CHATS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Use temporary chats for sensitive one-offs",
+   "start_sec": 260.3,
+   "end_sec": 274.0,
+   "visual_type": "table",
+   "on_screen_text": "WHEN TO USE THEM",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Use temporary chats for sensitive one-offs",
+   "start_sec": 274.0,
+   "end_sec": 281.6,
+   "visual_type": "nexo",
+   "on_screen_text": "GOOD HABIT, NOT A SHIELD",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Mistake 3: sharing chat links",
+   "start_sec": 281.6,
+   "end_sec": 294.6,
+   "visual_type": "callout",
+   "on_screen_text": "MISTAKE 3",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Mistake 3: sharing chat links",
+   "start_sec": 294.6,
+   "end_sec": 307.0,
+   "visual_type": "screen",
+   "on_screen_text": "REVIEW YOUR LINKS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Mistake 3: sharing chat links",
+   "start_sec": 307.0,
+   "end_sec": 321.0,
+   "visual_type": "table",
+   "on_screen_text": "WHAT LINKS EXPOSE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Mistake 3: sharing chat links",
+   "start_sec": 321.0,
+   "end_sec": 330.2,
+   "visual_type": "nexo",
+   "on_screen_text": "SHARE THE ANSWER ONLY",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Mistake 4: connecting too much",
+   "start_sec": 330.2,
+   "end_sec": 343.9,
+   "visual_type": "callout",
+   "on_screen_text": "MISTAKE 4",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Mistake 4: connecting too much",
+   "start_sec": 343.9,
+   "end_sec": 357.3,
+   "visual_type": "table",
+   "on_screen_text": "THE CONNECTION RULE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Mistake 4: connecting too much",
+   "start_sec": 357.3,
+   "end_sec": 367.1,
+   "visual_type": "nexo",
+   "on_screen_text": "WHAT COULD IT READ?",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Mistake 4: connecting too much",
+   "start_sec": 367.1,
+   "end_sec": 379.1,
+   "visual_type": "screen",
+   "on_screen_text": "REVIEW CONNECTIONS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Mistake 5: skipping your company's rules",
+   "start_sec": 379.1,
+   "end_sec": 395.4,
+   "visual_type": "callout",
+   "on_screen_text": "MISTAKE 5",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Mistake 5: skipping your company's rules",
+   "start_sec": 395.4,
+   "end_sec": 408.8,
+   "visual_type": "table",
+   "on_screen_text": "3 QUESTIONS TO ASK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Mistake 5: skipping your company's rules",
+   "start_sec": 408.8,
+   "end_sec": 421.2,
+   "visual_type": "screen",
+   "on_screen_text": "FIND THE POLICY",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Mistake 5: skipping your company's rules",
+   "start_sec": 421.2,
+   "end_sec": 428.1,
+   "visual_type": "nexo",
+   "on_screen_text": "YOU WRITE THE PAGE",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Write your one-page team AI policy",
+   "start_sec": 428.1,
+   "end_sec": 441.8,
+   "visual_type": "screen",
+   "on_screen_text": "DRAFT THE POLICY",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Write your one-page team AI policy",
+   "start_sec": 441.8,
+   "end_sec": 455.2,
+   "visual_type": "callout",
+   "on_screen_text": "GET IT CHECKED",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Write your one-page team AI policy",
+   "start_sec": 455.2,
+   "end_sec": 469.5,
+   "visual_type": "table",
+   "on_screen_text": "THE ONE-PAGE SKELETON",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Write your one-page team AI policy",
+   "start_sec": 469.5,
+   "end_sec": 473.8,
+   "visual_type": "nexo",
+   "on_screen_text": "ONE PAGE WINS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Files, screenshots and voice",
+   "start_sec": 473.8,
+   "end_sec": 485.9,
+   "visual_type": "callout",
+   "on_screen_text": "BONUS: FILES",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Files, screenshots and voice",
+   "start_sec": 485.9,
+   "end_sec": 498.9,
+   "visual_type": "table",
+   "on_screen_text": "PRE-UPLOAD CHECK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Files, screenshots and voice",
+   "start_sec": 498.9,
+   "end_sec": 510.7,
+   "visual_type": "callout",
+   "on_screen_text": "VOICE TOO",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Files, screenshots and voice",
+   "start_sec": 510.7,
+   "end_sec": 515.6,
+   "visual_type": "nexo",
+   "on_screen_text": "30-SECOND INSURANCE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "If you already made a mistake",
+   "start_sec": 515.6,
+   "end_sec": 521.2,
+   "visual_type": "callout",
+   "on_screen_text": "ALREADY DID IT?",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "If you already made a mistake",
+   "start_sec": 521.2,
+   "end_sec": 536.2,
+   "visual_type": "table",
+   "on_screen_text": "WHAT TO DO",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "If you already made a mistake",
+   "start_sec": 536.2,
+   "end_sec": 548.9,
+   "visual_type": "callout",
+   "on_screen_text": "TELL SOMEONE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "If you already made a mistake",
+   "start_sec": 548.9,
+   "end_sec": 561.6,
+   "visual_type": "nexo",
+   "on_screen_text": "PREVENTION WINS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your safe AI routine",
+   "start_sec": 561.6,
+   "end_sec": 575.0,
+   "visual_type": "diagram",
+   "on_screen_text": "THE SAFE ROUTINE",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Your safe AI routine",
+   "start_sec": 575.0,
+   "end_sec": 585.1,
+   "visual_type": "table",
+   "on_screen_text": "MONTHLY 5-MINUTE CHECK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your safe AI routine",
+   "start_sec": 585.1,
+   "end_sec": 596.2,
+   "visual_type": "nexo",
+   "on_screen_text": "FIRST MONDAY, 5 MIN",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 596.2,
+   "end_sec": 610.9,
+   "visual_type": "callout",
+   "on_screen_text": "IS AI SAFE AT WORK?",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 610.9,
+   "end_sec": 620.7,
+   "visual_type": "nexo",
+   "on_screen_text": "THE STRANGER TEST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 620.7,
+   "end_sec": 636.0,
+   "visual_type": "callout",
+   "on_screen_text": "ALREADY PASTED IT?",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 636.0,
+   "end_sec": 646.2,
+   "visual_type": "nexo",
+   "on_screen_text": "BUSINESS PLANS DIFFER",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 646.2,
+   "end_sec": 657.3,
+   "visual_type": "callout",
+   "on_screen_text": "THE TWO-SECOND PAUSE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 657.3,
+   "end_sec": 668.1,
+   "visual_type": "table",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 668.1,
+   "end_sec": 678.8,
+   "visual_type": "callout",
+   "on_screen_text": "CHECKLIST IN DESCRIPTION",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 678.8,
+   "end_sec": 690.6,
+   "visual_type": "nexo",
+   "on_screen_text": "BOLD AND WISE",
+   "sfx_cue": "none"
+  }
+ ],
+ "short": [
+  {
+   "beat": 1,
+   "start_sec": 0.0,
+   "end_sec": 3.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "5 HABITS THAT LEAK DATA",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/bass.wav"
+  },
+  {
+   "beat": 2,
+   "start_sec": 3.2,
+   "end_sec": 5.7,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "1: REAL CUSTOMER DATA",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 3,
+   "start_sec": 5.7,
+   "end_sec": 8.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "2: SETTINGS UNCHECKED",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 4,
+   "start_sec": 8.5,
+   "end_sec": 11.4,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "3: SHARED CHAT LINKS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 5,
+   "start_sec": 11.4,
+   "end_sec": 14.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "text_overlay",
+   "on_screen_text": "4: TOO MUCH ACCESS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 14.5,
+   "end_sec": 16.7,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "5: SKIPPING THE RULES",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 7,
+   "start_sec": 16.7,
+   "end_sec": 19.9,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "side_by_side",
+   "on_screen_text": "RAW vs SAFE",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 8,
+   "start_sec": 19.9,
+   "end_sec": 23.7,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "ALL 5 FIXES: FULL VIDEO",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/ding.wav"
+  },
+  {
+   "beat": 9,
+   "start_sec": 23.7,
+   "end_sec": 26.9,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "comment_keyword_card",
+   "on_screen_text": "COMMENT \"SAFE\"",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/ding.wav"
+  }
+ ]
+}

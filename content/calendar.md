@@ -8,7 +8,7 @@ Pillars: A tutorial, B comparison (documented features only, no invented test re
 |---|---|---|---|---|---|---|---|
 | 1 | Thu 24 Dec | Short+Reel+FB | - | Your first AI agent needs only 3 things | Every useful AI agent has three parts. | AGENT | Free: agent setup template (teases Fri long video) |
 | 2 | Fri 25 Dec | Long + trailer (Short+Reel+FB) | A | Build Your First No-Code AI Agent in 15 Minutes | This free AI agent answers customer questions for you. | AGENT | Free: Gem instructions template + FAQ sheet |
-| 3 | Sat 26 Dec | Short+Reel+FB | - | Turn messy notes into a to-do list | Your messy notes are hiding a to-do list. | TODO | Free: notes-to-tasks prompt |
+| 3 | Sat 26 Dec | Short+Reel+FB | - | Turn messy notes into a to-do list | Your messy notes are hiding a to-do list. | TASKS | Free: notes-to-tasks prompt |
 | 4 | Sun 27 Dec | Short+Reel+FB | - | Plan your 2027 with one AI prompt | One prompt turns vague goals into a weekly plan. | GOALS | Free: goal-to-plan prompt |
 | 5 | Mon 28 Dec | Long + trailer (Short+Reel+FB) | C | Turn Messy Meeting Notes Into an Action Plan With AI | Every meeting ends with a mess. Here's the fix. | ACTION | Free: meeting-to-action prompt sheet |
 | 6 | Tue 29 Dec | Short+Reel+FB | - | Stop AI training on your chats in 20 seconds | Your AI chats may be training the model. | PRIVATE | Free: settings checklist for ChatGPT, Gemini, Claude |

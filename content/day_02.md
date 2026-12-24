@@ -1,6 +1,6 @@
 # Day 2: Fri 2026-12-25
 
-## YouTube long video (about 10.9 min, 1947 words, pillar A)
+## YouTube long video (about 12.0 min, 2139 words, pillar A)
 
 **Title options:**
 
@@ -27,7 +27,7 @@
 8:33 Use it every day in two minutes
 9:10 Keep it fresh every month
 9:41 Stay safe with your agent
-10:10 Recap and your next step
+10:10 Your questions, then the recap
 ```
 
 The hand-off beat to the next video is added automatically on the day, pointing only at a public video or playlist.
@@ -244,18 +244,33 @@ The hand-off beat to the next video is added automatically on the day, pointing 
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] ASK FIRST AT WORK
 
-#### Recap and your next step
+#### Your questions, then the recap
 
-- **[10:10]** [VOICEOVER] Let's recap. Write your real facts. Create a Gem. Paste the rules template. Attach the FAQ. Test it like a customer, fix the source, and send every reply yourself.  
+- **[10:10]** [VOICEOVER] Quick questions I get about this. First: do I need a paid Gemini plan? Custom Gems have been available to many Gemini users, but features and limits change and differ by country and plan, so check Google's Gemini help page for what your account includes today.  
+  [VISUAL: CALLOUT: Check your plan: Gem availability and limits depend on your plan and country. Check Google's Gemini help page.]  
+  [ON-SCREEN TEXT] DO I NEED TO PAY?
+- **[10:25]** [VOICEOVER] Second: can the Gem send replies to customers by itself? Not in this setup, and that's on purpose. It drafts, you read, you send. That keeps you in control of every word a customer sees.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] IT DRAFTS, YOU SEND
+- **[10:37]** [VOICEOVER] Third: what if a customer asks something that isn't in my FAQ? That's exactly why the instructions tell it to say it doesn't know and suggest you check. Add the new answer to your FAQ sheet, and next time it's covered.  
+  [VISUAL: CALLOUT: It says so: The Gem should say it doesn't know. Add the answer to your FAQ so it's covered next time.]  
+  [ON-SCREEN TEXT] NOT IN THE FAQ?
+- **[10:51]** [VOICEOVER] And fourth: how often should I update it? Any time a price, policy or opening time changes, update the FAQ the same day. An agent is only as good as the facts you give it.  
+  [VISUAL: NEXO (presenter cutaway)]  
+  [ON-SCREEN TEXT] UPDATE IT THE SAME DAY
+- **[11:02]** [VOICEOVER] One last tip: keep a short list of the questions it got wrong. Once a week, add or fix those answers in your FAQ. After a month, you'll be surprised how rarely it needs correcting.  
+  [VISUAL: CALLOUT: Ten minutes a week: List what it got wrong, fix the FAQ weekly, and it keeps getting better.]  
+  [ON-SCREEN TEXT] THE WEEKLY FIX LIST
+- **[11:14]** [VOICEOVER] Let's recap. Write your real facts. Create a Gem. Paste the rules template. Attach the FAQ. Test it like a customer, fix the source, and send every reply yourself.  
   [VISUAL: DIAGRAM: Facts > Gem > Rules > FAQ file > Test > You send]  
   [ON-SCREEN TEXT] THE RECAP
-- **[10:20]** [VOICEOVER] And here's your plan for this week, so it actually happens. Tonight, write the FAQ. Tomorrow, build and test the Gem. For the rest of the week, use it on every real message and note what it gets wrong. On Sunday, fix the file.  
+- **[11:24]** [VOICEOVER] And here's your plan for this week, so it actually happens. Tonight, write the FAQ. Tomorrow, build and test the Gem. For the rest of the week, use it on every real message and note what it gets wrong. On Sunday, fix the file.  
   [VISUAL: TABLE: Day | Do this / Tonight | Write the FAQ file; Tomorrow | Build and test the Gem; Rest of week | Use it, note mistakes; Sunday | Fix the FAQ file]  
   [ON-SCREEN TEXT] YOUR WEEK 1 PLAN
-- **[10:34]** [VOICEOVER] The full instructions template and the FAQ sheet are free in the description and the pinned comment. Replace the brackets and you're done tonight.  
+- **[11:38]** [VOICEOVER] The full instructions template and the FAQ sheet are free in the description and the pinned comment. Replace the brackets and you're done tonight.  
   [VISUAL: CALLOUT: Free template: Instructions template + FAQ sheet + 4 test questions. In the description and pinned comment.]  
   [ON-SCREEN TEXT] TEMPLATE IN DESCRIPTION
-- **[10:42]** [VOICEOVER] Your first agent is the hardest one. The second takes five minutes, because you already have the template, the FAQ habit and the test list. Build it tonight, and tell me in the comments which job you gave it.  
+- **[11:47]** [VOICEOVER] Your first agent is the hardest one. The second takes five minutes, because you already have the template, the FAQ habit and the test list. Build it tonight, and tell me in the comments which job you gave it.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] BUILD IT TONIGHT
 
@@ -264,26 +279,26 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 ```
 Build your first no-code AI agent: a Gemini Gem that drafts replies to customer questions from your own FAQ file, with rules so it never makes things up. Step by step, with a free copy-paste instructions template.
 
-FREE: Gem instructions template + FAQ sheet (copy it, replace the [brackets])
-NAME: [Business] Helper
+FREE: Gem instructions template + FAQ sheet (copy it, replace the parts in brackets)
+NAME: (Business) Helper
 
 INSTRUCTIONS:
-You are the friendly customer helper for [business name], a [type of business] in [town].
+You are the friendly customer helper for (business name), a (type of business) in (town).
 Your job: draft short replies to customer questions that I will check and send.
 Use ONLY the attached FAQ file. If the answer is not in it, write: "Good question, let me check and get back to you today."
 Never promise refunds, discounts, delivery dates or anything about health or safety.
-Keep each reply under [60] words, warm and simple. End with one helpful next step (a link, a time, a question).
+Keep each reply under (60) words, warm and simple. End with one helpful next step (a link, a time, a question).
 If a customer is upset, start by saying sorry for the trouble, then the facts.
 
 FAQ FILE (save as a doc, one question per line):
-Opening hours: [ ]
-Prices: [ ]
-Delivery / pick-up: [ ]
-Returns and refunds: [ ]
-How to book or order: [ ]
-Contact for anything else: [ ]
+Opening hours: ( )
+Prices: ( )
+Delivery / pick-up: ( )
+Returns and refunds: ( )
+How to book or order: ( )
+Contact for anything else: ( )
 
-TEST QUESTIONS: Are you open Sunday? / Can I get a discount? / My order is late, what now? / Do you deliver to [far town]?
+TEST QUESTIONS: Are you open Sunday? / Can I get a discount? / My order is late, what now? / Do you deliver to (far town)?
 
 Chapters:
 0:00 The agent you'll build today
@@ -300,7 +315,7 @@ Chapters:
 8:33 Use it every day in two minutes
 9:10 Keep it fresh every month
 9:41 Stay safe with your agent
-10:10 Recap and your next step
+10:10 Your questions, then the recap
 
 New AI and automation videos every week: https://www.youtube.com/@AInAutomate?sub_confirmation=1
 
@@ -313,25 +328,25 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 
 ```
 FREE Gem instructions template + FAQ sheet:
-NAME: [Business] Helper
+NAME: (Business) Helper
 
 INSTRUCTIONS:
-You are the friendly customer helper for [business name], a [type of business] in [town].
+You are the friendly customer helper for (business name), a (type of business) in (town).
 Your job: draft short replies to customer questions that I will check and send.
 Use ONLY the attached FAQ file. If the answer is not in it, write: "Good question, let me check and get back to you today."
 Never promise refunds, discounts, delivery dates or anything about health or safety.
-Keep each reply under [60] words, warm and simple. End with one helpful next step (a link, a time, a question).
+Keep each reply under (60) words, warm and simple. End with one helpful next step (a link, a time, a question).
 If a customer is upset, start by saying sorry for the trouble, then the facts.
 
 FAQ FILE (save as a doc, one question per line):
-Opening hours: [ ]
-Prices: [ ]
-Delivery / pick-up: [ ]
-Returns and refunds: [ ]
-How to book or order: [ ]
-Contact for anything else: [ ]
+Opening hours: ( )
+Prices: ( )
+Delivery / pick-up: ( )
+Returns and refunds: ( )
+How to book or order: ( )
+Contact for anything else: ( )
 
-TEST QUESTIONS: Are you open Sunday? / Can I get a discount? / My order is late, what now? / Do you deliver to [far town]?
+TEST QUESTIONS: Are you open Sunday? / Can I get a discount? / My order is late, what now? / Do you deliver to (far town)?
 
 Which customer question do you answer most often? Tell me and I'll show the best rule for it.
 ```
@@ -359,14 +374,14 @@ Which customer question do you answer most often? Tell me and I'll show the best
 **Copy-paste asset (Gem instructions template):**
 
 ```
-NAME: [Business] Helper
+NAME: (Business) Helper
 
 INSTRUCTIONS:
-You are the friendly customer helper for [business name], a [type of business] in [town].
+You are the friendly customer helper for (business name), a (type of business) in (town).
 Your job: draft short replies to customer questions that I will check and send.
 Use ONLY the attached FAQ file. If the answer is not in it, write: "Good question, let me check and get back to you today."
 Never promise refunds, discounts, delivery dates or anything about health or safety.
-Keep each reply under [60] words, warm and simple. End with one helpful next step (a link, a time, a question).
+Keep each reply under (60) words, warm and simple. End with one helpful next step (a link, a time, a question).
 ```
 
 **YouTube description:**
@@ -375,14 +390,14 @@ Keep each reply under [60] words, warm and simple. End with one helpful next ste
 Build a free no-code AI agent with a Gemini Gem that drafts customer replies from your own FAQ. Template below; the full step-by-step build is on our channel.
 
 Copy-paste prompt: Gem instructions template
-NAME: [Business] Helper
+NAME: (Business) Helper
 
 INSTRUCTIONS:
-You are the friendly customer helper for [business name], a [type of business] in [town].
+You are the friendly customer helper for (business name), a (type of business) in (town).
 Your job: draft short replies to customer questions that I will check and send.
 Use ONLY the attached FAQ file. If the answer is not in it, write: "Good question, let me check and get back to you today."
 Never promise refunds, discounts, delivery dates or anything about health or safety.
-Keep each reply under [60] words, warm and simple. End with one helpful next step (a link, a time, a question).
+Keep each reply under (60) words, warm and simple. End with one helpful next step (a link, a time, a question).
 
 Which customer question do you answer most often?
 
@@ -398,33 +413,33 @@ Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated.
 
 ```
 Gem instructions template:
-NAME: [Business] Helper
+NAME: (Business) Helper
 
 INSTRUCTIONS:
-You are the friendly customer helper for [business name], a [type of business] in [town].
+You are the friendly customer helper for (business name), a (type of business) in (town).
 Your job: draft short replies to customer questions that I will check and send.
 Use ONLY the attached FAQ file. If the answer is not in it, write: "Good question, let me check and get back to you today."
 Never promise refunds, discounts, delivery dates or anything about health or safety.
-Keep each reply under [60] words, warm and simple. End with one helpful next step (a link, a time, a question).
+Keep each reply under (60) words, warm and simple. End with one helpful next step (a link, a time, a question).
 
 Which customer question do you answer most often?
 ```
 
-**Instagram caption:**
+**Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
 This free AI agent drafts your customer replies.
 
 Comment AGENT and I'll DM you the gem instructions template. Or copy it right here:
 
-NAME: [Business] Helper
+NAME: (Business) Helper
 
 INSTRUCTIONS:
-You are the friendly customer helper for [business name], a [type of business] in [town].
+You are the friendly customer helper for (business name), a (type of business) in (town).
 Your job: draft short replies to customer questions that I will check and send.
 Use ONLY the attached FAQ file. If the answer is not in it, write: "Good question, let me check and get back to you today."
 Never promise refunds, discounts, delivery dates or anything about health or safety.
-Keep each reply under [60] words, warm and simple. End with one helpful next step (a link, a time, a question).
+Keep each reply under (60) words, warm and simple. End with one helpful next step (a link, a time, a question).
 
 Which customer question do you answer most often?
 
@@ -435,24 +450,22 @@ Made with AI: script, voice and Nexo the robot host are AI-generated.
 **ManyChat (Instagram, keyword AGENT): public reply to the comment:**
 
 ```
-Sent! Check your DMs for the gem instructions template.
+Sent! Check your DMs for the template 📩
 ```
 
 **ManyChat DM:**
 
 ```
-Here's the gem instructions template from the video:
+Here's your AI agent template (works in a Gemini Gem or a custom GPT):
 
-NAME: [Business] Helper
-
-INSTRUCTIONS:
-You are the friendly customer helper for [business name], a [type of business] in [town].
+You are the friendly customer helper for (business name), a (type of business) in (town).
 Your job: draft short replies to customer questions that I will check and send.
 Use ONLY the attached FAQ file. If the answer is not in it, write: "Good question, let me check and get back to you today."
 Never promise refunds, discounts, delivery dates or anything about health or safety.
-Keep each reply under [60] words, warm and simple. End with one helpful next step (a link, a time, a question).
+Keep each reply under (60) words, warm and simple. End with one helpful next step.
 
-Replace the [brackets] with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets), attach your FAQ as the Gem's knowledge, and test it with 5 real customer questions.
+Full step-by-step build: https://www.youtube.com/@AInAutomate
 ```
 
 **Facebook Reel caption:**
@@ -472,14 +485,14 @@ Made with AI: script, voice and Nexo the robot host are AI-generated.
 ```
 Gem instructions template:
 
-NAME: [Business] Helper
+NAME: (Business) Helper
 
 INSTRUCTIONS:
-You are the friendly customer helper for [business name], a [type of business] in [town].
+You are the friendly customer helper for (business name), a (type of business) in (town).
 Your job: draft short replies to customer questions that I will check and send.
 Use ONLY the attached FAQ file. If the answer is not in it, write: "Good question, let me check and get back to you today."
 Never promise refunds, discounts, delivery dates or anything about health or safety.
-Keep each reply under [60] words, warm and simple. End with one helpful next step (a link, a time, a question).
+Keep each reply under (60) words, warm and simple. End with one helpful next step (a link, a time, a question).
 
 More like this: https://www.youtube.com/@AInAutomate
 ```

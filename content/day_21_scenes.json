@@ -1,0 +1,596 @@
+{
+ "long": [
+  {
+   "chapter": "Three assistants, three strengths",
+   "start_sec": 0.0,
+   "end_sec": 4.0,
+   "visual_type": "nexo",
+   "on_screen_text": "WHICH ONE FOR YOU?",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Three assistants, three strengths",
+   "start_sec": 4.0,
+   "end_sec": 19.9,
+   "visual_type": "callout",
+   "on_screen_text": "SAME BASICS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Three assistants, three strengths",
+   "start_sec": 19.9,
+   "end_sec": 34.3,
+   "visual_type": "nexo",
+   "on_screen_text": "HOW I COMPARED",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Three assistants, three strengths",
+   "start_sec": 34.3,
+   "end_sec": 46.4,
+   "visual_type": "diagram",
+   "on_screen_text": "6 EVERYDAY JOBS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The quick answer",
+   "start_sec": 46.4,
+   "end_sec": 62.0,
+   "visual_type": "table",
+   "on_screen_text": "THE QUICK ANSWER",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "The quick answer",
+   "start_sec": 62.0,
+   "end_sec": 67.3,
+   "visual_type": "nexo",
+   "on_screen_text": "NOW JOB BY JOB",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "The quick answer",
+   "start_sec": 67.3,
+   "end_sec": 80.6,
+   "visual_type": "callout",
+   "on_screen_text": "FREE vs PAID vs BUSINESS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 1: emails",
+   "start_sec": 80.6,
+   "end_sec": 95.0,
+   "visual_type": "nexo",
+   "on_screen_text": "JOB 1: EMAILS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Job 1: emails",
+   "start_sec": 95.0,
+   "end_sec": 108.7,
+   "visual_type": "screen",
+   "on_screen_text": "EMAIL IN A CHAT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 1: emails",
+   "start_sec": 108.7,
+   "end_sec": 119.1,
+   "visual_type": "table",
+   "on_screen_text": "EMAILS: VERDICT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 1: emails",
+   "start_sec": 119.1,
+   "end_sec": 128.6,
+   "visual_type": "nexo",
+   "on_screen_text": "REMOVE NAMES FIRST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 2: documents",
+   "start_sec": 128.6,
+   "end_sec": 144.6,
+   "visual_type": "callout",
+   "on_screen_text": "JOB 2: DOCUMENTS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Job 2: documents",
+   "start_sec": 144.6,
+   "end_sec": 156.3,
+   "visual_type": "screen",
+   "on_screen_text": "THE PROPOSAL TEST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 2: documents",
+   "start_sec": 156.3,
+   "end_sec": 168.7,
+   "visual_type": "table",
+   "on_screen_text": "MICROSOFT 365 USERS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 2: documents",
+   "start_sec": 168.7,
+   "end_sec": 179.5,
+   "visual_type": "nexo",
+   "on_screen_text": "WORK WHERE YOUR DOCS LIVE",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Job 3: spreadsheets",
+   "start_sec": 179.5,
+   "end_sec": 194.5,
+   "visual_type": "callout",
+   "on_screen_text": "JOB 3: SPREADSHEETS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Job 3: spreadsheets",
+   "start_sec": 194.5,
+   "end_sec": 205.9,
+   "visual_type": "screen",
+   "on_screen_text": "THE SPREADSHEET TEST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 3: spreadsheets",
+   "start_sec": 205.9,
+   "end_sec": 214.4,
+   "visual_type": "nexo",
+   "on_screen_text": "ALWAYS CHECK NUMBERS",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Job 3: spreadsheets",
+   "start_sec": 214.4,
+   "end_sec": 225.9,
+   "visual_type": "screen",
+   "on_screen_text": "SHOW THE WORKING",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 3: spreadsheets",
+   "start_sec": 225.9,
+   "end_sec": 237.3,
+   "visual_type": "callout",
+   "on_screen_text": "ASK FOR THE WORKING",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 4: long PDFs",
+   "start_sec": 237.3,
+   "end_sec": 251.6,
+   "visual_type": "nexo",
+   "on_screen_text": "JOB 4: LONG PDFs",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Job 4: long PDFs",
+   "start_sec": 251.6,
+   "end_sec": 262.4,
+   "visual_type": "screen",
+   "on_screen_text": "THE PDF TEST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 4: long PDFs",
+   "start_sec": 262.4,
+   "end_sec": 273.2,
+   "visual_type": "callout",
+   "on_screen_text": "A MAP, NOT A LAWYER",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 4: long PDFs",
+   "start_sec": 273.2,
+   "end_sec": 283.0,
+   "visual_type": "nexo",
+   "on_screen_text": "NOTEBOOKLM: NEXT WEEK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 5: research",
+   "start_sec": 283.0,
+   "end_sec": 296.4,
+   "visual_type": "callout",
+   "on_screen_text": "JOB 5: RESEARCH",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Job 5: research",
+   "start_sec": 296.4,
+   "end_sec": 308.5,
+   "visual_type": "screen",
+   "on_screen_text": "THE RESEARCH TEST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 5: research",
+   "start_sec": 308.5,
+   "end_sec": 321.8,
+   "visual_type": "table",
+   "on_screen_text": "SCORE RESEARCH",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 5: research",
+   "start_sec": 321.8,
+   "end_sec": 329.4,
+   "visual_type": "nexo",
+   "on_screen_text": "STARTING POINT ONLY",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "Job 6: fitting into your apps",
+   "start_sec": 329.4,
+   "end_sec": 341.1,
+   "visual_type": "callout",
+   "on_screen_text": "JOB 6: YOUR APPS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Job 6: fitting into your apps",
+   "start_sec": 341.1,
+   "end_sec": 354.2,
+   "visual_type": "table",
+   "on_screen_text": "APP CONNECTIONS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 6: fitting into your apps",
+   "start_sec": 354.2,
+   "end_sec": 366.6,
+   "visual_type": "screen",
+   "on_screen_text": "INSIDE YOUR APP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Job 6: fitting into your apps",
+   "start_sec": 366.6,
+   "end_sec": 378.0,
+   "visual_type": "callout",
+   "on_screen_text": "CONNECT CAREFULLY",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Organising your work",
+   "start_sec": 378.0,
+   "end_sec": 391.7,
+   "visual_type": "nexo",
+   "on_screen_text": "ORGANISING WORK",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Organising your work",
+   "start_sec": 391.7,
+   "end_sec": 404.7,
+   "visual_type": "table",
+   "on_screen_text": "THE MAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Organising your work",
+   "start_sec": 404.7,
+   "end_sec": 411.9,
+   "visual_type": "nexo",
+   "on_screen_text": "TUTORIALS ON CHANNEL",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Privacy and work accounts",
+   "start_sec": 411.9,
+   "end_sec": 426.9,
+   "visual_type": "callout",
+   "on_screen_text": "PRIVACY MATTERS",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Privacy and work accounts",
+   "start_sec": 426.9,
+   "end_sec": 437.7,
+   "visual_type": "table",
+   "on_screen_text": "WHERE TO LOOK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Privacy and work accounts",
+   "start_sec": 437.7,
+   "end_sec": 445.9,
+   "visual_type": "nexo",
+   "on_screen_text": "SEE THE PRIVACY VIDEO",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "What none of them should do alone",
+   "start_sec": 445.9,
+   "end_sec": 459.0,
+   "visual_type": "callout",
+   "on_screen_text": "NOT ALONE",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "What none of them should do alone",
+   "start_sec": 459.0,
+   "end_sec": 470.7,
+   "visual_type": "table",
+   "on_screen_text": "THE SIMPLE RULE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "What none of them should do alone",
+   "start_sec": 470.7,
+   "end_sec": 478.9,
+   "visual_type": "nexo",
+   "on_screen_text": "FASTER, STILL RESPONSIBLE",
+   "sfx_cue": "pop"
+  },
+  {
+   "chapter": "What none of them should do alone",
+   "start_sec": 478.9,
+   "end_sec": 489.7,
+   "visual_type": "callout",
+   "on_screen_text": "SHARE THE RULE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The ten-minute test",
+   "start_sec": 489.7,
+   "end_sec": 501.4,
+   "visual_type": "nexo",
+   "on_screen_text": "THE 10-MINUTE TEST",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "The ten-minute test",
+   "start_sec": 501.4,
+   "end_sec": 513.5,
+   "visual_type": "diagram",
+   "on_screen_text": "HOW TO RUN IT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The ten-minute test",
+   "start_sec": 513.5,
+   "end_sec": 525.9,
+   "visual_type": "table",
+   "on_screen_text": "THE SCORECARD",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "The ten-minute test",
+   "start_sec": 525.9,
+   "end_sec": 537.0,
+   "visual_type": "nexo",
+   "on_screen_text": "YOUR TASK COUNTS DOUBLE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Should you pay for more than one?",
+   "start_sec": 537.0,
+   "end_sec": 550.0,
+   "visual_type": "callout",
+   "on_screen_text": "PAY FOR ALL THREE?",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Should you pay for more than one?",
+   "start_sec": 550.0,
+   "end_sec": 563.4,
+   "visual_type": "table",
+   "on_screen_text": "HOW TO DECIDE",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Should you pay for more than one?",
+   "start_sec": 563.4,
+   "end_sec": 574.8,
+   "visual_type": "callout",
+   "on_screen_text": "YOU MIGHT HAVE IT",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Should you pay for more than one?",
+   "start_sec": 574.8,
+   "end_sec": 583.7,
+   "visual_type": "nexo",
+   "on_screen_text": "THE ONE YOU OPEN",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 583.7,
+   "end_sec": 595.1,
+   "visual_type": "callout",
+   "on_screen_text": "PAY FOR ALL THREE?",
+   "sfx_cue": "whoosh"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 595.1,
+   "end_sec": 604.6,
+   "visual_type": "nexo",
+   "on_screen_text": "ALL CAN MAKE MISTAKES",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 604.6,
+   "end_sec": 615.0,
+   "visual_type": "callout",
+   "on_screen_text": "WORK DATA FIRST",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 615.0,
+   "end_sec": 626.1,
+   "visual_type": "nexo",
+   "on_screen_text": "SAME PROMPTS WORK",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 626.1,
+   "end_sec": 651.5,
+   "visual_type": "callout",
+   "on_screen_text": "RETEST EVERY FEW MONTHS",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 651.5,
+   "end_sec": 665.5,
+   "visual_type": "table",
+   "on_screen_text": "THE RECAP",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 665.5,
+   "end_sec": 677.6,
+   "visual_type": "callout",
+   "on_screen_text": "TEST SHEET BELOW",
+   "sfx_cue": "none"
+  },
+  {
+   "chapter": "Your questions, then the recap",
+   "start_sec": 677.6,
+   "end_sec": 689.7,
+   "visual_type": "nexo",
+   "on_screen_text": "BEST FOR YOUR WORK",
+   "sfx_cue": "none"
+  }
+ ],
+ "short": [
+  {
+   "beat": 1,
+   "start_sec": 0.0,
+   "end_sec": 3.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "3 AIs, DIFFERENT STRENGTHS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/bass.wav"
+  },
+  {
+   "beat": 2,
+   "start_sec": 3.2,
+   "end_sec": 6.3,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "SAME BASICS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 3,
+   "start_sec": 6.3,
+   "end_sec": 9.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "1: GOOGLE? GEMINI",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 4,
+   "start_sec": 9.5,
+   "end_sec": 12.7,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "text_overlay",
+   "on_screen_text": "2: ADD-ONS: CHATGPT",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 5,
+   "start_sec": 12.7,
+   "end_sec": 15.5,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "numbered_point",
+   "on_screen_text": "3: LONG DOCS: CLAUDE",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 15.5,
+   "end_sec": 19.0,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "side_by_side",
+   "on_screen_text": "RANKINGS vs YOUR TEST",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 7,
+   "start_sec": 19.0,
+   "end_sec": 22.2,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "5 READY TEST PROMPTS",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 8,
+   "start_sec": 22.2,
+   "end_sec": 25.7,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "FULL COMPARISON ON CHANNEL",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/ding.wav"
+  },
+  {
+   "beat": 9,
+   "start_sec": 25.7,
+   "end_sec": 28.8,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "comment_keyword_card",
+   "on_screen_text": "COMMENT \"OFFICE\"",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/ding.wav"
+  }
+ ]
+}

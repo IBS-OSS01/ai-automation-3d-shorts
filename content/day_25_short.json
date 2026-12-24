@@ -1,0 +1,90 @@
+{
+  "title": "Write a job post that attracts the right people",
+  "featured_tool": "ChatGPT",
+  "asset": {
+    "kind": "prompt",
+    "title": "Job post prompt",
+    "text": "Write a job post for (role) at (business), a (type of business) in (town).\nInclude: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range (range), hours (hours), and how to apply.\nPlain, warm language. No jargon like \"rockstar\" or \"fast-paced environment\". Use inclusive wording and no requirements that aren't needed for the job."
+  },
+  "beats": [
+    {
+      "say": "Most job posts attract the wrong people.",
+      "visual": "closeup",
+      "text": "WRONG APPLICANTS?",
+      "sfx": "bass"
+    },
+    {
+      "say": "Vague posts get vague applicants. Specific posts get matches.",
+      "visual": "wide",
+      "text": "SPECIFIC = BETTER MATCHES",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Here's the difference in one line.",
+      "visual": "compare",
+      "text": "VAGUE vs SPECIFIC",
+      "sfx": "whoosh",
+      "compare": {
+        "left_label": "VAGUE",
+        "left": "Rockstar needed for fast-paced team!",
+        "right_label": "SPECIFIC",
+        "right": "You'll answer 30 customer emails a day and run our Instagram."
+      }
+    },
+    {
+      "say": "Give AI the real details with this prompt.",
+      "visual": "demo",
+      "text": "PASTE THE PROMPT",
+      "sfx": "click",
+      "demo": {
+        "app": "ChatGPT",
+        "typed": "Write a job post for a part-time shop assistant. A typical week in 5 bullets, 3 must-haves, pay range, how to apply.",
+        "reply": "A typical week: open the shop 3 mornings, help customers choose gifts, restock shelves..."
+      }
+    },
+    {
+      "say": "A real week of tasks, so people picture the job.",
+      "visual": "point",
+      "text": "1: A REAL WEEK",
+      "sfx": "pop",
+      "tag": "1",
+      "headline": "Real week"
+    },
+    {
+      "say": "Three must-haves only. Not a wish list of twenty.",
+      "visual": "overlay",
+      "text": "2: ONLY 3 MUST-HAVES",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Pay range and hours up front. Saves everyone time.",
+      "visual": "point",
+      "text": "3: PAY + HOURS",
+      "sfx": "pop",
+      "tag": "3",
+      "headline": "Pay and hours"
+    },
+    {
+      "say": "Inclusive wording, no fake requirements.",
+      "visual": "wide",
+      "text": "INCLUSIVE WORDING",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Better post, fewer wrong applicants, faster hire.",
+      "visual": "closeup",
+      "text": "FASTER, BETTER HIRE",
+      "sfx": "ding"
+    }
+  ],
+  "comment_keyword": "HIRE",
+  "comment_question": "What role are you hiring for next?",
+  "description": "Write a clear, specific job post that attracts the right applicants: a real week of tasks, three must-haves, pay and hours. Copy the prompt below.",
+  "tags": [
+    "job post template",
+    "hiring with AI",
+    "ChatGPT for HR",
+    "small business hiring",
+    "write a job description"
+  ]
+}

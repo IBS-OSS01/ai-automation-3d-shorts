@@ -1,0 +1,1131 @@
+{
+ "day": 7,
+ "date": "2026-12-30",
+ "weekday": "Wed",
+ "short": {
+  "title": "5 AI habits that leak your work data",
+  "featured_tool": "ChatGPT",
+  "asset": {
+   "kind": "workflow",
+   "title": "AI privacy checklist",
+   "text": "AI PRIVACY CHECKLIST (work data)\n1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use (CUSTOMER), (AMOUNT) instead.\n2) Settings: check your model-training and chat-history settings in each AI app (ChatGPT: Data controls; Gemini: Gemini Apps activity; Claude: Privacy). Use temporary or incognito chats for one-off sensitive tasks.\n3) Shared links: anyone with the link may see the chat. Review and delete old shared links.\n4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use."
+  },
+  "beats": [
+   {
+    "say": "These five habits leak your work data into AI.",
+    "visual": "closeup",
+    "text": "5 HABITS THAT LEAK DATA",
+    "sfx": "bass"
+   },
+   {
+    "say": "One: pasting real customer names and emails.",
+    "visual": "point",
+    "text": "1: REAL CUSTOMER DATA",
+    "sfx": "pop",
+    "tag": "1",
+    "headline": "Real customer data"
+   },
+   {
+    "say": "Two: never checking your training and history settings.",
+    "visual": "wide",
+    "text": "2: SETTINGS UNCHECKED",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Three: sharing chat links that anyone can open.",
+    "visual": "point",
+    "text": "3: SHARED CHAT LINKS",
+    "sfx": "pop",
+    "tag": "3",
+    "headline": "Public links"
+   },
+   {
+    "say": "Four: connecting your inbox when you don't need to.",
+    "visual": "overlay",
+    "text": "4: TOO MUCH ACCESS",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Five: ignoring your company's AI rules.",
+    "visual": "point",
+    "text": "5: SKIPPING THE RULES",
+    "sfx": "pop",
+    "tag": "5",
+    "headline": "Company rules"
+   },
+   {
+    "say": "The fix for the first one takes ten seconds.",
+    "visual": "compare",
+    "text": "RAW vs SAFE",
+    "sfx": "whoosh",
+    "compare": {
+     "left_label": "RAW",
+     "left": "Refund for Maria Lopez, maria@mail.com",
+     "right_label": "SAFE",
+     "right": "Refund for (CUSTOMER 1), (EMAIL 1)"
+    }
+   },
+   {
+    "say": "All five fixes are in the full video on our channel.",
+    "visual": "wide",
+    "text": "ALL 5 FIXES: FULL VIDEO",
+    "sfx": "ding"
+   }
+  ],
+  "comment_keyword": "SAFE",
+  "comment_question": "Which of these five have you done before?",
+  "description": "Five everyday AI habits that put work data at risk, and the quick fix for each. Free checklist below; the full video walks through every setting.",
+  "tags": [
+   "AI privacy",
+   "ChatGPT privacy",
+   "AI data security",
+   "AI at work",
+   "protect customer data"
+  ]
+ },
+ "long": {
+  "pillar": "A",
+  "topic": "5 AI privacy mistakes that put your work data at risk, and the fix for each: pasting customer data, ignoring the tool's chat-history and training settings, sharing chat links, connecting apps with too much access, skipping your company's AI policy. Show the real settings pages from each tool's own help docs. General good practice only: never legal or compliance advice, never fear-mongering",
+  "titles": [
+   "5 AI Privacy Mistakes That Put Your Work Data at Risk",
+   "Stop Leaking Work Data Into ChatGPT (5 Fixes)",
+   "Using AI at Work? Fix These 5 Privacy Mistakes"
+  ],
+  "thumbnail": {
+   "words": "STOP LEAKING DATA",
+   "accent": "yellow",
+   "layout": "Nexo holding an open padlock over a chat window. Big yellow STOP LEAKING DATA on #0B0F19, small white tag 5 FIXES."
+  },
+  "featured_tool": "ChatGPT",
+  "asset": {
+   "kind": "checklist",
+   "title": "AI privacy checklist + anonymise prompt",
+   "text": "AI PRIVACY CHECKLIST (work data)\n1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use (CUSTOMER), (AMOUNT) instead.\n2) Settings: check your model-training and chat-history settings in each AI app (ChatGPT: Data controls; Gemini: Gemini Apps activity; Claude: Privacy). Use temporary or incognito chats for one-off sensitive tasks.\n3) Shared links: anyone with the link may see the chat. Review and delete old shared links.\n4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use.\n5) Company policy: use the AI tools your company approves, on your work account, and ask before using customer data.\n\nANONYMISE PROMPT: Rewrite the text below, replacing every name, email, phone number, address, account or order number with a label like (CUSTOMER 1) or (ORDER 1). Keep everything else the same. Then list the labels you used.\n(paste text)"
+  },
+  "comment_question": "Which of the five mistakes surprised you most?",
+  "description": "Five common AI privacy mistakes people make with work data, and the simple fix for each: anonymise before you paste, check training and history settings, manage shared links, limit connected apps, and follow your company's AI rules. General good-practice tips, not legal advice. Free checklist and anonymise prompt below.",
+  "tags": [
+   "AI privacy",
+   "ChatGPT privacy settings",
+   "AI data security",
+   "AI at work",
+   "Gemini privacy",
+   "Claude privacy",
+   "protect customer data",
+   "AI tips for business"
+  ],
+  "sources": [
+   "https://help.openai.com/en/articles/7730893-data-controls-faq",
+   "https://support.google.com/gemini/answer/13594961",
+   "https://privacy.anthropic.com"
+  ],
+  "chapters": [
+   {
+    "title": "Five habits that leak your data",
+    "beats": [
+     {
+      "say": "These five everyday habits quietly put your work data at risk, and each fix takes minutes.",
+      "visual": "nexo",
+      "text": "5 HABITS, 5 FIXES"
+     },
+     {
+      "say": "Here's the list we'll fix today. Pasting real customer details. Never checking your settings. Sharing chat links. Connecting apps with too much access. And skipping your company's AI rules. You've probably done at least one of these this week. Most of us have.",
+      "visual": "table",
+      "text": "THE 5 MISTAKES",
+      "table": {
+       "columns": [
+        "#",
+        "Mistake"
+       ],
+       "rows": [
+        [
+         "1",
+         "Pasting real customer details"
+        ],
+        [
+         "2",
+         "Never checking settings"
+        ],
+        [
+         "3",
+         "Sharing chat links"
+        ],
+        [
+         "4",
+         "Too much app access"
+        ],
+        [
+         "5",
+         "Skipping company rules"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "A quick promise before we start. This isn't a scary video, and it isn't legal advice. AI tools are worth using at work. These are simple good habits, the same way you lock your laptop when you walk away, so you can keep using AI with confidence.",
+      "visual": "callout",
+      "text": "NOT A SCARY VIDEO",
+      "callout": {
+       "title": "Good habits, not fear",
+       "body": "Simple habits so you can keep using AI at work with confidence. General tips, not legal advice."
+      }
+     },
+     {
+      "say": "For each mistake, you'll get the why, the fix, and where to find the setting. And at the end, a one-page checklist you can share with your whole team. It's free in the description.",
+      "visual": "diagram",
+      "text": "WHAT YOU'LL GET",
+      "diagram": {
+       "nodes": [
+        "The why",
+        "The fix",
+        "The setting",
+        "Team checklist"
+       ],
+       "caption": "For each mistake"
+      }
+     }
+    ]
+   },
+   {
+    "title": "What happens to what you type",
+    "beats": [
+     {
+      "say": "First, a simple picture of what happens when you type into an AI app. Your message goes to the company's servers to get an answer. Depending on the app, your plan and your settings, it may be kept in your chat history, and some consumer plans may use chats to improve future models.",
+      "visual": "callout",
+      "text": "WHERE YOUR CHAT GOES",
+      "callout": {
+       "title": "The simple picture",
+       "body": "Your chat is processed on the company's servers, may be kept in history, and on some plans may help train models."
+      }
+     },
+     {
+      "say": "The important part is that this differs by product and plan. Business and enterprise plans often have different defaults from free personal accounts. That's why the same habit can be fine on a company account and risky on a personal one.",
+      "visual": "table",
+      "text": "IT DEPENDS ON THE PLAN",
+      "table": {
+       "columns": [
+        "Account type",
+        "What to check"
+       ],
+       "rows": [
+        [
+         "Free personal",
+         "Training and history settings"
+        ],
+        [
+         "Paid personal",
+         "Same settings, check defaults"
+        ],
+        [
+         "Work or business",
+         "Your company's admin rules"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "So the rule of thumb is simple: treat any AI chat like an email to a stranger, until you've checked the settings.",
+      "visual": "nexo",
+      "text": "TREAT IT LIKE EMAIL",
+      "interrupt": true
+     }
+    ]
+   },
+   {
+    "title": "Mistake 1: pasting real customer details",
+    "beats": [
+     {
+      "say": "Mistake one is the most common. You want help replying to a customer, so you paste the whole email thread: their name, email address, phone number, order number, maybe even their home address. The AI doesn't need any of that to write a good reply.",
+      "visual": "callout",
+      "text": "MISTAKE 1",
+      "callout": {
+       "title": "Real customer details",
+       "body": "Names, emails, phones, addresses and account numbers. The AI almost never needs them."
+      }
+     },
+     {
+      "say": "Here's what to remove every time, and what to put instead. Replace the name with customer one. The email with email one. The order number with order one. The reply comes back just as good, and you put the real details back in yourself.",
+      "visual": "table",
+      "text": "WHAT TO REMOVE",
+      "table": {
+       "columns": [
+        "Remove",
+        "Replace with"
+       ],
+       "rows": [
+        [
+         "Name",
+         "(CUSTOMER 1)"
+        ],
+        [
+         "Email or phone",
+         "(EMAIL 1) / (PHONE 1)"
+        ],
+        [
+         "Order or account no.",
+         "(ORDER 1)"
+        ],
+        [
+         "Home address",
+         "(TOWN)"
+        ],
+        [
+         "Health details",
+         "Leave out entirely"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Here's a before and after. The raw version has a full name, an email and an order number. The clean version has labels. Ask for a reply with each, and you'll see the answers are practically identical, except one of them never exposed your customer.",
+      "visual": "screen",
+      "text": "RAW vs CLEAN",
+      "screen": {
+       "app": "ChatGPT",
+       "steps": [
+        {
+         "do": "type",
+         "text": "RAW: Maria Lopez, maria.lopez@mail.com, order 88231, wants a refund"
+        },
+        {
+         "do": "type",
+         "text": "CLEAN: (CUSTOMER 1), (EMAIL 1), order (ORDER 1), wants a refund"
+        }
+       ]
+      }
+     },
+     {
+      "say": "The AI writes the same quality reply for customer one as it does for Maria Lopez. Promise.",
+      "visual": "nexo",
+      "text": "SAME QUALITY REPLY"
+     }
+    ]
+   },
+   {
+    "title": "The fix: the anonymise prompt",
+    "beats": [
+     {
+      "say": "Doing that by hand gets boring, so here's a shortcut. If your company allows a tool for this, paste the text with the anonymise prompt from the description, and it swaps every personal detail for a label. Here's an example.",
+      "visual": "screen",
+      "text": "THE ANONYMISE PROMPT",
+      "screen": {
+       "app": "ChatGPT",
+       "steps": [
+        {
+         "do": "type",
+         "text": "Rewrite the text, replacing every name, email, phone, address, account or order number with a label like (CUSTOMER 1). Then list the labels."
+        },
+        {
+         "do": "output",
+         "text": "Hi (CUSTOMER 1), about order (ORDER 1)... Labels used: CUSTOMER 1, ORDER 1, EMAIL 1"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Wait, isn't that still pasting the real data? Yes, once, which is why it's best done in a tool your company approves, or in a temporary chat, which we'll cover in a minute. For the most sensitive data, do it by hand, it only takes a minute.",
+      "visual": "callout",
+      "text": "AN HONEST CAVEAT",
+      "callout": {
+       "title": "Still pasting once",
+       "body": "Use an approved tool or a temporary chat for this step, and remove the most sensitive details by hand."
+      }
+     },
+     {
+      "say": "Here's what the anonymise prompt typically catches, and what you should still double-check yourself. It's good with names, emails and numbers. It can miss details hidden in context, like a job title that identifies one person in a small company.",
+      "visual": "table",
+      "text": "WHAT IT CATCHES",
+      "table": {
+       "columns": [
+        "Usually caught",
+        "Check yourself"
+       ],
+       "rows": [
+        [
+         "Names",
+         "Unique job titles"
+        ],
+        [
+         "Emails and phones",
+         "Nicknames"
+        ],
+        [
+         "Order numbers",
+         "Details in context"
+        ],
+        [
+         "Addresses",
+         "Screenshots"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Then work with the clean version. Ask for your reply, your summary or your analysis using only the labels. When you're happy, swap the real details back in yourself before you send anything.",
+      "visual": "screen",
+      "text": "WORK WITH LABELS",
+      "screen": {
+       "app": "ChatGPT",
+       "steps": [
+        {
+         "do": "type",
+         "text": "Write a friendly reply to (CUSTOMER 1) about the late order (ORDER 1)."
+        },
+        {
+         "do": "output",
+         "text": "Hi (CUSTOMER 1), I'm sorry your order (ORDER 1) arrived late..."
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "title": "Mistake 2: never checking your settings",
+    "beats": [
+     {
+      "say": "Mistake two: never opening the settings. Most AI apps give you controls over whether your chats are kept in history and whether they can be used to improve models. Many people have never looked, and some of these can be on by default.",
+      "visual": "callout",
+      "text": "MISTAKE 2",
+      "callout": {
+       "title": "Settings never checked",
+       "body": "Chat history and model-training controls exist in most AI apps. Many people have never opened them."
+      }
+     },
+     {
+      "say": "In ChatGPT, open Settings, then Data controls. There's a setting about improving the model for everyone. Switch it off if you don't want your chats used for training. OpenAI's help page explains exactly what it covers.",
+      "visual": "screen",
+      "text": "CHATGPT: DATA CONTROLS",
+      "screen": {
+       "app": "ChatGPT",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Settings"
+        },
+        {
+         "do": "click",
+         "target": "Data controls"
+        },
+        {
+         "do": "output",
+         "text": "Improve the model for everyone: Off"
+        }
+       ]
+      }
+     },
+     {
+      "say": "Here's a quick map of where to look in each app. These names come from each company's help pages, and they do change, so if a menu has moved, search the help page for training or activity and you'll find it.",
+      "visual": "table",
+      "text": "WHERE TO LOOK",
+      "table": {
+       "columns": [
+        "App",
+        "Look for"
+       ],
+       "rows": [
+        [
+         "ChatGPT",
+         "Settings > Data controls"
+        ],
+        [
+         "Gemini",
+         "Gemini Apps activity"
+        ],
+        [
+         "Claude",
+         "Settings > Privacy"
+        ],
+        [
+         "Work accounts",
+         "Your admin's settings"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "In Gemini, the control is your Gemini Apps activity setting, which you can find from the Gemini menu or on your Google account's activity page. In Claude, look in Privacy settings for the model training option. Menus move, so check each help page linked below.",
+      "visual": "screen",
+      "text": "GEMINI AND CLAUDE",
+      "screen": {
+       "app": "Gemini",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Activity"
+        },
+        {
+         "do": "output",
+         "text": "Gemini Apps activity: Keep activity (choose your setting)"
+        },
+        {
+         "do": "output",
+         "text": "Claude: Settings > Privacy > model training option"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "title": "Use temporary chats for sensitive one-offs",
+    "beats": [
+     {
+      "say": "There's a second tool most people miss: temporary chats. ChatGPT has Temporary Chat, Gemini has a temporary chat option, and Claude has incognito chats. These aren't saved to your history, and the providers say they aren't used for training. Check each help page for the details.",
+      "visual": "callout",
+      "text": "TEMPORARY CHATS",
+      "callout": {
+       "title": "For one-off tasks",
+       "body": "ChatGPT Temporary Chat, Gemini temporary chats, Claude incognito chats. Not saved to history."
+      }
+     },
+     {
+      "say": "Here's when to use one. A one-off question about something sensitive, a quick draft you'll never need again, or anything involving someone else's details. For ongoing work you want to come back to, use a normal chat with your settings checked.",
+      "visual": "table",
+      "text": "WHEN TO USE THEM",
+      "table": {
+       "columns": [
+        "Use temporary for",
+        "Use normal for"
+       ],
+       "rows": [
+        [
+         "One-off sensitive question",
+         "Ongoing projects"
+        ],
+        [
+         "Anything with others' details",
+         "Work you'll revisit"
+        ],
+        [
+         "Quick throwaway drafts",
+         "Saved prompts and Gems"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Note that temporary doesn't mean invisible. Some providers keep chats briefly for safety checks. It's a good habit, not a magic shield.",
+      "visual": "nexo",
+      "text": "GOOD HABIT, NOT A SHIELD",
+      "interrupt": true
+     }
+    ]
+   },
+   {
+    "title": "Mistake 3: sharing chat links",
+    "beats": [
+     {
+      "say": "Mistake three: sharing a chat link. It's handy, you click share, copy the link, and send it to a colleague. But in most apps, anyone who has that link can open the chat, including everything you pasted into it.",
+      "visual": "callout",
+      "text": "MISTAKE 3",
+      "callout": {
+       "title": "Shared chat links",
+       "body": "Anyone with the link can usually open the chat, including everything pasted into it."
+      }
+     },
+     {
+      "say": "The fix is two parts. Before you share, read the whole chat and remove anything sensitive. And every few months, review your old shared links. In ChatGPT, they're listed under Data controls, where you can delete them.",
+      "visual": "screen",
+      "text": "REVIEW YOUR LINKS",
+      "screen": {
+       "app": "ChatGPT",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Settings"
+        },
+        {
+         "do": "click",
+         "target": "Data controls"
+        },
+        {
+         "do": "click",
+         "target": "Shared links: Manage"
+        },
+        {
+         "do": "output",
+         "text": "3 shared links. Delete any you no longer need."
+        }
+       ]
+      }
+     },
+     {
+      "say": "Here's what people accidentally share in chat links: the pasted email thread with the customer's details, a draft with internal prices, or the first version of a document they edited later. The link shows all of it, not just the final answer.",
+      "visual": "table",
+      "text": "WHAT LINKS EXPOSE",
+      "table": {
+       "columns": [
+        "You meant to share",
+        "You also shared"
+       ],
+       "rows": [
+        [
+         "The final reply",
+         "The customer's full email"
+        ],
+        [
+         "A price list draft",
+         "Internal margins"
+        ],
+        [
+         "The finished doc",
+         "Every earlier version"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "A safer habit: instead of sharing the chat, copy just the final answer into an email or doc. Your colleague needs the answer, not the whole conversation.",
+      "visual": "nexo",
+      "text": "SHARE THE ANSWER ONLY"
+     }
+    ]
+   },
+   {
+    "title": "Mistake 4: connecting too much",
+    "beats": [
+     {
+      "say": "Mistake four: connecting apps you don't need. Many AI assistants can now connect to your email, your drive and your calendar, which is genuinely useful. But every connection is access, and access you don't use is just risk with no benefit.",
+      "visual": "callout",
+      "text": "MISTAKE 4",
+      "callout": {
+       "title": "Too much access",
+       "body": "Every connected app is access. Access you don't use is risk with no benefit."
+      }
+     },
+     {
+      "say": "Here's a simple rule. Connect only what a task needs, for as long as you need it. If you connected your inbox for a one-time clean-up, disconnect it afterwards. Review your connected apps once a month, it takes a minute.",
+      "visual": "table",
+      "text": "THE CONNECTION RULE",
+      "table": {
+       "columns": [
+        "Connect",
+        "Then"
+       ],
+       "rows": [
+        [
+         "Only what the task needs",
+         "Use it"
+        ],
+        [
+         "For a one-off task",
+         "Disconnect after"
+        ],
+        [
+         "For daily use",
+         "Review monthly"
+        ],
+        [
+         "On a work account",
+         "Check it's allowed"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Here's a question to ask before every connection: what's the worst thing this could read? If the answer is my whole inbox, make sure the task is worth it.",
+      "visual": "nexo",
+      "text": "WHAT COULD IT READ?",
+      "interrupt": true
+     },
+     {
+      "say": "Each app lists its connections in its settings, usually under a name like apps, connectors or extensions. Open it, look at the list, and remove anything you don't recognise or no longer use. Here's an example.",
+      "visual": "screen",
+      "text": "REVIEW CONNECTIONS",
+      "screen": {
+       "app": "Gemini",
+       "steps": [
+        {
+         "do": "click",
+         "target": "Settings"
+        },
+        {
+         "do": "click",
+         "target": "Apps"
+        },
+        {
+         "do": "output",
+         "text": "Connected: Gmail, Google Drive, YouTube Music. Remove what you don't use."
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "title": "Mistake 5: skipping your company's rules",
+    "beats": [
+     {
+      "say": "Mistake five: skipping your company's AI rules. Lots of companies now have an approved AI tool, often on a business plan with stricter defaults, and a short policy on what data can go into it. Using a personal account instead can put both you and the company at risk.",
+      "visual": "callout",
+      "text": "MISTAKE 5",
+      "callout": {
+       "title": "Company rules",
+       "body": "Use the AI tool your company approves, on your work account, and follow its data rules."
+      }
+     },
+     {
+      "say": "If your company has no policy yet, ask three questions. Which AI tools are we allowed to use? What data must never go into them? And who do I ask when I'm not sure? The answers fit on one page.",
+      "visual": "table",
+      "text": "3 QUESTIONS TO ASK",
+      "table": {
+       "columns": [
+        "Ask",
+        "Why"
+       ],
+       "rows": [
+        [
+         "Which tools are allowed?",
+         "Approved accounts"
+        ],
+        [
+         "What data is off-limits?",
+         "Customers, staff, money"
+        ],
+        [
+         "Who do I ask?",
+         "One clear contact"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "If there is a policy, it's often on the intranet or in your onboarding docs. Search for AI, ChatGPT or generative AI. And if you find nothing, send this short message to your manager. Here's an example.",
+      "visual": "screen",
+      "text": "FIND THE POLICY",
+      "screen": {
+       "app": "Gmail",
+       "steps": [
+        {
+         "do": "type",
+         "text": "Hi Sam, do we have approved AI tools for work? I want to use AI for drafting replies without putting customer data at risk."
+        },
+        {
+         "do": "output",
+         "text": "Draft ready to send"
+        }
+       ]
+      }
+     },
+     {
+      "say": "If you run the business, you are the company. That one page is your job, and it takes ten minutes.",
+      "visual": "nexo",
+      "text": "YOU WRITE THE PAGE",
+      "interrupt": true
+     }
+    ]
+   },
+   {
+    "title": "Write your one-page team AI policy",
+    "beats": [
+     {
+      "say": "Here's how to write that page fast. Ask your AI assistant to draft it, with no private details, just your rules. Then edit it yourself and share it with the team. Here's an example of a starting prompt and a draft.",
+      "visual": "screen",
+      "text": "DRAFT THE POLICY",
+      "screen": {
+       "app": "Claude",
+       "steps": [
+        {
+         "do": "type",
+         "text": "Draft a one-page AI use policy for a 10-person design studio. Plain English. Sections: approved tools, data we never paste, temporary chats, shared links, who to ask."
+        },
+        {
+         "do": "output",
+         "text": "1. Approved tools: our business account only. 2. Never paste: client contracts, staff details, bank info..."
+        }
+       ]
+      }
+     },
+     {
+      "say": "Keep it short and practical, and have a real person check it before you rely on it. If your business handles health, financial or legal information, get proper professional advice too. This video is general good practice, not legal advice.",
+      "visual": "callout",
+      "text": "GET IT CHECKED",
+      "callout": {
+       "title": "Not legal advice",
+       "body": "Keep it short, have a person check it, and get professional advice for health, finance or legal data."
+      }
+     },
+     {
+      "say": "Here's a skeleton for that one page. Five short sections, each just two or three lines. Approved tools. Data we never paste. When to use temporary chats. Shared links and connected apps. And who to ask. That's genuinely enough for most small teams.",
+      "visual": "table",
+      "text": "THE ONE-PAGE SKELETON",
+      "table": {
+       "columns": [
+        "Section",
+        "2-3 lines on"
+       ],
+       "rows": [
+        [
+         "Approved tools",
+         "Which accounts"
+        ],
+        [
+         "Never paste",
+         "Customer, staff, money data"
+        ],
+        [
+         "Temporary chats",
+         "When to use them"
+        ],
+        [
+         "Links + apps",
+         "Share answers, limit access"
+        ],
+        [
+         "Who to ask",
+         "One named person"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "A one-page policy everyone actually reads beats a twenty-page policy nobody opens.",
+      "visual": "nexo",
+      "text": "ONE PAGE WINS"
+     }
+    ]
+   },
+   {
+    "title": "Files, screenshots and voice",
+    "beats": [
+     {
+      "say": "A quick bonus mistake: uploading files and screenshots without looking. A screenshot of a spreadsheet can show columns you forgot were there. A document can contain comments, tracked changes or a hidden sheet with someone's salary.",
+      "visual": "callout",
+      "text": "BONUS: FILES",
+      "callout": {
+       "title": "Look before you upload",
+       "body": "Screenshots show more than you think. Documents can hold comments, tracked changes and hidden sheets."
+      }
+     },
+     {
+      "say": "Here's a quick pre-upload check. Crop screenshots to just what's needed. Accept or remove tracked changes and comments. Delete hidden sheets or tabs. And when you can, paste only the few lines that matter instead of the whole file.",
+      "visual": "table",
+      "text": "PRE-UPLOAD CHECK",
+      "table": {
+       "columns": [
+        "Before uploading",
+        "Do this"
+       ],
+       "rows": [
+        [
+         "Screenshot",
+         "Crop to what's needed"
+        ],
+        [
+         "Word doc",
+         "Remove comments + changes"
+        ],
+        [
+         "Spreadsheet",
+         "Delete hidden sheets"
+        ],
+        [
+         "Big file",
+         "Paste only key lines"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "The same goes for voice. If you dictate to an AI assistant in a busy office, you might be reading out someone's details without noticing. Use the same rules: no names, no numbers, labels instead.",
+      "visual": "callout",
+      "text": "VOICE TOO",
+      "callout": {
+       "title": "Same rules for voice",
+       "body": "Dictating? Same rules: no names, no numbers, use labels."
+      }
+     },
+     {
+      "say": "Thirty seconds of checking before an upload is the cheapest insurance you'll ever buy.",
+      "visual": "nexo",
+      "text": "30-SECOND INSURANCE"
+     }
+    ]
+   },
+   {
+    "title": "If you already made a mistake",
+    "beats": [
+     {
+      "say": "Now, what if you've already pasted something you shouldn't have? Don't panic. Here's what to do.",
+      "visual": "nexo",
+      "text": "ALREADY DID IT?",
+      "interrupt": true
+     },
+     {
+      "say": "First, delete the chat from your history. Second, if you shared a link to it, delete the shared link. Third, if it was work data, tell the right person at work, usually your manager or IT, so they can decide if anything else is needed.",
+      "visual": "table",
+      "text": "WHAT TO DO",
+      "table": {
+       "columns": [
+        "Step",
+        "Action"
+       ],
+       "rows": [
+        [
+         "1",
+         "Delete the chat"
+        ],
+        [
+         "2",
+         "Delete any shared link"
+        ],
+        [
+         "3",
+         "Tell your manager or IT"
+        ],
+        [
+         "4",
+         "Fix the habit for next time"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Telling someone feels awkward, but it's what a good colleague does, and it's often a requirement at work. The goal is never blame. It's making sure the right steps are taken, and the habit gets fixed for everyone.",
+      "visual": "callout",
+      "text": "TELL SOMEONE",
+      "callout": {
+       "title": "No blame, just steps",
+       "body": "Telling the right person quickly is what a good colleague does. It's about fixing, not blame."
+      }
+     },
+     {
+      "say": "And remember, deleting a chat removes it from your view, but each provider has its own rules on how long data is kept. Their privacy pages explain it. That's exactly why the habits matter more than the clean-up.",
+      "visual": "callout",
+      "text": "PREVENTION WINS",
+      "callout": {
+       "title": "Habits over clean-up",
+       "body": "Each provider has its own data retention rules. Good habits beat cleaning up afterwards."
+      }
+     }
+    ]
+   },
+   {
+    "title": "Your safe AI routine",
+    "beats": [
+     {
+      "say": "Let's put it all together into one routine you can do every time. Before you paste, remove personal details. Use a temporary chat for one-off sensitive work. Share the answer, not the chat. And connect only what the task needs.",
+      "visual": "diagram",
+      "text": "THE SAFE ROUTINE",
+      "diagram": {
+       "nodes": [
+        "Remove details",
+        "Temporary chat",
+        "Share the answer",
+        "Minimal access"
+       ],
+       "caption": "Every time you use AI at work"
+      }
+     },
+     {
+      "say": "And here's the monthly five-minute check. Review your training and history settings. Delete old shared links. Remove unused connected apps. And re-read your team's one-page policy for anything that's changed.",
+      "visual": "table",
+      "text": "MONTHLY 5-MINUTE CHECK",
+      "table": {
+       "columns": [
+        "Check",
+        "Time"
+       ],
+       "rows": [
+        [
+         "Training + history settings",
+         "1 min"
+        ],
+        [
+         "Old shared links",
+         "1 min"
+        ],
+        [
+         "Connected apps",
+         "1 min"
+        ],
+        [
+         "Team policy",
+         "2 min"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "Put it in your calendar for the first Monday of every month. Five minutes, and you're done. If you manage a team, do it together in your next team meeting the first time.",
+      "visual": "nexo",
+      "text": "FIRST MONDAY, 5 MIN"
+     }
+    ]
+   },
+   {
+    "title": "Your questions, then the recap",
+    "beats": [
+     {
+      "say": "Quick questions people ask about AI privacy. First: is it safe to use AI at work at all? It can be, when you follow your company's policy, use the tools it approves, and keep sensitive data out unless the tool is approved for it.",
+      "visual": "callout",
+      "text": "IS AI SAFE AT WORK?",
+      "callout": {
+       "title": "With the right setup",
+       "body": "Follow your company's policy, use approved tools, and keep sensitive data out."
+      }
+     },
+     {
+      "say": "Second: what counts as sensitive? A good rule: anything you wouldn't put in an email to a stranger. Customer details, staff records, passwords, financial data and anything marked confidential.",
+      "visual": "nexo",
+      "text": "THE STRANGER TEST"
+     },
+     {
+      "say": "Third: if I already pasted something I shouldn't have, what now? Delete that chat from your history, check the tool's help page for how deleted chats are handled, and tell your manager or IT if it was customer or staff data. Telling early is always better.",
+      "visual": "callout",
+      "text": "ALREADY PASTED IT?",
+      "callout": {
+       "title": "Delete and tell",
+       "body": "Delete the chat, check how the tool handles deletion, and report customer or staff data early."
+      }
+     },
+     {
+      "say": "Fourth: are business versions of AI tools different? Often, yes. Business and enterprise plans usually offer stronger data controls. Check the tool's own business privacy page, not a blog post.",
+      "visual": "nexo",
+      "text": "BUSINESS PLANS DIFFER"
+     },
+     {
+      "say": "And one habit that fixes most mistakes: pause for two seconds before you press enter and ask, would I be fine if my boss saw this? If not, remove the sensitive parts first.",
+      "visual": "callout",
+      "text": "THE TWO-SECOND PAUSE",
+      "callout": {
+       "title": "Ask before you paste",
+       "body": "Before you press enter: would you be fine if your boss saw this?"
+      }
+     },
+     {
+      "say": "Here's the recap. Anonymise before you paste. Check your training and history settings. Manage your shared links. Limit connected apps. And follow your company's rules, or write them if you're the boss.",
+      "visual": "table",
+      "text": "THE RECAP",
+      "table": {
+       "columns": [
+        "Mistake",
+        "Fix"
+       ],
+       "rows": [
+        [
+         "Real customer details",
+         "Anonymise first"
+        ],
+        [
+         "Unchecked settings",
+         "Check training + history"
+        ],
+        [
+         "Shared links",
+         "Review and delete"
+        ],
+        [
+         "Too much access",
+         "Connect only what's needed"
+        ],
+        [
+         "No rules",
+         "One-page policy"
+        ]
+       ]
+      }
+     },
+     {
+      "say": "The full checklist and the anonymise prompt are free in the description and the pinned comment. Share it with your team, it's the fastest way to get everyone on the same page.",
+      "visual": "callout",
+      "text": "CHECKLIST IN DESCRIPTION",
+      "callout": {
+       "title": "Free checklist",
+       "body": "All five fixes plus the anonymise prompt. In the description and the pinned comment."
+      }
+     },
+     {
+      "say": "Use AI boldly, just use it wisely. Five small habits, one monthly check, and a one-page policy, and you're ahead of most people at work. Tell me in the comments which fix you're doing first.",
+      "visual": "nexo",
+      "text": "BOLD AND WISE"
+     }
+    ]
+   }
+  ],
+  "trailer": {
+   "title": "5 AI habits that leak your work data",
+   "featured_tool": "ChatGPT",
+   "asset": {
+    "kind": "workflow",
+    "title": "AI privacy checklist",
+    "text": "AI PRIVACY CHECKLIST (work data)\n1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use (CUSTOMER), (AMOUNT) instead.\n2) Settings: check your model-training and chat-history settings in each AI app (ChatGPT: Data controls; Gemini: Gemini Apps activity; Claude: Privacy). Use temporary or incognito chats for one-off sensitive tasks.\n3) Shared links: anyone with the link may see the chat. Review and delete old shared links.\n4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use."
+   },
+   "beats": [
+    {
+     "say": "These five habits leak your work data into AI.",
+     "visual": "closeup",
+     "text": "5 HABITS THAT LEAK DATA",
+     "sfx": "bass"
+    },
+    {
+     "say": "One: pasting real customer names and emails.",
+     "visual": "point",
+     "text": "1: REAL CUSTOMER DATA",
+     "sfx": "pop",
+     "tag": "1",
+     "headline": "Real customer data"
+    },
+    {
+     "say": "Two: never checking your training and history settings.",
+     "visual": "wide",
+     "text": "2: SETTINGS UNCHECKED",
+     "sfx": "whoosh"
+    },
+    {
+     "say": "Three: sharing chat links that anyone can open.",
+     "visual": "point",
+     "text": "3: SHARED CHAT LINKS",
+     "sfx": "pop",
+     "tag": "3",
+     "headline": "Public links"
+    },
+    {
+     "say": "Four: connecting your inbox when you don't need to.",
+     "visual": "overlay",
+     "text": "4: TOO MUCH ACCESS",
+     "sfx": "whoosh"
+    },
+    {
+     "say": "Five: ignoring your company's AI rules.",
+     "visual": "point",
+     "text": "5: SKIPPING THE RULES",
+     "sfx": "pop",
+     "tag": "5",
+     "headline": "Company rules"
+    },
+    {
+     "say": "The fix for the first one takes ten seconds.",
+     "visual": "compare",
+     "text": "RAW vs SAFE",
+     "sfx": "whoosh",
+     "compare": {
+      "left_label": "RAW",
+      "left": "Refund for Maria Lopez, maria@mail.com",
+      "right_label": "SAFE",
+      "right": "Refund for (CUSTOMER 1), (EMAIL 1)"
+     }
+    },
+    {
+     "say": "All five fixes are in the full video on our channel.",
+     "visual": "wide",
+     "text": "ALL 5 FIXES: FULL VIDEO",
+     "sfx": "ding"
+    }
+   ],
+   "comment_keyword": "SAFE",
+   "comment_question": "Which of these five have you done before?",
+   "description": "Five everyday AI habits that put work data at risk, and the quick fix for each. Free checklist below; the full video walks through every setting.",
+   "tags": [
+    "AI privacy",
+    "ChatGPT privacy",
+    "AI data security",
+    "AI at work",
+    "protect customer data"
+   ]
+  }
+ },
+ "related": "This long video (the trailer's Related video)",
+ "fb_hook": "Using AI in your business? These five habits can expose customer data. Here are the fixes."
+}

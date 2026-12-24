@@ -1,0 +1,102 @@
+{
+ "day": 10,
+ "date": "2027-01-02",
+ "weekday": "Sat",
+ "short": {
+  "title": "Make AI ask you questions first",
+  "featured_tool": "Claude",
+  "asset": {
+   "kind": "prompt",
+   "title": "Interview-me prompt",
+   "text": "Before you answer, interview me. Ask me up to 5 short questions, one at a time, about my goal, audience, constraints and what a great result looks like. Wait for each answer. When you have enough, say \"Ready\" and give your best answer based only on what I told you.\n\nMy task: (what you want help with)"
+  },
+  "beats": [
+   {
+    "say": "Bad AI answers start with your first prompt.",
+    "visual": "closeup",
+    "text": "BAD ANSWER? CHECK THIS",
+    "sfx": "bass"
+   },
+   {
+    "say": "You know the details. The AI doesn't. So it guesses.",
+    "visual": "wide",
+    "text": "AI GUESSES THE GAPS",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Here's the fix: flip who asks the questions.",
+    "visual": "compare",
+    "text": "ONE-SHOT vs INTERVIEW",
+    "sfx": "whoosh",
+    "compare": {
+     "left_label": "ONE-SHOT",
+     "left": "Write my website homepage.",
+     "right_label": "INTERVIEW",
+     "right": "Interview me first, one question at a time."
+    }
+   },
+   {
+    "say": "Start with this line before any big task.",
+    "visual": "demo",
+    "text": "SAY THIS FIRST",
+    "sfx": "click",
+    "demo": {
+     "app": "Claude",
+     "typed": "Before you answer, interview me. Ask up to 5 short questions, one at a time.",
+     "reply": "Happy to! First question: who is your ideal customer, in one sentence?"
+    }
+   },
+   {
+    "say": "It asks about your goal and your audience.",
+    "visual": "point",
+    "text": "1: GOAL + AUDIENCE",
+    "sfx": "pop",
+    "tag": "1",
+    "headline": "Goal and audience"
+   },
+   {
+    "say": "Then your limits: budget, length, tone, deadline.",
+    "visual": "overlay",
+    "text": "YOUR REAL LIMITS",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Only then does it write. Built on your answers.",
+    "visual": "point",
+    "text": "3: THEN IT WRITES",
+    "sfx": "pop",
+    "tag": "3",
+    "headline": "Then it writes"
+   },
+   {
+    "say": "Use it for emails, websites, plans, even job posts.",
+    "visual": "wide",
+    "text": "WORKS FOR ANYTHING",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Answer in a few words each. It adapts as you go.",
+    "visual": "overlay",
+    "text": "SHORT ANSWERS ARE FINE",
+    "sfx": "whoosh"
+   },
+   {
+    "say": "Five questions now beat five rewrites later.",
+    "visual": "closeup",
+    "text": "5 QUESTIONS > 5 REWRITES",
+    "sfx": "ding"
+   }
+  ],
+  "comment_keyword": "ASK",
+  "comment_question": "What would you use the interview trick for first?",
+  "description": "Get better AI answers by making the AI interview you first. Copy the interview-me prompt below; it works in Claude, ChatGPT and Gemini.",
+  "tags": [
+   "AI prompt tips",
+   "better ChatGPT answers",
+   "Claude prompt",
+   "prompt engineering for beginners",
+   "reverse prompting"
+  ]
+ },
+ "fb_hook": "Getting generic answers from AI? Make it ask you five questions first."
+}
