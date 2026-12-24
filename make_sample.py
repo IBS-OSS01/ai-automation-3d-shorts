@@ -28,7 +28,7 @@ def tts(text_, path, mode):
         voices = ["en-US-AndrewNeural"] * 4 + ["en-US-BrianNeural", "en-US-GuyNeural"]
         for i, v in enumerate(voices):  # the Edge voice service sometimes drops a request; retry
             try:
-                asyncio.run(edge_tts.Communicate(text_, v, rate="+6%").save(tmp + ".mp3"))
+                asyncio.run(edge_tts.Communicate(text_, v, rate=os.environ.get("VOICE_RATE", "+6%")).save(tmp + ".mp3"))
                 if os.path.getsize(tmp + ".mp3") > 1000:
                     break
             except Exception as e:

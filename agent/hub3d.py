@@ -110,7 +110,7 @@ class HubWorld(G.SingulatorWorld):
         main = bpy.context.scene.collection
         with self.collection("building", main):
             bpy.ops.mesh.primitive_plane_add(size=500, location=(0, 20, 0))
-            S.obj_active().data.materials.append(S.mat_plastic("floor", (0.03, 0.038, 0.06, 1), rough=0.3, coat=0.3))
+            S.obj_active().data.materials.append(S.mat_plastic("floor", (0.03, 0.038, 0.06, 1), rough=0.6, coat=0.0))
             rack = S.mat_plastic("rack", (0.5, 0.16, 0.02, 1), rough=0.4)
             carton = S.mat_plastic("carton", (0.30, 0.17, 0.08, 1), rough=0.75, coat=0.0)
             rng = random.Random(5)
@@ -145,6 +145,17 @@ class HubWorld(G.SingulatorWorld):
             o.rotation_euler = (Vector((0, y + (4 if inside else 0), 1)) - Vector(o.location)).to_track_quat("-Z", "Y").to_euler()
             o.visible_glossy = False  # no white blobs on the shiny floor
             self.lamps.append(o)
+
+    def robot(self):
+        """Nexo with two cool rim lights from behind that travel with him."""
+        super().robot()
+        for loc, col in (((2.8, 3.0, 3.6), (0.0, 0.79, 1.0)), ((-2.8, 3.0, 3.2), (0.15, 0.35, 1.0))):
+            bpy.ops.object.light_add(type="AREA", location=loc)
+            o = S.obj_active()
+            o.data.energy, o.data.size, o.data.color = 260, 2.0, col
+            o.rotation_euler = (Vector((0, 0, 1.4)) - Vector(loc)).to_track_quat("-Z", "Y").to_euler()
+            o.parent = self.rig
+            o.visible_glossy = False
 
     def frame(self):
         with self.group("sing"):
@@ -406,6 +417,7 @@ class HubWorld(G.SingulatorWorld):
             self.rig.location = (*nexo, 0.65 + math.sin(t * 2.2) * 0.08)
             self.glow.location = (*nexo, 0.01)
         self.show(shot, part)
+        self.panel = b.get("visual") in ("demo", "compare", "overlay")
         cam, tgt, lens = self.hub_view(shot, k, hg, hs, nexo, t)
         self.cam.data.lens = lens
         self.cam.data.clip_end = 400
@@ -439,8 +451,10 @@ class HubWorld(G.SingulatorWorld):
             o.hide_render = True
         if nexo:
             x, y = nexo
-            if not self.wide:  # Shorts: Nexo in the middle, room for a 2D panel above
-                return (x + 0.6, y - 9.4 + 0.8 * k, 3.7), (x + 0.2, y, 3.3), 35
+            if not self.wide:  # Shorts: captions sit at 78% height, so all of Nexo stays above them
+                if self.panel:  # and below a 2D panel in the upper half
+                    return (x + 0.6, y - 9.4 + 0.8 * k, 3.95), (x + 0.2, y, 3.95), 24.5  # wide lens: a wall is close behind
+                return (x + 0.6, y - 9.4 + 0.8 * k, 3.3), (x + 0.2, y, 2.75), 35
             return (x + 0.6 + 0.4 * k, y - 9.0 + 0.8 * k, 3.3), (x + 2.6, y, 2.6), 44
         if shot in ("pile", "infeed", "eyes", "matrix", "race", "rollers", "line"):
             cam, tgt = G.SingulatorWorld.view(self, shot, k, hg, t)
