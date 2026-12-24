@@ -235,7 +235,11 @@ class FlowWorld(S.World3D):
         b = seg.get("point") or {}
         shot = b.get("shot")
         if not shot:
-            if seg["kind"] == "cta":
+            if b.get("visual") == "nexo":  # long videos: Nexo's own cutaway
+                shot = "nexo"
+            elif b.get("visual") == "machine":
+                shot = SHOT_CYCLE[idx % len(SHOT_CYCLE)]
+            elif seg["kind"] == "cta":
                 shot = "nexo"
             elif b.get("visual") in ("demo", "compare", "overlay"):
                 shot = "panel"
@@ -269,6 +273,8 @@ class FlowWorld(S.World3D):
             cam, tgt = (0.6, JUNC_Y - 3.5 + 1.0 * k, 11.0 - 1.0 * k), (0, JUNC_Y + 3.0, 0.6)
         elif shot == "output":
             cam, tgt = (2.6 - 1.0 * k, OUT_Y - 5.0 + 0.6 * k, 2.8), (0, OUT_Y + 0.6, 1.2)
+        elif shot == "nexo" and self.wide:  # 16:9: Nexo on the left, the 2D text panel goes on the right
+            cam, tgt = (NEXO[0] + 0.6, NEXO[1] - 7.5 + 0.5 * k, 2.6), (NEXO[0] + 2.4, NEXO[1], 2.0)
         elif shot == "nexo":
             cam, tgt = (NEXO[0] - 0.4, NEXO[1] - 6.0 + 0.6 * k, 2.4), (NEXO[0] + 0.3, NEXO[1], 1.85)
         else:  # panel: the line low in the frame, room for a 2D panel above
