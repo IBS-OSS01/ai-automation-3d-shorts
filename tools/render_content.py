@@ -169,7 +169,10 @@ def build(path, g):
             L.append("")
         L += ["### SEO description", "", "```", long_writer.description(pkg, chapters, g), "```", "",
               "### Pinned comment", "", "```", long_writer.pinned_comment(pkg, g), "```", ""]
-        json.dump(pkg, open(os.path.join(OUT, f"{tag}_long.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+        # no "trailer" in the pipeline file: the trailer Short is already pinned for this date in short_plan.json,
+        # and longform.yml would queue it again for the next free slot (a duplicate upload)
+        out = {k: v for k, v in pkg.items() if k != "trailer"}
+        json.dump(out, open(os.path.join(OUT, f"{tag}_long.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
     sm, ss = short_md(sc, d, g, "Trailer: 9:16 vertical video (Short + Reel + FB Reel)" if pkg else "Daily 9:16 vertical video")
     L += sm
     scenes["short"] = ss
