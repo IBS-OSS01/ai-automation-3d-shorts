@@ -1,0 +1,22 @@
+{
+  "title": "Let AI sort your inbox while you sleep",
+  "topic": "AI email triage automation",
+  "format": "beats",
+  "scene": "flow",
+  "flow": {"input": "INBOX", "ai": "AI", "outputs": ["URGENT", "REPLY", "ARCHIVE"], "item": "EMAIL"},
+  "comment_keyword": "SORT",
+  "featured_tool": "Gmail",
+  "beats": [
+    {"say": "Two hundred emails a day. You only need to read twelve.", "visual": "closeup", "shot": "overview", "text": "200 EMAILS A DAY", "sfx": "bass"},
+    {"say": "Every new email drops out of your inbox onto the line.", "visual": "closeup", "shot": "input", "text": "NEW EMAIL IN", "sfx": "whoosh"},
+    {"say": "It rides straight into an AI step that reads it for you.", "visual": "closeup", "shot": "follow", "text": "AI READS IT", "sfx": "click"},
+    {"say": "The AI asks one question. Urgent, needs a reply, or just info?", "visual": "closeup", "shot": "ai", "text": "ONE QUESTION", "sfx": "pop"},
+    {"say": "Then it tags the email and sends it down the right belt.", "visual": "closeup", "shot": "split", "text": "TAGGED AND SORTED", "sfx": "whoosh"},
+    {"say": "Here's the exact instruction the AI step uses.", "visual": "demo", "text": "The instruction", "sfx": "click",
+     "demo": {"app": "AI step", "typed": "Read this email. Reply with one word: URGENT, REPLY or ARCHIVE.", "reply": "URGENT"}},
+    {"say": "Urgent ones land on top. The rest wait in their own folders.", "visual": "closeup", "shot": "output", "text": "ONLY 12 TO READ", "sfx": "ding"},
+    {"say": "Prompt's in the description. Comment SORT for more.", "visual": "wide", "text": "Comment SORT", "sfx": "ding"}
+  ],
+  "description": "Let an AI step sort every new email into urgent, reply or archive.",
+  "tags": ["AI email automation", "inbox zero", "Gmail automation"]
+}
