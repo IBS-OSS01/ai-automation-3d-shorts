@@ -1,0 +1,97 @@
+{
+  "title": "This robot brings the whole shelf to you",
+  "topic": "how shelf-carrying AMRs work in a warehouse",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "robots",
+  "lead_in": 0.3,
+  "comment_keyword": "SHELF",
+  "beats": [
+    {
+      "say": "Pickers at one warehouse walked forty thousand steps a day.",
+      "visual": "closeup",
+      "shot": "walker",
+      "text": "40,000 steps a day",
+      "sfx": "bass"
+    },
+    {
+      "say": "So they made the shelves move instead.",
+      "visual": "closeup",
+      "shot": "podlift",
+      "text": "Now the shelf moves",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "A flat robot drives under, and lifts the shelf about five centimetres.",
+      "visual": "closeup",
+      "shot": "podlift",
+      "text": "Lift: about 5 cm",
+      "sfx": "pop",
+      "at": 1.2,
+      "rate": 0.5
+    },
+    {
+      "say": "It carries up to a thousand kilos, and reads codes on the floor to find its way.",
+      "visual": "closeup",
+      "shot": "carry",
+      "text": "Up to 1,000 kg",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "The person stands still, turns, and picks one item.",
+      "visual": "closeup",
+      "shot": "station",
+      "text": "People still pick",
+      "sfx": "ding"
+    },
+    {
+      "say": "One program plans every route, so they don't crash.",
+      "visual": "closeup",
+      "shot": "traffic",
+      "text": "No crashes",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "That warehouse says steps fell to seven thousand, and output per person doubled.",
+      "visual": "overlay",
+      "shot": "field",
+      "text": "40,000 → 7,000 steps",
+      "sfx": "bass"
+    },
+    {
+      "say": "Want to plan it? One trip in two minutes is thirty trips an hour.",
+      "visual": "compare",
+      "shot": "nexo_field",
+      "text": "Count your robots",
+      "sfx": "ding",
+      "compare": {
+        "left_label": "One trip",
+        "left": "120 seconds with waiting",
+        "right_label": "One robot",
+        "right": "3600 / 120 = 30 trips an hour"
+      }
+    },
+    {
+      "say": "Free robot calculator below. Comment SHELF.",
+      "visual": "closeup",
+      "shot": "nexo_field",
+      "text": "Comment SHELF",
+      "sfx": "ding",
+      "end": true
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Shelf robot calculator prompt",
+    "text": "Act as a warehouse automation engineer. Work out how many shelf-carrying robots (AMRs) I need.\nMy site: (number) order lines in the busiest hour, (number) items picked per shelf visit, average distance from shelf to picker (metres, one way), seconds the robot waits while a person picks.\n1) Shelf trips in the busiest hour = order lines / items picked per visit.\n2) One trip in seconds = driving there and back at a careful 1 m/s average + 10 s to lift and lower + waiting time.\n3) Trips per robot = 3600 / seconds per trip, minus 10 percent for charging.\n4) Robots = shelf trips / trips per robot, rounded up, plus 1 spare.\n5) Show how the number changes if I pick 2 items per visit instead of 1.\n6) List 6 questions for the supplier, including floor flatness and how people are kept out of the robot area.\nShow every calculation and mark every number you assumed."
+  },
+  "comment_question": "Would you rather walk to the shelf, or wait for it?",
+  "description": "How shelf-carrying robots bring goods to people in a warehouse, in 3D. The step and output figures were published by the robot maker for one clothing warehouse, so results elsewhere will differ. The animation is an original, simplified model and not any maker's product.",
+  "tags": [
+    "AMR robot",
+    "goods to person",
+    "warehouse robots",
+    "autonomous mobile robot",
+    "warehouse automation",
+    "order picking"
+  ]
+}

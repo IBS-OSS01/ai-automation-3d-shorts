@@ -1,0 +1,99 @@
+{
+  "title": "This flat robot carries 1,500 kg pallets",
+  "topic": "how a four-way pallet shuttle works inside a rack",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "robots",
+  "lead_in": 0.3,
+  "comment_keyword": "SHUTTLE",
+  "beats": [
+    {
+      "say": "This flat robot carries about as much as a car weighs.",
+      "visual": "closeup",
+      "shot": "lane",
+      "text": "1,500 kg",
+      "sfx": "bass"
+    },
+    {
+      "say": "It's a pallet shuttle. It lives inside the rack, where no forklift fits.",
+      "visual": "closeup",
+      "shot": "rack",
+      "text": "Pallet shuttle",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "It drives on rails under the pallets, stops, and lifts one.",
+      "visual": "closeup",
+      "shot": "under",
+      "text": "Under the pallets",
+      "sfx": "pop"
+    },
+    {
+      "say": "Then it switches wheels and drives sideways to the lift.",
+      "visual": "closeup",
+      "shot": "cross",
+      "text": "Four directions",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "The lift takes the pallet down. The shuttle stays up for the next job.",
+      "visual": "closeup",
+      "shot": "lift",
+      "text": "Down it goes",
+      "sfx": "ding"
+    },
+    {
+      "say": "No aisles between the lanes, so more pallets fit.",
+      "visual": "closeup",
+      "shot": "aisle",
+      "text": "No aisles between lanes",
+      "sfx": "pop"
+    },
+    {
+      "say": "Twenty metres in and back takes about forty-four seconds.",
+      "visual": "overlay",
+      "shot": "lane",
+      "text": "44 seconds a pallet",
+      "sfx": "bass"
+    },
+    {
+      "say": "The catch? Every shuttle waits for the same lift.",
+      "visual": "closeup",
+      "shot": "lift",
+      "text": "The lift is the queue",
+      "sfx": "whoosh",
+      "at": 9.4,
+      "rate": 0.5
+    },
+    {
+      "say": "So adding more shuttles can just make a longer queue.",
+      "visual": "closeup",
+      "shot": "aisle",
+      "text": "More shuttles, same queue",
+      "sfx": "pop",
+      "at": 8.0
+    },
+    {
+      "say": "Free shuttle calculator below. Comment SHUTTLE.",
+      "visual": "closeup",
+      "shot": "nexo_rack",
+      "text": "Comment SHUTTLE",
+      "sfx": "ding",
+      "end": true
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Pallet shuttle calculator prompt",
+    "text": "Act as a pallet storage engineer. Work out how many pallets an hour my shuttle system can move, and what limits it.\nMy site: lane depth (metres), number of levels, number of shuttles, number of lifts, pallets in and out in the busiest hour, heaviest pallet (kg), number of different products, expiry dates (yes or no).\n1) One shuttle trip = depth / empty speed + depth / loaded speed + 4 s to lift and set down. Use 1.5 m/s empty and 0.75 m/s loaded unless I give the supplier's figures.\n2) Pallets per hour per shuttle = 3600 / seconds per trip, then take 75 percent for lane changes and charging.\n3) Work out the lift's pallets per hour from its own cycle time. Compare it with all shuttles together.\n4) Name what limits the system: shuttles or lift.\n5) Tell me if last in, first out is a problem for my products.\n6) List 6 questions for the supplier, including what happens when a shuttle stops deep in a lane.\nShow every calculation and mark every number you assumed."
+  },
+  "comment_question": "What would you store in a rack nobody can walk into?",
+  "description": "How a four-way pallet shuttle works, in 3D: it drives under stored pallets, lifts one, changes direction and brings it to the lift. Speeds and the 1,500 kg load are makers' published figures; 44 seconds is our own calculation for a 20 metre lane. The animation is an original, simplified model and not any maker's product.",
+  "tags": [
+    "pallet shuttle",
+    "four way shuttle",
+    "warehouse automation",
+    "ASRS",
+    "warehouse robots",
+    "pallet racking"
+  ]
+}

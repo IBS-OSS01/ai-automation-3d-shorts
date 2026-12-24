@@ -106,3 +106,7 @@ singulator, DWS station, linear belt sorter, roll cages, trucks. It is made for 
 beats with `"visual": "machine"` show a machine full screen, with an optional big number (`"stat": {"big", "small"}`). Shots are
 listed in `SHOTS`; `"at"` and `"rate"` on a beat move or slow the simulation. To make a copy for checking, run "Long video" by
 hand with the script and `review` switched on: nothing is uploaded, and the video goes into a draft release.
+
+`"scene": "robots"` (`agent/robots3d.py`) is a robot warehouse: a four-way pallet shuttle rack with a lift, an AGV, AMRs that carry
+shelves to people, a humanoid that moves totes, and a test floor with a box in the way. Shots are listed in `SHOTS`; `at` and `rate`
+work as in the hub scene.
