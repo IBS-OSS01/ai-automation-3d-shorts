@@ -433,6 +433,44 @@
       "comment_question": "Which weekly job would you hand to a routine first?",
       "featured_tool": "Google Workspace",
       "publish_at": "2026-12-23T16:00:00Z"
+    },
+    {
+      "date": "2026-12-24",
+      "slot": 1,
+      "title": "This free AI agent drafts your customer replies",
+      "topic": null,
+      "format": null,
+      "look": {
+        "seed": 7882188,
+        "env": "studio",
+        "theme": "sunset",
+        "set": "orbits",
+        "bits": "torus",
+        "outfit": "headphones",
+        "body": [
+          1.0,
+          0.8,
+          0.88
+        ],
+        "floor": "lines",
+        "camera": "low",
+        "chords": 0,
+        "beat": 0.575,
+        "robot_x": 0.6
+      },
+      "hook": "This free AI agent drafts your customer replies.",
+      "asset": {
+        "kind": "prompt",
+        "title": "Gem instructions template",
+        "text": "NAME: (Business) Helper\n\nINSTRUCTIONS:\nYou are the friendly customer helper for (business name), a (type of business) in (town).\nYour job: draft short replies to customer questions that I will check and send.\nUse ONLY the attached FAQ file. If the answer is not in it, write: \"Good question, let me check and get back to you today.\"\nNever promise refunds, discounts, delivery dates or anything about health or safety.\nKeep each reply under (60) words, warm and simple. End with one helpful next step (a link, a time, a question)."
+      },
+      "featured_tool": "Gemini",
+      "comment_keyword": "AGENT",
+      "youtube_id": "rohSKKcLIqE",
+      "privacy": "public at 2026-12-25T14:00:00Z UTC",
+      "comment_question": "Which customer question do you answer most often?",
+      "series": "Quick AI Tips",
+      "publish_at": "2026-12-25T14:00:00Z"
     }
   ]
 }
