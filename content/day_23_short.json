@@ -8,9 +8,9 @@
   },
   "beats": [
     {
-      "say": "Draft every customer reply before you open the inbox.",
+      "say": "This customer email got a draft reply before I opened it.",
       "visual": "closeup",
-      "text": "REPLIES DRAFTED FOR YOU",
+      "text": "DRAFTED BEFORE I LOOKED",
       "sfx": "bass",
       "shot": "overview"
     },

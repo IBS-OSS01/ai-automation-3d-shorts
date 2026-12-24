@@ -326,7 +326,7 @@ FIRST PROMPTS TO TRY: "Write a reply to this customer email: (paste, names remov
 What do you write most often for your business? I'll make a template for the top answer.
 ```
 
-## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 26 s, 74 words)
+## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 27 s, 75 words)
 
 **Title:** Stop re-explaining your business to AI  
 **Comment keyword:** VOICE  
@@ -336,15 +336,15 @@ What do you write most often for your business? I'll make a template for the top
 
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
 |---|---|---|---|---|
-| 0-3s | Stop re-explaining your business to AI every day. | nexo_closeup, zoom 1.0x to 1.12x | STOP RE-EXPLAINING | bass |
+| 0-3s | Same request, two answers. Only one knows your business. | nexo_closeup, zoom 1.0x to 1.12x | ONLY ONE KNOWS YOU | bass |
 | 3-6s | A Claude Project remembers your files and your rules. | nexo_wide, zoom 1.12x to 1.0x | CLAUDE PROJECTS | whoosh |
-| 6-8s | Add your instructions once: voice, rules, formats. | numbered_point, zoom 1.0x to 1.12x | 1: INSTRUCTIONS ONCE | pop |
-| 8-11s | Add your files: prices, policies, best examples. | text_overlay, zoom 1.12x to 1.0x | 2: YOUR FILES | whoosh |
+| 6-9s | Add your instructions once: voice, rules, formats. | numbered_point, zoom 1.0x to 1.12x | 1: INSTRUCTIONS ONCE | pop |
+| 9-11s | Add your files: prices, policies, best examples. | text_overlay, zoom 1.12x to 1.0x | 2: YOUR FILES | whoosh |
 | 11-14s | Then every chat in the project already knows you. | screen_mockup: types "Write a reply to this customer asking about delivery to Northgate.", reply "Hi! Yes, we deliver to Northgate on Tuesdays and Fridays, free over $30. Want me to book you in?", zoom 1.0x to 1.12x | 3: IT KNOWS YOU | click |
 | 14-17s | Same question, without and with the project. | side_by_side: GENERIC "We offer delivery to many areas!" vs PROJECT "Northgate: Tue and Fri, free over $30.", zoom 1.12x to 1.0x | GENERIC vs PROJECT | whoosh |
 | 17-20s | You still check every answer before it goes out. | nexo_wide, zoom 1.0x to 1.12x | YOU STILL CHECK IT | whoosh |
-| 20-23s | The full setup, step by step, is on our channel. | nexo_closeup, zoom 1.12x to 1.0x | FULL SETUP ON CHANNEL | ding |
-| 23-26s | Prompt's in the description. Comment VOICE for more. | comment_keyword_card, zoom 1.0x to 1.12x | COMMENT "VOICE" | ding |
+| 20-24s | The full setup, step by step, is on our channel. | nexo_closeup, zoom 1.12x to 1.0x | FULL SETUP ON CHANNEL | ding |
+| 24-27s | Prompt's in the description. Comment VOICE for more. | comment_keyword_card, zoom 1.0x to 1.12x | COMMENT "VOICE" | ding |
 
 **Copy-paste asset (Project instructions template):**
 
@@ -382,7 +382,7 @@ What do you write most for your business?
 **Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
-Stop re-explaining your business to AI every day.
+Same request, two answers. Only one knows your business.
 
 Comment VOICE and I'll DM you the project instructions template. Or copy it right here:
 

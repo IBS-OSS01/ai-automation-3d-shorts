@@ -12,9 +12,9 @@
   },
   "beats": [
    {
-    "say": "Every new lead, summarised and emailed to you.",
+    "say": "New lead arrives. Ten seconds later, you know if it's worth calling.",
     "visual": "closeup",
-    "text": "LEADS ON AUTOPILOT",
+    "text": "WORTH A CALL?",
     "sfx": "bass",
     "shot": "overview"
    },
@@ -1106,9 +1106,9 @@
    },
    "beats": [
     {
-     "say": "Every new lead, summarised and emailed to you.",
+     "say": "New lead arrives. Ten seconds later, you know if it's worth calling.",
      "visual": "closeup",
-     "text": "LEADS ON AUTOPILOT",
+     "text": "WORTH A CALL?",
      "sfx": "bass",
      "shot": "overview"
     },

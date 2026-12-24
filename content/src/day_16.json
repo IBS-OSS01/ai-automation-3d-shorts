@@ -12,9 +12,9 @@
   },
   "beats": [
    {
-    "say": "Late invoices, chased automatically. Politely.",
+    "say": "Invoice three days late. The polite reminder already went out.",
     "visual": "closeup",
-    "text": "INVOICES CHASED FOR YOU",
+    "text": "REMINDER: ALREADY SENT",
     "sfx": "bass",
     "shot": "overview"
    },
@@ -1095,9 +1095,9 @@
    },
    "beats": [
     {
-     "say": "Late invoices, chased automatically. Politely.",
+     "say": "Invoice three days late. The polite reminder already went out.",
      "visual": "closeup",
-     "text": "INVOICES CHASED FOR YOU",
+     "text": "REMINDER: ALREADY SENT",
      "sfx": "bass",
      "shot": "overview"
     },

@@ -501,21 +501,21 @@
   {
    "beat": 1,
    "start_sec": 0.0,
-   "end_sec": 3.5,
+   "end_sec": 3.2,
    "camera_zoom": [
     1.0,
     1.12
    ],
    "overlay_type": "nexo_closeup",
-   "on_screen_text": "1 IDEA = 7 DAYS",
+   "on_screen_text": "1 STORY, 6 POSTS",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/bass.wav"
   },
   {
    "beat": 2,
-   "start_sec": 3.5,
-   "end_sec": 7.6,
+   "start_sec": 3.2,
+   "end_sec": 7.3,
    "camera_zoom": [
     1.12,
     1.0
@@ -528,8 +528,8 @@
   },
   {
    "beat": 3,
-   "start_sec": 7.6,
-   "end_sec": 11.5,
+   "start_sec": 7.3,
+   "end_sec": 11.1,
    "camera_zoom": [
     1.0,
     1.12
@@ -542,8 +542,8 @@
   },
   {
    "beat": 4,
-   "start_sec": 11.5,
-   "end_sec": 14.3,
+   "start_sec": 11.1,
+   "end_sec": 14.0,
    "camera_zoom": [
     1.12,
     1.0
@@ -556,8 +556,8 @@
   },
   {
    "beat": 5,
-   "start_sec": 14.3,
-   "end_sec": 18.4,
+   "start_sec": 14.0,
+   "end_sec": 18.1,
    "camera_zoom": [
     1.0,
     1.12
@@ -570,8 +570,8 @@
   },
   {
    "beat": 6,
-   "start_sec": 18.4,
-   "end_sec": 21.3,
+   "start_sec": 18.1,
+   "end_sec": 21.0,
    "camera_zoom": [
     1.12,
     1.0
@@ -584,8 +584,8 @@
   },
   {
    "beat": 7,
-   "start_sec": 21.3,
-   "end_sec": 24.5,
+   "start_sec": 21.0,
+   "end_sec": 24.1,
    "camera_zoom": [
     1.0,
     1.12
@@ -598,8 +598,8 @@
   },
   {
    "beat": 8,
-   "start_sec": 24.5,
-   "end_sec": 27.3,
+   "start_sec": 24.1,
+   "end_sec": 27.0,
    "camera_zoom": [
     1.12,
     1.0

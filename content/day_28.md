@@ -328,7 +328,7 @@ PICK: Notion AI if your team already works in Notion pages and databases. Gemini
 Which one does your team use, and what's the most annoying thing about your notes?
 ```
 
-## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 26 s, 73 words)
+## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 26 s, 75 words)
 
 **Title:** Notion AI or Gemini for team notes?  
 **Comment keyword:** NOTES  
@@ -338,14 +338,14 @@ Which one does your team use, and what's the most annoying thing about your note
 
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
 |---|---|---|---|---|
-| 0-3s | Your team's notes live in one of two places. | nexo_closeup, zoom 1.0x to 1.12x | NOTION OR GOOGLE DOCS? | bass |
-| 3-7s | Both now have AI built in. Which one should you use? | nexo_wide, zoom 1.12x to 1.0x | BOTH HAVE AI NOW | whoosh |
-| 7-11s | Notion AI shines when notes live in linked pages and databases. | numbered_point, zoom 1.0x to 1.12x | NOTION: LINKED PAGES | pop |
-| 11-14s | Gemini fits teams already living in Docs, Drive and Meet. | nexo_closeup, zoom 1.12x to 1.0x | GEMINI: GOOGLE TEAMS | pop |
-| 14-17s | Same prompt in both: decisions, actions, open questions. | screen_mockup: types "Summarise into Decisions, Actions (owner + due) and Open questions.", reply "Decisions: launch 3 Feb. Actions: Priya, pricing page, Fri. Open: budget?", zoom 1.0x to 1.12x | SAME PROMPT, BOTH | click |
-| 17-20s | Pick the tool your team opens every day. | side_by_side: DON'T "Switch everyone to a new app" vs DO "Add AI where you already work", zoom 1.12x to 1.0x | THE REAL RULE | whoosh |
-| 20-23s | Full side-by-side comparison is on our channel now. | nexo_wide, zoom 1.0x to 1.12x | FULL COMPARISON ON CHANNEL | ding |
-| 23-26s | Prompt's in the description. Comment NOTES for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "NOTES" | ding |
+| 0-4s | Same messy notes, two AI tools. Watch what each one does. | nexo_closeup, zoom 1.0x to 1.12x | SAME NOTES, TWO TOOLS | bass |
+| 4-8s | Both now have AI built in. Which one should you use? | nexo_wide, zoom 1.12x to 1.0x | BOTH HAVE AI NOW | whoosh |
+| 8-12s | Notion AI shines when notes live in linked pages and databases. | numbered_point, zoom 1.0x to 1.12x | NOTION: LINKED PAGES | pop |
+| 12-15s | Gemini fits teams already living in Docs, Drive and Meet. | nexo_closeup, zoom 1.12x to 1.0x | GEMINI: GOOGLE TEAMS | pop |
+| 15-18s | Same prompt in both: decisions, actions, open questions. | screen_mockup: types "Summarise into Decisions, Actions (owner + due) and Open questions.", reply "Decisions: launch 3 Feb. Actions: Priya, pricing page, Fri. Open: budget?", zoom 1.0x to 1.12x | SAME PROMPT, BOTH | click |
+| 18-21s | Pick the tool your team opens every day. | side_by_side: DON'T "Switch everyone to a new app" vs DO "Add AI where you already work", zoom 1.12x to 1.0x | THE REAL RULE | whoosh |
+| 21-24s | Full side-by-side comparison is on our channel now. | nexo_wide, zoom 1.0x to 1.12x | FULL COMPARISON ON CHANNEL | ding |
+| 24-26s | Prompt's in the description. Comment NOTES for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "NOTES" | ding |
 
 **Copy-paste asset (Team notes template + AI prompts):**
 
@@ -389,7 +389,7 @@ Where do your team's notes live right now?
 **Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
-Your team's notes live in one of two places.
+Same messy notes, two AI tools. Watch what each one does.
 
 Comment NOTES and I'll DM you the team notes template + ai prompts. Or copy it right here:
 

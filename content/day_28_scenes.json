@@ -485,21 +485,21 @@
   {
    "beat": 1,
    "start_sec": 0.0,
-   "end_sec": 3.2,
+   "end_sec": 3.8,
    "camera_zoom": [
     1.0,
     1.12
    ],
    "overlay_type": "nexo_closeup",
-   "on_screen_text": "NOTION OR GOOGLE DOCS?",
+   "on_screen_text": "SAME NOTES, TWO TOOLS",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/bass.wav"
   },
   {
    "beat": 2,
-   "start_sec": 3.2,
-   "end_sec": 7.0,
+   "start_sec": 3.8,
+   "end_sec": 7.6,
    "camera_zoom": [
     1.12,
     1.0
@@ -512,8 +512,8 @@
   },
   {
    "beat": 3,
-   "start_sec": 7.0,
-   "end_sec": 10.8,
+   "start_sec": 7.6,
+   "end_sec": 11.5,
    "camera_zoom": [
     1.0,
     1.12
@@ -526,8 +526,8 @@
   },
   {
    "beat": 4,
-   "start_sec": 10.8,
-   "end_sec": 14.3,
+   "start_sec": 11.5,
+   "end_sec": 14.9,
    "camera_zoom": [
     1.12,
     1.0
@@ -540,8 +540,8 @@
   },
   {
    "beat": 5,
-   "start_sec": 14.3,
-   "end_sec": 17.1,
+   "start_sec": 14.9,
+   "end_sec": 17.8,
    "camera_zoom": [
     1.0,
     1.12
@@ -554,8 +554,8 @@
   },
   {
    "beat": 6,
-   "start_sec": 17.1,
-   "end_sec": 20.0,
+   "start_sec": 17.8,
+   "end_sec": 20.6,
    "camera_zoom": [
     1.12,
     1.0
@@ -568,8 +568,8 @@
   },
   {
    "beat": 7,
-   "start_sec": 20.0,
-   "end_sec": 22.8,
+   "start_sec": 20.6,
+   "end_sec": 23.5,
    "camera_zoom": [
     1.0,
     1.12
@@ -582,8 +582,8 @@
   },
   {
    "beat": 8,
-   "start_sec": 22.8,
-   "end_sec": 25.7,
+   "start_sec": 23.5,
+   "end_sec": 26.3,
    "camera_zoom": [
     1.12,
     1.0

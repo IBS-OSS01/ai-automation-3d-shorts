@@ -477,21 +477,21 @@
   {
    "beat": 1,
    "start_sec": 0.0,
-   "end_sec": 1.9,
+   "end_sec": 3.5,
    "camera_zoom": [
     1.0,
     1.12
    ],
    "overlay_type": "nexo_closeup",
-   "on_screen_text": "INVOICES CHASED FOR YOU",
+   "on_screen_text": "REMINDER: ALREADY SENT",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/bass.wav"
   },
   {
    "beat": 2,
-   "start_sec": 1.9,
-   "end_sec": 5.0,
+   "start_sec": 3.5,
+   "end_sec": 6.7,
    "camera_zoom": [
     1.12,
     1.0
@@ -504,8 +504,8 @@
   },
   {
    "beat": 3,
-   "start_sec": 5.0,
-   "end_sec": 7.9,
+   "start_sec": 6.7,
+   "end_sec": 9.5,
    "camera_zoom": [
     1.0,
     1.12
@@ -518,8 +518,8 @@
   },
   {
    "beat": 4,
-   "start_sec": 7.9,
-   "end_sec": 10.7,
+   "start_sec": 9.5,
+   "end_sec": 12.4,
    "camera_zoom": [
     1.12,
     1.0
@@ -532,8 +532,8 @@
   },
   {
    "beat": 5,
-   "start_sec": 10.7,
-   "end_sec": 13.9,
+   "start_sec": 12.4,
+   "end_sec": 15.5,
    "camera_zoom": [
     1.0,
     1.12
@@ -546,8 +546,8 @@
   },
   {
    "beat": 6,
-   "start_sec": 13.9,
-   "end_sec": 17.4,
+   "start_sec": 15.5,
+   "end_sec": 19.0,
    "camera_zoom": [
     1.12,
     1.0
@@ -560,8 +560,8 @@
   },
   {
    "beat": 7,
-   "start_sec": 17.4,
-   "end_sec": 20.9,
+   "start_sec": 19.0,
+   "end_sec": 22.5,
    "camera_zoom": [
     1.0,
     1.12
@@ -574,8 +574,8 @@
   },
   {
    "beat": 8,
-   "start_sec": 20.9,
-   "end_sec": 24.1,
+   "start_sec": 22.5,
+   "end_sec": 25.7,
    "camera_zoom": [
     1.12,
     1.0
@@ -588,8 +588,8 @@
   },
   {
    "beat": 9,
-   "start_sec": 24.1,
-   "end_sec": 27.2,
+   "start_sec": 25.7,
+   "end_sec": 28.8,
    "camera_zoom": [
     1.0,
     1.12

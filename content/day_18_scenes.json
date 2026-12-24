@@ -3,125 +3,111 @@
   {
    "beat": 1,
    "start_sec": 0.0,
-   "end_sec": 2.8,
+   "end_sec": 4.1,
    "camera_zoom": [
     1.0,
     1.12
    ],
    "overlay_type": "nexo_closeup",
-   "on_screen_text": "GENERIC AI? HERE'S WHY",
+   "on_screen_text": "SECONDS TO DECIDE",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/bass.wav"
   },
   {
    "beat": 2,
-   "start_sec": 2.8,
-   "end_sec": 6.0,
+   "start_sec": 4.1,
+   "end_sec": 8.3,
    "camera_zoom": [
     1.12,
     1.0
    ],
    "overlay_type": "nexo_wide",
-   "on_screen_text": "IT USES EVERYONE'S VOICE",
+   "on_screen_text": "THE 5-SECOND TEST",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFFFFF",
    "sfx_file": "sfx/whoosh.wav"
   },
   {
    "beat": 3,
-   "start_sec": 6.0,
-   "end_sec": 8.2,
+   "start_sec": 8.3,
+   "end_sec": 12.4,
    "camera_zoom": [
     1.0,
     1.12
    ],
-   "overlay_type": "numbered_point",
-   "on_screen_text": "1: THREE WORDS",
+   "overlay_type": "screen_mockup",
+   "on_screen_text": "PLAY A STRANGER",
    "bg_hex": "#0B0F19",
-   "text_hex": "#FFD60A",
-   "sfx_file": "sfx/pop.wav"
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/click.wav"
   },
   {
    "beat": 4,
-   "start_sec": 8.2,
-   "end_sec": 11.4,
+   "start_sec": 12.4,
+   "end_sec": 17.2,
    "camera_zoom": [
     1.12,
     1.0
    ],
-   "overlay_type": "text_overlay",
-   "on_screen_text": "2: ALWAYS / NEVER",
-   "bg_hex": "#0B0F19",
-   "text_hex": "#FFFFFF",
-   "sfx_file": "sfx/whoosh.wav"
-  },
-  {
-   "beat": 5,
-   "start_sec": 11.4,
-   "end_sec": 13.9,
-   "camera_zoom": [
-    1.0,
-    1.12
-   ],
    "overlay_type": "numbered_point",
-   "on_screen_text": "3: REAL EXAMPLES",
+   "on_screen_text": "1: WHAT DO YOU SELL?",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/pop.wav"
   },
   {
+   "beat": 5,
+   "start_sec": 17.2,
+   "end_sec": 20.7,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "2: WHAT'S MISSING?",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/pop.wav"
+  },
+  {
    "beat": 6,
-   "start_sec": 13.9,
-   "end_sec": 17.1,
+   "start_sec": 20.7,
+   "end_sec": 24.5,
    "camera_zoom": [
     1.12,
     1.0
    ],
    "overlay_type": "side_by_side",
-   "on_screen_text": "GENERIC vs YOURS",
+   "on_screen_text": "BEFORE vs AFTER",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFFFFF",
    "sfx_file": "sfx/whoosh.wav"
   },
   {
    "beat": 7,
-   "start_sec": 17.1,
-   "end_sec": 20.6,
+   "start_sec": 24.5,
+   "end_sec": 27.4,
    "camera_zoom": [
     1.0,
     1.12
    ],
-   "overlay_type": "screen_mockup",
-   "on_screen_text": "SAVE IT ONCE",
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "FIX ONE HEADLINE",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFFFFF",
-   "sfx_file": "sfx/click.wav"
+   "sfx_file": "sfx/whoosh.wav"
   },
   {
    "beat": 8,
-   "start_sec": 20.6,
-   "end_sec": 23.7,
+   "start_sec": 27.4,
+   "end_sec": 30.2,
    "camera_zoom": [
     1.12,
     1.0
    ],
-   "overlay_type": "nexo_wide",
-   "on_screen_text": "FULL SETUP TOMORROW",
-   "bg_hex": "#0B0F19",
-   "text_hex": "#FFFFFF",
-   "sfx_file": "sfx/ding.wav"
-  },
-  {
-   "beat": 9,
-   "start_sec": 23.7,
-   "end_sec": 26.6,
-   "camera_zoom": [
-    1.0,
-    1.12
-   ],
    "overlay_type": "comment_keyword_card",
-   "on_screen_text": "COMMENT \"VOICE\"",
+   "on_screen_text": "COMMENT \"HOMEPAGE\"",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/ding.wav"

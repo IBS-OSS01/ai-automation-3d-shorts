@@ -1,102 +1,95 @@
 {
-  "title": "Teach AI your brand voice once",
-  "featured_tool": "Claude",
+  "title": "Let AI judge your homepage in 5 seconds",
+  "featured_tool": "",
+  "scene": "flow",
+  "flow": {
+    "input": "HOMEPAGE",
+    "ai": "AI",
+    "outputs": [
+      "CLEAR",
+      "CONFUSED",
+      "LEAVES"
+    ],
+    "item": "VISITOR"
+  },
   "asset": {
     "kind": "prompt",
-    "title": "Brand voice brief",
-    "text": "BRAND VOICE BRIEF (paste at the start of a chat, or save in a Claude Project / custom GPT / Gem):\nWe are (business), we help (who) with (what).\nOur voice is: (3 words, e.g. warm, direct, practical).\nWe always: (e.g. use short sentences, say \"you\", give one clear next step).\nWe never: (e.g. use jargon, exclamation marks, hype words like revolutionary).\nWords we use: (list). Words we avoid: (list).\nExample of our writing: (paste 2-3 real sentences you wrote)."
+    "title": "5-second homepage test prompt",
+    "text": "You are a first-time visitor who has never heard of my business. You see my homepage for 5 seconds. Here is all the text on it: (paste your homepage text).\n1) In one sentence, what do you think we sell, and to whom?\n2) What's the first question you'd still have?\n3) What would make you leave?\n4) Rewrite my headline and first line so a stranger gets it in 5 seconds. Use only facts from my text."
   },
   "beats": [
     {
-      "say": "AI sounds generic because you never taught it.",
+      "say": "Most visitors decide in seconds whether to stay. Test yours with AI.",
       "visual": "closeup",
-      "text": "GENERIC AI? HERE'S WHY",
+      "text": "SECONDS TO DECIDE",
       "sfx": "bass",
       "shot": "overview"
     },
     {
-      "say": "It doesn't know your voice. So it uses everyone's.",
+      "say": "Designers call it the five-second test. Most small businesses never run it.",
       "visual": "wide",
-      "text": "IT USES EVERYONE'S VOICE",
+      "text": "THE 5-SECOND TEST",
       "sfx": "whoosh",
       "shot": "input"
     },
     {
-      "say": "Describe your voice in three words.",
+      "say": "Paste your homepage text and ask AI to play a first-time visitor.",
+      "visual": "demo",
+      "text": "PLAY A STRANGER",
+      "sfx": "click",
+      "demo": {
+        "app": "AI assistant",
+        "typed": "You see my homepage for 5 seconds. What do we sell?",
+        "reply": "I think you sell... IT services? Not sure who for."
+      },
+      "shot": "panel"
+    },
+    {
+      "say": "If it can't say what you sell in one sentence, neither can your visitors.",
       "visual": "point",
-      "text": "1: THREE WORDS",
+      "text": "1: WHAT DO YOU SELL?",
       "sfx": "pop",
       "tag": "1",
-      "headline": "3 words",
+      "headline": "One sentence",
       "shot": "ai"
     },
     {
-      "say": "Then list what you always do, and never do.",
-      "visual": "overlay",
-      "text": "2: ALWAYS / NEVER",
-      "sfx": "whoosh",
-      "shot": "panel"
-    },
-    {
-      "say": "Then paste two real sentences you wrote.",
+      "say": "Then ask the first question a stranger would still have.",
       "visual": "point",
-      "text": "3: REAL EXAMPLES",
+      "text": "2: WHAT'S MISSING?",
       "sfx": "pop",
-      "tag": "3",
-      "headline": "Real examples",
+      "tag": "2",
+      "headline": "First question",
       "shot": "split"
     },
     {
-      "say": "Watch the same request with and without the brief.",
+      "say": "Here's a vague headline next to one a stranger gets instantly.",
       "visual": "compare",
-      "text": "GENERIC vs YOURS",
+      "text": "BEFORE vs AFTER",
       "sfx": "whoosh",
       "compare": {
-        "left_label": "GENERIC",
-        "left": "Unlock your potential with our revolutionary service!",
-        "right_label": "YOURS",
-        "right": "We'll fix your website this week. You'll see the difference Monday."
-      },
-      "shot": "panel"
+        "left_label": "VAGUE",
+        "left": "Innovative solutions for tomorrow",
+        "right_label": "CLEAR",
+        "right": "Same-day laptop repair in Leeds"
+      }
     },
     {
-      "say": "Save it once in a Claude Project, then reuse it.",
-      "visual": "demo",
-      "text": "SAVE IT ONCE",
-      "sfx": "click",
-      "demo": {
-        "app": "Claude",
-        "typed": "Project instructions: (brand voice brief). Write a post about our January opening hours.",
-        "reply": "New year, same friendly faces. We're open 8 to 6 from Monday. Pop in and say hi."
-      },
-      "shot": "panel"
-    },
-    {
-      "say": "Tomorrow: the full Claude Projects setup, step by step.",
+      "say": "Change one headline today and watch what happens.",
       "visual": "wide",
-      "text": "FULL SETUP TOMORROW",
-      "sfx": "ding",
-      "shot": "nexo"
+      "text": "FIX ONE HEADLINE",
+      "sfx": "whoosh",
+      "shot": "output"
     }
   ],
-  "comment_keyword": "VOICE",
-  "comment_question": "Describe your brand voice in three words.",
-  "description": "Make AI write in your brand voice with a short brief you write once. Template below; the full Claude Projects setup is tomorrow on our channel.",
+  "comment_keyword": "HOMEPAGE",
+  "comment_question": "What does your homepage headline say right now?",
+  "description": "Run the five-second test on your homepage with AI: let it play a first-time visitor, say what you sell, what's missing and what would make it leave, then rewrite your headline. Prompt below.",
   "tags": [
-    "brand voice AI",
-    "Claude Projects",
-    "AI writing in your voice",
-    "ChatGPT brand voice",
-    "AI for small business marketing"
-  ],
-  "scene": "flow",
-  "flow": {
-    "input": "DRAFTS",
-    "ai": "AI",
-    "outputs": [
-      "ON BRAND",
-      "REWRITE"
-    ],
-    "item": "DRAFT"
-  }
+    "website tips",
+    "homepage",
+    "AI prompt",
+    "five second test",
+    "small business marketing"
+  ]
 }
