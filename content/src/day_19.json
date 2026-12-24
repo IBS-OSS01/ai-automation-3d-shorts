@@ -15,13 +15,15 @@
     "say": "Stop re-explaining your business to AI every day.",
     "visual": "closeup",
     "text": "STOP RE-EXPLAINING",
-    "sfx": "bass"
+    "sfx": "bass",
+    "shot": "overview"
    },
    {
     "say": "A Claude Project remembers your files and your rules.",
     "visual": "wide",
     "text": "CLAUDE PROJECTS",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "input"
    },
    {
     "say": "Add your instructions once: voice, rules, formats.",
@@ -29,13 +31,15 @@
     "text": "1: INSTRUCTIONS ONCE",
     "sfx": "pop",
     "tag": "1",
-    "headline": "Instructions"
+    "headline": "Instructions",
+    "shot": "ai"
    },
    {
     "say": "Add your files: prices, policies, best examples.",
     "visual": "overlay",
     "text": "2: YOUR FILES",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "panel"
    },
    {
     "say": "Then every chat in the project already knows you.",
@@ -46,7 +50,8 @@
      "app": "Claude",
      "typed": "Write a reply to this customer asking about delivery to Northgate.",
      "reply": "Hi! Yes, we deliver to Northgate on Tuesdays and Fridays, free over $30. Want me to book you in?"
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Same question, without and with the project.",
@@ -58,19 +63,22 @@
      "left": "We offer delivery to many areas!",
      "right_label": "PROJECT",
      "right": "Northgate: Tue and Fri, free over $30."
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "You still check every answer before it goes out.",
     "visual": "wide",
     "text": "YOU STILL CHECK IT",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "split"
    },
    {
     "say": "The full setup, step by step, is on our channel.",
     "visual": "closeup",
     "text": "FULL SETUP ON CHANNEL",
-    "sfx": "ding"
+    "sfx": "ding",
+    "shot": "output"
    }
   ],
   "comment_keyword": "VOICE",
@@ -82,7 +90,18 @@
    "AI writing assistant",
    "brand voice AI",
    "Claude for business"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+   "input": "REQUESTS",
+   "ai": "PROJECT",
+   "outputs": [
+    "EMAIL",
+    "POST",
+    "REPLY"
+   ],
+   "item": "REQUEST"
+  }
  },
  "long": {
   "pillar": "A",
@@ -1087,13 +1106,15 @@
      "say": "Stop re-explaining your business to AI every day.",
      "visual": "closeup",
      "text": "STOP RE-EXPLAINING",
-     "sfx": "bass"
+     "sfx": "bass",
+     "shot": "overview"
     },
     {
      "say": "A Claude Project remembers your files and your rules.",
      "visual": "wide",
      "text": "CLAUDE PROJECTS",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "input"
     },
     {
      "say": "Add your instructions once: voice, rules, formats.",
@@ -1101,13 +1122,15 @@
      "text": "1: INSTRUCTIONS ONCE",
      "sfx": "pop",
      "tag": "1",
-     "headline": "Instructions"
+     "headline": "Instructions",
+     "shot": "ai"
     },
     {
      "say": "Add your files: prices, policies, best examples.",
      "visual": "overlay",
      "text": "2: YOUR FILES",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "panel"
     },
     {
      "say": "Then every chat in the project already knows you.",
@@ -1118,7 +1141,8 @@
       "app": "Claude",
       "typed": "Write a reply to this customer asking about delivery to Northgate.",
       "reply": "Hi! Yes, we deliver to Northgate on Tuesdays and Fridays, free over $30. Want me to book you in?"
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "Same question, without and with the project.",
@@ -1130,19 +1154,22 @@
       "left": "We offer delivery to many areas!",
       "right_label": "PROJECT",
       "right": "Northgate: Tue and Fri, free over $30."
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "You still check every answer before it goes out.",
      "visual": "wide",
      "text": "YOU STILL CHECK IT",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "split"
     },
     {
      "say": "The full setup, step by step, is on our channel.",
      "visual": "closeup",
      "text": "FULL SETUP ON CHANNEL",
-     "sfx": "ding"
+     "sfx": "ding",
+     "shot": "output"
     }
    ],
    "comment_keyword": "VOICE",
@@ -1154,7 +1181,18 @@
     "AI writing assistant",
     "brand voice AI",
     "Claude for business"
-   ]
+   ],
+   "scene": "flow",
+   "flow": {
+    "input": "REQUESTS",
+    "ai": "PROJECT",
+    "outputs": [
+     "EMAIL",
+     "POST",
+     "REPLY"
+    ],
+    "item": "REQUEST"
+   }
   }
  },
  "related": "This long video (the trailer's Related video)",

@@ -15,13 +15,15 @@
     "say": "Every new lead, summarised and emailed to you.",
     "visual": "closeup",
     "text": "LEADS ON AUTOPILOT",
-    "sfx": "bass"
+    "sfx": "bass",
+    "shot": "overview"
    },
    {
     "say": "No code. Three steps in n8n. Here's the shape.",
     "visual": "wide",
     "text": "3 STEPS IN n8n",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "input"
    },
    {
     "say": "Step one: a form trigger catches the new lead.",
@@ -29,7 +31,8 @@
     "text": "1: FORM CATCHES LEAD",
     "sfx": "pop",
     "tag": "1",
-    "headline": "Form trigger"
+    "headline": "Form trigger",
+    "shot": "ai"
    },
    {
     "say": "Step two: an AI step summarises it in three lines.",
@@ -40,7 +43,8 @@
      "app": "n8n",
      "typed": "Summarise this lead in 3 lines, rate urgency, draft a 2-sentence reply. Use only the form data.",
      "reply": "Maria, bakery owner. Wants 200 cupcakes, $400, by Friday. Urgency: High (3 days)."
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Step three: Gmail sends it straight to your inbox.",
@@ -48,7 +52,8 @@
     "text": "3: EMAIL TO YOU",
     "sfx": "pop",
     "tag": "3",
-    "headline": "Email to you"
+    "headline": "Email to you",
+    "shot": "split"
    },
    {
     "say": "You stop digging through forms. The summary comes to you.",
@@ -60,19 +65,22 @@
      "left": "Check form, read, rate, reply",
      "right_label": "AFTER",
      "right": "Read 3 lines, send the draft"
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Test with a fake lead first, then switch it on.",
     "visual": "overlay",
     "text": "TEST, THEN SWITCH ON",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "panel"
    },
    {
     "say": "The full build, click by click, is on our channel.",
     "visual": "wide",
     "text": "FULL BUILD ON CHANNEL",
-    "sfx": "ding"
+    "sfx": "ding",
+    "shot": "nexo"
    }
   ],
   "comment_keyword": "FLOW",
@@ -84,7 +92,17 @@
    "AI automation",
    "lead automation",
    "no code workflow"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+   "input": "FORMS",
+   "ai": "AI",
+   "outputs": [
+    "HOT LEAD",
+    "FOLLOW"
+   ],
+   "item": "LEAD"
+  }
  },
  "long": {
   "pillar": "A",
@@ -1072,13 +1090,15 @@
      "say": "Every new lead, summarised and emailed to you.",
      "visual": "closeup",
      "text": "LEADS ON AUTOPILOT",
-     "sfx": "bass"
+     "sfx": "bass",
+     "shot": "overview"
     },
     {
      "say": "No code. Three steps in n8n. Here's the shape.",
      "visual": "wide",
      "text": "3 STEPS IN n8n",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "input"
     },
     {
      "say": "Step one: a form trigger catches the new lead.",
@@ -1086,7 +1106,8 @@
      "text": "1: FORM CATCHES LEAD",
      "sfx": "pop",
      "tag": "1",
-     "headline": "Form trigger"
+     "headline": "Form trigger",
+     "shot": "ai"
     },
     {
      "say": "Step two: an AI step summarises it in three lines.",
@@ -1097,7 +1118,8 @@
       "app": "n8n",
       "typed": "Summarise this lead in 3 lines, rate urgency, draft a 2-sentence reply. Use only the form data.",
       "reply": "Maria, bakery owner. Wants 200 cupcakes, $400, by Friday. Urgency: High (3 days)."
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "Step three: Gmail sends it straight to your inbox.",
@@ -1105,7 +1127,8 @@
      "text": "3: EMAIL TO YOU",
      "sfx": "pop",
      "tag": "3",
-     "headline": "Email to you"
+     "headline": "Email to you",
+     "shot": "split"
     },
     {
      "say": "You stop digging through forms. The summary comes to you.",
@@ -1117,19 +1140,22 @@
       "left": "Check form, read, rate, reply",
       "right_label": "AFTER",
       "right": "Read 3 lines, send the draft"
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "Test with a fake lead first, then switch it on.",
      "visual": "overlay",
      "text": "TEST, THEN SWITCH ON",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "panel"
     },
     {
      "say": "The full build, click by click, is on our channel.",
      "visual": "wide",
      "text": "FULL BUILD ON CHANNEL",
-     "sfx": "ding"
+     "sfx": "ding",
+     "shot": "nexo"
     }
    ],
    "comment_keyword": "FLOW",
@@ -1141,7 +1167,17 @@
     "AI automation",
     "lead automation",
     "no code workflow"
-   ]
+   ],
+   "scene": "flow",
+   "flow": {
+    "input": "FORMS",
+    "ai": "AI",
+    "outputs": [
+     "HOT LEAD",
+     "FOLLOW"
+    ],
+    "item": "LEAD"
+   }
   }
  },
  "related": "This long video (the trailer's Related video)",

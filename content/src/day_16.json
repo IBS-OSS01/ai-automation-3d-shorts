@@ -15,13 +15,15 @@
     "say": "Late invoices, chased automatically. Politely.",
     "visual": "closeup",
     "text": "INVOICES CHASED FOR YOU",
-    "sfx": "bass"
+    "sfx": "bass",
+    "shot": "overview"
    },
    {
     "say": "One Google Sheet, one Make scenario, three polite emails.",
     "visual": "wide",
     "text": "SHEET + MAKE + EMAIL",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "input"
    },
    {
     "say": "Every morning, Make checks which invoices are unpaid.",
@@ -29,13 +31,15 @@
     "text": "1: DAILY CHECK",
     "sfx": "pop",
     "tag": "1",
-    "headline": "Daily check"
+    "headline": "Daily check",
+    "shot": "ai"
    },
    {
     "say": "Three days late? A friendly reminder goes out.",
     "visual": "overlay",
     "text": "DAY 3: FRIENDLY",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "panel"
    },
    {
     "say": "Ten days? Firmer. Twenty-one? It asks for a date.",
@@ -43,7 +47,8 @@
     "text": "2: DAY 10 + DAY 21",
     "sfx": "pop",
     "tag": "2",
-    "headline": "Escalates politely"
+    "headline": "Escalates politely",
+    "shot": "split"
    },
    {
     "say": "Then it marks the sheet, so nobody gets it twice.",
@@ -54,7 +59,8 @@
      "app": "Google Sheets",
      "typed": "Invoice 104 | Ana | $850 | Due Jan 2 | Paid? No | Last reminder: 10",
      "reply": "Updated: Last reminder = 10. Next check tomorrow 9:00."
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "You stop being the bad guy. The system does it.",
@@ -66,13 +72,15 @@
      "left": "You, awkwardly, every week",
      "right_label": "SYSTEM",
      "right": "A polite system, every morning"
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Full build, with all three templates, on our channel.",
     "visual": "wide",
     "text": "FULL BUILD ON CHANNEL",
-    "sfx": "ding"
+    "sfx": "ding",
+    "shot": "nexo"
    }
   ],
   "comment_keyword": "PAID",
@@ -84,7 +92,17 @@
    "late payment reminder",
    "automation for freelancers",
    "get paid faster"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+   "input": "INVOICES",
+   "ai": "CHECK",
+   "outputs": [
+    "REMIND",
+    "PAID"
+   ],
+   "item": "INVOICE"
+  }
  },
  "long": {
   "pillar": "C",
@@ -1061,13 +1079,15 @@
      "say": "Late invoices, chased automatically. Politely.",
      "visual": "closeup",
      "text": "INVOICES CHASED FOR YOU",
-     "sfx": "bass"
+     "sfx": "bass",
+     "shot": "overview"
     },
     {
      "say": "One Google Sheet, one Make scenario, three polite emails.",
      "visual": "wide",
      "text": "SHEET + MAKE + EMAIL",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "input"
     },
     {
      "say": "Every morning, Make checks which invoices are unpaid.",
@@ -1075,13 +1095,15 @@
      "text": "1: DAILY CHECK",
      "sfx": "pop",
      "tag": "1",
-     "headline": "Daily check"
+     "headline": "Daily check",
+     "shot": "ai"
     },
     {
      "say": "Three days late? A friendly reminder goes out.",
      "visual": "overlay",
      "text": "DAY 3: FRIENDLY",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "panel"
     },
     {
      "say": "Ten days? Firmer. Twenty-one? It asks for a date.",
@@ -1089,7 +1111,8 @@
      "text": "2: DAY 10 + DAY 21",
      "sfx": "pop",
      "tag": "2",
-     "headline": "Escalates politely"
+     "headline": "Escalates politely",
+     "shot": "split"
     },
     {
      "say": "Then it marks the sheet, so nobody gets it twice.",
@@ -1100,7 +1123,8 @@
       "app": "Google Sheets",
       "typed": "Invoice 104 | Ana | $850 | Due Jan 2 | Paid? No | Last reminder: 10",
       "reply": "Updated: Last reminder = 10. Next check tomorrow 9:00."
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "You stop being the bad guy. The system does it.",
@@ -1112,13 +1136,15 @@
       "left": "You, awkwardly, every week",
       "right_label": "SYSTEM",
       "right": "A polite system, every morning"
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "Full build, with all three templates, on our channel.",
      "visual": "wide",
      "text": "FULL BUILD ON CHANNEL",
-     "sfx": "ding"
+     "sfx": "ding",
+     "shot": "nexo"
     }
    ],
    "comment_keyword": "PAID",
@@ -1130,7 +1156,17 @@
     "late payment reminder",
     "automation for freelancers",
     "get paid faster"
-   ]
+   ],
+   "scene": "flow",
+   "flow": {
+    "input": "INVOICES",
+    "ai": "CHECK",
+    "outputs": [
+     "REMIND",
+     "PAID"
+    ],
+    "item": "INVOICE"
+   }
   }
  },
  "related": "This long video (the trailer's Related video)",

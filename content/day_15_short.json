@@ -11,13 +11,15 @@
       "say": "Chasing invoices by hand is costing you money.",
       "visual": "closeup",
       "text": "STOP CHASING INVOICES",
-      "sfx": "bass"
+      "sfx": "bass",
+      "shot": "overview"
     },
     {
       "say": "Awkward emails get delayed. Delayed emails mean late payments.",
       "visual": "wide",
       "text": "AWKWARD = LATE",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "input"
     },
     {
       "say": "Give AI the invoice details and ask for three reminders.",
@@ -28,7 +30,8 @@
         "app": "ChatGPT",
         "typed": "Write 3 invoice reminders for Ana, invoice 104, $850, due Jan 2. Friendly, firmer, final. Under 80 words.",
         "reply": "1) Hi Ana, just a friendly nudge on invoice 104 ($850), due Jan 2. Here's the link..."
-      }
+      },
+      "shot": "panel"
     },
     {
       "say": "Reminder one: friendly, three days after the due date.",
@@ -36,13 +39,15 @@
       "text": "1: FRIENDLY (DAY 3)",
       "sfx": "pop",
       "tag": "1",
-      "headline": "Friendly"
+      "headline": "Friendly",
+      "shot": "ai"
     },
     {
       "say": "Reminder two: firmer, with the payment link.",
       "visual": "overlay",
       "text": "2: FIRMER (DAY 10)",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "panel"
     },
     {
       "say": "Reminder three: polite, but asks for a payment date.",
@@ -50,7 +55,8 @@
       "text": "3: FINAL (DAY 21)",
       "sfx": "pop",
       "tag": "3",
-      "headline": "Final"
+      "headline": "Final",
+      "shot": "split"
     },
     {
       "say": "Polite and clear beats angry, every time.",
@@ -62,19 +68,22 @@
         "left": "Why haven't you paid yet??",
         "right_label": "CLEAR",
         "right": "Could you reply with the date we can expect payment?"
-      }
+      },
+      "shot": "panel"
     },
     {
       "say": "Write them once. Reuse them for every late invoice.",
       "visual": "wide",
       "text": "WRITE ONCE, REUSE",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "output"
     },
     {
       "say": "Friday, I'll automate the whole thing for you.",
       "visual": "closeup",
       "text": "FULL AUTOMATION FRIDAY",
-      "sfx": "ding"
+      "sfx": "ding",
+      "shot": "follow"
     }
   ],
   "comment_keyword": "PAID",
@@ -86,5 +95,15 @@
     "AI for freelancers",
     "ChatGPT for small business",
     "get paid faster"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+    "input": "INVOICES",
+    "ai": "CHECK",
+    "outputs": [
+      "REMIND",
+      "PAID"
+    ],
+    "item": "INVOICE"
+  }
 }

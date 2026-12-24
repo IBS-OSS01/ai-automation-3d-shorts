@@ -15,13 +15,15 @@
     "say": "Your team's notes live in one of two places.",
     "visual": "closeup",
     "text": "NOTION OR GOOGLE DOCS?",
-    "sfx": "bass"
+    "sfx": "bass",
+    "shot": "overview"
    },
    {
     "say": "Both now have AI built in. Which one should you use?",
     "visual": "wide",
     "text": "BOTH HAVE AI NOW",
-    "sfx": "whoosh"
+    "sfx": "whoosh",
+    "shot": "input"
    },
    {
     "say": "Notion AI shines when notes live in linked pages and databases.",
@@ -29,7 +31,8 @@
     "text": "NOTION: LINKED PAGES",
     "sfx": "pop",
     "tag": "1",
-    "headline": "Notion AI"
+    "headline": "Notion AI",
+    "shot": "ai"
    },
    {
     "say": "Gemini fits teams already living in Docs, Drive and Meet.",
@@ -37,7 +40,8 @@
     "text": "GEMINI: GOOGLE TEAMS",
     "sfx": "pop",
     "tag": "2",
-    "headline": "Gemini in Docs"
+    "headline": "Gemini in Docs",
+    "shot": "split"
    },
    {
     "say": "Same prompt in both: decisions, actions, open questions.",
@@ -48,7 +52,8 @@
      "app": "AI notes",
      "typed": "Summarise into Decisions, Actions (owner + due) and Open questions.",
      "reply": "Decisions: launch 3 Feb. Actions: Priya, pricing page, Fri. Open: budget?"
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Pick the tool your team opens every day.",
@@ -60,13 +65,15 @@
      "left": "Switch everyone to a new app",
      "right_label": "DO",
      "right": "Add AI where you already work"
-    }
+    },
+    "shot": "panel"
    },
    {
     "say": "Full side-by-side comparison is on our channel now.",
     "visual": "wide",
     "text": "FULL COMPARISON ON CHANNEL",
-    "sfx": "ding"
+    "sfx": "ding",
+    "shot": "nexo"
    }
   ],
   "comment_keyword": "NOTES",
@@ -78,7 +85,17 @@
    "team notes",
    "AI meeting notes",
    "Notion vs Google Docs"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+   "input": "NOTES",
+   "ai": "AI",
+   "outputs": [
+    "NOTION",
+    "DOCS"
+   ],
+   "item": "NOTE"
+  }
  },
  "long": {
   "pillar": "B",
@@ -922,13 +939,15 @@
      "say": "Your team's notes live in one of two places.",
      "visual": "closeup",
      "text": "NOTION OR GOOGLE DOCS?",
-     "sfx": "bass"
+     "sfx": "bass",
+     "shot": "overview"
     },
     {
      "say": "Both now have AI built in. Which one should you use?",
      "visual": "wide",
      "text": "BOTH HAVE AI NOW",
-     "sfx": "whoosh"
+     "sfx": "whoosh",
+     "shot": "input"
     },
     {
      "say": "Notion AI shines when notes live in linked pages and databases.",
@@ -936,7 +955,8 @@
      "text": "NOTION: LINKED PAGES",
      "sfx": "pop",
      "tag": "1",
-     "headline": "Notion AI"
+     "headline": "Notion AI",
+     "shot": "ai"
     },
     {
      "say": "Gemini fits teams already living in Docs, Drive and Meet.",
@@ -944,7 +964,8 @@
      "text": "GEMINI: GOOGLE TEAMS",
      "sfx": "pop",
      "tag": "2",
-     "headline": "Gemini in Docs"
+     "headline": "Gemini in Docs",
+     "shot": "split"
     },
     {
      "say": "Same prompt in both: decisions, actions, open questions.",
@@ -955,7 +976,8 @@
       "app": "AI notes",
       "typed": "Summarise into Decisions, Actions (owner + due) and Open questions.",
       "reply": "Decisions: launch 3 Feb. Actions: Priya, pricing page, Fri. Open: budget?"
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "Pick the tool your team opens every day.",
@@ -967,13 +989,15 @@
       "left": "Switch everyone to a new app",
       "right_label": "DO",
       "right": "Add AI where you already work"
-     }
+     },
+     "shot": "panel"
     },
     {
      "say": "Full side-by-side comparison is on our channel now.",
      "visual": "wide",
      "text": "FULL COMPARISON ON CHANNEL",
-     "sfx": "ding"
+     "sfx": "ding",
+     "shot": "nexo"
     }
    ],
    "comment_keyword": "NOTES",
@@ -985,7 +1009,17 @@
     "team notes",
     "AI meeting notes",
     "Notion vs Google Docs"
-   ]
+   ],
+   "scene": "flow",
+   "flow": {
+    "input": "NOTES",
+    "ai": "AI",
+    "outputs": [
+     "NOTION",
+     "DOCS"
+    ],
+    "item": "NOTE"
+   }
   }
  },
  "related": "This long video (the trailer's Related video)",

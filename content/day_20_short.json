@@ -11,13 +11,15 @@
       "say": "AI answers sound sure, even when they're wrong.",
       "visual": "closeup",
       "text": "SURE ≠ RIGHT",
-      "sfx": "bass"
+      "sfx": "bass",
+      "shot": "overview"
     },
     {
       "say": "It writes with the same confidence about everything.",
       "visual": "wide",
       "text": "SAME CONFIDENCE, ALWAYS",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "input"
     },
     {
       "say": "Here's the fix: make it grade its own answer.",
@@ -29,7 +31,8 @@
         "left": "Great, I'll use that answer.",
         "right_label": "CHECK",
         "right": "Now label each claim SURE, GUESS or CHECK."
-      }
+      },
+      "shot": "panel"
     },
     {
       "say": "Ask this right after any important answer.",
@@ -40,7 +43,8 @@
         "app": "ChatGPT",
         "typed": "Now check your last answer. Label each claim SURE, GUESS or CHECK, and tell me what to look up.",
         "reply": "SURE: the 3 steps. CHECK: the price, it may have changed. Look at the official pricing page."
-      }
+      },
+      "shot": "panel"
     },
     {
       "say": "Guesses get labelled, so you know what to verify.",
@@ -48,13 +52,15 @@
       "text": "1: LABELS EVERY CLAIM",
       "sfx": "pop",
       "tag": "1",
-      "headline": "Labels"
+      "headline": "Labels",
+      "shot": "ai"
     },
     {
       "say": "It tells you exactly where to check each one.",
       "visual": "overlay",
       "text": "2: WHERE TO CHECK",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "panel"
     },
     {
       "say": "And it corrects itself if something was wrong.",
@@ -62,19 +68,22 @@
       "text": "3: FIXES MISTAKES",
       "sfx": "pop",
       "tag": "3",
-      "headline": "Fixes itself"
+      "headline": "Fixes itself",
+      "shot": "split"
     },
     {
       "say": "Prices, dates, laws, numbers: always check the source.",
       "visual": "wide",
       "text": "ALWAYS CHECK THE SOURCE",
-      "sfx": "whoosh"
+      "sfx": "whoosh",
+      "shot": "output"
     },
     {
       "say": "Ten seconds that can save you real embarrassment.",
       "visual": "closeup",
       "text": "10 SECONDS, NO REGRETS",
-      "sfx": "ding"
+      "sfx": "ding",
+      "shot": "follow"
     }
   ],
   "comment_keyword": "CHECK",
@@ -86,5 +95,15 @@
     "ChatGPT tips",
     "AI accuracy",
     "prompt tips"
-  ]
+  ],
+  "scene": "flow",
+  "flow": {
+    "input": "ANSWERS",
+    "ai": "CHECK",
+    "outputs": [
+      "CORRECT",
+      "FIX"
+    ],
+    "item": "ANSWER"
+  }
 }

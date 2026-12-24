@@ -804,6 +804,8 @@ if __name__ == "__main__":
         from singulator3d import SingulatorWorld as World3D  # noqa: F811
     elif tl.get("scene") == "robots":  # AMR, AGV, pallet shuttle and humanoid
         from robots3d import RobotWorld as World3D  # noqa: F811
+    elif tl.get("scene") == "flow":  # AI automations shown as a running line of machines
+        from flow3d import FlowWorld as World3D  # noqa: F811
     elif tl.get("scene") == "hub":  # the whole warehouse, for long videos
         from hub3d import HubWorld as World3D  # noqa: F811
     W3 = World3D(tl, res, samples)
