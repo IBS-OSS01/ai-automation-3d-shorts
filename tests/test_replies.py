@@ -96,6 +96,10 @@ class Replies(unittest.TestCase):
         self.assertEqual([("Next" in t) for _, t in out], [False, True, True, False])
         self.assertFalse(any("https" in t for _, t in out))
 
+    def test_model_answer_with_or_without_wrapper(self):
+        self.assertEqual(R.rows_in('{"replies": [{"n": 1}]}'), R.rows_in('[{"n": 1}]'))
+        self.assertRaises(ValueError, R.rows_in, '{"n": 1}')
+
     def test_limits(self):
         def c(h, text="hi"):
             return dict(id="x", text=text, at=NOW - dt.timedelta(hours=h))

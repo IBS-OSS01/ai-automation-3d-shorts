@@ -228,6 +228,15 @@ def build_prompt(platform, comments, videos):
                          comments="\n".join(rows))
 
 
+def rows_in(text):
+    """The list of replies in the model's answer. It sometimes sends the bare list without the "replies" wrapper."""
+    d = json.loads(text)
+    rows = d.get("replies") if isinstance(d, dict) else d
+    if not isinstance(rows, list):
+        raise ValueError("no list of replies")
+    return rows
+
+
 def ask_gemini(cfg, prompt):
     key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not key:
@@ -242,7 +251,7 @@ def ask_gemini(cfg, prompt):
                               timeout=90)
             r.raise_for_status()
             parts = r.json()["candidates"][0]["content"]["parts"]
-            return json.loads("".join(p.get("text", "") for p in parts))["replies"]
+            return rows_in("".join(p.get("text", "") for p in parts))
         except Exception as e:
             last = e
     raise RuntimeError(f"Gemini failed: {last}")
