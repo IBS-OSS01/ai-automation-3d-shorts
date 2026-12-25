@@ -139,11 +139,12 @@
   "date": "2027-01-04",
   "kind": "long",
   "pillar": "A",
-  "title": "n8n for Beginners: Build Your First AI Workflow",
+  "title": "AI Workflow Automation Tutorial: Your First n8n Workflow",
   "hook": "New lead arrives. Ten seconds later, you know if it's worth calling.",
   "kw": "FLOW",
   "offer": "n8n (affiliate once approved) + workflow checklist",
-  "short_style": "flow 3D production line"
+  "short_style": "flow 3D production line",
+  "search_term": "ai workflow automation tutorial (YouTube Studio content gap)"
  },
  {
   "day": 13,
@@ -178,8 +179,8 @@
   "hook": "Chasing invoices by hand is costing you money.",
   "kw": "PAID",
   "offer": "Free: polite reminder email template",
-  "short_style": "robot 3D (warehouse thread)",
-  "robot_topic": "Robot arm picking single items from a tote (proposal, figures checked first)",
+  "short_style": "machine 3D (warehouse thread)",
+  "robot_topic": "Robot arm picking single items from a tote (search wording: automated warehouse picking system)",
   "fallback": "the AI Short written for this day"
  },
  {
@@ -284,7 +285,9 @@
   "hook": "This free tool turns your PDF into a podcast.",
   "kw": "AUDIO",
   "offer": "Free: NotebookLM steps",
-  "short_style": "flow 3D production line"
+  "short_style": "machine 3D (warehouse thread)",
+  "robot_topic": "Semi-automatic packaging machine (warehouse thread; search: semi automatic packaging machine)",
+  "fallback": "content/day_24_short.json (stays pinned until the machine script is on main)"
  },
  {
   "day": 25,
@@ -295,7 +298,9 @@
   "hook": "Most job posts attract the wrong people.",
   "kw": "HIRE",
   "offer": "Free: job post prompt",
-  "short_style": "flow 3D production line"
+  "short_style": "machine 3D (warehouse thread)",
+  "robot_topic": "Automated harvesting machines (warehouse thread; search: automated harvesting machines)",
+  "fallback": "content/day_25_short.json (stays pinned until the machine script is on main)"
  },
  {
   "day": 26,
@@ -341,8 +346,8 @@
   "hook": "Seven days of posts. One prompt. Five minutes.",
   "kw": "WEEK",
   "offer": "Free: weekly content prompt",
-  "short_style": "robot 3D (warehouse thread)",
-  "robot_topic": "Drone or robot stock counting (proposal, figures checked first)",
+  "short_style": "machine 3D (warehouse thread)",
+  "robot_topic": "Conveyor automation systems: merge, buffer, divert (warehouse thread; search: conveyor automation systems)",
   "fallback": "the AI Short written for this day"
  },
  {
