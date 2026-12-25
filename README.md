@@ -40,6 +40,11 @@ so a Short takes about 20 to 30 minutes from start to upload.
   earlier Shorts that are public by now. Pinning it is manual (YouTube's API can't pin).
 - Comments and playlists need the `youtube.force-ssl` scope. Run `python get_youtube_token.py` again once and
   replace the `YT_REFRESH_TOKEN` secret. Until then uploads keep working and these two steps are skipped.
+- Replies: every hour `agent/replies.py` answers new comments on YouTube, Instagram and Facebook as Nexo and names a
+  related video when one fits. One reply per comment, 5 per run and 15 per day on each platform. Switch it off with
+  `"replies": {"enabled": false}`. YouTube needs the scope above; Instagram and Facebook need `instagram_manage_comments`,
+  `pages_read_user_content` and `pages_manage_engagement` on `FB_PAGE_TOKEN` (see `get_facebook_token.py`). To preview
+  without posting, run the workflow "First comments and replies" with mode `dry` or `sample`.
 - Turn either off with `"post_first_comment": false` or `"add_to_playlist": false`.
 
 ## Weekly 5 minute video

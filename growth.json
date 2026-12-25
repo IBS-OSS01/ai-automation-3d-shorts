@@ -6,6 +6,7 @@
   "base_tags": ["AI", "AI tools", "automation", "artificial intelligence", "AI explained"],
   "disclosure": "Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.",
   "post_first_comment": true,
+  "replies": {"enabled": true, "max_per_run": 5, "max_per_day": 15},
   "affiliate_links": {"Make": "https://www.make.com/en/register?pc=ainautomate", "Make.com": "https://www.make.com/en/register?pc=ainautomate"},
   "add_to_playlist": true,
   "series": [

@@ -91,6 +91,12 @@ jobs:
             if [ "$DONE" = "0" ]; then
               gh api -X POST "repos/$REPO/actions/workflows/watchdog.yml/dispatches" -f ref=main || true
             fi
+            # hourly: first comments on new videos, and replies to viewers
+            DONE=$(gh api "repos/$REPO/actions/workflows/comments.yml/runs?per_page=5" \
+              --jq "[.workflow_runs[] | select(.created_at | startswith(\"$HOUR\"))] | length" || echo 1)
+            if [ "$DONE" = "0" ]; then
+              gh api -X POST "repos/$REPO/actions/workflows/comments.yml/dispatches" -f ref=main || true
+            fi
             sleep 900
           done
       - name: Hand over to a fresh copy
