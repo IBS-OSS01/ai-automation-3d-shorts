@@ -4,8 +4,8 @@
 
 **Title options:**
 
-1. n8n for Beginners: Build Your First AI Workflow
-2. n8n Tutorial: Leads Summarised by AI, Automatically
+1. AI Workflow Automation Tutorial: Your First n8n Workflow
+2. n8n for Beginners: Build Your First AI Workflow
 3. Your First n8n Automation in 20 Minutes (No Code)
 
 **Thumbnail:** n8n FIRST WORKFLOW (Left: three glowing nodes connected by cyan lines (Form > AI > Email). Right: big yellow n8n FIRST WORKFLOW on #0B0F19, Nexo pointing., accent yellow)
@@ -253,7 +253,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 ### SEO description
 
 ```
-A beginner n8n tutorial: build your first AI workflow with no code. A form catches each new lead, an AI step summarises it, rates urgency and drafts a reply, and Gmail sends it to your inbox. Free checklist and prompt below.
+An AI workflow automation tutorial for beginners, built step by step in n8n with no code. A beginner n8n tutorial: build your first AI workflow with no code. A form catches each new lead, an AI step summarises it, rates urgency and drafts a reply, and Gmail sends it to your inbox. Free checklist and prompt below.
 
 FREE: n8n first workflow checklist + AI prompt (copy it, replace the parts in brackets)
 n8n FIRST WORKFLOW CHECKLIST: form lead > AI summary > email

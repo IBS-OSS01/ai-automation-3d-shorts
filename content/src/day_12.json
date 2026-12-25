@@ -108,8 +108,8 @@
   "pillar": "A",
   "topic": "n8n for beginners: build your first AI workflow (form lead > AI summary > Gmail)",
   "titles": [
+   "AI Workflow Automation Tutorial: Your First n8n Workflow",
    "n8n for Beginners: Build Your First AI Workflow",
-   "n8n Tutorial: Leads Summarised by AI, Automatically",
    "Your First n8n Automation in 20 Minutes (No Code)"
   ],
   "thumbnail": {
@@ -124,8 +124,11 @@
    "text": "n8n FIRST WORKFLOW CHECKLIST: form lead > AI summary > email\n1) Sign up for n8n Cloud (free trial) or run the free self-hosted version.\n2) New workflow > add trigger: n8n Form Trigger (\"On form submission\"). Fields: Name, Email, What do you need?, Budget, Deadline.\n3) Add an AI step (an AI Agent or OpenAI / Gemini node). Connect your AI credentials.\n4) Paste the AI prompt below.\n5) Add a Gmail node: Send a message to yourself. Subject: New lead: {{name}}. Body: the AI summary.\n6) Test with a fake lead. Check the email.\n7) Switch the workflow on (make it active) and share the form link.\n8) Check Executions after day one.\n\nAI PROMPT: Summarise this new lead in 3 lines: who they are, what they need, budget and deadline. Then rate urgency High / Medium / Low with one reason. Then draft a 2-sentence friendly reply I can send. Use only the form data. Lead: {{form data}}"
   },
   "comment_question": "What's the next thing you'd automate after leads? Best idea gets its own video.",
-  "description": "A beginner n8n tutorial: build your first AI workflow with no code. A form catches each new lead, an AI step summarises it, rates urgency and drafts a reply, and Gmail sends it to your inbox. Free checklist and prompt below.",
+  "description": "An AI workflow automation tutorial for beginners, built step by step in n8n with no code. A beginner n8n tutorial: build your first AI workflow with no code. A form catches each new lead, an AI step summarises it, rates urgency and drafts a reply, and Gmail sends it to your inbox. Free checklist and prompt below.",
   "tags": [
+   "ai workflow automation tutorial",
+   "ai workflow automation",
+   "how to make automation system",
    "n8n tutorial",
    "n8n for beginners",
    "n8n AI agent",
