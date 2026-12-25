@@ -547,6 +547,30 @@
       "facebook_state": "published",
       "instagram_id": "18124335773078070",
       "instagram_url": "https://www.instagram.com/reel/DhV0pKxBwkq/"
+    },
+    {
+      "date": "2026-12-25",
+      "long": true,
+      "longform": true,
+      "tutorial": true,
+      "title": "Build Your First No-Code AI Agent in 15 Minutes",
+      "titles": [
+        "Build Your First No-Code AI Agent in 15 Minutes",
+        "Free AI Agent for Small Business (Gemini Gems)",
+        "I Built an AI Customer Helper Without Code"
+      ],
+      "topic": "Build your first no-code AI agent in about 15 minutes: a Gemini Gem that drafts customer replies from your own FAQ",
+      "pillar": "A",
+      "youtube_id": "2CgQgEvuLjg",
+      "privacy": "public at 2026-12-25T13:00:00Z UTC",
+      "asset": {
+        "kind": "prompt_sheet",
+        "title": "Gem instructions template + FAQ sheet",
+        "text": "NAME: (Business) Helper\n\nINSTRUCTIONS:\nYou are the friendly customer helper for (business name), a (type of business) in (town).\nYour job: draft short replies to customer questions that I will check and send.\nUse ONLY the attached FAQ file. If the answer is not in it, write: \"Good question, let me check and get back to you today.\"\nNever promise refunds, discounts, delivery dates or anything about health or safety.\nKeep each reply under (60) words, warm and simple. End with one helpful next step (a link, a time, a question).\nIf a customer is upset, start by saying sorry for the trouble, then the facts.\n\nFAQ FILE (save as a doc, one question per line):\nOpening hours: ( )\nPrices: ( )\nDelivery / pick-up: ( )\nReturns and refunds: ( )\nHow to book or order: ( )\nContact for anything else: ( )\n\nTEST QUESTIONS: Are you open Sunday? / Can I get a discount? / My order is late, what now? / Do you deliver to (far town)?"
+      },
+      "comment_question": "Which customer question do you answer most often? Tell me and I'll show the best rule for it.",
+      "featured_tool": "Gemini",
+      "publish_at": "2026-12-25T13:00:00Z"
     }
   ]
 }
