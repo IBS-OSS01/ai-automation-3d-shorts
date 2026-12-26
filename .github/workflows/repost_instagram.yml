@@ -18,10 +18,13 @@ permissions:
   actions: read
   contents: write
 
+concurrency:
+  group: repost-${{ inputs.youtube_id }}   # never two re-posts of the same Short at once
+
 jobs:
   repost:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 330   # may wait up to ~5 h for the YouTube release time (GitHub's job limit is 360)
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

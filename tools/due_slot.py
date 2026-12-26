@@ -24,6 +24,16 @@ def parse(s):
     return dt.datetime.strptime(s, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
 
 
+def day_times(up, day):
+    """Publish times (local "HH:MM") for one local date. publish_times_by_day overrides some weekdays
+    (Sandeep 2026-12-26: Instagram best times, Fri 6 PM and Sat 1 PM IST) from by_day_since on."""
+    by_day = up.get("publish_times_by_day") or {}
+    since = up.get("by_day_since", "")
+    if by_day and (not since or day.isoformat() >= since):
+        return by_day.get(day.strftime("%a"), up["publish_times"])
+    return up["publish_times"]
+
+
 def slots(cfg, now):
     """(index, publish time in UTC) for every slot from yesterday to tomorrow."""
     up = cfg["upload"]
@@ -32,7 +42,7 @@ def slots(cfg, now):
     out = []
     for d in (-1, 0, 1):
         day = local.date() + dt.timedelta(days=d)
-        for i, t in enumerate(up["publish_times"]):
+        for i, t in enumerate(day_times(up, day)):
             hh, mm = (int(x) for x in t.split(":"))
             out.append((i, dt.datetime(day.year, day.month, day.day, hh, mm, tzinfo=tz).astimezone(dt.timezone.utc)))
     since = up.get("schedule_since")  # slots of an older schedule are never "missed" under the new one
@@ -45,6 +55,8 @@ def taken(hist):
     """Publish times of Shorts already made (scheduled ones carry publish_at)."""
     out = []
     for v in hist.get("videos", []):
+        if v.get("long"):
+            continue  # long videos have their own times and never block a Short slot
         if v.get("publish_at") and (v.get("youtube_id") or v.get("qa_failed")):  # QA-skipped slots stay skipped
             try:
                 out.append(parse(v["publish_at"]))

@@ -54,7 +54,7 @@ def main():
     if not entry.get("instagram_id"):
         ig_id, info = instagram.post_reel(a.video, instagram.caption(facebook.caption(title, desc, [])))
         if ig_id:
-            upd.update(instagram_id=ig_id, instagram_url=info)
+            upd.update(instagram_id=ig_id, instagram_url=info, instagram_pending=False)
             msgs.append(f"Instagram Reel: {info}")
         else:
             msgs.append(f"Instagram Reel failed: {info}")

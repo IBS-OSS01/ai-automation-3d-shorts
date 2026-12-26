@@ -2,6 +2,8 @@
 
 One vertical video every day (YouTube Short, Instagram Reel and Facebook Reel from the same file). Long videos on Mon, Wed and Fri; on those days the vertical is the long video's trailer, with its Related video set to the long video.
 
+Posting times (IST): the vertical goes public at 7:30 PM, except Friday 6:00 PM and Saturday 1:00 PM from 27 Dec (Sandeep's Instagram best-times chart, 26 Dec). Long videos stay at 6:30 PM. The Instagram Reel now waits for the same time as YouTube and Facebook.
+
 Pillars: A tutorial, B comparison (documented features only, no invented test results), C business ROI workflow. The first week keeps the topics Sandeep already agreed, so the pillar days only line up from 4 January.
 
 Vertical look (from 24 Dec, after Sandeep asked for more animated, machine-style videos): most AI Shorts use the animated 3D production-line scene with Nexo in 2 shots at most; robot Shorts come from the warehouse thread and the AI Short written for that day is the fallback.
