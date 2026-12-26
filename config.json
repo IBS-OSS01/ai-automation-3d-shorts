@@ -8,6 +8,8 @@
     "privacy": "scheduled",
     "publish_tz": "Asia/Kolkata",
     "publish_times": ["19:30"],
+    "publish_times_by_day": {"Fri": ["18:00"], "Sat": ["13:00"]},
+    "by_day_since": "2026-12-27",
     "schedule_since": "2026-12-24T00:00:00Z",
     "long_publish_time": "18:30",
     "category_id": "28",

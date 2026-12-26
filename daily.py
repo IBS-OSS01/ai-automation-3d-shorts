@@ -116,7 +116,17 @@ def main():
             if fb_id:
                 entry.update(facebook_id=fb_id, facebook_state=fb_state)
             from agent import instagram
-            ig_id, ig_info = instagram.post_reel(video, instagram.caption(facebook.caption(title, desc, [])))
+            ig_id, ig_info = None, ""
+            pub = entry.get("publish_at")
+            later = bool(pub) and dt.datetime.strptime(pub, "%Y-%m-%dT%H:%M:%SZ").replace(
+                tzinfo=dt.timezone.utc) > dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=5)
+            if later and instagram.enabled():
+                # Instagram's API can't schedule: repost_instagram.yml (started by daily.yml after this
+                # step) waits and posts the Reel at the same time YouTube and Facebook go public.
+                entry["instagram_pending"] = True
+                ig_info = f"goes live at {pub} UTC"
+            else:
+                ig_id, ig_info = instagram.post_reel(video, instagram.caption(facebook.caption(title, desc, [])))
             if ig_id:
                 entry.update(instagram_id=ig_id, instagram_url=ig_info)
             growth.after_upload(vid, sc, g)

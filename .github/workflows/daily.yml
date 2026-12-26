@@ -33,7 +33,7 @@ on:
 
 permissions:
   contents: write
-  actions: read   # lets the hourly check see whether another Short is still being made
+  actions: write  # read: see whether another Short is being made; write: start the Instagram hold run
 
 concurrency:
   group: short-${{ github.run_id }}
@@ -193,3 +193,14 @@ jobs:
           git config user.name "nexo-bot"
           git config user.email "nexo-bot@users.noreply.github.com"
           python3 tools/commit_state.py "Add Short for $(date -u +%F)" history.json insights.json failed_qa
+      - name: Hold the Instagram Reel until the release time
+        # Instagram's API can't schedule, so daily.py marks the Short instagram_pending and this starts
+        # repost_instagram.yml, which waits for publish_at and then posts it (it skips anything already posted).
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          YID=$(python3 -c "import json,time; now=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()); v=[x for x in json.load(open('history.json'))['videos'] if x.get('instagram_pending') and not x.get('instagram_id') and (x.get('publish_at') or '') > now]; print(v[-1]['youtube_id'] if v else '')")
+          if [ -n "$YID" ]; then
+            gh api -X POST "repos/${{ github.repository }}/actions/workflows/repost_instagram.yml/dispatches" -f ref=main \
+              -f "inputs[run_id]=${{ github.run_id }}" -f "inputs[youtube_id]=$YID" && echo "Instagram Reel for $YID is waiting for its release time"
+          fi

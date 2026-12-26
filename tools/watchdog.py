@@ -72,7 +72,7 @@ def main():
     now = dt.datetime.now(UTC)
     made = []
     for v in hist.get("videos", []):
-        if (v.get("youtube_id") or v.get("qa_failed")) and v.get("publish_at"):
+        if (v.get("youtube_id") or v.get("qa_failed")) and v.get("publish_at") and not v.get("long"):
             try:
                 made.append((parse(v["publish_at"]), v))
             except ValueError:
