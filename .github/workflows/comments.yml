@@ -1,18 +1,34 @@
-name: First comments
+name: First comments and replies
 
-# Posts the copy-paste prompt as the first comment once each scheduled Short is public.
+# Every hour: posts the copy-paste prompt as the first comment once each scheduled Short is public, and answers
+# viewers' comments with a related video when one fits (agent/replies.py). The keeper starts it, because GitHub's own
+# cron often skips hours. By hand: "dry" shows the replies to real comments, "sample" uses made-up ones; neither posts.
 on:
   schedule:
     - cron: "7 * * * *"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "live = post, dry = show replies only, sample = made-up comments"
+        type: choice
+        options: [live, dry, sample]
+        default: live
 
 permissions:
   contents: read
 
+concurrency:
+  group: comments  # two runs at once could answer the same comment twice
+  cancel-in-progress: false
+
 jobs:
   comment:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -20,8 +36,14 @@ jobs:
           python-version: "3.13"
       - run: pip install -q requests google-api-python-client google-auth
       - name: Post first comments
-        env:
-          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        if: inputs.mode != 'dry' && inputs.mode != 'sample'
         run: python tools/post_comments.py
+      - name: Reply to viewers
+        if: always()
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FLAG: ${{ inputs.mode == 'dry' && '--dry' || inputs.mode == 'sample' && '--sample' || '' }}
+        run: python tools/reply_comments.py $FLAG

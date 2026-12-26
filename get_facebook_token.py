@@ -2,7 +2,8 @@
 
 1. Graph API Explorer (https://developers.facebook.com/tools/explorer/): pick your Meta app, choose
    "Get User Access Token", tick pages_show_list, pages_read_engagement, pages_manage_posts,
-   instagram_basic, instagram_content_publish (for Instagram Reels),
+   instagram_basic, instagram_content_publish (for Instagram Reels), and, so Nexo can answer comments:
+   instagram_manage_comments, pages_read_user_content, pages_manage_engagement,
    click Generate Access Token, allow your Page, and copy the token.
 2. python get_facebook_token.py --app-id APP_ID --app-secret APP_SECRET --user-token PASTED_TOKEN
 3. Put the two printed values into GitHub Secrets: FB_PAGE_ID and FB_PAGE_TOKEN.
@@ -10,7 +11,7 @@
 Most robust option (not tied to your personal login, survives log-outs and password changes):
     Business settings > Users > System users > Add (Admin) > Assign assets: the Page (full control)
     and the Instagram account; Business settings > Accounts > Apps: add your app; then on the system
-    user click Generate token, pick the app, expiry Never, tick the 5 permissions above, and run:
+    user click Generate token, pick the app, expiry Never, tick the 8 permissions above, and run:
     python get_facebook_token.py --system-token PASTED_SYSTEM_USER_TOKEN
 
 Optional test (posts a real public Reel to the Page):
@@ -24,6 +25,7 @@ import requests
 
 GRAPH = "https://graph.facebook.com/v25.0"
 NEEDED = {"pages_show_list", "pages_read_engagement", "pages_manage_posts", "instagram_basic", "instagram_content_publish"}
+FOR_REPLIES = {"instagram_manage_comments", "pages_read_user_content", "pages_manage_engagement"}
 
 
 def get(url, **params):
@@ -61,6 +63,8 @@ def main():
                if p.get("status") == "granted"}
     if NEEDED - granted:
         print("Warning, these permissions were not granted:", ", ".join(sorted(NEEDED - granted)))
+    if FOR_REPLIES - granted:
+        print("Posting will work, but not answering comments. Not granted:", ", ".join(sorted(FOR_REPLIES - granted)))
     pages = get(f"{GRAPH}/me/accounts", access_token=long_user, fields="id,name,access_token,tasks")["data"]
     if not pages:
         sys.exit("No Pages found. In the Explorer, make sure you allowed the Page when generating the token.")
