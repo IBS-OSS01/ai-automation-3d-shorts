@@ -575,6 +575,48 @@
       "comment_question": "Which customer question do you answer most often? Tell me and I'll show the best rule for it.",
       "featured_tool": "Gemini",
       "publish_at": "2026-12-25T13:00:00Z"
+    },
+    {
+      "date": "2026-12-26",
+      "slot": 1,
+      "title": "AI cameras check 10,000 tablets a minute",
+      "topic": "how AI vision inspects products at high speed in a factory",
+      "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+      "look": {
+        "seed": 80260485,
+        "env": "studio",
+        "theme": "gold",
+        "set": "pillars",
+        "bits": "cube",
+        "outfit": "scarf",
+        "body": [
+          0.98,
+          0.86,
+          0.7
+        ],
+        "floor": "lines",
+        "camera": "drift",
+        "chords": 1,
+        "beat": 0.499,
+        "robot_x": 0.6
+      },
+      "hook": null,
+      "asset": {
+        "kind": "prompt",
+        "title": "Vision inspection planner prompt",
+        "text": "Act as a machine vision engineer. Help me plan automatic visual inspection for my product.\nMy product: (name, size in mm, material, shiny or matt), (number) pieces per minute, defects I must catch: (list), smallest defect: (mm), how it is checked today: (people or machine).\n1) Time per piece = 60 / pieces per minute, in seconds. If I use several lanes, show the time per lane.\n2) For each defect, say if it needs a colour camera, a 3D laser, light from the side or a view from below, and why.\n3) Tell me which defects simple rules can catch, and which ones need AI trained on examples.\n4) List the example pictures I should collect: good ones, each defect, and borderline ones.\n5) Plan a test: mix known bad pieces into good ones, then count missed defects and good pieces thrown away by mistake.\n6) List 8 questions for a supplier, including the speed for my exact size.\nShow every calculation and mark every number you assumed. Don't invent accuracy figures."
+      },
+      "featured_tool": null,
+      "comment_keyword": "VISION",
+      "youtube_id": "g9hIYuK81TI",
+      "privacy": "public at 2026-12-26T14:00:00Z UTC",
+      "comment_question": "What should a machine like this check next?",
+      "series": "Quick AI Tips",
+      "publish_at": "2026-12-26T14:00:00Z",
+      "facebook_id": "2103177923583318",
+      "facebook_state": "scheduled for 2026-12-26T14:00:00Z UTC",
+      "instagram_id": "18133969984967873",
+      "instagram_url": "https://www.instagram.com/reel/DhaB7oCPuuS/"
     }
   ]
 }
