@@ -5,14 +5,16 @@ import requests
 
 
 def telegram(text):
+    """Send a message. Returns True when Telegram accepted it."""
     token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if not token or not chat:
         print("  (Telegram not set up, skipping alert)")
-        return
+        return False
     try:
         requests.post(f"https://api.telegram.org/bot{token.strip()}/sendMessage",
                       json={"chat_id": chat.strip(), "text": text[:4000], "disable_web_page_preview": True},
                       timeout=30).raise_for_status()
+        return True
     except Exception as e:
         r = getattr(e, "response", None)
         why = ""
@@ -22,6 +24,7 @@ def telegram(text):
             except Exception:
                 why = f" {r.status_code}"
         print(f"  Telegram alert failed: {e.__class__.__name__}{why}")
+        return False
 
 
 def telegram_video(path, caption="", strict=False):
