@@ -498,6 +498,13 @@ def captions(c, words, t, y, max_w=None, cx=None):
         widths = [text_w(c, g[0].upper(), size) for g in group]
         total = sum(widths) + gap * (len(group) - 1)
     x = cx - total / 2
+    # dark rounded pill behind the whole chunk (style.CAPTION_PILL), so captions read over bright frames
+    from agent import style as _style
+    pill = _style.CAPTION_PILL
+    c.set_source_rgba(*pill["rgba"])
+    rrect(c, x - 14 - pill["pad_x"], y - size * 0.85 - pill["pad_y"],
+          total + 28 + 2 * pill["pad_x"], size * 1.12 + 2 * pill["pad_y"], pill["radius"])
+    c.fill()
     for k, (g, wd) in enumerate(zip(group, widths)):
         active = s + k == i
         pop = 1 + 0.12 * (1 - ease((t - g[1]) / 0.15)) if active else 1
