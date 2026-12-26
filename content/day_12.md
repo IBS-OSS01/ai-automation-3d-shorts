@@ -1,6 +1,6 @@
 # Day 12: Mon 2027-01-04
 
-## YouTube long video (about 12.4 min, 2224 words, pillar A)
+## YouTube long video (about 12.3 min, 2200 words, pillar A)
 
 **Title options:**
 
@@ -243,10 +243,10 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[11:47]** [VOICEOVER] Let's recap. Create a workflow. Add the form trigger. Connect your AI with credentials. Paste the prompt and drag in the fields. Add Gmail. Test with three fake leads. Switch it on, and share the production link.  
   [VISUAL: DIAGRAM: Form > AI > Prompt > Gmail > Test > Go live]  
   [ON-SCREEN TEXT] THE RECAP
-- **[11:59]** [VOICEOVER] The full checklist and the AI prompt are free in the description and the pinned comment. If you decide to sign up for n8n through the link there, it may be an affiliate link, and the description will say so.  
+- **[11:59]** [VOICEOVER] The full checklist and the AI prompt are free in the description and the pinned comment.  
   [VISUAL: CALLOUT: Free checklist: Every click from this video, plus the AI prompt. In the description and pinned comment.]  
   [ON-SCREEN TEXT] CHECKLIST IN DESCRIPTION
-- **[12:12]** [VOICEOVER] Build it this weekend. Once one workflow runs on its own, you'll start seeing automations everywhere. And on Wednesday, I compare n8n with Zapier and Make, so you know which one fits your business best.  
+- **[12:05]** [VOICEOVER] Build it this weekend. Once one workflow runs on its own, you'll start seeing automations everywhere. And on Wednesday, I compare n8n with Zapier and Make, so you know which one fits your business best.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] BUILD IT THIS WEEKEND
 

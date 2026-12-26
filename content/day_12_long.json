@@ -1005,7 +1005,7 @@
           }
         },
         {
-          "say": "The full checklist and the AI prompt are free in the description and the pinned comment. If you decide to sign up for n8n through the link there, it may be an affiliate link, and the description will say so.",
+          "say": "The full checklist and the AI prompt are free in the description and the pinned comment.",
           "visual": "callout",
           "text": "CHECKLIST IN DESCRIPTION",
           "callout": {
@@ -1031,5 +1031,5 @@
     ],
     "item": "LEAD"
   },
-  "words": 2224
+  "words": 2200
 }
