@@ -806,6 +806,8 @@ if __name__ == "__main__":
         from vision3d import VisionWorld as World3D  # noqa: F811
     elif tl.get("scene") == "wrapper":  # semi-automatic pallet wrapper
         from wrapper3d import WrapperWorld as World3D  # noqa: F811
+    elif tl.get("scene") == "picker":  # robot arm that picks single items from a tote
+        from picker3d import PickerWorld as World3D  # noqa: F811
     elif tl.get("scene") == "harvest":  # combine harvester at night, with cameras
         from harvest3d import HarvestWorld as World3D  # noqa: F811
     elif tl.get("scene") == "conveyor":  # line that merges, diverts and buffers boxes

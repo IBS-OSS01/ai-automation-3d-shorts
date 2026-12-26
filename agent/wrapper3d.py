@@ -238,7 +238,7 @@ class WrapperWorld(SorterWorld):
 
     def person(self, ts, shot):
         feet = {s: (s * 0.26, 0, 0) for s in (-1, 1)}
-        if shot == "attach" and ts < -1.3:  # ties the film to the corner of the load
+        if shot == "attach" and ts < -0.5:  # ties the film to the corner of the load
             c = self.corners(0.0)[self.tangent(0.0)]
             w = 0.05 * math.sin(ts * 9)
             self.worker.pose((c.x - 0.2, c.y - 1.5), 0.0, feet, {-1: (0.0, 1.15, 1.35 + w), 1: (0.45, 1.2, 1.2 - w)}, lean=0.5, drop=0.2)
