@@ -26,7 +26,7 @@ def cell(i, j):
 class CubeWorld(MachineWorld):
     shots = {"top": (3.0, 1.0), "grid": (4.0, 1.0), "lift": (0.0, 0.42), "deep": (-1.0, 0.0), "dig": (STEP * 3, 1.5), "slow": (STEP * 9, 1.6),
              "early": (STEP * 14.9, 0.75), "sort": (8.0, 1.0), "port": (9.0, 1.0), "nexo": (12.0, 1.0), "panel": (12.0, 1.0)}
-    nexo, roof, back = (-4.4, -7.0), TOPZ + 9, 60.0
+    nexo, roof, back = (-4.4, -7.0), TOPZ + 14, 60.0
     lamp_power = 3000
 
     # ------------------------------------------------------------ building
