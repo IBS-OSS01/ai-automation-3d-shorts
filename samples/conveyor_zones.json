@@ -1,0 +1,96 @@
+{
+  "title": "Conveyor automation systems: how boxes don't crash",
+  "topic": "how conveyor automation systems merge, divert and buffer boxes",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "conveyor",
+  "lead_in": 0.3,
+  "comment_keyword": "BUFFER",
+  "beats": [
+    {
+      "say": "All these boxes are waiting, and none of them touch.",
+      "visual": "closeup",
+      "shot": "queue",
+      "text": "Waiting, not touching",
+      "sfx": "bass"
+    },
+    {
+      "say": "The conveyor is cut into zones, about sixty centimetres each.",
+      "visual": "closeup",
+      "shot": "zone",
+      "text": "One zone: 60 cm",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Every zone has a light sensor, and its own motor.",
+      "visual": "closeup",
+      "shot": "eye",
+      "text": "Own sensor, own motor",
+      "sfx": "pop"
+    },
+    {
+      "say": "Is the next zone full? Then this one stops.",
+      "visual": "closeup",
+      "shot": "stop",
+      "text": "Next zone full? Stop.",
+      "sfx": "bass"
+    },
+    {
+      "say": "Where two lines merge, one waits and the other goes.",
+      "visual": "closeup",
+      "shot": "merge",
+      "text": "Merge: take turns",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "To divert, small belts pop up and carry a box sideways.",
+      "visual": "closeup",
+      "shot": "divert",
+      "text": "Divert: belts rise",
+      "sfx": "pop"
+    },
+    {
+      "say": "Now the packing machine stops for forty seconds. Panic? No.",
+      "visual": "closeup",
+      "shot": "red",
+      "text": "40 s stop",
+      "sfx": "bass"
+    },
+    {
+      "say": "Thirty boxes a minute, twenty empty zones. That's forty seconds of buffer.",
+      "visual": "overlay",
+      "shot": "fill",
+      "text": "20 zones = 40 s",
+      "sfx": "ding"
+    },
+    {
+      "say": "It starts again, and the lines behind it kept running.",
+      "visual": "closeup",
+      "shot": "flow",
+      "text": "Nobody noticed",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Free buffer calculator below. Comment BUFFER.",
+      "visual": "closeup",
+      "shot": "nexo",
+      "text": "Comment BUFFER",
+      "sfx": "ding",
+      "end": true
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Conveyor buffer calculator prompt",
+    "text": "Act as a conveyor system engineer. Work out how much buffer my line needs, and where to put it.\nMy line: (number) boxes per minute, longest box (cm), machines in order from first to last, how often each one stops per shift, and how long a normal stop lasts (seconds).\n1) Zone length = longest box plus a gap of 10 to 15 cm. Round up to a standard zone.\n2) Buffer time in seconds = empty zones / boxes per minute x 60. Example: 20 zones at 30 boxes a minute is 40 seconds.\n3) For each machine, work out the zones needed to hide its normal stop, and the length in metres.\n4) Tell me which one place gives the most benefit, and why.\n5) After a stop, how much faster must the next machine run to empty the buffer again in 5 minutes?\n6) List 6 questions for the supplier: heaviest and lightest box, zone length, who wins at the merge, noise, and how a jam is cleared.\nShow every calculation and mark every number you assumed."
+  },
+  "comment_question": "Which machine stops your line most often?",
+  "description": "How conveyor automation systems merge, divert and buffer boxes, in 3D. This is zero-pressure accumulation: each zone has its own sensor and drive, and stops when the next zone is full. 24 inch (about 60 cm) zones are a common standard length. 40 seconds is our own calculation: 20 empty zones divided by 30 boxes a minute. The animation is an original, simplified model and not any maker's product.",
+  "tags": [
+    "conveyor automation systems",
+    "zero pressure accumulation",
+    "conveyor system",
+    "roller conveyor",
+    "warehouse automation",
+    "how machines work"
+  ]
+}

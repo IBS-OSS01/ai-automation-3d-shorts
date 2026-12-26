@@ -804,6 +804,12 @@ if __name__ == "__main__":
         from singulator3d import SingulatorWorld as World3D  # noqa: F811
     elif tl.get("scene") == "vision":  # cameras and AI checking tablets
         from vision3d import VisionWorld as World3D  # noqa: F811
+    elif tl.get("scene") == "wrapper":  # semi-automatic pallet wrapper
+        from wrapper3d import WrapperWorld as World3D  # noqa: F811
+    elif tl.get("scene") == "harvest":  # combine harvester at night, with cameras
+        from harvest3d import HarvestWorld as World3D  # noqa: F811
+    elif tl.get("scene") == "conveyor":  # line that merges, diverts and buffers boxes
+        from conveyor3d import ConveyorWorld as World3D  # noqa: F811
     elif tl.get("scene") == "robots":  # AMR, AGV, pallet shuttle and humanoid
         from robots3d import RobotWorld as World3D  # noqa: F811
     elif tl.get("scene") == "flow":  # AI automations shown as a running line of machines

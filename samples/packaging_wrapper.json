@@ -1,0 +1,102 @@
+{
+  "title": "Semi-automatic packaging machine: the film trick",
+  "topic": "how a semi-automatic packaging machine wraps a pallet",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "wrapper",
+  "lead_in": 0.3,
+  "comment_keyword": "WRAP",
+  "beats": [
+    {
+      "say": "One metre of this film wraps three and a half metres.",
+      "visual": "closeup",
+      "shot": "spin",
+      "text": "1 m → 3.5 m",
+      "sfx": "bass"
+    },
+    {
+      "say": "This is a semi-automatic packaging machine. It wraps pallets.",
+      "visual": "closeup",
+      "shot": "wide",
+      "text": "Semi-automatic pallet wrapper",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Semi-automatic means a person ties the film on, and presses start.",
+      "visual": "closeup",
+      "shot": "attach",
+      "text": "You tie, then press start",
+      "sfx": "click"
+    },
+    {
+      "say": "Then the table turns, and the film climbs.",
+      "visual": "closeup",
+      "shot": "climb",
+      "text": "Table turns, film climbs",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Here's the trick. The second roller runs three and a half times faster than the first.",
+      "visual": "closeup",
+      "shot": "rollers",
+      "text": "2nd roller: 3.5x faster",
+      "sfx": "pop"
+    },
+    {
+      "say": "So the film is stretched before it even reaches the boxes.",
+      "visual": "closeup",
+      "shot": "film",
+      "text": "Stretched before it wraps",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Stretched film pulls back, and that squeeze holds the load.",
+      "visual": "closeup",
+      "shot": "squeeze",
+      "text": "The squeeze holds it",
+      "sfx": "bass"
+    },
+    {
+      "say": "By hand, film stretches ten to twenty percent. Here, two hundred and fifty.",
+      "visual": "compare",
+      "shot": "panel",
+      "text": "Film stretch",
+      "sfx": "ding",
+      "compare": {
+        "left_label": "By hand",
+        "left": "10 to 20% stretch",
+        "right_label": "This machine",
+        "right": "250% stretch"
+      }
+    },
+    {
+      "say": "Ten turns, at ten turns a minute. One minute of wrapping.",
+      "visual": "overlay",
+      "shot": "over",
+      "text": "10 turns = 1 minute",
+      "sfx": "bass"
+    },
+    {
+      "say": "Free film cost calculator below. Comment WRAP.",
+      "visual": "closeup",
+      "shot": "nexo",
+      "text": "Comment WRAP",
+      "sfx": "ding",
+      "end": true
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Pallet wrapping cost calculator prompt",
+    "text": "Act as a packaging engineer. Help me decide if a semi-automatic pallet wrapper pays off for me.\nMy site: (number) pallets a day, pallet size and height, heaviest and lightest load (kg), film used per pallet today (metres or grams), film price per kg, minutes one person needs to wrap a pallet by hand, labour cost per hour, machine price from my quote.\n1) Film per pallet with pre-stretch: film on the pallet / (1 + pre-stretch). Example: 250 percent means 35 metres on the pallet needs 10 metres from the roll.\n2) Wrapping time = turns / turns per minute, plus the time to tie the film, press start and cut it.\n3) Work out film cost and labour cost per pallet, by hand and with the machine.\n4) Payback in months = machine price / saving per month. Show it for half my volume too.\n5) Say if my lightest loads could tip or get crushed, and what to change (table speed, film tension, top sheet).\n6) List 6 questions for the supplier, including a test wrap of my own pallet.\nShow every calculation and mark every number you assumed."
+  },
+  "comment_question": "How do you wrap pallets today: by hand or by machine?",
+  "description": "How a semi-automatic packaging machine works, in 3D: a pallet wrapper with a turntable and two rollers that stretch the film. Suppliers list powered pre-stretch of up to 250%, which turns 1 metre of film into 3.5 metres, and about 10 to 20% for hand wrapping. One minute is our own calculation for 10 turns at 10 turns a minute, without loading the pallet and tying the film. The animation is an original, simplified model and not any maker's product.",
+  "tags": [
+    "semi automatic packaging machine",
+    "pallet wrapping machine",
+    "stretch wrapper",
+    "packaging machine",
+    "packaging automation",
+    "how machines work"
+  ]
+}
