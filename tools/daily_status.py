@@ -68,7 +68,8 @@ def facebook_reel(v, released):
         return WAIT, "goes public at its release time", None
     if not facebook.enabled():
         return UNSURE, f"could not check, please look: {link}", None
-    data, err = graph(fid, "status", facebook.page_token())
+    token = facebook.page_token()
+    data, err = graph(fid, "status,post_id", token)
     if err == "gone":
         return BAD, "the Reel is no longer on Facebook", f"Facebook: {REPOST}"
     if err:
@@ -77,6 +78,13 @@ def facebook_reel(v, released):
     print("  facebook status:", json.dumps(status))
     phase = status.get("publishing_phase") or {}
     if phase.get("publish_status") == "published":
+        return OK, link, None
+    # The Reel's own status can keep saying "scheduled" after it went public (seen on 26 Dec 2026),
+    # so the Page's list of public posts decides.
+    posts, err = graph(f"{os.environ['FB_PAGE_ID'].strip()}/published_posts", "id", token)
+    if err:
+        return UNSURE, f"could not check ({err}), please look: {link}", None
+    if data.get("post_id") and any(x["id"].split("_")[-1] == str(data["post_id"]) for x in posts.get("data", [])):
         return OK, link, None
     if status.get("video_status") == "error" or phase.get("status") == "error":
         return BAD, "Facebook could not publish the Reel", f"Facebook: {REPOST}"
