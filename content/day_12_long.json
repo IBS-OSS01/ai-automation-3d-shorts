@@ -82,7 +82,7 @@
           }
         },
         {
-          "say": "This is a beginner tutorial, so we go click by click, and you don't need to write any code. The full checklist and the AI prompt are free in the description, so you can follow along with me.",
+          "say": "This is a beginner tutorial, so we go click by click, and you don't need to write any code. The full checklist and the AI prompt are free in the description, so you can follow along with me. But what exactly is n8n, and why use it instead of a spreadsheet and a reminder?",
           "visual": "machine",
           "text": "BEGINNER FRIENDLY",
           "callout": {
@@ -178,7 +178,7 @@
           }
         },
         {
-          "say": "If you've used Zapier or Make, this will feel familiar. If you haven't, even better, no bad habits.",
+          "say": "If you've used Zapier or Make, this will feel familiar. If you haven't, even better, no bad habits. So what do you need before you click anything?",
           "visual": "machine",
           "text": "NO BAD HABITS",
           "shot": "follow"
@@ -237,7 +237,7 @@
           }
         },
         {
-          "say": "Never paste your API key into a chat, a comment or a screenshot. It goes into n8n's credentials, and nowhere else.",
+          "say": "Never paste your API key into a chat, a comment or a screenshot. It goes into n8n's credentials, and nowhere else. Got all four? Then where do you actually start?",
           "visual": "machine",
           "text": "KEYS STAY SECRET",
           "interrupt": true,
@@ -281,13 +281,13 @@
           "shot": "split"
         },
         {
-          "say": "Simple rule for beginners: build one step, test it, then add the next. Never build all three and hope.",
+          "say": "Simple rule for beginners: build one step, test it, then add the next. Never build all three and hope. So the canvas is ready. But how does a lead get in?",
           "visual": "callout",
           "text": "ONE STEP AT A TIME",
           "shot": "split",
           "callout": {
             "title": "ONE STEP AT A TIME",
-            "body": "Simple rule for beginners: build one step, test it, then add the next. Never build all three and hope."
+            "body": "Simple rule for beginners: build one step, test it, then add the next. Never build all three and hope. So the canvas is ready. But how does a lead get in?"
           }
         }
       ]
@@ -365,7 +365,7 @@
           }
         },
         {
-          "say": "Click to test the step and fill in the form yourself with a fake lead. You'll see the answers appear in n8n as data. That data is what every next step will use.",
+          "say": "Click to test the step and fill in the form yourself with a fake lead. You'll see the answers appear in n8n as data. That data is what every next step will use. Now the lead is in. But how does the AI read it?",
           "visual": "callout",
           "text": "TEST THE FORM",
           "callout": {
@@ -427,7 +427,7 @@
           }
         },
         {
-          "say": "If the connection fails, it's nearly always the key: a missing character, an old key, or no billing set up with the provider. Create a fresh key and try again before you change anything else.",
+          "say": "If the connection fails, it's nearly always the key: a missing character, an old key, or no billing set up with the provider. Create a fresh key and try again before you change anything else. The AI is connected. But what do you tell it, so it doesn't just guess?",
           "visual": "machine",
           "text": "IF IT FAILS",
           "callout": {
@@ -511,7 +511,7 @@
           }
         },
         {
-          "say": "Tip: write what high urgency means, like deadline within a week or budget over five hundred dollars. The AI follows your definition.",
+          "say": "Tip: write what high urgency means, like deadline within a week or budget over five hundred dollars. The AI follows your definition. You've got a summary and a draft. But how does it reach your inbox?",
           "visual": "machine",
           "text": "DEFINE URGENT",
           "interrupt": true,
@@ -571,7 +571,7 @@
           }
         },
         {
-          "say": "Only connect the Gmail account you need, and only give it permission to send. If you ever stop using this workflow, remove the connection too. Access you don't use is just risk.",
+          "say": "Only connect the Gmail account you need, and only give it permission to send. If you ever stop using this workflow, remove the connection too. Access you don't use is just risk. Every block works on its own. But do they work together?",
           "visual": "nexo",
           "text": "MINIMAL ACCESS",
           "callout": {
@@ -633,7 +633,7 @@
           }
         },
         {
-          "say": "Try three fake leads before going live: a perfect one, a vague one, and a rude one. The vague one should get a medium or low rating, and the reply should ask a question. The rude one should still get a polite draft.",
+          "say": "Try three fake leads before going live: a perfect one, a vague one, and a rude one. The vague one should get a medium or low rating, and the reply should ask a question. The rude one should still get a polite draft. Tests pass. So how do you make it run without you?",
           "visual": "table",
           "text": "3 TEST LEADS",
           "table": {
@@ -714,7 +714,7 @@
           }
         },
         {
-          "say": "And that's it. Your first automation is live. It works while you sleep, on weekends and on holidays, and it never forgets to check the form.",
+          "say": "And that's it. Your first automation is live. It works while you sleep, on weekends and on holidays, and it never forgets to check the form. But how do you know it's still working next Tuesday?",
           "visual": "machine",
           "text": "IT'S LIVE",
           "shot": "input"
@@ -764,7 +764,7 @@
           }
         },
         {
-          "say": "Here's the mistake I see most: sharing the test link. It only works while you're testing. Always share the production one.",
+          "say": "Here's the mistake I see most: sharing the test link. It only works while you're testing. Always share the production one. It's working. So what's the first upgrade worth making?",
           "visual": "machine",
           "text": "SHARE PRODUCTION LINK",
           "interrupt": true,
@@ -816,7 +816,7 @@
           }
         },
         {
-          "say": "Add one upgrade at a time, test it, and only then add the next. That way, when something breaks, you know exactly what changed. It's the same rule as step one: one block, one test.",
+          "say": "Add one upgrade at a time, test it, and only then add the next. That way, when something breaks, you know exactly what changed. It's the same rule as step one: one block, one test. But is this pattern only good for leads? Not at all.",
           "visual": "callout",
           "text": "ONE UPGRADE AT A TIME",
           "callout": {
@@ -883,7 +883,7 @@
           }
         },
         {
-          "say": "Pick one of these for next week. Same three blocks, twenty minutes, and another hour back every week.",
+          "say": "Pick one of these for next week. Same three blocks, twenty minutes, and another hour back every week. So what does all this cost, and what does it really save?",
           "visual": "machine",
           "text": "PICK ONE FOR NEXT WEEK",
           "interrupt": true,
@@ -934,13 +934,13 @@
           "shot": "ai"
         },
         {
-          "say": "And the hidden win: urgent leads get answered first. That alone can win you jobs you'd have missed.",
+          "say": "And the hidden win: urgent leads get answered first. That alone can win you jobs you'd have missed. Still got questions? Here are the ones people ask most.",
           "visual": "callout",
           "text": "FASTER = MORE JOBS",
           "shot": "split",
           "callout": {
             "title": "FASTER = MORE JOBS",
-            "body": "And the hidden win: urgent leads get answered first. That alone can win you jobs you'd have missed."
+            "body": "And the hidden win: urgent leads get answered first. That alone can win you jobs you'd have missed. Still got questions? Here are the ones people ask most."
           }
         }
       ]
@@ -1031,5 +1031,5 @@
     ],
     "item": "LEAD"
   },
-  "words": 2063
+  "words": 2224
 }

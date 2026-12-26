@@ -501,7 +501,7 @@
   {
    "beat": 1,
    "start_sec": 0.0,
-   "end_sec": 3.2,
+   "end_sec": 3.5,
    "camera_zoom": [
     1.0,
     1.12
@@ -514,8 +514,8 @@
   },
   {
    "beat": 2,
-   "start_sec": 3.2,
-   "end_sec": 6.3,
+   "start_sec": 3.5,
+   "end_sec": 7.6,
    "camera_zoom": [
     1.12,
     1.0
@@ -528,8 +528,8 @@
   },
   {
    "beat": 3,
-   "start_sec": 6.3,
-   "end_sec": 8.9,
+   "start_sec": 7.6,
+   "end_sec": 10.2,
    "camera_zoom": [
     1.0,
     1.12
@@ -542,8 +542,8 @@
   },
   {
    "beat": 4,
-   "start_sec": 8.9,
-   "end_sec": 11.4,
+   "start_sec": 10.2,
+   "end_sec": 12.7,
    "camera_zoom": [
     1.12,
     1.0
@@ -556,11 +556,25 @@
   },
   {
    "beat": 5,
-   "start_sec": 11.4,
-   "end_sec": 14.5,
+   "start_sec": 12.7,
+   "end_sec": 16.8,
    "camera_zoom": [
     1.0,
     1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "DOES IT KNOW?",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 16.8,
+   "end_sec": 21.3,
+   "camera_zoom": [
+    1.12,
+    1.0
    ],
    "overlay_type": "screen_mockup",
    "on_screen_text": "3: IT KNOWS YOU",
@@ -569,12 +583,12 @@
    "sfx_file": "sfx/click.wav"
   },
   {
-   "beat": 6,
-   "start_sec": 14.5,
-   "end_sec": 17.1,
+   "beat": 7,
+   "start_sec": 21.3,
+   "end_sec": 23.8,
    "camera_zoom": [
-    1.12,
-    1.0
+    1.0,
+    1.12
    ],
    "overlay_type": "side_by_side",
    "on_screen_text": "GENERIC vs PROJECT",
@@ -583,12 +597,12 @@
    "sfx_file": "sfx/whoosh.wav"
   },
   {
-   "beat": 7,
-   "start_sec": 17.1,
-   "end_sec": 20.2,
+   "beat": 8,
+   "start_sec": 23.8,
+   "end_sec": 27.6,
    "camera_zoom": [
-    1.0,
-    1.12
+    1.12,
+    1.0
    ],
    "overlay_type": "nexo_wide",
    "on_screen_text": "YOU STILL CHECK IT",
@@ -597,12 +611,12 @@
    "sfx_file": "sfx/whoosh.wav"
   },
   {
-   "beat": 8,
-   "start_sec": 20.2,
-   "end_sec": 23.7,
+   "beat": 9,
+   "start_sec": 27.6,
+   "end_sec": 32.7,
    "camera_zoom": [
-    1.12,
-    1.0
+    1.0,
+    1.12
    ],
    "overlay_type": "nexo_closeup",
    "on_screen_text": "FULL SETUP ON CHANNEL",
@@ -611,12 +625,12 @@
    "sfx_file": "sfx/ding.wav"
   },
   {
-   "beat": 9,
-   "start_sec": 23.7,
-   "end_sec": 26.6,
+   "beat": 10,
+   "start_sec": 32.7,
+   "end_sec": 35.6,
    "camera_zoom": [
-    1.0,
-    1.12
+    1.12,
+    1.0
    ],
    "overlay_type": "comment_keyword_card",
    "on_screen_text": "COMMENT \"VOICE\"",

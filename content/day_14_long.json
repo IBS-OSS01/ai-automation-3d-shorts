@@ -65,7 +65,7 @@
           }
         },
         {
-          "say": "One more honest note. I have an affiliate link for Make, and I don't have one for the others. So take that into account, and use the decision sheet, which scores the tools on your needs, not mine.",
+          "say": "One more honest note. I have an affiliate link for Make, and I don't have one for the others. So take that into account, and use the decision sheet, which scores the tools on your needs, not mine. In a hurry? Here's the short answer first.",
           "visual": "machine",
           "text": "FULL DISCLOSURE",
           "callout": {
@@ -121,7 +121,7 @@
           "shot": "follow"
         },
         {
-          "say": "Here are the six deciders. How fast you can set up. Whether your apps are supported. How much logic you need. Whether you need to control where data lives. What it really costs at your volume. And how much help is available.",
+          "say": "Here are the six deciders. How fast you can set up. Whether your apps are supported. How much logic you need. Whether you need to control where data lives. What it really costs at your volume. And how much help is available. But how fast can you actually get something running in each one?",
           "visual": "diagram",
           "text": "6 DECIDERS",
           "diagram": {
@@ -216,7 +216,7 @@
           }
         },
         {
-          "say": "So for setup speed, as a rough guide for beginners. Zapier is usually quickest for simple jobs. Make is a short learning curve, then fast. n8n has the steepest start, but rewards people who like to tinker.",
+          "say": "So for setup speed, as a rough guide for beginners. Zapier is usually quickest for simple jobs. Make is a short learning curve, then fast. n8n has the steepest start, but rewards people who like to tinker. Speed doesn't matter, though, if your apps aren't supported. Are they?",
           "visual": "table",
           "text": "SETUP SPEED",
           "table": {
@@ -307,7 +307,7 @@
           }
         },
         {
-          "say": "If one of your must-have apps is missing from a tool, that tool is out. Simple as that.",
+          "say": "If one of your must-have apps is missing from a tool, that tool is out. Simple as that. Your apps are covered. But what happens when your automation needs to make decisions?",
           "visual": "machine",
           "text": "MISSING APP = OUT",
           "shot": "ai"
@@ -367,7 +367,7 @@
           }
         },
         {
-          "say": "Ask yourself honestly: do my automations need branches today? If not, simple is a feature, not a weakness.",
+          "say": "Ask yourself honestly: do my automations need branches today? If not, simple is a feature, not a weakness. And where does your data actually go while all this runs?",
           "visual": "machine",
           "text": "SIMPLE IS A FEATURE",
           "interrupt": true,
@@ -414,7 +414,7 @@
           }
         },
         {
-          "say": "Whichever you choose, the same good habits apply: only connect the accounts you need, keep sensitive data out of automations when you can, and check each provider's security and privacy pages.",
+          "say": "Whichever you choose, the same good habits apply: only connect the accounts you need, keep sensitive data out of automations when you can, and check each provider's security and privacy pages. Now the decider that catches most people out: what does it really cost?",
           "visual": "callout",
           "text": "SAME GOOD HABITS",
           "callout": {
@@ -494,7 +494,7 @@
           }
         },
         {
-          "say": "Those counts are rough, and the rules have details, so always check the latest pricing page. But the method will save you from a nasty surprise.",
+          "say": "Those counts are rough, and the rules have details, so always check the latest pricing page. But the method will save you from a nasty surprise. But when something breaks at nine at night, who helps you?",
           "visual": "machine",
           "text": "CHECK THE LATEST PAGE",
           "shot": "output"
@@ -539,7 +539,7 @@
           }
         },
         {
-          "say": "Here's a sneaky test: search your exact problem plus each tool's name. The tool with the most helpful answers is often the one you'll get unstuck with fastest.",
+          "say": "Here's a sneaky test: search your exact problem plus each tool's name. The tool with the most helpful answers is often the one you'll get unstuck with fastest. And what about AI, the reason you're watching this channel?",
           "visual": "machine",
           "text": "THE SEARCH TEST",
           "interrupt": true,
@@ -586,7 +586,7 @@
           }
         },
         {
-          "say": "For most small businesses, the AI step is what matters: summarise this, sort that, draft a reply. All three can do it. So AI alone shouldn't decide your choice. The six deciders should.",
+          "say": "For most small businesses, the AI step is what matters: summarise this, sort that, draft a reply. All three can do it. So AI alone shouldn't decide your choice. The six deciders should. So how do the six deciders play out for a real business?",
           "visual": "callout",
           "text": "AI ISN'T THE DECIDER",
           "callout": {
@@ -658,7 +658,7 @@
           }
         },
         {
-          "say": "Notice none of them chose based on which one is best. There is no best. There's only best for you, for the apps you use, the logic you need and the volume you run.",
+          "say": "Notice none of them chose based on which one is best. There is no best. There's only best for you, for the apps you use, the logic you need and the volume you run. But how do you know which one fits you, not my examples?",
           "visual": "machine",
           "text": "NO BEST, ONLY BEST FOR YOU",
           "shot": "follow"
@@ -692,7 +692,7 @@
           }
         },
         {
-          "say": "Write down four things for each tool: how long it took, where you got stuck, whether it worked first time, and how it felt. Feel matters, because you'll be the one using it every week.",
+          "say": "Write down four things for each tool: how long it took, where you got stuck, whether it worked first time, and how it felt. Feel matters, because you'll be the one using it every week. And what if two tools both win?",
           "visual": "table",
           "text": "SCORE YOUR TEST",
           "table": {
@@ -780,7 +780,7 @@
           "shot": "ai"
         },
         {
-          "say": "And give each automation a clear name in the tool itself, like invoice reminders, day ten. Clear names make it easy to find, fix or switch off the right one in a hurry.",
+          "say": "And give each automation a clear name in the tool itself, like invoice reminders, day ten. Clear names make it easy to find, fix or switch off the right one in a hurry. But what if you outgrow your first choice?",
           "visual": "callout",
           "text": "NAME THEM CLEARLY",
           "callout": {
@@ -838,7 +838,7 @@
           "shot": "split"
         },
         {
-          "say": "And keep your prompts and logic written down outside the tool, in a simple doc. If you ever switch, the hard thinking is already done. Only the clicks change.",
+          "say": "And keep your prompts and logic written down outside the tool, in a simple doc. If you ever switch, the hard thinking is already done. Only the clicks change. So which mistakes should you avoid from day one?",
           "visual": "callout",
           "text": "WRITE IT DOWN",
           "callout": {
@@ -886,7 +886,7 @@
           }
         },
         {
-          "say": "The best automation tool is the one that's actually running your boring tasks by next Friday.",
+          "say": "The best automation tool is the one that's actually running your boring tasks by next Friday. Still unsure? Here are the questions people ask most.",
           "visual": "machine",
           "text": "RUNNING BY FRIDAY",
           "shot": "output"
@@ -1000,5 +1000,5 @@
     ],
     "item": "TASK"
   },
-  "words": 2052
+  "words": 2199
 }
