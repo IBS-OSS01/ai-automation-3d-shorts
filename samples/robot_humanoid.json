@@ -7,21 +7,28 @@
   "comment_keyword": "TOTE",
   "beats": [
     {
-      "say": "This job moved a hundred thousand totes. Here's the part nobody mentions.",
+      "say": "Robots like this moved a hundred thousand totes. So are the people gone?",
       "visual": "closeup",
       "shot": "place",
       "text": "100,000 totes",
       "sfx": "bass"
     },
     {
-      "say": "A mobile robot brings boxes. A conveyor takes them away.",
+      "say": "No. People still pick the single items.",
+      "visual": "closeup",
+      "shot": "station",
+      "text": "People still pick",
+      "sfx": "ding"
+    },
+    {
+      "say": "The humanoid fills one gap, between a mobile robot and a conveyor.",
       "visual": "closeup",
       "shot": "totes",
       "text": "The gap in between",
       "sfx": "whoosh"
     },
     {
-      "say": "The humanoid does the bit in between. It reaches in, and lifts.",
+      "say": "It reaches in, and lifts. But why does it need legs?",
       "visual": "closeup",
       "shot": "grip",
       "text": "Reach, grip, lift",
@@ -30,21 +37,21 @@
       "rate": 0.45
     },
     {
-      "say": "It turns, takes a few steps, and keeps its balance.",
+      "say": "Because the building was made for people. It turns, and walks.",
       "visual": "closeup",
       "shot": "walk",
-      "text": "A few steps",
+      "text": "Made for people",
       "sfx": "whoosh"
     },
     {
-      "say": "Then it puts the tote on the belt. Again and again.",
+      "say": "It puts the tote on the belt. But how much work is that really?",
       "visual": "closeup",
       "shot": "place",
       "text": "Down on the belt",
       "sfx": "ding"
     },
     {
-      "say": "But over about seventeen months, that's roughly two hundred a day.",
+      "say": "Over about seventeen months, that's roughly two hundred a day.",
       "visual": "overlay",
       "shot": "totes",
       "text": "About 200 a day",
@@ -52,21 +59,27 @@
       "at": 9.0
     },
     {
-      "say": "And it lifts about twenty kilos. The shuttle beside it carries fifteen hundred.",
+      "say": "And it lifts about twenty kilos. The shuttle carries fifteen hundred.",
       "visual": "closeup",
       "shot": "team",
       "text": "It carries the least",
       "sfx": "whoosh"
     },
     {
-      "say": "So it isn't replacing the warehouse. It's filling one gap.",
-      "visual": "closeup",
-      "shot": "station",
-      "text": "People still pick",
-      "sfx": "pop"
+      "say": "The rule? Job stays put, conveyor. Job may move, test a humanoid.",
+      "visual": "compare",
+      "shot": "nexo_hum",
+      "text": "Which one fits?",
+      "sfx": "pop",
+      "compare": {
+        "left_label": "Job stays put",
+        "left": "Conveyor or fixed arm",
+        "right_label": "Job may move",
+        "right": "Test a humanoid"
+      }
     },
     {
-      "say": "Free test for your own jobs below. Comment TOTE.",
+      "say": "Which job would it get? Free test below. Comment TOTE.",
       "visual": "closeup",
       "shot": "nexo_hum",
       "text": "Comment TOTE",

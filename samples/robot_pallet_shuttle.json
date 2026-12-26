@@ -7,56 +7,56 @@
   "comment_keyword": "SHUTTLE",
   "beats": [
     {
-      "say": "This flat robot carries about as much as a car weighs.",
+      "say": "This flat robot carries fifteen hundred kilos. Why is it inside a rack?",
       "visual": "closeup",
       "shot": "lane",
       "text": "1,500 kg",
       "sfx": "bass"
     },
     {
-      "say": "It's a pallet shuttle. It lives inside the rack, where no forklift fits.",
+      "say": "Because more pallets fit without aisles. But then no forklift can get in.",
       "visual": "closeup",
       "shot": "rack",
-      "text": "Pallet shuttle",
+      "text": "No aisles inside",
       "sfx": "whoosh"
     },
     {
-      "say": "It drives on rails under the pallets, stops, and lifts one.",
+      "say": "So this pallet shuttle drives on rails underneath, and lifts one.",
       "visual": "closeup",
       "shot": "under",
       "text": "Under the pallets",
       "sfx": "pop"
     },
     {
-      "say": "Then it switches wheels and drives sideways to the lift.",
+      "say": "But the lift is around the corner. How does it turn?",
+      "visual": "closeup",
+      "shot": "aisle",
+      "text": "No room to turn",
+      "sfx": "bass"
+    },
+    {
+      "say": "It doesn't. It swaps wheels, and drives sideways.",
       "visual": "closeup",
       "shot": "cross",
-      "text": "Four directions",
+      "text": "It swaps wheels",
       "sfx": "whoosh"
     },
     {
-      "say": "The lift takes the pallet down. The shuttle stays up for the next job.",
+      "say": "The lift takes the pallet down. The shuttle goes for the next one.",
       "visual": "closeup",
       "shot": "lift",
       "text": "Down it goes",
       "sfx": "ding"
     },
     {
-      "say": "No aisles between the lanes, so more pallets fit.",
-      "visual": "closeup",
-      "shot": "aisle",
-      "text": "No aisles between lanes",
-      "sfx": "pop"
-    },
-    {
-      "say": "Twenty metres in and back takes about forty-four seconds.",
+      "say": "A twenty metre lane takes about forty-four seconds. So why not add more shuttles?",
       "visual": "overlay",
       "shot": "lane",
       "text": "44 seconds a pallet",
       "sfx": "bass"
     },
     {
-      "say": "The catch? Every shuttle waits for the same lift.",
+      "say": "Because they all wait for the same lift.",
       "visual": "closeup",
       "shot": "lift",
       "text": "The lift is the queue",
@@ -65,15 +65,15 @@
       "rate": 0.5
     },
     {
-      "say": "So adding more shuttles can just make a longer queue.",
+      "say": "So count the lift's trips first, and then the shuttles.",
       "visual": "closeup",
       "shot": "aisle",
-      "text": "More shuttles, same queue",
+      "text": "Count the lift first",
       "sfx": "pop",
       "at": 8.0
     },
     {
-      "say": "Free shuttle calculator below. Comment SHUTTLE.",
+      "say": "How many flat robots? Free calculator below. Comment SHUTTLE.",
       "visual": "closeup",
       "shot": "nexo_rack",
       "text": "Comment SHUTTLE",

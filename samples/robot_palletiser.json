@@ -1,0 +1,102 @@
+{
+  "title": "Robot palletiser: why brick stacking fails",
+  "topic": "how a robot palletiser stacks boxes, and why boxes should not be stacked like bricks",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "palletiser",
+  "lead_in": 0.3,
+  "comment_keyword": "STACK",
+  "beats": [
+    {
+      "say": "Stack boxes like bricks, and they lose about half their strength. Why?",
+      "visual": "closeup",
+      "shot": "bricks",
+      "text": "Half the strength, gone",
+      "sfx": "bass"
+    },
+    {
+      "say": "Because a box carries most of the weight on its corners.",
+      "visual": "closeup",
+      "shot": "corner",
+      "text": "Corners carry the load",
+      "sfx": "pop"
+    },
+    {
+      "say": "Corner on corner, it stays much stronger. But won't that tip over?",
+      "visual": "closeup",
+      "shot": "column",
+      "text": "Corner on corner",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "It can shift. That's why stretch film holds the stack together.",
+      "visual": "closeup",
+      "shot": "film",
+      "text": "Film holds it",
+      "sfx": "ding"
+    },
+    {
+      "say": "So who stacks this neatly, all day? A robot palletiser.",
+      "visual": "closeup",
+      "shot": "hero",
+      "text": "Robot palletiser",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "It grabs a box, turns it, and finds the exact spot.",
+      "visual": "closeup",
+      "shot": "grip",
+      "text": "Suction pad",
+      "sfx": "pop"
+    },
+    {
+      "say": "By hand, a few hundred boxes an hour. A robot, up to a thousand.",
+      "visual": "compare",
+      "shot": "panel",
+      "text": "Boxes an hour",
+      "sfx": "bass",
+      "compare": {
+        "left_label": "By hand",
+        "left": "180 to 360 boxes an hour",
+        "right_label": "Robot",
+        "right": "300 to 1,000 boxes an hour"
+      }
+    },
+    {
+      "say": "But it only copies a pattern. So who chooses it?",
+      "visual": "closeup",
+      "shot": "place",
+      "text": "Who chooses the pattern?",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "You do. The rule: line up the corners, and let nothing hang over.",
+      "visual": "closeup",
+      "shot": "rule",
+      "text": "Corners up, no overhang",
+      "sfx": "ding"
+    },
+    {
+      "say": "Don't stack like bricks. Free pallet planner below. Comment STACK.",
+      "visual": "closeup",
+      "shot": "nexo",
+      "text": "Comment STACK",
+      "sfx": "ding",
+      "end": true
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Pallet pattern planner prompt",
+    "text": "Act as a packaging engineer. Plan the best pallet pattern for my box, and tell me if a robot palletiser pays off.\nMy box: length, width, height (cm), weight (kg), and the compression strength from my supplier (kg), if I have it.\nMy pallet: length and width (cm), highest stack allowed (cm), days in storage, damp or cold storage (yes or no).\nMy line: boxes an hour, number of different boxes, hours a day.\n1) Show one layer from above, as a simple drawing with positions. No box may hang over the edge.\n2) Compare two stacks: all corners lined up, and laid like bricks. Use about 15 percent strength loss for lined-up corners and about 50 percent for bricks.\n3) Load on the bottom box = weight of the boxes above it. Tell me how many layers are safe, with a safety factor of 4.\n4) Say how to stop the stack from sliding: stretch film, corner boards or a sheet between layers.\n5) Robots needed = my boxes an hour / 600. Say what limits it.\n6) List 6 questions for a palletiser supplier, including a test with my own boxes.\nShow every calculation and mark every number you assumed."
+  },
+  "comment_question": "How do you stack yours: bricks or columns?",
+  "description": "How a robot palletiser stacks boxes, in 3D, and why boxes laid like bricks are weaker. In tests published by the Fibre Box Association, stacks laid like bricks lost 49 to 54% of the strength of a single box, and stacks with all corners lined up lost 12 to 20%. Boxes-an-hour figures are ranges published by an automation supplier; real rates depend on the box and the robot. The animation is an original, simplified model and not any maker's product.",
+  "tags": [
+    "robot palletizer",
+    "palletizing robot",
+    "pallet stacking",
+    "robotic palletising",
+    "warehouse automation",
+    "how machines work"
+  ]
+}

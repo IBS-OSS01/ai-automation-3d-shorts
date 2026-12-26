@@ -7,7 +7,7 @@
   "comment_keyword": "BUFFER",
   "beats": [
     {
-      "say": "All these boxes are waiting, and none of them touch.",
+      "say": "All these boxes are waiting, and none of them touch. How?",
       "visual": "closeup",
       "shot": "queue",
       "text": "Waiting, not touching",
@@ -28,49 +28,49 @@
       "sfx": "pop"
     },
     {
-      "say": "Is the next zone full? Then this one stops.",
+      "say": "Next zone full? This one stops. But what if two lines meet?",
       "visual": "closeup",
       "shot": "stop",
       "text": "Next zone full? Stop.",
       "sfx": "bass"
     },
     {
-      "say": "Where two lines merge, one waits and the other goes.",
+      "say": "They take turns. One waits, and the other goes.",
       "visual": "closeup",
       "shot": "merge",
       "text": "Merge: take turns",
       "sfx": "whoosh"
     },
     {
-      "say": "To divert, small belts pop up and carry a box sideways.",
+      "say": "And to send a box sideways, small belts pop up.",
       "visual": "closeup",
       "shot": "divert",
       "text": "Divert: belts rise",
       "sfx": "pop"
     },
     {
-      "say": "Now the packing machine stops for forty seconds. Panic? No.",
+      "say": "Now the packing machine stops for forty seconds. Does everything stop?",
       "visual": "closeup",
       "shot": "red",
       "text": "40 s stop",
       "sfx": "bass"
     },
     {
-      "say": "Thirty boxes a minute, twenty empty zones. That's forty seconds of buffer.",
+      "say": "No. The empty zones fill up, and the lines behind keep running.",
       "visual": "overlay",
       "shot": "fill",
-      "text": "20 zones = 40 s",
+      "text": "Empty zones fill up",
       "sfx": "ding"
     },
     {
-      "say": "It starts again, and the lines behind it kept running.",
+      "say": "The rule? Twenty empty zones, at thirty boxes a minute, buy forty seconds.",
       "visual": "closeup",
       "shot": "flow",
-      "text": "Nobody noticed",
+      "text": "20 zones = 40 s",
       "sfx": "whoosh"
     },
     {
-      "say": "Free buffer calculator below. Comment BUFFER.",
+      "say": "So your boxes wait, but never touch. Free calculator below. Comment BUFFER.",
       "visual": "closeup",
       "shot": "nexo",
       "text": "Comment BUFFER",

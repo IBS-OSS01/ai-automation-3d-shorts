@@ -7,7 +7,7 @@
   "comment_keyword": "FIELD",
   "beats": [
     {
-      "say": "This harvester slows down before it reaches the thick crop.",
+      "say": "This harvester slows down before it reaches thick crop. How does it know?",
       "visual": "closeup",
       "shot": "front",
       "text": "It slows down early",
@@ -21,7 +21,7 @@
       "sfx": "whoosh"
     },
     {
-      "say": "And satellite pictures show it where the crop grew thick.",
+      "say": "And satellite pictures show where the crop grew thick. But what happens inside?",
       "visual": "closeup",
       "shot": "map",
       "text": "Satellite map",
@@ -35,14 +35,14 @@
       "sfx": "whoosh"
     },
     {
-      "say": "Inside, a spinning rotor knocks the grain loose.",
+      "say": "A spinning rotor knocks the grain loose.",
       "visual": "closeup",
       "shot": "rotor",
       "text": "Rotor knocks grain loose",
       "sfx": "bass"
     },
     {
-      "say": "Grain falls through the sieves, and a fan blows the chaff away.",
+      "say": "And a fan blows the chaff away. So where does the grain go?",
       "visual": "closeup",
       "shot": "sieve",
       "text": "Fan blows chaff out",
@@ -56,21 +56,21 @@
       "sfx": "pop"
     },
     {
-      "say": "Fourteen thousand litres of grain, unloaded in about ninety-four seconds.",
+      "say": "Fourteen thousand litres, unloaded in about ninety-four seconds.",
       "visual": "overlay",
       "shot": "unload",
       "text": "14,100 L in 94 s",
       "sfx": "bass"
     },
     {
-      "say": "The driver still sets the limits, and watches everything.",
+      "say": "So plan your trailers first. If one is late, the harvester waits.",
       "visual": "closeup",
       "shot": "cab",
-      "text": "The driver sets limits",
+      "text": "Count trailers first",
       "sfx": "pop"
     },
     {
-      "say": "Free harvest planner below. Comment FIELD.",
+      "say": "Slow down only for thick crop. Free planner below. Comment FIELD.",
       "visual": "closeup",
       "shot": "nexo",
       "text": "Comment FIELD",
@@ -84,7 +84,7 @@
     "text": "Act as a farm machinery planner. Work out how many hours my harvest takes, and where I lose time.\nMy farm: crop, area (hectares), expected yield (tonnes per hectare), header width (metres), normal ground speed (km/h), grain tank (litres), unloading rate (litres per second), number of trailers and minutes for one trailer trip.\n1) Hectares per hour = header width x speed / 10, then take 75 percent for turning and stops.\n2) Litres per hectare = yield / grain weight per litre. Use 0.77 kg per litre for wheat unless I give my own figure.\n3) Minutes until the tank is full = tank litres / litres per hectare / hectares per hour x 60.\n4) Seconds to empty the tank = tank litres / unloading rate.\n5) Tell me how many trailers I need so that the harvester never waits.\n6) Show what changes if I unload while driving, and if thick crop cuts my speed by a third.\nShow every calculation and mark every number you assumed."
   },
   "comment_question": "Would you trust a machine to choose its own speed?",
-  "description": "How automated harvesting machines work, in 3D: cameras and satellite images set the speed, a reel and knife bring in the crop, and a rotor, sieves and a fan clean the grain. The camera range, the 14,100 litre tank and 150 litres a second unloading are published for current large combine harvesters; 94 seconds is our own calculation at that peak rate. The animation is an original, simplified model and not any maker's product.",
+  "description": "How automated harvesting machines work, in 3D: cameras and satellite images set the speed, a reel and knife bring in the crop, and a rotor, sieves and a fan clean the grain. The driver still sets the limits. The camera range, the 14,100 litre tank and 150 litres a second unloading are published for current large combine harvesters; 94 seconds is our own calculation at that peak rate. The animation is an original, simplified model and not any maker's product.",
   "tags": [
     "automated harvesting machines",
     "combine harvester",
