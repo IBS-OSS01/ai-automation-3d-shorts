@@ -72,6 +72,8 @@ def page_token():
         derived = r.json().get("access_token") if r.ok else None
     except Exception:
         derived = None
+    if derived and derived != tok and os.environ.get("GITHUB_ACTIONS"):
+        print(f"::add-mask::{derived}")  # GitHub only hides the secret itself, and this repo's logs are public
     _PAGE_TOKEN["t"] = derived or tok
     return _PAGE_TOKEN["t"]
 
