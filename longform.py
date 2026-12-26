@@ -223,6 +223,37 @@ def thumbnail(work, raw, out):
     return out
 
 
+def with_handoff(raw, hist, now=None):
+    """Planned scripts skip the writer, so add what it would: a "Watch next" pick (only a video that is
+    already public, never this one or a private duplicate) and the closing hand-off beat. A spoken
+    affiliate line already in the script is marked, so add_endings never adds a second one."""
+    import re
+    from agent import growth, long_writer
+    now = now or dt.datetime.now(dt.timezone.utc)
+    g = growth.load()
+    title = (raw.get("titles") or [raw.get("title", "")])[0]
+
+    def live(v):
+        pa = v.get("publish_at")
+        if pa:
+            return str(v.get("privacy", "")).startswith("public") and \
+                dt.datetime.fromisoformat(str(pa).replace("Z", "+00:00")) <= now
+        return v.get("privacy") == "public"
+    seen = {}
+    for v in hist.get("videos", []):
+        seen[v.get("title")] = seen.get(v.get("title"), 0) + 1
+    # a title uploaded more than once (the Gemini Routines re-uploads) is a duplicate: never send viewers there
+    pool = [v for v in hist.get("videos", []) if live(v) and v.get("title") != title and seen[v.get("title")] == 1]
+    if not raw.get("next_video_hint"):
+        raw["next_video_hint"] = long_writer.pick_next_video(pool, g, raw.get("topic") or title)
+    for ch in raw.get("chapters", []):
+        for b in ch.get("beats", []):
+            if re.search(r"affiliate|commission", b.get("say", ""), re.I):
+                b["affiliate"] = True
+    long_writer.add_endings(raw, g)
+    return raw
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--stage", choices=["prep", "finish"], required=True)
@@ -235,7 +266,7 @@ def main():
     os.makedirs(JOB, exist_ok=True)
     if a.stage == "prep":
         if a.script:
-            raw = json.load(open(a.script, encoding="utf-8"))
+            raw = with_handoff(json.load(open(a.script, encoding="utf-8")), hist)
         else:
             from agent import writer
             raw = writer.write_long_package(cfg, hist)  # growth work: topic research + full package
