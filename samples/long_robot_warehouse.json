@@ -784,17 +784,18 @@
           "at": 20.0
         },
         {
-          "say": "Next, see a machine that handles up to ten thousand parcels an hour without any robot at all. My short video about it is linked in the description. It pulls a whole pile of parcels apart, using only small belts.",
-          "visual": "machine",
-          "shot": "team",
-          "text": "Next: the parcel machine",
-          "at": 5.0
-        },
-        {
-          "say": "And tell me in the comments. Which of these four should I take apart next?",
+          "say": "Tell me in the comments. Which of these four should I take apart next?",
           "visual": "nexo",
           "shot": "nexo_team",
           "text": "Which robot next?"
+        },
+        {
+          "say": "Now see a machine that handles up to ten thousand parcels an hour without any robot at all. My short video about it is linked in the description. It pulls a whole pile of parcels apart, using only small belts.",
+          "visual": "machine",
+          "shot": "team",
+          "text": "Next: the parcel machine",
+          "at": 5.0,
+          "handoff": true
         }
       ]
     }
