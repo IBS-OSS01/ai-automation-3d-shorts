@@ -91,6 +91,16 @@ jobs:
             if [ "$DONE" = "0" ]; then
               gh api -X POST "repos/$REPO/actions/workflows/watchdog.yml/dispatches" -f ref=main || true
             fi
+            # day-end Telegram report at about 9:30 PM IST (16:00 UTC): is today's video live on YouTube, Facebook and
+            # Instagram? Once a day; a failed run is tried again until 11:55 PM IST
+            MIN=$((10#$(date -u +%H%M)))
+            if [ "$MIN" -ge 1600 ] && [ "$MIN" -lt 1825 ]; then
+              SENT=$(gh api "repos/$REPO/actions/workflows/daily_status.yml/runs?branch=main&per_page=20" \
+                --jq "[.workflow_runs[] | select(.created_at >= \"${TODAY}T16:00:00Z\" and .conclusion != \"failure\")] | length" || echo 1)
+              if [ "$SENT" = "0" ]; then
+                gh api -X POST "repos/$REPO/actions/workflows/daily_status.yml/dispatches" -f ref=main -f "inputs[date]=$TODAY" || true
+              fi
+            fi
             # hourly: first comments on new videos, and replies to viewers
             DONE=$(gh api "repos/$REPO/actions/workflows/comments.yml/runs?per_page=5" \
               --jq "[.workflow_runs[] | select(.created_at | startswith(\"$HOUR\"))] | length" || echo 1)
