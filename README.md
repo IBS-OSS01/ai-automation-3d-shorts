@@ -112,6 +112,10 @@ beats with `"visual": "machine"` show a machine full screen, with an optional bi
 listed in `SHOTS`; `"at"` and `"rate"` on a beat move or slow the simulation. To make a copy for checking, run "Long video" by
 hand with the script and `review` switched on: nothing is uploaded, and the video goes into a draft release.
 
+`"scene": "wrapper"` (`agent/wrapper3d.py`, semi-automatic pallet wrapper), `"scene": "harvest"` (`agent/harvest3d.py`, combine
+harvester at night) `"scene": "conveyor"` (`agent/conveyor3d.py`, merge, divert and a 20-zone buffer) and `"scene": "picker"`
+(`agent/picker3d.py`, robot arm that picks items from a tote) work the same way.
+
 `"scene": "vision"` (`agent/vision3d.py`) is a tablet inspection machine: hopper, camera ring, laser, upper vacuum belt, air jet and
 a wall of AI example pictures. Shots are listed at the top of the file.
 

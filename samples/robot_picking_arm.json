@@ -1,0 +1,96 @@
+{
+  "title": "Automated warehouse picking system: no hands",
+  "topic": "how an automated warehouse picking system picks single items",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "picker",
+  "lead_in": 0.3,
+  "comment_keyword": "PICK",
+  "beats": [
+    {
+      "say": "This arm can pick items it has never seen before.",
+      "visual": "closeup",
+      "shot": "hero",
+      "text": "Never seen it before",
+      "sfx": "bass"
+    },
+    {
+      "say": "This is what's called an automated warehouse picking system. Totes in, orders out.",
+      "visual": "closeup",
+      "shot": "wide",
+      "text": "Automated picking system",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "A camera looks down, and the software marks every item.",
+      "visual": "closeup",
+      "shot": "scan",
+      "text": "Camera finds each item",
+      "sfx": "pop"
+    },
+    {
+      "say": "Then it chooses one spot. Flat, on top, and easy to reach.",
+      "visual": "closeup",
+      "shot": "target",
+      "text": "Flat, on top, reachable",
+      "sfx": "ding"
+    },
+    {
+      "say": "No fingers here. A suction cup grabs it.",
+      "visual": "closeup",
+      "shot": "grip",
+      "text": "Suction, no fingers",
+      "sfx": "pop"
+    },
+    {
+      "say": "It lifts, swings, and places it in the order.",
+      "visual": "closeup",
+      "shot": "move",
+      "text": "Lift, swing, place",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "One maker lists up to fourteen hundred picks an hour.",
+      "visual": "closeup",
+      "shot": "fast",
+      "text": "Up to 1,400 an hour",
+      "sfx": "bass"
+    },
+    {
+      "say": "That's one item every two point six seconds.",
+      "visual": "overlay",
+      "shot": "over",
+      "text": "1 item = 2.6 s",
+      "sfx": "ding"
+    },
+    {
+      "say": "But if half a percent goes wrong, that's seven mistakes every hour.",
+      "visual": "closeup",
+      "shot": "miss",
+      "text": "0.5% wrong = 7 an hour",
+      "sfx": "bass"
+    },
+    {
+      "say": "Free picking robot test below. Comment PICK.",
+      "visual": "closeup",
+      "shot": "nexo",
+      "text": "Comment PICK",
+      "sfx": "ding",
+      "end": true
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Picking robot test prompt",
+    "text": "Act as a warehouse automation engineer. Tell me honestly if a picking robot fits my orders.\nMy site: (number) different products, (number) items picked in the busiest hour, lightest and heaviest item (kg), share of items that are soft, shiny, see-through, in a net or very flat, how products are stored today (shelf, tote, pallet).\n1) Sort my products into three groups: easy for a suction cup, needs a test, leave it to people. Say why.\n2) Robots needed = picks in the busiest hour / (maker's rate x 0.7). The 0.7 is for real days, not a demo.\n3) Mistakes per hour = picks per hour x (100 - accuracy in percent) / 100. Who finds them, and how?\n4) Say what must happen when the robot can't pick an item, and how many seconds a person needs to help.\n5) Plan a test with 50 of my own products, including the 10 hardest. Give a clear pass or fail number.\n6) List 6 questions for the supplier, including the rate for my items instead of the best rate.\nShow every calculation and mark every number you assumed."
+  },
+  "comment_question": "Which product in your warehouse would beat this robot?",
+  "description": "How an automated warehouse picking system works, in 3D: a camera finds the items, software picks a spot, and an arm with a suction cup moves one item at a time. One maker lists up to 1,400 picks an hour at peak and more than 99.5% accuracy. 2.6 seconds and 7 mistakes an hour are our own calculations from those figures; real rates depend on the products. The animation is an original, simplified model and not any maker's product.",
+  "tags": [
+    "automated warehouse picking system",
+    "robot picking arm",
+    "piece picking robot",
+    "warehouse robots",
+    "warehouse automation",
+    "how machines work"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "title": "Automated harvesting machines: it sees thick crop",
+  "topic": "how automated harvesting machines work",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "harvest",
+  "lead_in": 0.3,
+  "comment_keyword": "FIELD",
+  "beats": [
+    {
+      "say": "This harvester slows down before it reaches the thick crop.",
+      "visual": "closeup",
+      "shot": "front",
+      "text": "It slows down early",
+      "sfx": "bass"
+    },
+    {
+      "say": "Two cameras on the cab scan about eight metres ahead.",
+      "visual": "closeup",
+      "shot": "cams",
+      "text": "Cameras see 8 m ahead",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "And satellite pictures show it where the crop grew thick.",
+      "visual": "closeup",
+      "shot": "map",
+      "text": "Satellite map",
+      "sfx": "ding"
+    },
+    {
+      "say": "The reel pulls the crop in, and a knife cuts it.",
+      "visual": "closeup",
+      "shot": "reel",
+      "text": "Reel in, knife cuts",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Inside, a spinning rotor knocks the grain loose.",
+      "visual": "closeup",
+      "shot": "rotor",
+      "text": "Rotor knocks grain loose",
+      "sfx": "bass"
+    },
+    {
+      "say": "Grain falls through the sieves, and a fan blows the chaff away.",
+      "visual": "closeup",
+      "shot": "sieve",
+      "text": "Fan blows chaff out",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Straw flies out the back. Clean grain goes up into the tank.",
+      "visual": "closeup",
+      "shot": "rear",
+      "text": "Straw out, grain up",
+      "sfx": "pop"
+    },
+    {
+      "say": "Fourteen thousand litres of grain, unloaded in about ninety-four seconds.",
+      "visual": "overlay",
+      "shot": "unload",
+      "text": "14,100 L in 94 s",
+      "sfx": "bass"
+    },
+    {
+      "say": "The driver still sets the limits, and watches everything.",
+      "visual": "closeup",
+      "shot": "cab",
+      "text": "The driver sets limits",
+      "sfx": "pop"
+    },
+    {
+      "say": "Free harvest planner below. Comment FIELD.",
+      "visual": "closeup",
+      "shot": "nexo",
+      "text": "Comment FIELD",
+      "sfx": "ding",
+      "end": true
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Harvest day planner prompt",
+    "text": "Act as a farm machinery planner. Work out how many hours my harvest takes, and where I lose time.\nMy farm: crop, area (hectares), expected yield (tonnes per hectare), header width (metres), normal ground speed (km/h), grain tank (litres), unloading rate (litres per second), number of trailers and minutes for one trailer trip.\n1) Hectares per hour = header width x speed / 10, then take 75 percent for turning and stops.\n2) Litres per hectare = yield / grain weight per litre. Use 0.77 kg per litre for wheat unless I give my own figure.\n3) Minutes until the tank is full = tank litres / litres per hectare / hectares per hour x 60.\n4) Seconds to empty the tank = tank litres / unloading rate.\n5) Tell me how many trailers I need so that the harvester never waits.\n6) Show what changes if I unload while driving, and if thick crop cuts my speed by a third.\nShow every calculation and mark every number you assumed."
+  },
+  "comment_question": "Would you trust a machine to choose its own speed?",
+  "description": "How automated harvesting machines work, in 3D: cameras and satellite images set the speed, a reel and knife bring in the crop, and a rotor, sieves and a fan clean the grain. The camera range, the 14,100 litre tank and 150 litres a second unloading are published for current large combine harvesters; 94 seconds is our own calculation at that peak rate. The animation is an original, simplified model and not any maker's product.",
+  "tags": [
+    "automated harvesting machines",
+    "combine harvester",
+    "smart farming",
+    "agriculture automation",
+    "precision farming",
+    "how machines work"
+  ]
+}
