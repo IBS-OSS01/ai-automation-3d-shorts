@@ -25,6 +25,29 @@ def load(name, default):
 JOB = os.path.join(ROOT, "output", "job")  # shared folder between the GitHub jobs
 
 
+def long_for_short(script_path, publish_at, hist):
+    """YouTube id of the long video that content/day_NN_short.json trails, from long_plan.json + history.
+    Only one that is already public when this Short goes public (on Fridays the Short is out first: no link)."""
+    import re
+    m = re.search(r"day_(\d+)_short\.json$", script_path or "")
+    if not m or not publish_at:
+        return None
+    try:
+        plan = json.load(open(os.path.join(ROOT, "long_plan.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    day = next((d for d, v in plan.items() if isinstance(v, dict)
+                and str(v.get("script", "")).endswith(f"day_{m[1]}_long.json")), None)
+    if not day:
+        return None
+    for v in reversed(hist.get("videos", [])):
+        pa = str(v.get("publish_at") or "")
+        if (v.get("long") and v.get("youtube_id") and pa.startswith(day) and pa <= publish_at
+                and str(v.get("privacy", "")).startswith("public")):
+            return v["youtube_id"]
+    return None
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--stage", default="all", choices=["all", "prep", "render", "finish"])
@@ -77,6 +100,8 @@ def main():
             from agent.youtube import upload
             g = growth.load()
             title, desc, tags = growth.metadata(sc, g)
+            if not sc.get("related_video"):  # planned trailer Shorts don't carry the id: look up that day's long video
+                sc["related_video"] = long_for_short(a.script, a.publish_at, hist)
             if sc.get("related_video"):  # trailer for a long video: send viewers to the full version
                 desc = f"Watch the full video: https://youtu.be/{sc['related_video']}\n\n{desc}"
             # pre-publish QA gate (Sandeep 2026-12-23): one automatic fix, else skip this slot and log why

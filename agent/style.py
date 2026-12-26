@@ -5,6 +5,9 @@ values, and tools/qa_gate.py checks them before every upload, so the two can nev
 # Floating display boards: flat, unlit face. No reflections or glare over the text.
 BOARD = {"shader": "emission", "roughness": 1.0, "specular": 0.0, "clearcoat": 0.0, "bg_hex": "#0B0F19"}
 BOARD_TEXT_HEX = ["#FFFFFF", "#FFD60A", "#00E5FF"]
+# Sandeep 2026-12-26: every word-by-word caption sits in a dark see-through rounded pill,
+# so it stays sharp over bright objects (tablets, paper, white UI screens)
+CAPTION_PILL = {"rgba": (11 / 255, 15 / 255, 25 / 255, 0.78), "radius": 28, "pad_x": 30, "pad_y": 22}
 
 # Nexo's body, head and outfit: satin finish, no clearcoat, so there is no blown-out spot on the head.
 NEXO = {"roughness": 0.65, "clearcoat": 0.0}
