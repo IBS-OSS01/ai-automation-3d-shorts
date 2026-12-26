@@ -1,6 +1,6 @@
 # Day 4: Sun 2026-12-27
 
-## Daily 9:16 vertical video (about 31 s, 89 words)
+## Daily 9:16 vertical video (about 36 s, 105 words)
 
 **Title:** Make AI predict why your 2027 goal fails  
 **Comment keyword:** GOALS  
@@ -8,14 +8,15 @@
 
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
 |---|---|---|---|---|
-| 0-4s | Don't ask AI how to reach your goal. Ask why you'll fail. | nexo_closeup, zoom 1.0x to 1.12x | ASK WHY YOU'LL FAIL | bass |
-| 4-9s | Project teams call this a pre-mortem. Almost nobody uses it on their own goals. | nexo_wide, zoom 1.12x to 1.0x | THE PRE-MORTEM | whoosh |
-| 9-14s | Tell it it's next December, and you failed. Ask for the five likeliest reasons. | screen_mockup: types "It's December 2027 and I failed to run a 10K. Why?", reply "1) You trained only on weekends. 2) No plan for rainy weeks...", zoom 1.0x to 1.12x | IMAGINE YOU FAILED | click |
-| 14-18s | For each reason, you get the warning sign you'd notice in month one. | numbered_point, zoom 1.12x to 1.0x | 1: SPOT IT EARLY | pop |
-| 18-22s | And one small change that stops it before it starts. | nexo_closeup, zoom 1.0x to 1.12x | 2: FIX IT NOW | pop |
-| 22-25s | A normal goal versus a goal that survived the pre-mortem. | side_by_side: WISH "Run a 10K this year" vs PLAN "Run 3 x 20 min a week, indoors if it rains", zoom 1.12x to 1.0x | BEFORE vs AFTER | whoosh |
-| 25-28s | Two minutes now saves you quitting in February. | nexo_wide, zoom 1.0x to 1.12x | DON'T QUIT IN FEBRUARY | whoosh |
-| 28-31s | Prompt's in the description. Comment GOALS for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "GOALS" | ding |
+| 0-4s | Your 2027 goal already has a weak spot. Can you name it? | nexo_closeup, zoom 1.0x to 1.12x | NAME THE WEAK SPOT | bass |
+| 4-9s | Most people can't, because they only plan for success. So how do you find it? | nexo_wide, zoom 1.12x to 1.0x | HOW DO YOU FIND IT? | whoosh |
+| 9-14s | Tell AI it's next December and you failed. Ask for the five likeliest reasons. | screen_mockup: types "It's December 2027 and I failed to run a 10K. Why?", reply "1) You trained only on weekends. 2) No plan for rainy weeks...", zoom 1.0x to 1.12x | IMAGINE YOU FAILED | click |
+| 14-18s | Each reason comes with the warning sign you'd notice in month one. | numbered_point, zoom 1.12x to 1.0x | 1: SPOT IT EARLY | pop |
+| 18-22s | But spotting it isn't enough. What actually stops it happening? | nexo_closeup, zoom 1.0x to 1.12x | WHAT STOPS IT? | whoosh |
+| 22-25s | One small change per reason, made before the problem starts. | numbered_point, zoom 1.12x to 1.0x | 2: FIX IT NOW | pop |
+| 25-29s | Here's a wish, next to a goal that survived the pre-mortem. | side_by_side: BEFORE "Run a 10K this year" vs AFTER "Run 3 x 20 min a week, indoors if it rains", zoom 1.0x to 1.12x | WISH vs PLAN | whoosh |
+| 29-34s | Two minutes tonight, and you can name your weak spot, and fix it. | nexo_wide, zoom 1.12x to 1.0x | NAME IT. FIX IT. | whoosh |
+| 34-36s | Prompt's in the description. Comment GOALS for more. | comment_keyword_card, zoom 1.0x to 1.12x | COMMENT "GOALS" | ding |
 
 **Copy-paste asset (Goal pre-mortem prompt):**
 
@@ -59,7 +60,7 @@ What's the goal you'd run through this first?
 **Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
-Don't ask AI how to reach your goal. Ask why you'll fail.
+Your 2027 goal already has a weak spot. Can you name it?
 
 Comment GOALS and I'll DM you the goal pre-mortem prompt. Or copy it right here:
 
@@ -94,7 +95,7 @@ Replace the (brackets) with your details. Full walkthroughs: https://www.youtube
 **Facebook Reel caption:**
 
 ```
-Don't ask AI how to reach your goal. Ask it why you'll fail.
+Your 2027 goal already has a weak spot. Can you name it?
 
 Grab the goal pre-mortem prompt in the first comment.
 

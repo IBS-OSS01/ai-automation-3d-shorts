@@ -128,6 +128,7 @@ Full outline:
 Words already written: {done_words}. This chapter: about 190 to 230 words, 5 to 7 beats.
 Chapter {i + 1}: {ch['title']}: {ch.get('goal', '')}
 {first}
+{"" if i + 1 >= len(plan["chapters"]) else "Open loop (Sandeep 2026-12-26): the last beat resolves this chapter's question and at once opens the next chapter's problem as a sharp question, e.g. 'That fixes the scan speed. But what happens when the light changes on a glossy box?' Next chapter: " + plan["chapters"][i + 1]["title"] + ". "}Never open a chapter with "Did you know" or "Have you ever wondered".
 Do not end the video in this chapter unless it is the last one; the last chapter recaps in one beat (the hand-off
 to the next video is added automatically, so don't write one).
 

@@ -44,11 +44,16 @@ SHORT_RULES = """Short rules (these replace the line-length rules above):
 - HOOK (beat 1): max 12 words, ideally 6 to 8 (said in about 2 seconds). Start with a pattern interrupt, a bold true claim, a specific mistake or a direct
   outcome, e.g. "Stop using this weak ChatGPT prompt. It ruins your output." Never open with a generic question
   ("Did you know", "Think you need", "Have you ever"), "Hi", "Hey guys", "In this video", "Today" or the channel name.
+- OPEN-LOOP CHAIN (Sandeep 2026-12-26): hook -> open question -> answer -> next question, so viewers always have
+  an unanswered question. Run 3 tight loops: beats 1-2 = bold fact, number, mistake or outcome, then a sharp
+  "why" or "how" question (e.g. "This machine checks 167 tablets a second. But how does it see the bottom?");
+  the middle beats answer it and at once open question 2; the last beats answer question 2 and land the payoff.
+  At least 2 beats end with a question mark. No clean stopping point before the payoff.
 - ONE ASSET: the video delivers exactly one concrete thing people can use right now: an exact copy-paste prompt,
   a specific tool workflow (numbered steps), or a real before vs after. Never vague advice. Whatever the format,
   build it around that asset. Put the full asset in "asset.text" (max 600 characters; a prompt uses (round brackets)
   for the parts people fill in, never square brackets).
-- LENGTH: 7 to 11 beats, 82 to 105 spoken words in total (the fixed 3-second ending beat is added after yours).
+- LENGTH: 8 to 11 beats, 85 to 105 spoken words in total (the fixed 3-second ending beat is added after yours).
   Brisk and energetic, no filler words ("basically", "so", "actually", "really").
 - BEATS: each beat is 2 to 4 seconds: "say" 6 to 12 words. "visual" is one of closeup, wide, demo, compare,
   overlay, point, and never the same visual twice in a row. Use at least one demo or compare beat.

@@ -27,447 +27,447 @@
   {
    "chapter": "The five-minute meeting fix",
    "start_sec": 36.2,
-   "end_sec": 49.6,
+   "end_sec": 53.5,
    "visual_type": "diagram",
    "on_screen_text": "3 LEVELS",
    "sfx_cue": "none"
   },
   {
    "chapter": "Why meeting notes go wrong",
-   "start_sec": 49.6,
-   "end_sec": 63.9,
+   "start_sec": 53.5,
+   "end_sec": 67.8,
    "visual_type": "machine",
    "on_screen_text": "WHY NOTES FAIL",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Why meeting notes go wrong",
-   "start_sec": 63.9,
-   "end_sec": 76.7,
+   "start_sec": 67.8,
+   "end_sec": 80.6,
    "visual_type": "table",
    "on_screen_text": "WHAT GOES MISSING",
    "sfx_cue": "none"
   },
   {
    "chapter": "Why meeting notes go wrong",
-   "start_sec": 76.7,
-   "end_sec": 84.2,
+   "start_sec": 80.6,
+   "end_sec": 88.1,
    "visual_type": "machine",
    "on_screen_text": "DON'T ASK FOR A SUMMARY",
    "sfx_cue": "pop"
   },
   {
    "chapter": "Why meeting notes go wrong",
-   "start_sec": 84.2,
-   "end_sec": 98.2,
+   "start_sec": 88.1,
+   "end_sec": 102.1,
    "visual_type": "screen",
    "on_screen_text": "SUMMARY vs PLAN",
    "sfx_cue": "none"
   },
   {
    "chapter": "Why meeting notes go wrong",
-   "start_sec": 98.2,
-   "end_sec": 107.7,
+   "start_sec": 102.1,
+   "end_sec": 115.8,
    "visual_type": "callout",
    "on_screen_text": "ASK FOR STRUCTURE",
    "sfx_cue": "none"
   },
   {
    "chapter": "What you need",
-   "start_sec": 107.7,
-   "end_sec": 119.8,
+   "start_sec": 115.8,
+   "end_sec": 127.9,
    "visual_type": "table",
    "on_screen_text": "WHAT YOU NEED",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "What you need",
-   "start_sec": 119.8,
-   "end_sec": 131.2,
+   "start_sec": 127.9,
+   "end_sec": 139.3,
    "visual_type": "machine",
    "on_screen_text": "ASK BEFORE RECORDING",
    "sfx_cue": "none"
   },
   {
    "chapter": "What you need",
-   "start_sec": 131.2,
-   "end_sec": 143.0,
+   "start_sec": 139.3,
+   "end_sec": 151.1,
    "visual_type": "callout",
    "on_screen_text": "USE APPROVED TOOLS",
    "sfx_cue": "none"
   },
   {
    "chapter": "What you need",
-   "start_sec": 143.0,
-   "end_sec": 148.2,
+   "start_sec": 151.1,
+   "end_sec": 160.6,
    "visual_type": "machine",
    "on_screen_text": "ROUGH NOTES ARE FINE",
    "sfx_cue": "none"
   },
   {
    "chapter": "Take notes the AI can use",
-   "start_sec": 148.2,
-   "end_sec": 162.6,
+   "start_sec": 160.6,
+   "end_sec": 174.9,
    "visual_type": "callout",
    "on_screen_text": "BETTER NOTES, BETTER PLAN",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Take notes the AI can use",
-   "start_sec": 162.6,
-   "end_sec": 177.2,
+   "start_sec": 174.9,
+   "end_sec": 189.6,
    "visual_type": "table",
    "on_screen_text": "LIVE NOTE SHORTHAND",
    "sfx_cue": "none"
   },
   {
    "chapter": "Take notes the AI can use",
-   "start_sec": 177.2,
-   "end_sec": 189.3,
+   "start_sec": 189.6,
+   "end_sec": 201.6,
    "visual_type": "screen",
    "on_screen_text": "EXAMPLE LIVE NOTES",
    "sfx_cue": "none"
   },
   {
    "chapter": "Take notes the AI can use",
-   "start_sec": 189.3,
-   "end_sec": 196.2,
+   "start_sec": 201.6,
+   "end_sec": 211.1,
    "visual_type": "machine",
    "on_screen_text": "10 SECONDS, 10 MINUTES",
    "sfx_cue": "pop"
   },
   {
    "chapter": "Level 1: the meeting-to-action prompt",
-   "start_sec": 196.2,
-   "end_sec": 206.3,
+   "start_sec": 211.1,
+   "end_sec": 221.3,
    "visual_type": "screen",
    "on_screen_text": "LEVEL 1: THE PROMPT",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Level 1: the meeting-to-action prompt",
-   "start_sec": 206.3,
-   "end_sec": 219.7,
+   "start_sec": 221.3,
+   "end_sec": 234.6,
    "visual_type": "callout",
    "on_screen_text": "THE OUTPUT",
    "sfx_cue": "none"
   },
   {
    "chapter": "Level 1: the meeting-to-action prompt",
-   "start_sec": 219.7,
-   "end_sec": 231.8,
+   "start_sec": 234.6,
+   "end_sec": 246.7,
    "visual_type": "table",
    "on_screen_text": "WHY EACH PART",
    "sfx_cue": "none"
   },
   {
    "chapter": "Level 1: the meeting-to-action prompt",
-   "start_sec": 231.8,
-   "end_sec": 244.8,
+   "start_sec": 246.7,
+   "end_sec": 263.6,
    "visual_type": "callout",
    "on_screen_text": "THE KEY LINE",
    "sfx_cue": "none"
   },
   {
    "chapter": "The follow-up email, drafted for you",
-   "start_sec": 244.8,
-   "end_sec": 257.6,
+   "start_sec": 263.6,
+   "end_sec": 276.4,
    "visual_type": "screen",
    "on_screen_text": "THE FOLLOW-UP EMAIL",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "The follow-up email, drafted for you",
-   "start_sec": 257.6,
-   "end_sec": 270.6,
+   "start_sec": 276.4,
+   "end_sec": 289.4,
    "visual_type": "machine",
    "on_screen_text": "QUESTIONS, NOT GUESSES",
    "sfx_cue": "none"
   },
   {
    "chapter": "The follow-up email, drafted for you",
-   "start_sec": 270.6,
-   "end_sec": 283.0,
+   "start_sec": 289.4,
+   "end_sec": 301.8,
    "visual_type": "table",
    "on_screen_text": "ONE WORD, NEW TONE",
    "sfx_cue": "none"
   },
   {
    "chapter": "The follow-up email, drafted for you",
-   "start_sec": 283.0,
-   "end_sec": 290.2,
+   "start_sec": 301.8,
+   "end_sec": 312.9,
    "visual_type": "machine",
    "on_screen_text": "SEND IT IN 5 MINUTES",
    "sfx_cue": "none"
   },
   {
    "chapter": "Level 2: the check-up prompt",
-   "start_sec": 290.2,
-   "end_sec": 295.5,
+   "start_sec": 312.9,
+   "end_sec": 318.2,
    "visual_type": "callout",
    "on_screen_text": "DON'T SKIP THIS",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Level 2: the check-up prompt",
-   "start_sec": 295.5,
-   "end_sec": 308.9,
+   "start_sec": 318.2,
+   "end_sec": 331.6,
    "visual_type": "screen",
    "on_screen_text": "LEVEL 2: CHECK-UP",
    "sfx_cue": "none"
   },
   {
    "chapter": "Level 2: the check-up prompt",
-   "start_sec": 308.9,
-   "end_sec": 321.6,
+   "start_sec": 331.6,
+   "end_sec": 349.5,
    "visual_type": "callout",
    "on_screen_text": "STILL READ IT",
    "sfx_cue": "none"
   },
   {
    "chapter": "Turn actions into tracked tasks",
-   "start_sec": 321.6,
-   "end_sec": 333.7,
+   "start_sec": 349.5,
+   "end_sec": 361.5,
    "visual_type": "table",
    "on_screen_text": "WHERE TASKS GO",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Turn actions into tracked tasks",
-   "start_sec": 333.7,
-   "end_sec": 346.1,
+   "start_sec": 361.5,
+   "end_sec": 373.9,
    "visual_type": "screen",
    "on_screen_text": "A 30-SECOND TRACKER",
    "sfx_cue": "none"
   },
   {
    "chapter": "Turn actions into tracked tasks",
-   "start_sec": 346.1,
-   "end_sec": 353.6,
+   "start_sec": 373.9,
+   "end_sec": 381.5,
    "visual_type": "machine",
    "on_screen_text": "MAKE OVERDUE RED",
    "sfx_cue": "pop"
   },
   {
    "chapter": "Turn actions into tracked tasks",
-   "start_sec": 353.6,
-   "end_sec": 364.4,
+   "start_sec": 381.5,
+   "end_sec": 397.8,
    "visual_type": "callout",
    "on_screen_text": "WEEKLY CHASE",
    "sfx_cue": "none"
   },
   {
    "chapter": "Level 3: automate it with Make",
-   "start_sec": 364.4,
-   "end_sec": 369.6,
+   "start_sec": 397.8,
+   "end_sec": 403.0,
    "visual_type": "machine",
    "on_screen_text": "LEVEL 3: AUTOMATE",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Level 3: automate it with Make",
-   "start_sec": 369.6,
-   "end_sec": 385.3,
+   "start_sec": 403.0,
+   "end_sec": 418.7,
    "visual_type": "diagram",
    "on_screen_text": "THE AUTOMATION",
    "sfx_cue": "none"
   },
   {
    "chapter": "Level 3: automate it with Make",
-   "start_sec": 385.3,
-   "end_sec": 399.6,
+   "start_sec": 418.7,
+   "end_sec": 433.0,
    "visual_type": "screen",
    "on_screen_text": "THE MAKE SCENARIO",
    "sfx_cue": "none"
   },
   {
    "chapter": "Level 3: automate it with Make",
-   "start_sec": 399.6,
-   "end_sec": 419.5,
+   "start_sec": 433.0,
+   "end_sec": 457.8,
    "visual_type": "callout",
    "on_screen_text": "PICK YOUR AI MODULE",
    "sfx_cue": "none"
   },
   {
    "chapter": "Test the automation safely",
-   "start_sec": 419.5,
-   "end_sec": 432.5,
+   "start_sec": 457.8,
+   "end_sec": 470.8,
    "visual_type": "screen",
    "on_screen_text": "TEST WITH FAKE NOTES",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Test the automation safely",
-   "start_sec": 432.5,
-   "end_sec": 445.9,
+   "start_sec": 470.8,
+   "end_sec": 484.2,
    "visual_type": "table",
    "on_screen_text": "3 CHECKS",
    "sfx_cue": "none"
   },
   {
    "chapter": "Test the automation safely",
-   "start_sec": 445.9,
-   "end_sec": 458.0,
+   "start_sec": 484.2,
+   "end_sec": 496.2,
    "visual_type": "machine",
    "on_screen_text": "IF IT FAILS",
    "sfx_cue": "none"
   },
   {
    "chapter": "Test the automation safely",
-   "start_sec": 458.0,
-   "end_sec": 464.5,
+   "start_sec": 496.2,
+   "end_sec": 507.0,
    "visual_type": "callout",
    "on_screen_text": "YOU APPROVE IT",
    "sfx_cue": "none"
   },
   {
    "chapter": "One prompt, every kind of meeting",
-   "start_sec": 464.5,
-   "end_sec": 479.2,
+   "start_sec": 507.0,
+   "end_sec": 521.7,
    "visual_type": "nexo",
    "on_screen_text": "EVERY MEETING TYPE",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "One prompt, every kind of meeting",
-   "start_sec": 479.2,
-   "end_sec": 493.2,
+   "start_sec": 521.7,
+   "end_sec": 535.7,
    "visual_type": "table",
    "on_screen_text": "TWEAKS BY TYPE",
    "sfx_cue": "none"
   },
   {
    "chapter": "One prompt, every kind of meeting",
-   "start_sec": 493.2,
-   "end_sec": 504.7,
+   "start_sec": 535.7,
+   "end_sec": 547.1,
    "visual_type": "screen",
    "on_screen_text": "CLIENT CALL EXAMPLE",
    "sfx_cue": "none"
   },
   {
    "chapter": "One prompt, every kind of meeting",
-   "start_sec": 504.7,
-   "end_sec": 511.2,
+   "start_sec": 547.1,
+   "end_sec": 558.6,
    "visual_type": "machine",
    "on_screen_text": "PROMISES ON TOP",
    "sfx_cue": "none"
   },
   {
    "chapter": "Roll it out to your team",
-   "start_sec": 511.2,
-   "end_sec": 525.2,
+   "start_sec": 558.6,
+   "end_sec": 572.6,
    "visual_type": "callout",
    "on_screen_text": "MAKE IT A TEAM HABIT",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Roll it out to your team",
-   "start_sec": 525.2,
-   "end_sec": 538.0,
+   "start_sec": 572.6,
+   "end_sec": 585.3,
    "visual_type": "table",
    "on_screen_text": "4-WEEK ROLLOUT",
    "sfx_cue": "none"
   },
   {
    "chapter": "Roll it out to your team",
-   "start_sec": 538.0,
-   "end_sec": 551.0,
+   "start_sec": 585.3,
+   "end_sec": 601.3,
    "visual_type": "callout",
    "on_screen_text": "MEASURE IT",
    "sfx_cue": "none"
   },
   {
    "chapter": "Common mistakes and fixes",
-   "start_sec": 551.0,
-   "end_sec": 565.0,
+   "start_sec": 601.3,
+   "end_sec": 615.3,
    "visual_type": "table",
    "on_screen_text": "MISTAKES 1 AND 2",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Common mistakes and fixes",
-   "start_sec": 565.0,
-   "end_sec": 577.8,
+   "start_sec": 615.3,
+   "end_sec": 628.0,
    "visual_type": "callout",
    "on_screen_text": "MISTAKES 3 AND 4",
    "sfx_cue": "none"
   },
   {
    "chapter": "Common mistakes and fixes",
-   "start_sec": 577.8,
-   "end_sec": 588.2,
+   "start_sec": 628.0,
+   "end_sec": 641.7,
    "visual_type": "machine",
    "on_screen_text": "START WITH ACTIONS",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 588.2,
-   "end_sec": 603.2,
+   "start_sec": 641.7,
+   "end_sec": 656.7,
    "visual_type": "callout",
    "on_screen_text": "TRANSCRIPTS WORK TOO",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 603.2,
-   "end_sec": 616.3,
+   "start_sec": 656.7,
+   "end_sec": 669.8,
    "visual_type": "machine",
    "on_screen_text": "WRONG OWNER? FIX IT FIRST",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 616.3,
-   "end_sec": 629.3,
+   "start_sec": 669.8,
+   "end_sec": 682.8,
    "visual_type": "callout",
    "on_screen_text": "WHICH TOOL?",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 629.3,
-   "end_sec": 640.4,
+   "start_sec": 682.8,
+   "end_sec": 693.9,
    "visual_type": "machine",
    "on_screen_text": "MANUAL FIRST, THEN MAKE",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 640.4,
-   "end_sec": 651.5,
+   "start_sec": 693.9,
+   "end_sec": 705.0,
    "visual_type": "callout",
    "on_screen_text": "SEND IT WITHIN AN HOUR",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 651.5,
-   "end_sec": 661.6,
+   "start_sec": 705.0,
+   "end_sec": 715.2,
    "visual_type": "diagram",
    "on_screen_text": "THE RECAP",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 661.6,
-   "end_sec": 670.2,
+   "start_sec": 715.2,
+   "end_sec": 723.7,
    "visual_type": "callout",
    "on_screen_text": "PROMPTS IN DESCRIPTION",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 670.2,
-   "end_sec": 682.6,
+   "start_sec": 723.7,
+   "end_sec": 736.1,
    "visual_type": "table",
    "on_screen_text": "YOUR WEEK",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 682.6,
-   "end_sec": 689.1,
+   "start_sec": 736.1,
+   "end_sec": 742.6,
    "visual_type": "nexo",
    "on_screen_text": "TRY IT NEXT MEETING",
    "sfx_cue": "none"
@@ -483,7 +483,7 @@
     1.12
    ],
    "overlay_type": "nexo_closeup",
-   "on_screen_text": "4 TASKS, 1 MISSING OWNER",
+   "on_screen_text": "4 TASKS. WHO OWNS #5?",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/bass.wav"
@@ -491,7 +491,7 @@
   {
    "beat": 2,
    "start_sec": 3.8,
-   "end_sec": 7.0,
+   "end_sec": 8.9,
    "camera_zoom": [
     1.12,
     1.0
@@ -504,8 +504,8 @@
   },
   {
    "beat": 3,
-   "start_sec": 7.0,
-   "end_sec": 10.2,
+   "start_sec": 8.9,
+   "end_sec": 12.4,
    "camera_zoom": [
     1.0,
     1.12
@@ -518,8 +518,8 @@
   },
   {
    "beat": 4,
-   "start_sec": 10.2,
-   "end_sec": 14.3,
+   "start_sec": 12.4,
+   "end_sec": 15.9,
    "camera_zoom": [
     1.12,
     1.0
@@ -532,11 +532,25 @@
   },
   {
    "beat": 5,
-   "start_sec": 14.3,
-   "end_sec": 16.5,
+   "start_sec": 15.9,
+   "end_sec": 19.1,
    "camera_zoom": [
     1.0,
     1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "NO OWNER?",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 19.1,
+   "end_sec": 23.6,
+   "camera_zoom": [
+    1.12,
+    1.0
    ],
    "overlay_type": "side_by_side",
    "on_screen_text": "GUESS vs FLAG",
@@ -545,40 +559,40 @@
    "sfx_file": "sfx/whoosh.wav"
   },
   {
-   "beat": 6,
-   "start_sec": 16.5,
-   "end_sec": 20.0,
+   "beat": 7,
+   "start_sec": 23.6,
+   "end_sec": 27.7,
    "camera_zoom": [
-    1.12,
-    1.0
+    1.0,
+    1.12
    ],
    "overlay_type": "numbered_point",
-   "on_screen_text": "3: FOLLOW-UP DRAFTED",
+   "on_screen_text": "2: FOLLOW-UP DRAFTED",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/pop.wav"
   },
   {
-   "beat": 7,
-   "start_sec": 20.0,
-   "end_sec": 23.2,
+   "beat": 8,
+   "start_sec": 27.7,
+   "end_sec": 31.8,
    "camera_zoom": [
-    1.0,
-    1.12
+    1.12,
+    1.0
    ],
    "overlay_type": "text_overlay",
-   "on_screen_text": "PLAN SENT IN 5 MIN",
+   "on_screen_text": "TASK 5: OWNED",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFFFFF",
    "sfx_file": "sfx/whoosh.wav"
   },
   {
-   "beat": 8,
-   "start_sec": 23.2,
-   "end_sec": 27.0,
+   "beat": 9,
+   "start_sec": 31.8,
+   "end_sec": 35.7,
    "camera_zoom": [
-    1.12,
-    1.0
+    1.0,
+    1.12
    ],
    "overlay_type": "nexo_wide",
    "on_screen_text": "FULL VIDEO ON CHANNEL",
@@ -587,12 +601,12 @@
    "sfx_file": "sfx/ding.wav"
   },
   {
-   "beat": 9,
-   "start_sec": 27.0,
-   "end_sec": 29.8,
+   "beat": 10,
+   "start_sec": 35.7,
+   "end_sec": 38.5,
    "camera_zoom": [
-    1.0,
-    1.12
+    1.12,
+    1.0
    ],
    "overlay_type": "comment_keyword_card",
    "on_screen_text": "COMMENT \"ACTION\"",

@@ -40,7 +40,7 @@
   "kind": "short",
   "pillar": "-",
   "title": "Make AI predict why your 2027 goal fails",
-  "hook": "Don't ask AI how to reach your goal. Ask why you'll fail.",
+  "hook": "Your 2027 goal already has a weak spot. Can you name it?",
   "kw": "GOALS",
   "offer": "Free: goal pre-mortem prompt",
   "short_style": "flow 3D production line"
@@ -51,7 +51,7 @@
   "kind": "long",
   "pillar": "C",
   "title": "Turn Messy Meeting Notes Into an Action Plan With AI",
-  "hook": "Every meeting ends with a mess. Here's the fix.",
+  "hook": "This meeting note hides four tasks. But who owns the fifth?",
   "kw": "ACTION",
   "offer": "Free: meeting-to-action prompt sheet",
   "short_style": "flow 3D production line"
@@ -76,7 +76,7 @@
   "kind": "long",
   "pillar": "A",
   "title": "5 AI Privacy Mistakes That Put Your Work Data at Risk",
-  "hook": "These five habits leak your work data into AI.",
+  "hook": "Five everyday habits leak your work data into AI. Which one's yours?",
   "kw": "SAFE",
   "offer": "Free: AI privacy checklist",
   "short_style": "flow 3D production line"
