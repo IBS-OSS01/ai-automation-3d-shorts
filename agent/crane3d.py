@@ -122,7 +122,7 @@ class CraneWorld(MachineWorld):
         on = Vector((f * RACK_X, y, z))
         self.gold_load.location = on if ts < 11.9 else (RACK_X, *cell(*IN))
         self.teal_load.location = on if ts > 21.8 else (-RACK_X, *cell(*OUT))
-        self.hide(self.racks[-1], shot in ("drive", "wide", "double", "down", "fork"))   # cut away, to see the crane
+        self.hide(self.racks[-1], shot in ("hero", "drive", "wide", "double", "down", "fork"))   # cut away, to see the crane
         self.hide(self.racks[1], shot == "rule")
         for i, a in enumerate(self.arrows):
             a.location = (0, 0, z + 2.5 + ((i + self.lt * 1.6) % 7) * 1.5)
@@ -131,19 +131,21 @@ class CraneWorld(MachineWorld):
 
     def lamp_places(self, shot):
         for o, e in zip(self.lamps, (1.0, 0.7)):
-            o.data.energy = self.lamp_power * e * {"wide": 45, "hero": 2.5}.get(shot, 1)
+            o.data.energy = self.lamp_power * e * {"wide": 45, "hero": 14}.get(shot, 1)
         if shot == "aisle":
             return (-0.8, -9, 5), (0.8, 7, 7)
         if shot == "rule":
             return (6, -6, 8), (4, 5, 6)
         if shot == "wide":
             return (-60, -20, 30), (-50, 30, 10)
+        if shot == "hero":
+            return (-30, -14, 2), (-24, 6, -14)
         return super().lamp_places(shot)
 
     def view(self, shot, k, ts, t):
         y, z = self.now.y, self.now.z
-        if shot == "hero":                      # low at the end of the aisle, looking up
-            return (-1.4 + 0.6 * k, -13.0 + 1.0 * k, 2.2), (0.2, 6.0, 13.0 + 7.0 * k), 24
+        if shot == "hero":                      # low beside the rack, looking up at the whole height
+            return (-36.0 + 3.0 * k, -15.0, 3.6), (0, 16.0 + 2.0 * k, 24.0 + 5.0 * k), 26
         if shot == "aisle":                     # inside the aisle, the crane comes closer
             return (-1.2 + 0.3 * k, y - 15.0 + 1.5 * k, z + 4.6), (0.1, y, z + 1.0), 30
         if shot == "drive":                     # left rack cut away: diagonal move
