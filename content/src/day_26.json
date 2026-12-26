@@ -19,7 +19,7 @@
     "shot": "overview"
    },
    {
-    "say": "Google's NotebookLM answers only from files you add.",
+    "say": "How? Google's NotebookLM answers only from the files you add.",
     "visual": "wide",
     "text": "ONLY FROM YOUR FILES",
     "sfx": "whoosh",
@@ -47,7 +47,14 @@
     "shot": "panel"
    },
    {
-    "say": "Every answer has numbers. Click them to see the source.",
+    "say": "But AI can make things up. How do you know this answer is real?",
+    "visual": "closeup",
+    "text": "IS IT REAL?",
+    "sfx": "whoosh",
+    "shot": "follow"
+   },
+   {
+    "say": "Every answer has little numbers. Click one to see the exact source.",
     "visual": "point",
     "text": "3: CLICK TO CHECK",
     "sfx": "pop",
@@ -69,14 +76,14 @@
     "shot": "panel"
    },
    {
-    "say": "Only add documents you're allowed to share.",
+    "say": "One rule: only add documents you're allowed to share.",
     "visual": "overlay",
     "text": "ONLY SHAREABLE DOCS",
     "sfx": "whoosh",
     "shot": "panel"
    },
    {
-    "say": "The full NotebookLM tutorial is on our channel now.",
+    "say": "Forty pages, one question, the exact page. Full tutorial on our channel.",
     "visual": "wide",
     "text": "FULL TUTORIAL ON CHANNEL",
     "sfx": "ding",

@@ -12,16 +12,16 @@
   },
   "beats": [
    {
-    "say": "Three automation tools. One question decides it.",
+    "say": "Zapier, Make, n8n. Pick wrong and you rebuild everything later. So which?",
     "visual": "closeup",
-    "text": "ONE QUESTION DECIDES",
+    "text": "PICK WRONG = REBUILD",
     "sfx": "bass",
     "shot": "overview"
    },
    {
-    "say": "Zapier, Make and n8n all connect your apps. Here's how to choose.",
+    "say": "All three connect your apps. One question splits them: how do you work?",
     "visual": "wide",
-    "text": "ZAPIER vs MAKE vs n8n",
+    "text": "ONE QUESTION SPLITS THEM",
     "sfx": "whoosh",
     "shot": "input"
    },
@@ -51,7 +51,14 @@
     "shot": "split"
    },
    {
-    "say": "And price them at your real volume, not the headline.",
+    "say": "But here's the trap. Why can the cheapest-looking plan cost you more?",
+    "visual": "closeup",
+    "text": "THE CHEAP PLAN TRAP?",
+    "sfx": "whoosh",
+    "shot": "follow"
+   },
+   {
+    "say": "Price it at your real monthly volume, not the headline price.",
     "visual": "compare",
     "text": "HEADLINE vs REAL",
     "sfx": "whoosh",
@@ -64,18 +71,18 @@
     "shot": "panel"
    },
    {
-    "say": "Build the same small test on your top two.",
+    "say": "Then build the same small test on your top two, and time it.",
     "visual": "wide",
     "text": "TEST YOUR TOP TWO",
     "sfx": "whoosh",
     "shot": "output"
    },
    {
-    "say": "Full side-by-side, with a decision sheet, on our channel.",
+    "say": "Pick right once, never rebuild. The full side-by-side is on our channel.",
     "visual": "closeup",
     "text": "FULL COMPARISON ON CHANNEL",
     "sfx": "ding",
-    "shot": "follow"
+    "shot": "nexo"
    }
   ],
   "comment_keyword": "PICK",

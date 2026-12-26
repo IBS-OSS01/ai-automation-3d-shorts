@@ -12,14 +12,14 @@
   },
   "beats": [
    {
-    "say": "One true story from Monday. Six posts by Saturday.",
+    "say": "One true story from Monday. Six posts by Saturday. How?",
     "visual": "closeup",
     "text": "1 STORY, 6 POSTS",
     "sfx": "bass",
     "shot": "overview"
    },
    {
-    "say": "Most people write every single post from scratch. That's the slow way.",
+    "say": "Most people write every post from scratch. That's the slow way. What's faster?",
     "visual": "wide",
     "text": "STOP STARTING FROM ZERO",
     "sfx": "whoosh",
@@ -47,7 +47,21 @@
     "shot": "panel"
    },
    {
-    "say": "You review every post, add one real detail, then schedule the week.",
+    "say": "Post, tips, carousel, poll, email and a recap, all from that one story.",
+    "visual": "overlay",
+    "text": "6 FORMATS, 1 STORY",
+    "sfx": "whoosh",
+    "shot": "panel"
+   },
+   {
+    "say": "But won't six posts from one idea sound repetitive?",
+    "visual": "closeup",
+    "text": "WON'T IT REPEAT?",
+    "sfx": "whoosh",
+    "shot": "follow"
+   },
+   {
+    "say": "Not if you review each one, add one real detail, then schedule the week.",
     "visual": "point",
     "text": "3: YOU APPROVE",
     "sfx": "pop",
@@ -69,7 +83,7 @@
     "shot": "panel"
    },
    {
-    "say": "The full content system is on our channel now.",
+    "say": "One story on Monday, six posts by Saturday. Full system on our channel.",
     "visual": "wide",
     "text": "FULL SYSTEM ON CHANNEL",
     "sfx": "ding",

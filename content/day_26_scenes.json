@@ -531,7 +531,7 @@
   {
    "beat": 2,
    "start_sec": 4.1,
-   "end_sec": 7.0,
+   "end_sec": 7.6,
    "camera_zoom": [
     1.12,
     1.0
@@ -544,8 +544,8 @@
   },
   {
    "beat": 3,
-   "start_sec": 7.0,
-   "end_sec": 10.2,
+   "start_sec": 7.6,
+   "end_sec": 10.8,
    "camera_zoom": [
     1.0,
     1.12
@@ -558,8 +558,8 @@
   },
   {
    "beat": 4,
-   "start_sec": 10.2,
-   "end_sec": 13.3,
+   "start_sec": 10.8,
+   "end_sec": 14.0,
    "camera_zoom": [
     1.12,
     1.0
@@ -572,11 +572,25 @@
   },
   {
    "beat": 5,
-   "start_sec": 13.3,
-   "end_sec": 16.8,
+   "start_sec": 14.0,
+   "end_sec": 18.8,
    "camera_zoom": [
     1.0,
     1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "IS IT REAL?",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 6,
+   "start_sec": 18.8,
+   "end_sec": 22.9,
+   "camera_zoom": [
+    1.12,
+    1.0
    ],
    "overlay_type": "numbered_point",
    "on_screen_text": "3: CLICK TO CHECK",
@@ -585,12 +599,12 @@
    "sfx_file": "sfx/pop.wav"
   },
   {
-   "beat": 6,
-   "start_sec": 16.8,
-   "end_sec": 19.3,
+   "beat": 7,
+   "start_sec": 22.9,
+   "end_sec": 25.4,
    "camera_zoom": [
-    1.12,
-    1.0
+    1.0,
+    1.12
    ],
    "overlay_type": "side_by_side",
    "on_screen_text": "SEARCH vs ASK",
@@ -599,12 +613,12 @@
    "sfx_file": "sfx/whoosh.wav"
   },
   {
-   "beat": 7,
-   "start_sec": 19.3,
-   "end_sec": 21.9,
+   "beat": 8,
+   "start_sec": 25.4,
+   "end_sec": 28.6,
    "camera_zoom": [
-    1.0,
-    1.12
+    1.12,
+    1.0
    ],
    "overlay_type": "text_overlay",
    "on_screen_text": "ONLY SHAREABLE DOCS",
@@ -613,12 +627,12 @@
    "sfx_file": "sfx/whoosh.wav"
   },
   {
-   "beat": 8,
-   "start_sec": 21.9,
-   "end_sec": 25.0,
+   "beat": 9,
+   "start_sec": 28.6,
+   "end_sec": 32.7,
    "camera_zoom": [
-    1.12,
-    1.0
+    1.0,
+    1.12
    ],
    "overlay_type": "nexo_wide",
    "on_screen_text": "FULL TUTORIAL ON CHANNEL",
@@ -627,12 +641,12 @@
    "sfx_file": "sfx/ding.wav"
   },
   {
-   "beat": 9,
-   "start_sec": 25.0,
-   "end_sec": 27.9,
+   "beat": 10,
+   "start_sec": 32.7,
+   "end_sec": 35.6,
    "camera_zoom": [
-    1.0,
-    1.12
+    1.12,
+    1.0
    ],
    "overlay_type": "comment_keyword_card",
    "on_screen_text": "COMMENT \"NOTEBOOK\"",

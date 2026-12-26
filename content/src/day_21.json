@@ -12,16 +12,16 @@
   },
   "beats": [
    {
-    "say": "Three AI assistants. Each is built around different work.",
+    "say": "Same prompt, three AI assistants, three different answers. Which suits you?",
     "visual": "closeup",
-    "text": "3 AIs, DIFFERENT STRENGTHS",
+    "text": "SAME PROMPT, 3 ANSWERS",
     "sfx": "bass",
     "shot": "overview"
    },
    {
-    "say": "ChatGPT, Gemini and Claude all write, summarise and analyse.",
+    "say": "All three write, summarise and analyse. So what actually splits them?",
     "visual": "wide",
-    "text": "SAME BASICS",
+    "text": "WHAT SPLITS THEM?",
     "sfx": "whoosh",
     "shot": "input"
    },
@@ -51,7 +51,14 @@
     "shot": "split"
    },
    {
-    "say": "Don't trust rankings. Run the same prompt in all three.",
+    "say": "But why shouldn't you trust anyone's ranking, even mine?",
+    "visual": "closeup",
+    "text": "WHY NOT RANKINGS?",
+    "sfx": "whoosh",
+    "shot": "follow"
+   },
+   {
+    "say": "Because your work isn't their test. Run your own five tasks in all three.",
     "visual": "compare",
     "text": "RANKINGS vs YOUR TEST",
     "sfx": "whoosh",
@@ -64,18 +71,18 @@
     "shot": "panel"
    },
    {
-    "say": "The free test sheet gives you five ready prompts.",
+    "say": "The free test sheet gives you five ready prompts to score them.",
     "visual": "wide",
     "text": "5 READY TEST PROMPTS",
     "sfx": "whoosh",
     "shot": "output"
    },
    {
-    "say": "The full comparison, task by task, is on our channel.",
+    "say": "Three answers, one winner for you. The full comparison is on our channel.",
     "visual": "closeup",
     "text": "FULL COMPARISON ON CHANNEL",
     "sfx": "ding",
-    "shot": "follow"
+    "shot": "nexo"
    }
   ],
   "comment_keyword": "OFFICE",

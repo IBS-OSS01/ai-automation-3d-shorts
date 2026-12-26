@@ -44,11 +44,16 @@ SHORT_RULES = """Short rules (these replace the line-length rules above):
 - HOOK (beat 1): max 12 words, ideally 6 to 8 (said in about 2 seconds). Start with a pattern interrupt, a bold true claim, a specific mistake or a direct
   outcome, e.g. "Stop using this weak ChatGPT prompt. It ruins your output." Never open with a generic question
   ("Did you know", "Think you need", "Have you ever"), "Hi", "Hey guys", "In this video", "Today" or the channel name.
-- OPEN-LOOP CHAIN (Sandeep 2026-12-26): hook -> open question -> answer -> next question, so viewers always have
-  an unanswered question. Run 3 tight loops: beats 1-2 = bold fact, number, mistake or outcome, then a sharp
-  "why" or "how" question (e.g. "This machine checks 167 tablets a second. But how does it see the bottom?");
-  the middle beats answer it and at once open question 2; the last beats answer question 2 and land the payoff.
-  At least 2 beats end with a question mark. No clean stopping point before the payoff.
+- OPEN-LOOP CHAIN (Sandeep 2026-12-26): hook -> question -> answer -> next question, never a clean stopping point.
+  0-4 s HOOK + Q1: a bold concrete claim, number or outcome, then at once a sharp why/how question
+  (e.g. "This machine checks 167 tablets a second. But how does it see the bottom?").
+  4-13 s: answer Q1 in 1 to 2 crisp lines, then open a harder question 2.
+  13-24 s: answer Q2 with a visual (demo, compare or diagram-style point), then tease the payoff.
+  24-34 s PAYOFF: ONE specific copy-paste rule, prompt or workflow step. Your last beat ties back to the hook.
+  At least 2 beats end with a question mark.
+- TOPIC BUCKETS: every Short fits one of: Inside the Machine (physical automation: warehouses, robots, vision
+  inspection, factories), Boring Business Automations (invoices, inbox and WhatsApp replies, Make.com or n8n bots),
+  or Before vs After AI Tests (side-by-side prompt tests, real email or document checks, tool comparisons).
 - ONE ASSET: the video delivers exactly one concrete thing people can use right now: an exact copy-paste prompt,
   a specific tool workflow (numbered steps), or a real before vs after. Never vague advice. Whatever the format,
   build it around that asset. Put the full asset in "asset.text" (max 600 characters; a prompt uses (round brackets)

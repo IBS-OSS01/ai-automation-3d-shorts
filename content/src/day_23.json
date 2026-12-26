@@ -12,21 +12,21 @@
   },
   "beats": [
    {
-    "say": "This customer email got a draft reply before I opened it.",
+    "say": "This customer email had a draft reply before I opened it. How?",
     "visual": "closeup",
     "text": "DRAFTED BEFORE I LOOKED",
     "sfx": "bass",
     "shot": "overview"
    },
    {
-    "say": "Make reads new emails, AI drafts, you just check and send.",
+    "say": "Make reads new emails, and AI drafts. But can you trust what it writes?",
     "visual": "wide",
-    "text": "MAKE + AI + YOU",
+    "text": "CAN YOU TRUST IT?",
     "sfx": "whoosh",
     "shot": "input"
    },
    {
-    "say": "Each email gets a category and an urgency.",
+    "say": "First, each email gets sorted, with a category and an urgency.",
     "visual": "point",
     "text": "1: SORTED + RATED",
     "sfx": "pop",
@@ -35,7 +35,7 @@
     "shot": "ai"
    },
    {
-    "say": "Then a short draft reply, from your own FAQ only.",
+    "say": "Then a short draft reply, using only your own FAQ.",
     "visual": "demo",
     "text": "2: DRAFT FROM YOUR FAQ",
     "sfx": "click",
@@ -56,6 +56,20 @@
     "shot": "split"
    },
    {
+    "say": "But what about the angry customer? Should AI answer that?",
+    "visual": "closeup",
+    "text": "ANGRY CUSTOMER?",
+    "sfx": "whoosh",
+    "shot": "follow"
+   },
+   {
+    "say": "No. Complaints get flagged, so you handle those personally.",
+    "visual": "overlay",
+    "text": "COMPLAINTS: YOU",
+    "sfx": "whoosh",
+    "shot": "panel"
+   },
+   {
     "say": "You go from writing every reply to checking them.",
     "visual": "compare",
     "text": "WRITE vs CHECK",
@@ -69,14 +83,7 @@
     "shot": "panel"
    },
    {
-    "say": "Complaints get flagged, so you handle those personally.",
-    "visual": "overlay",
-    "text": "COMPLAINTS: YOU",
-    "sfx": "whoosh",
-    "shot": "panel"
-   },
-   {
-    "say": "Full build, with the AI prompt, on our channel.",
+    "say": "Drafted before you open it, checked by you. Full build on our channel.",
     "visual": "wide",
     "text": "FULL BUILD ON CHANNEL",
     "sfx": "ding",

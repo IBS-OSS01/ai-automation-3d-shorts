@@ -328,7 +328,7 @@ PICK: Notion AI if your team already works in Notion pages and databases. Gemini
 Which one does your team use, and what's the most annoying thing about your notes?
 ```
 
-## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 26 s, 75 words)
+## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 38 s, 109 words)
 
 **Title:** Notion AI or Gemini for team notes?  
 **Comment keyword:** NOTES  
@@ -338,14 +338,16 @@ Which one does your team use, and what's the most annoying thing about your note
 
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
 |---|---|---|---|---|
-| 0-4s | Same messy notes, two AI tools. Watch what each one does. | nexo_closeup, zoom 1.0x to 1.12x | SAME NOTES, TWO TOOLS | bass |
-| 4-8s | Both now have AI built in. Which one should you use? | nexo_wide, zoom 1.12x to 1.0x | BOTH HAVE AI NOW | whoosh |
+| 0-4s | Same messy notes, two AI tools, two very different results. Which wins? | nexo_closeup, zoom 1.0x to 1.12x | SAME NOTES, TWO TOOLS | bass |
+| 4-8s | Both now have AI built in. So what actually decides it? | nexo_wide, zoom 1.12x to 1.0x | WHAT DECIDES IT? | whoosh |
 | 8-12s | Notion AI shines when notes live in linked pages and databases. | numbered_point, zoom 1.0x to 1.12x | NOTION: LINKED PAGES | pop |
-| 12-15s | Gemini fits teams already living in Docs, Drive and Meet. | nexo_closeup, zoom 1.12x to 1.0x | GEMINI: GOOGLE TEAMS | pop |
+| 12-15s | Gemini fits teams already living in Docs, Drive and Meet. | text_overlay, zoom 1.12x to 1.0x | GEMINI: GOOGLE TEAMS | whoosh |
 | 15-18s | Same prompt in both: decisions, actions, open questions. | screen_mockup: types "Summarise into Decisions, Actions (owner + due) and Open questions.", reply "Decisions: launch 3 Feb. Actions: Priya, pricing page, Fri. Open: budget?", zoom 1.0x to 1.12x | SAME PROMPT, BOTH | click |
-| 18-21s | Pick the tool your team opens every day. | side_by_side: DON'T "Switch everyone to a new app" vs DO "Add AI where you already work", zoom 1.12x to 1.0x | THE REAL RULE | whoosh |
-| 21-24s | Full side-by-side comparison is on our channel now. | nexo_wide, zoom 1.0x to 1.12x | FULL COMPARISON ON CHANNEL | ding |
-| 24-26s | Prompt's in the description. Comment NOTES for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "NOTES" | ding |
+| 18-23s | Both pull out decisions and actions. The difference is where the notes live. | nexo_wide, zoom 1.12x to 1.0x | WHERE NOTES LIVE | whoosh |
+| 23-27s | But here's what most comparisons miss. What does your team open daily? | nexo_closeup, zoom 1.0x to 1.12x | WHAT DO THEY OPEN? | whoosh |
+| 27-30s | That's the rule. Add AI where your team already works. | side_by_side: DON'T "Switch everyone to a new app" vs DO "Add AI where you already work", zoom 1.12x to 1.0x | THE REAL RULE | whoosh |
+| 30-35s | Two tools, one winner: the one your team opens. Full comparison on our channel. | nexo_wide, zoom 1.0x to 1.12x | FULL COMPARISON ON CHANNEL | ding |
+| 35-38s | Prompt's in the description. Comment NOTES for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "NOTES" | ding |
 
 **Copy-paste asset (Team notes template + AI prompts):**
 
@@ -389,7 +391,7 @@ Where do your team's notes live right now?
 **Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
-Same messy notes, two AI tools. Watch what each one does.
+Same messy notes, two AI tools, two very different results. Which wins?
 
 Comment NOTES and I'll DM you the team notes template + ai prompts. Or copy it right here:
 

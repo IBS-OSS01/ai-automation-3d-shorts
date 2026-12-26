@@ -326,7 +326,7 @@ SETUP: notebooklm.google.com > New notebook > add sources (PDFs, Google Docs, we
 What's the most painful document you have to read at work?
 ```
 
-## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 28 s, 79 words)
+## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 36 s, 102 words)
 
 **Title:** Ask your own documents questions  
 **Comment keyword:** NOTEBOOK  
@@ -337,14 +337,15 @@ What's the most painful document you have to read at work?
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
 |---|---|---|---|---|
 | 0-4s | I asked forty pages one question. It answered with the page number. | nexo_closeup, zoom 1.0x to 1.12x | ANSWER + PAGE NUMBER | bass |
-| 4-7s | Google's NotebookLM answers only from files you add. | nexo_wide, zoom 1.12x to 1.0x | ONLY FROM YOUR FILES | whoosh |
-| 7-10s | Add your PDFs, docs or website links as sources. | numbered_point, zoom 1.0x to 1.12x | 1: ADD YOUR SOURCES | pop |
-| 10-13s | Ask a real question, like you'd ask a colleague. | screen_mockup: types "What does our supplier contract say about late deliveries?", reply "Late deliveries over 5 days allow a 10% credit (1). You must report it within 48 hours (2).", zoom 1.12x to 1.0x | 2: ASK ANYTHING | click |
-| 13-17s | Every answer has numbers. Click them to see the source. | numbered_point, zoom 1.0x to 1.12x | 3: CLICK TO CHECK | pop |
-| 17-19s | Searching forty pages, or asking one question? | side_by_side: SEARCH "Ctrl+F through 40 pages" vs ASK "One question, sourced answer", zoom 1.12x to 1.0x | SEARCH vs ASK | whoosh |
-| 19-22s | Only add documents you're allowed to share. | text_overlay, zoom 1.0x to 1.12x | ONLY SHAREABLE DOCS | whoosh |
-| 22-25s | The full NotebookLM tutorial is on our channel now. | nexo_wide, zoom 1.12x to 1.0x | FULL TUTORIAL ON CHANNEL | ding |
-| 25-28s | Prompt's in the description. Comment NOTEBOOK for more. | comment_keyword_card, zoom 1.0x to 1.12x | COMMENT "NOTEBOOK" | ding |
+| 4-8s | How? Google's NotebookLM answers only from the files you add. | nexo_wide, zoom 1.12x to 1.0x | ONLY FROM YOUR FILES | whoosh |
+| 8-11s | Add your PDFs, docs or website links as sources. | numbered_point, zoom 1.0x to 1.12x | 1: ADD YOUR SOURCES | pop |
+| 11-14s | Ask a real question, like you'd ask a colleague. | screen_mockup: types "What does our supplier contract say about late deliveries?", reply "Late deliveries over 5 days allow a 10% credit (1). You must report it within 48 hours (2).", zoom 1.12x to 1.0x | 2: ASK ANYTHING | click |
+| 14-19s | But AI can make things up. How do you know this answer is real? | nexo_closeup, zoom 1.0x to 1.12x | IS IT REAL? | whoosh |
+| 19-23s | Every answer has little numbers. Click one to see the exact source. | numbered_point, zoom 1.12x to 1.0x | 3: CLICK TO CHECK | pop |
+| 23-25s | Searching forty pages, or asking one question? | side_by_side: SEARCH "Ctrl+F through 40 pages" vs ASK "One question, sourced answer", zoom 1.0x to 1.12x | SEARCH vs ASK | whoosh |
+| 25-29s | One rule: only add documents you're allowed to share. | text_overlay, zoom 1.12x to 1.0x | ONLY SHAREABLE DOCS | whoosh |
+| 29-33s | Forty pages, one question, the exact page. Full tutorial on our channel. | nexo_wide, zoom 1.0x to 1.12x | FULL TUTORIAL ON CHANNEL | ding |
+| 33-36s | Prompt's in the description. Comment NOTEBOOK for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "NOTEBOOK" | ding |
 
 **Copy-paste asset (NotebookLM question pack):**
 

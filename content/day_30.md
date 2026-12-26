@@ -328,7 +328,7 @@ Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may
 What's one idea from your business you could turn into a week of posts?
 ```
 
-## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 27 s, 77 words)
+## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 37 s, 107 words)
 
 **Title:** One idea, a week of posts  
 **Comment keyword:** POSTS  
@@ -338,14 +338,16 @@ What's one idea from your business you could turn into a week of posts?
 
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
 |---|---|---|---|---|
-| 0-3s | One true story from Monday. Six posts by Saturday. | nexo_closeup, zoom 1.0x to 1.12x | 1 STORY, 6 POSTS | bass |
-| 3-7s | Most people write every single post from scratch. That's the slow way. | nexo_wide, zoom 1.12x to 1.0x | STOP STARTING FROM ZERO | whoosh |
-| 7-11s | Write one idea, with a real example from your own work. | numbered_point, zoom 1.0x to 1.12x | 1: ONE REAL IDEA | pop |
-| 11-14s | Then one prompt turns it into six formats. | screen_mockup: types "One idea, six formats: post, tips, carousel, poll, email, recap.", reply "Post (150 words), 3 tips, 6 slides, 1 poll, email, Saturday recap: ready to review.", zoom 1.12x to 1.0x | 2: ONE PROMPT | click |
-| 14-18s | You review every post, add one real detail, then schedule the week. | numbered_point, zoom 1.0x to 1.12x | 3: YOU APPROVE | pop |
-| 18-21s | Seven blank pages, or one idea reused well? | side_by_side: SLOW "7 posts from scratch" vs SYSTEM "1 idea, 6 formats", zoom 1.12x to 1.0x | THE DIFFERENCE | whoosh |
-| 21-24s | The full content system is on our channel now. | nexo_wide, zoom 1.0x to 1.12x | FULL SYSTEM ON CHANNEL | ding |
-| 24-27s | Prompt's in the description. Comment POSTS for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "POSTS" | ding |
+| 0-4s | One true story from Monday. Six posts by Saturday. How? | nexo_closeup, zoom 1.0x to 1.12x | 1 STORY, 6 POSTS | bass |
+| 4-8s | Most people write every post from scratch. That's the slow way. What's faster? | nexo_wide, zoom 1.12x to 1.0x | STOP STARTING FROM ZERO | whoosh |
+| 8-12s | Write one idea, with a real example from your own work. | numbered_point, zoom 1.0x to 1.12x | 1: ONE REAL IDEA | pop |
+| 12-15s | Then one prompt turns it into six formats. | screen_mockup: types "One idea, six formats: post, tips, carousel, poll, email, recap.", reply "Post (150 words), 3 tips, 6 slides, 1 poll, email, Saturday recap: ready to review.", zoom 1.12x to 1.0x | 2: ONE PROMPT | click |
+| 15-19s | Post, tips, carousel, poll, email and a recap, all from that one story. | text_overlay, zoom 1.0x to 1.12x | 6 FORMATS, 1 STORY | whoosh |
+| 19-22s | But won't six posts from one idea sound repetitive? | nexo_closeup, zoom 1.12x to 1.0x | WON'T IT REPEAT? | whoosh |
+| 22-27s | Not if you review each one, add one real detail, then schedule the week. | numbered_point, zoom 1.0x to 1.12x | 3: YOU APPROVE | pop |
+| 27-30s | Seven blank pages, or one idea reused well? | side_by_side: SLOW "7 posts from scratch" vs SYSTEM "1 idea, 6 formats", zoom 1.12x to 1.0x | THE DIFFERENCE | whoosh |
+| 30-34s | One story on Monday, six posts by Saturday. Full system on our channel. | nexo_wide, zoom 1.0x to 1.12x | FULL SYSTEM ON CHANNEL | ding |
+| 34-37s | Prompt's in the description. Comment POSTS for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "POSTS" | ding |
 
 **Copy-paste asset (One idea to a week of posts):**
 
@@ -387,7 +389,7 @@ How many hours a week do you spend writing posts?
 **Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
-One true story from Monday. Six posts by Saturday.
+One true story from Monday. Six posts by Saturday. How?
 
 Comment POSTS and I'll DM you the one idea to a week of posts. Or copy it right here:
 

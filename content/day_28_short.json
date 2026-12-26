@@ -8,16 +8,16 @@
   },
   "beats": [
     {
-      "say": "Same messy notes, two AI tools. Watch what each one does.",
+      "say": "Same messy notes, two AI tools, two very different results. Which wins?",
       "visual": "closeup",
       "text": "SAME NOTES, TWO TOOLS",
       "sfx": "bass",
       "shot": "overview"
     },
     {
-      "say": "Both now have AI built in. Which one should you use?",
+      "say": "Both now have AI built in. So what actually decides it?",
       "visual": "wide",
-      "text": "BOTH HAVE AI NOW",
+      "text": "WHAT DECIDES IT?",
       "sfx": "whoosh",
       "shot": "input"
     },
@@ -32,11 +32,9 @@
     },
     {
       "say": "Gemini fits teams already living in Docs, Drive and Meet.",
-      "visual": "point",
+      "visual": "overlay",
       "text": "GEMINI: GOOGLE TEAMS",
-      "sfx": "pop",
-      "tag": "2",
-      "headline": "Gemini in Docs",
+      "sfx": "whoosh",
       "shot": "split"
     },
     {
@@ -52,7 +50,21 @@
       "shot": "panel"
     },
     {
-      "say": "Pick the tool your team opens every day.",
+      "say": "Both pull out decisions and actions. The difference is where the notes live.",
+      "visual": "wide",
+      "text": "WHERE NOTES LIVE",
+      "sfx": "whoosh",
+      "shot": "output"
+    },
+    {
+      "say": "But here's what most comparisons miss. What does your team open daily?",
+      "visual": "closeup",
+      "text": "WHAT DO THEY OPEN?",
+      "sfx": "whoosh",
+      "shot": "follow"
+    },
+    {
+      "say": "That's the rule. Add AI where your team already works.",
       "visual": "compare",
       "text": "THE REAL RULE",
       "sfx": "whoosh",
@@ -65,7 +77,7 @@
       "shot": "panel"
     },
     {
-      "say": "Full side-by-side comparison is on our channel now.",
+      "say": "Two tools, one winner: the one your team opens. Full comparison on our channel.",
       "visual": "wide",
       "text": "FULL COMPARISON ON CHANNEL",
       "sfx": "ding",

@@ -12,16 +12,16 @@
   },
   "beats": [
    {
-    "say": "Invoice three days late. The polite reminder already went out.",
+    "say": "Invoice three days late. The polite reminder already went out. Who sent it?",
     "visual": "closeup",
     "text": "REMINDER: ALREADY SENT",
     "sfx": "bass",
     "shot": "overview"
    },
    {
-    "say": "One Google Sheet, one Make scenario, three polite emails.",
+    "say": "Not you. One Google Sheet and one Make scenario. So how does it know?",
     "visual": "wide",
-    "text": "SHEET + MAKE + EMAIL",
+    "text": "SHEET + MAKE",
     "sfx": "whoosh",
     "shot": "input"
    },
@@ -35,14 +35,21 @@
     "shot": "ai"
    },
    {
-    "say": "Three days late? A friendly reminder goes out.",
+    "say": "Three days late? A friendly reminder goes out on its own.",
     "visual": "overlay",
     "text": "DAY 3: FRIENDLY",
     "sfx": "whoosh",
     "shot": "panel"
    },
    {
-    "say": "Ten days? Firmer. Twenty-one? It asks for a date.",
+    "say": "But what if they still don't pay? Does it just keep nagging?",
+    "visual": "closeup",
+    "text": "STILL UNPAID?",
+    "sfx": "whoosh",
+    "shot": "follow"
+   },
+   {
+    "say": "No. Day ten gets firmer. Day twenty-one asks for a payment date.",
     "visual": "point",
     "text": "2: DAY 10 + DAY 21",
     "sfx": "pop",
@@ -51,7 +58,7 @@
     "shot": "split"
    },
    {
-    "say": "Then it marks the sheet, so nobody gets it twice.",
+    "say": "Then it marks the sheet, so nobody gets chased twice.",
     "visual": "demo",
     "text": "3: MARKS THE SHEET",
     "sfx": "click",
@@ -63,7 +70,7 @@
     "shot": "panel"
    },
    {
-    "say": "You stop being the bad guy. The system does it.",
+    "say": "You stop being the bad guy. The system does it, politely.",
     "visual": "compare",
     "text": "YOU vs SYSTEM",
     "sfx": "whoosh",
@@ -76,7 +83,7 @@
     "shot": "panel"
    },
    {
-    "say": "Full build, with all three templates, on our channel.",
+    "say": "Next late invoice? Already chased. Full build on our channel.",
     "visual": "wide",
     "text": "FULL BUILD ON CHANNEL",
     "sfx": "ding",

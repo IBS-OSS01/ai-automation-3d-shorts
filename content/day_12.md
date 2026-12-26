@@ -311,7 +311,7 @@ AI PROMPT: Summarise this new lead in 3 lines: who they are, what they need, bud
 What's the next thing you'd automate after leads? Best idea gets its own video.
 ```
 
-## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 31 s, 88 words)
+## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 39 s, 113 words)
 
 **Title:** Every new lead, summarised and emailed to you  
 **Comment keyword:** FLOW  
@@ -321,15 +321,16 @@ What's the next thing you'd automate after leads? Best idea gets its own video.
 
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
 |---|---|---|---|---|
-| 0-4s | New lead arrives. Ten seconds later, you know if it's worth calling. | nexo_closeup, zoom 1.0x to 1.12x | WORTH A CALL? | bass |
-| 4-7s | No code. Three steps in n8n. Here's the shape. | nexo_wide, zoom 1.12x to 1.0x | 3 STEPS IN n8n | whoosh |
-| 7-10s | Step one: a form trigger catches the new lead. | numbered_point, zoom 1.0x to 1.12x | 1: FORM CATCHES LEAD | pop |
-| 10-14s | Step two: an AI step summarises it in three lines. | screen_mockup: types "Summarise this lead in 3 lines, rate urgency, draft a 2-sentence reply. Use only the form data.", reply "Maria, bakery owner. Wants 200 cupcakes, $400, by Friday. Urgency: High (3 days).", zoom 1.12x to 1.0x | 2: AI SUMMARY | click |
-| 14-17s | Step three: Gmail sends it straight to your inbox. | numbered_point, zoom 1.0x to 1.12x | 3: EMAIL TO YOU | pop |
-| 17-21s | You stop digging through forms. The summary comes to you. | side_by_side: BEFORE "Check form, read, rate, reply" vs AFTER "Read 3 lines, send the draft", zoom 1.12x to 1.0x | BEFORE vs AFTER | whoosh |
-| 21-24s | Test with a fake lead first, then switch it on. | text_overlay, zoom 1.0x to 1.12x | TEST, THEN SWITCH ON | whoosh |
-| 24-28s | The full build, click by click, is on our channel. | nexo_wide, zoom 1.12x to 1.0x | FULL BUILD ON CHANNEL | ding |
-| 28-31s | Steps are in the description. Comment FLOW for more. | comment_keyword_card, zoom 1.0x to 1.12x | COMMENT "FLOW" | ding |
+| 0-4s | New lead in. Ten seconds later, you know if it's worth calling. How? | nexo_closeup, zoom 1.0x to 1.12x | WORTH A CALL? | bass |
+| 4-9s | Three free steps in n8n, and you don't write a line of code. | nexo_wide, zoom 1.12x to 1.0x | 3 STEPS, NO CODE | whoosh |
+| 9-12s | Step one: a form trigger catches each new lead instantly. | numbered_point, zoom 1.0x to 1.12x | 1: FORM CATCHES LEAD | pop |
+| 12-17s | But how does an automation tell a hot lead from a time-waster? | nexo_closeup, zoom 1.12x to 1.0x | HOT OR NOT? | whoosh |
+| 17-21s | Step two: an AI step rates urgency, using only what the form says. | screen_mockup: types "Summarise this lead in 3 lines, rate urgency, draft a 2-sentence reply. Use only the form data.", reply "Maria, bakery owner. Wants 200 cupcakes, $400, by Friday. Urgency: High (3 days).", zoom 1.0x to 1.12x | 2: AI SUMMARY | click |
+| 21-25s | Step three: Gmail sends you three lines and a draft reply. | numbered_point, zoom 1.12x to 1.0x | 3: EMAIL TO YOU | pop |
+| 25-28s | You stop digging through forms. The summary comes to you. | side_by_side: BEFORE "Check form, read, rate, reply" vs AFTER "Read 3 lines, send the draft", zoom 1.0x to 1.12x | BEFORE vs AFTER | whoosh |
+| 28-32s | Test it with a fake lead first, then switch it on. | text_overlay, zoom 1.12x to 1.0x | TEST, THEN SWITCH ON | whoosh |
+| 32-36s | Every lead, rated in ten seconds. Full build on our channel. | nexo_wide, zoom 1.0x to 1.12x | FULL BUILD ON CHANNEL | ding |
+| 36-39s | Steps are in the description. Comment FLOW for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "FLOW" | ding |
 
 **Copy-paste asset (n8n first workflow checklist):**
 
@@ -382,7 +383,7 @@ What would you automate after leads?
 **Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
-New lead arrives. Ten seconds later, you know if it's worth calling.
+New lead in. Ten seconds later, you know if it's worth calling. How?
 
 Comment FLOW and I'll DM you the n8n first workflow checklist. Or copy it right here:
 

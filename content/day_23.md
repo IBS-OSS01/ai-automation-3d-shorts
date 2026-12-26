@@ -327,7 +327,7 @@ Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may
 What's the question customers ask you most often by email?
 ```
 
-## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 30 s, 85 words)
+## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 37 s, 107 words)
 
 **Title:** Every customer email drafted before you open it  
 **Comment keyword:** REPLY  
@@ -337,15 +337,16 @@ What's the question customers ask you most often by email?
 
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
 |---|---|---|---|---|
-| 0-4s | This customer email got a draft reply before I opened it. | nexo_closeup, zoom 1.0x to 1.12x | DRAFTED BEFORE I LOOKED | bass |
-| 4-8s | Make reads new emails, AI drafts, you just check and send. | nexo_wide, zoom 1.12x to 1.0x | MAKE + AI + YOU | whoosh |
-| 8-10s | Each email gets a category and an urgency. | numbered_point, zoom 1.0x to 1.12x | 1: SORTED + RATED | pop |
-| 10-14s | Then a short draft reply, from your own FAQ only. | screen_mockup: types "Customer: Do you deliver to Northgate on Saturdays?", reply "Draft: Hi! We deliver to Northgate on Tuesdays and Fridays. Want me to book Friday?", zoom 1.12x to 1.0x | 2: DRAFT FROM YOUR FAQ | click |
-| 14-18s | It saves a draft. It never sends on its own. | numbered_point, zoom 1.0x to 1.12x | 3: DRAFTS, NEVER SENT | pop |
-| 18-21s | You go from writing every reply to checking them. | side_by_side: WRITE "Open, think, type, send x 20" vs CHECK "Read draft, tweak, send x 20", zoom 1.12x to 1.0x | WRITE vs CHECK | whoosh |
-| 21-24s | Complaints get flagged, so you handle those personally. | text_overlay, zoom 1.0x to 1.12x | COMPLAINTS: YOU | whoosh |
-| 24-27s | Full build, with the AI prompt, on our channel. | nexo_wide, zoom 1.12x to 1.0x | FULL BUILD ON CHANNEL | ding |
-| 27-30s | Steps are in the description. Comment REPLY for more. | comment_keyword_card, zoom 1.0x to 1.12x | COMMENT "REPLY" | ding |
+| 0-4s | This customer email had a draft reply before I opened it. How? | nexo_closeup, zoom 1.0x to 1.12x | DRAFTED BEFORE I LOOKED | bass |
+| 4-9s | Make reads new emails, and AI drafts. But can you trust what it writes? | nexo_wide, zoom 1.12x to 1.0x | CAN YOU TRUST IT? | whoosh |
+| 9-13s | First, each email gets sorted, with a category and an urgency. | numbered_point, zoom 1.0x to 1.12x | 1: SORTED + RATED | pop |
+| 13-16s | Then a short draft reply, using only your own FAQ. | screen_mockup: types "Customer: Do you deliver to Northgate on Saturdays?", reply "Draft: Hi! We deliver to Northgate on Tuesdays and Fridays. Want me to book Friday?", zoom 1.12x to 1.0x | 2: DRAFT FROM YOUR FAQ | click |
+| 16-20s | It saves a draft. It never sends on its own. | numbered_point, zoom 1.0x to 1.12x | 3: DRAFTS, NEVER SENT | pop |
+| 20-23s | But what about the angry customer? Should AI answer that? | nexo_closeup, zoom 1.12x to 1.0x | ANGRY CUSTOMER? | whoosh |
+| 23-26s | No. Complaints get flagged, so you handle those personally. | text_overlay, zoom 1.0x to 1.12x | COMPLAINTS: YOU | whoosh |
+| 26-30s | You go from writing every reply to checking them. | side_by_side: WRITE "Open, think, type, send x 20" vs CHECK "Read draft, tweak, send x 20", zoom 1.12x to 1.0x | WRITE vs CHECK | whoosh |
+| 30-34s | Drafted before you open it, checked by you. Full build on our channel. | nexo_wide, zoom 1.0x to 1.12x | FULL BUILD ON CHANNEL | ding |
+| 34-37s | Steps are in the description. Comment REPLY for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "REPLY" | ding |
 
 **Copy-paste asset (Customer reply drafts setup):**
 
@@ -405,7 +406,7 @@ How many customer emails do you get a day?
 **Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
-This customer email got a draft reply before I opened it.
+This customer email had a draft reply before I opened it. How?
 
 Comment REPLY and I'll DM you the customer reply drafts setup. Or copy it right here:
 

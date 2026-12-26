@@ -12,21 +12,21 @@
   },
   "beats": [
    {
-    "say": "New lead arrives. Ten seconds later, you know if it's worth calling.",
+    "say": "New lead in. Ten seconds later, you know if it's worth calling. How?",
     "visual": "closeup",
     "text": "WORTH A CALL?",
     "sfx": "bass",
     "shot": "overview"
    },
    {
-    "say": "No code. Three steps in n8n. Here's the shape.",
+    "say": "Three free steps in n8n, and you don't write a line of code.",
     "visual": "wide",
-    "text": "3 STEPS IN n8n",
+    "text": "3 STEPS, NO CODE",
     "sfx": "whoosh",
     "shot": "input"
    },
    {
-    "say": "Step one: a form trigger catches the new lead.",
+    "say": "Step one: a form trigger catches each new lead instantly.",
     "visual": "point",
     "text": "1: FORM CATCHES LEAD",
     "sfx": "pop",
@@ -35,7 +35,14 @@
     "shot": "ai"
    },
    {
-    "say": "Step two: an AI step summarises it in three lines.",
+    "say": "But how does an automation tell a hot lead from a time-waster?",
+    "visual": "closeup",
+    "text": "HOT OR NOT?",
+    "sfx": "whoosh",
+    "shot": "follow"
+   },
+   {
+    "say": "Step two: an AI step rates urgency, using only what the form says.",
     "visual": "demo",
     "text": "2: AI SUMMARY",
     "sfx": "click",
@@ -47,7 +54,7 @@
     "shot": "panel"
    },
    {
-    "say": "Step three: Gmail sends it straight to your inbox.",
+    "say": "Step three: Gmail sends you three lines and a draft reply.",
     "visual": "point",
     "text": "3: EMAIL TO YOU",
     "sfx": "pop",
@@ -69,14 +76,14 @@
     "shot": "panel"
    },
    {
-    "say": "Test with a fake lead first, then switch it on.",
+    "say": "Test it with a fake lead first, then switch it on.",
     "visual": "overlay",
     "text": "TEST, THEN SWITCH ON",
     "sfx": "whoosh",
     "shot": "panel"
    },
    {
-    "say": "The full build, click by click, is on our channel.",
+    "say": "Every lead, rated in ten seconds. Full build on our channel.",
     "visual": "wide",
     "text": "FULL BUILD ON CHANNEL",
     "sfx": "ding",

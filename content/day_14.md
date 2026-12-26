@@ -316,7 +316,7 @@ Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may
 Which tool are you using now, and what made you choose it?
 ```
 
-## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 29 s, 81 words)
+## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 37 s, 107 words)
 
 **Title:** Zapier vs Make vs n8n: one question decides  
 **Comment keyword:** PICK  
@@ -326,15 +326,16 @@ Which tool are you using now, and what made you choose it?
 
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
 |---|---|---|---|---|
-| 0-2s | Three automation tools. One question decides it. | nexo_closeup, zoom 1.0x to 1.12x | ONE QUESTION DECIDES | bass |
-| 2-7s | Zapier, Make and n8n all connect your apps. Here's how to choose. | nexo_wide, zoom 1.12x to 1.0x | ZAPIER vs MAKE vs n8n | whoosh |
-| 7-10s | Want it simple, with tons of ready-made apps? Zapier. | numbered_point, zoom 1.0x to 1.12x | 1: SIMPLE: ZAPIER | pop |
-| 10-12s | Want visual branches and fine control? Make. | text_overlay, zoom 1.12x to 1.0x | 2: VISUAL: MAKE | whoosh |
-| 12-16s | Want to self-host, or write a little code? n8n. | numbered_point, zoom 1.0x to 1.12x | 3: SELF-HOST: n8n | pop |
-| 16-19s | And price them at your real volume, not the headline. | side_by_side: HEADLINE "Starts at a low monthly price" vs REAL "Runs x steps per month, on each pricing page", zoom 1.12x to 1.0x | HEADLINE vs REAL | whoosh |
-| 19-22s | Build the same small test on your top two. | nexo_wide, zoom 1.0x to 1.12x | TEST YOUR TOP TWO | whoosh |
-| 22-25s | Full side-by-side, with a decision sheet, on our channel. | nexo_closeup, zoom 1.12x to 1.0x | FULL COMPARISON ON CHANNEL | ding |
-| 25-28s | Steps are in the description. Comment PICK for more. | comment_keyword_card, zoom 1.0x to 1.12x | COMMENT "PICK" | ding |
+| 0-4s | Zapier, Make, n8n. Pick wrong and you rebuild everything later. So which? | nexo_closeup, zoom 1.0x to 1.12x | PICK WRONG = REBUILD | bass |
+| 4-9s | All three connect your apps. One question splits them: how do you work? | nexo_wide, zoom 1.12x to 1.0x | ONE QUESTION SPLITS THEM | whoosh |
+| 9-12s | Want it simple, with tons of ready-made apps? Zapier. | numbered_point, zoom 1.0x to 1.12x | 1: SIMPLE: ZAPIER | pop |
+| 12-14s | Want visual branches and fine control? Make. | text_overlay, zoom 1.12x to 1.0x | 2: VISUAL: MAKE | whoosh |
+| 14-18s | Want to self-host, or write a little code? n8n. | numbered_point, zoom 1.0x to 1.12x | 3: SELF-HOST: n8n | pop |
+| 18-22s | But here's the trap. Why can the cheapest-looking plan cost you more? | nexo_closeup, zoom 1.12x to 1.0x | THE CHEAP PLAN TRAP? | whoosh |
+| 22-25s | Price it at your real monthly volume, not the headline price. | side_by_side: HEADLINE "Starts at a low monthly price" vs REAL "Runs x steps per month, on each pricing page", zoom 1.0x to 1.12x | HEADLINE vs REAL | whoosh |
+| 25-30s | Then build the same small test on your top two, and time it. | nexo_wide, zoom 1.12x to 1.0x | TEST YOUR TOP TWO | whoosh |
+| 30-34s | Pick right once, never rebuild. The full side-by-side is on our channel. | nexo_closeup, zoom 1.0x to 1.12x | FULL COMPARISON ON CHANNEL | ding |
+| 34-37s | Steps are in the description. Comment PICK for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "PICK" | ding |
 
 **Copy-paste asset (Automation tool decision sheet):**
 
@@ -394,7 +395,7 @@ Which tool are you leaning towards?
 **Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
-Three automation tools. One question decides it.
+Zapier, Make, n8n. Pick wrong and you rebuild everything later. So which?
 
 Comment PICK and I'll DM you the automation tool decision sheet. Or copy it right here:
 

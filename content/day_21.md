@@ -305,7 +305,7 @@ SCORE: Accuracy / Tone / Format / Speed to a usable answer. Also note: does it c
 Which AI assistant do you use most at work, and for what?
 ```
 
-## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 29 s, 82 words)
+## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 37 s, 105 words)
 
 **Title:** ChatGPT, Gemini or Claude for office work?  
 **Comment keyword:** OFFICE  
@@ -315,15 +315,16 @@ Which AI assistant do you use most at work, and for what?
 
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
 |---|---|---|---|---|
-| 0-3s | Three AI assistants. Each is built around different work. | nexo_closeup, zoom 1.0x to 1.12x | 3 AIs, DIFFERENT STRENGTHS | bass |
-| 3-6s | ChatGPT, Gemini and Claude all write, summarise and analyse. | nexo_wide, zoom 1.12x to 1.0x | SAME BASICS | whoosh |
-| 6-10s | Live in Google Workspace? Gemini is built into it. | numbered_point, zoom 1.0x to 1.12x | 1: GOOGLE? GEMINI | pop |
-| 10-13s | Want projects, custom GPTs and lots of add-ons? ChatGPT. | text_overlay, zoom 1.12x to 1.0x | 2: ADD-ONS: CHATGPT | whoosh |
-| 13-16s | Long documents and careful writing? Many pick Claude. | numbered_point, zoom 1.0x to 1.12x | 3: LONG DOCS: CLAUDE | pop |
-| 16-19s | Don't trust rankings. Run the same prompt in all three. | side_by_side: RANKINGS "Someone's top-10 list" vs YOUR TEST "Your 5 real tasks, scored by you", zoom 1.12x to 1.0x | RANKINGS vs YOUR TEST | whoosh |
-| 19-22s | The free test sheet gives you five ready prompts. | nexo_wide, zoom 1.0x to 1.12x | 5 READY TEST PROMPTS | whoosh |
-| 22-26s | The full comparison, task by task, is on our channel. | nexo_closeup, zoom 1.12x to 1.0x | FULL COMPARISON ON CHANNEL | ding |
-| 26-29s | Steps are in the description. Comment OFFICE for more. | comment_keyword_card, zoom 1.0x to 1.12x | COMMENT "OFFICE" | ding |
+| 0-4s | Same prompt, three AI assistants, three different answers. Which suits you? | nexo_closeup, zoom 1.0x to 1.12x | SAME PROMPT, 3 ANSWERS | bass |
+| 4-8s | All three write, summarise and analyse. So what actually splits them? | nexo_wide, zoom 1.12x to 1.0x | WHAT SPLITS THEM? | whoosh |
+| 8-11s | Live in Google Workspace? Gemini is built into it. | numbered_point, zoom 1.0x to 1.12x | 1: GOOGLE? GEMINI | pop |
+| 11-14s | Want projects, custom GPTs and lots of add-ons? ChatGPT. | text_overlay, zoom 1.12x to 1.0x | 2: ADD-ONS: CHATGPT | whoosh |
+| 14-17s | Long documents and careful writing? Many pick Claude. | numbered_point, zoom 1.0x to 1.12x | 3: LONG DOCS: CLAUDE | pop |
+| 17-20s | But why shouldn't you trust anyone's ranking, even mine? | nexo_closeup, zoom 1.12x to 1.0x | WHY NOT RANKINGS? | whoosh |
+| 20-25s | Because your work isn't their test. Run your own five tasks in all three. | side_by_side: RANKINGS "Someone's top-10 list" vs YOUR TEST "Your 5 real tasks, scored by you", zoom 1.0x to 1.12x | RANKINGS vs YOUR TEST | whoosh |
+| 25-29s | The free test sheet gives you five ready prompts to score them. | nexo_wide, zoom 1.12x to 1.0x | 5 READY TEST PROMPTS | whoosh |
+| 29-33s | Three answers, one winner for you. The full comparison is on our channel. | nexo_closeup, zoom 1.0x to 1.12x | FULL COMPARISON ON CHANNEL | ding |
+| 33-37s | Steps are in the description. Comment OFFICE for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "OFFICE" | ding |
 
 **Copy-paste asset (Same-prompt test sheet):**
 
@@ -379,7 +380,7 @@ Which AI assistant do you use most at work?
 **Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
-Three AI assistants. Each is built around different work.
+Same prompt, three AI assistants, three different answers. Which suits you?
 
 Comment OFFICE and I'll DM you the same-prompt test sheet. Or copy it right here:
 

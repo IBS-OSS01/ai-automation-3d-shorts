@@ -1,6 +1,6 @@
 # Day 17: Sat 2027-01-09
 
-## Daily 9:16 vertical video (about 30 s, 85 words)
+## Daily 9:16 vertical video (about 38 s, 110 words)
 
 **Title:** Tailor your resume to any job in 2 minutes  
 **Comment keyword:** RESUME  
@@ -10,14 +10,16 @@
 
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
 |---|---|---|---|---|
-| 0-4s | Recruiters skim your resume for about six seconds. Make them count. | nexo_closeup, zoom 1.0x to 1.12x | 6 SECONDS TO IMPRESS | bass |
-| 4-8s | One generic resume for every job gets ignored. Tailor it in two minutes. | nexo_wide, zoom 1.12x to 1.0x | ONE RESUME, EVERY JOB? | whoosh |
-| 8-13s | Paste the job ad and your resume, minus your address and phone number. | numbered_point, zoom 1.0x to 1.12x | 1: JOB AD + RESUME | pop |
-| 13-16s | Ask it to pull the skills this job really wants. | screen_mockup: types "List the 8 skills this job cares about most.", reply "Excel reporting, stakeholder updates, budgeting, SQL basics...", zoom 1.12x to 1.0x | 2: FIND THE KEYWORDS | click |
-| 16-20s | Then rewrite your summary and bullets to match, using only real experience. | numbered_point, zoom 1.0x to 1.12x | 3: ONLY REAL EXPERIENCE | pop |
-| 20-22s | Generic bullet versus tailored bullet. | side_by_side: GENERIC "Did reports for the team" vs TAILORED "Built weekly Excel reports for 4 managers", zoom 1.12x to 1.0x | SAME JOB, BETTER WORDS | whoosh |
-| 22-27s | Last, ask what you're missing, so you can be honest in the interview. | numbered_point, zoom 1.0x to 1.12x | 4: KNOW YOUR GAPS | pop |
-| 27-30s | Prompt's in the description. Comment RESUME for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "RESUME" | ding |
+| 0-4s | Recruiters skim resumes in about seven seconds. What do they hunt for? | nexo_closeup, zoom 1.0x to 1.12x | 7 SECONDS. WHAT COUNTS? | bass |
+| 4-9s | Words from the job ad. So how do you match them without lying? | nexo_wide, zoom 1.12x to 1.0x | MATCH THE JOB AD | whoosh |
+| 9-13s | Paste the job ad and your resume, minus your address and phone number. | numbered_point, zoom 1.0x to 1.12x | 1: JOB AD + RESUME | pop |
+| 13-17s | Ask it to pull the skills this job really wants. | screen_mockup: types "List the 8 skills this job cares about most.", reply "Excel reporting, stakeholder updates, budgeting, SQL basics...", zoom 1.12x to 1.0x | 2: FIND THE KEYWORDS | click |
+| 17-20s | Then rewrite your bullets to match, using only real experience. | numbered_point, zoom 1.0x to 1.12x | 2: ONLY REAL EXPERIENCE | pop |
+| 20-23s | Generic bullet versus tailored bullet. Same job, same person. | side_by_side: GENERIC "Did reports for the team" vs TAILORED "Built weekly Excel reports for 4 managers", zoom 1.12x to 1.0x | SAME JOB, BETTER WORDS | whoosh |
+| 23-27s | But what about the skills you don't have? Do you hide them? | nexo_closeup, zoom 1.0x to 1.12x | MISSING SKILLS? | whoosh |
+| 27-32s | No. Ask what's missing, so you're ready and honest in the interview. | numbered_point, zoom 1.12x to 1.0x | 3: KNOW YOUR GAPS | pop |
+| 32-35s | Seven seconds, and now they find exactly what they're hunting for. | nexo_wide, zoom 1.0x to 1.12x | 7 SECONDS, MATCHED | ding |
+| 35-38s | Prompt's in the description. Comment RESUME for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "RESUME" | ding |
 
 **Copy-paste asset (Resume tailoring prompt):**
 
@@ -64,7 +66,7 @@ Which job are you applying for next?
 **Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
-Recruiters skim your resume for about six seconds. Make them count.
+Recruiters skim resumes in about seven seconds. What do they hunt for?
 
 Comment RESUME and I'll DM you the resume tailoring prompt. Or copy it right here:
 

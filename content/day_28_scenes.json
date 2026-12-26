@@ -485,7 +485,7 @@
   {
    "beat": 1,
    "start_sec": 0.0,
-   "end_sec": 3.8,
+   "end_sec": 4.1,
    "camera_zoom": [
     1.0,
     1.12
@@ -498,22 +498,22 @@
   },
   {
    "beat": 2,
-   "start_sec": 3.8,
-   "end_sec": 7.6,
+   "start_sec": 4.1,
+   "end_sec": 8.0,
    "camera_zoom": [
     1.12,
     1.0
    ],
    "overlay_type": "nexo_wide",
-   "on_screen_text": "BOTH HAVE AI NOW",
+   "on_screen_text": "WHAT DECIDES IT?",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFFFFF",
    "sfx_file": "sfx/whoosh.wav"
   },
   {
    "beat": 3,
-   "start_sec": 7.6,
-   "end_sec": 11.5,
+   "start_sec": 8.0,
+   "end_sec": 11.8,
    "camera_zoom": [
     1.0,
     1.12
@@ -526,22 +526,22 @@
   },
   {
    "beat": 4,
-   "start_sec": 11.5,
-   "end_sec": 14.9,
+   "start_sec": 11.8,
+   "end_sec": 15.3,
    "camera_zoom": [
     1.12,
     1.0
    ],
-   "overlay_type": "nexo_closeup",
+   "overlay_type": "text_overlay",
    "on_screen_text": "GEMINI: GOOGLE TEAMS",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFFFFF",
-   "sfx_file": "sfx/pop.wav"
+   "sfx_file": "sfx/whoosh.wav"
   },
   {
    "beat": 5,
-   "start_sec": 14.9,
-   "end_sec": 17.8,
+   "start_sec": 15.3,
+   "end_sec": 18.1,
    "camera_zoom": [
     1.0,
     1.12
@@ -554,8 +554,36 @@
   },
   {
    "beat": 6,
-   "start_sec": 17.8,
-   "end_sec": 20.6,
+   "start_sec": 18.1,
+   "end_sec": 22.6,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "WHERE NOTES LIVE",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 7,
+   "start_sec": 22.6,
+   "end_sec": 26.7,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "WHAT DO THEY OPEN?",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 8,
+   "start_sec": 26.7,
+   "end_sec": 30.2,
    "camera_zoom": [
     1.12,
     1.0
@@ -567,9 +595,9 @@
    "sfx_file": "sfx/whoosh.wav"
   },
   {
-   "beat": 7,
-   "start_sec": 20.6,
-   "end_sec": 23.5,
+   "beat": 9,
+   "start_sec": 30.2,
+   "end_sec": 35.0,
    "camera_zoom": [
     1.0,
     1.12
@@ -581,9 +609,9 @@
    "sfx_file": "sfx/ding.wav"
   },
   {
-   "beat": 8,
-   "start_sec": 23.5,
-   "end_sec": 26.3,
+   "beat": 10,
+   "start_sec": 35.0,
+   "end_sec": 37.9,
    "camera_zoom": [
     1.12,
     1.0

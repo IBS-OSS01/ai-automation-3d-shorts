@@ -12,9 +12,9 @@
   },
   "beats": [
    {
-    "say": "Never answer an angry email while you're angry.",
+    "say": "One defensive line can lose a customer. So what do you write?",
     "visual": "closeup",
-    "text": "ANGRY EMAIL? WAIT.",
+    "text": "ONE LINE CAN LOSE THEM",
     "sfx": "bass",
     "shot": "overview"
    },
@@ -47,14 +47,21 @@
     "shot": "ai"
    },
    {
-    "say": "Then a specific sorry, not a generic one.",
+    "say": "But how do you say sorry without admitting things that aren't true?",
+    "visual": "closeup",
+    "text": "SORRY, BUT HOW?",
+    "sfx": "whoosh",
+    "shot": "follow"
+   },
+   {
+    "say": "Be specific about what went wrong, never a vague sorry.",
     "visual": "overlay",
     "text": "2: A SPECIFIC SORRY",
     "sfx": "whoosh",
     "shot": "panel"
    },
    {
-    "say": "Then the fix, with a real date.",
+    "say": "Then the fix, with a real date you can keep.",
     "visual": "point",
     "text": "3: FIX + DATE",
     "sfx": "pop",
@@ -76,18 +83,11 @@
     "shot": "panel"
    },
    {
-    "say": "You decide the fix. AI just finds the calm words.",
+    "say": "You decide the fix. AI only finds the calm words that keep the customer.",
     "visual": "wide",
     "text": "YOU DECIDE THE FIX",
-    "sfx": "whoosh",
-    "shot": "output"
-   },
-   {
-    "say": "Read it once, then hit send.",
-    "visual": "closeup",
-    "text": "READ ONCE, SEND",
     "sfx": "ding",
-    "shot": "follow"
+    "shot": "output"
    }
   ],
   "comment_keyword": "CALM",

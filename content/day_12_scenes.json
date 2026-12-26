@@ -461,7 +461,7 @@
   {
    "beat": 1,
    "start_sec": 0.0,
-   "end_sec": 4.1,
+   "end_sec": 4.5,
    "camera_zoom": [
     1.0,
     1.12
@@ -474,22 +474,22 @@
   },
   {
    "beat": 2,
-   "start_sec": 4.1,
-   "end_sec": 7.3,
+   "start_sec": 4.5,
+   "end_sec": 8.9,
    "camera_zoom": [
     1.12,
     1.0
    ],
    "overlay_type": "nexo_wide",
-   "on_screen_text": "3 STEPS IN n8n",
+   "on_screen_text": "3 STEPS, NO CODE",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFFFFF",
    "sfx_file": "sfx/whoosh.wav"
   },
   {
    "beat": 3,
-   "start_sec": 7.3,
-   "end_sec": 10.5,
+   "start_sec": 8.9,
+   "end_sec": 12.4,
    "camera_zoom": [
     1.0,
     1.12
@@ -502,11 +502,25 @@
   },
   {
    "beat": 4,
-   "start_sec": 10.5,
-   "end_sec": 14.0,
+   "start_sec": 12.4,
+   "end_sec": 16.6,
    "camera_zoom": [
     1.12,
     1.0
+   ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "HOT OR NOT?",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 5,
+   "start_sec": 16.6,
+   "end_sec": 21.0,
+   "camera_zoom": [
+    1.0,
+    1.12
    ],
    "overlay_type": "screen_mockup",
    "on_screen_text": "2: AI SUMMARY",
@@ -515,12 +529,12 @@
    "sfx_file": "sfx/click.wav"
   },
   {
-   "beat": 5,
-   "start_sec": 14.0,
-   "end_sec": 17.1,
+   "beat": 6,
+   "start_sec": 21.0,
+   "end_sec": 24.9,
    "camera_zoom": [
-    1.0,
-    1.12
+    1.12,
+    1.0
    ],
    "overlay_type": "numbered_point",
    "on_screen_text": "3: EMAIL TO YOU",
@@ -529,12 +543,12 @@
    "sfx_file": "sfx/pop.wav"
   },
   {
-   "beat": 6,
-   "start_sec": 17.1,
-   "end_sec": 20.6,
+   "beat": 7,
+   "start_sec": 24.9,
+   "end_sec": 28.3,
    "camera_zoom": [
-    1.12,
-    1.0
+    1.0,
+    1.12
    ],
    "overlay_type": "side_by_side",
    "on_screen_text": "BEFORE vs AFTER",
@@ -543,12 +557,12 @@
    "sfx_file": "sfx/whoosh.wav"
   },
   {
-   "beat": 7,
-   "start_sec": 20.6,
-   "end_sec": 24.1,
+   "beat": 8,
+   "start_sec": 28.3,
+   "end_sec": 32.2,
    "camera_zoom": [
-    1.0,
-    1.12
+    1.12,
+    1.0
    ],
    "overlay_type": "text_overlay",
    "on_screen_text": "TEST, THEN SWITCH ON",
@@ -557,12 +571,12 @@
    "sfx_file": "sfx/whoosh.wav"
   },
   {
-   "beat": 8,
-   "start_sec": 24.1,
-   "end_sec": 27.6,
+   "beat": 9,
+   "start_sec": 32.2,
+   "end_sec": 36.0,
    "camera_zoom": [
-    1.12,
-    1.0
+    1.0,
+    1.12
    ],
    "overlay_type": "nexo_wide",
    "on_screen_text": "FULL BUILD ON CHANNEL",
@@ -571,12 +585,12 @@
    "sfx_file": "sfx/ding.wav"
   },
   {
-   "beat": 9,
-   "start_sec": 27.6,
-   "end_sec": 30.8,
+   "beat": 10,
+   "start_sec": 36.0,
+   "end_sec": 39.1,
    "camera_zoom": [
-    1.0,
-    1.12
+    1.12,
+    1.0
    ],
    "overlay_type": "comment_keyword_card",
    "on_screen_text": "COMMENT \"FLOW\"",
