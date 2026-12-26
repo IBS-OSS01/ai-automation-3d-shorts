@@ -64,7 +64,7 @@
           }
         },
         {
-          "say": "We'll compare six everyday jobs: emails, documents, spreadsheets, long PDFs, research, and how each fits into the office apps you already use. Then I'll give you a ten-minute test to settle it with your own work.",
+          "say": "We'll compare six everyday jobs: emails, documents, spreadsheets, long PDFs, research, and how each fits into the office apps you already use. Then I'll give you a ten-minute test to settle it with your own work. Short on time? Here's the quick answer first.",
           "visual": "diagram",
           "text": "6 EVERYDAY JOBS",
           "diagram": {
@@ -117,7 +117,7 @@
           "shot": "follow"
         },
         {
-          "say": "One thing they all share: on free plans you get limited use of the best models, and paid plans give you more. Work and business plans add admin controls and different data settings, which matters if you handle customer information.",
+          "say": "One thing they all share: on free plans you get limited use of the best models, and paid plans give you more. Work and business plans add admin controls and different data settings, which matters if you handle customer information. But which one writes the best email? Let's test job one.",
           "visual": "callout",
           "text": "FREE vs PAID vs BUSINESS",
           "callout": {
@@ -184,7 +184,7 @@
           }
         },
         {
-          "say": "Whatever you use, remove customer names before pasting. The draft is just as good without them, and you put the name back in yourself when you send it.",
+          "say": "Whatever you use, remove customer names before pasting. The draft is just as good without them, and you put the name back in yourself when you send it. Emails sorted. But what about a full proposal or report?",
           "visual": "machine",
           "text": "REMOVE NAMES FIRST",
           "shot": "ai"
@@ -248,7 +248,7 @@
           }
         },
         {
-          "say": "The best document assistant is often the one that lives where your documents already live. Every copy and paste you skip is time back and one less chance to make a mistake.",
+          "say": "The best document assistant is often the one that lives where your documents already live. Every copy and paste you skip is time back and one less chance to make a mistake. Documents done. But can they read a spreadsheet without making up numbers?",
           "visual": "machine",
           "text": "WORK WHERE YOUR DOCS LIVE",
           "interrupt": true,
@@ -312,7 +312,7 @@
           }
         },
         {
-          "say": "For serious spreadsheet work, the winner is the one whose numbers you can verify fastest. Ask it to show the exact cells or the calculation it used. Then you can check it in seconds.",
+          "say": "For serious spreadsheet work, the winner is the one whose numbers you can verify fastest. Ask it to show the exact cells or the calculation it used. Then you can check it in seconds. So what about the forty-page contract nobody wants to read?",
           "visual": "machine",
           "text": "ASK FOR THE WORKING",
           "callout": {
@@ -364,7 +364,7 @@
           "shot": "split"
         },
         {
-          "say": "And remember, Google's NotebookLM is another free option built just for asking questions about your documents, with answers that point to the exact passage. I'll cover it next week.",
+          "say": "And remember, Google's NotebookLM is another free option built just for asking questions about your documents, with answers that point to the exact passage. I'll cover it next week. But can you trust them to research something for you?",
           "visual": "callout",
           "text": "NOTEBOOKLM: NEXT WEEK",
           "shot": "input",
@@ -431,7 +431,7 @@
           }
         },
         {
-          "say": "For anything legal, medical or financial, treat AI research as a starting point, and check with the official source or a professional.",
+          "say": "For anything legal, medical or financial, treat AI research as a starting point, and check with the official source or a professional. And how does each one fit into the apps you already use?",
           "visual": "machine",
           "text": "STARTING POINT ONLY",
           "interrupt": true,
@@ -499,7 +499,7 @@
           }
         },
         {
-          "say": "Before you connect any assistant to your email or files, check what access it asks for, and only connect what you need. If it's a work account, ask whoever manages your IT what's allowed.",
+          "say": "Before you connect any assistant to your email or files, check what access it asks for, and only connect what you need. If it's a work account, ask whoever manages your IT what's allowed. So which one keeps your ongoing work organised?",
           "visual": "callout",
           "text": "CONNECT CAREFULLY",
           "callout": {
@@ -555,7 +555,7 @@
           }
         },
         {
-          "say": "I've made full tutorials on Gems and Claude Projects. They're on our channel if you want to set one up today.",
+          "say": "I've made full tutorials on Gems and Claude Projects. They're on our channel if you want to set one up today. But what happens to the data you paste into them?",
           "visual": "machine",
           "text": "TUTORIALS ON CHANNEL",
           "shot": "ai"
@@ -604,7 +604,7 @@
           }
         },
         {
-          "say": "My full video on five AI privacy mistakes covers this in detail. Worth ten minutes before you put work data into any of them.",
+          "say": "My full video on five AI privacy mistakes covers this in detail. Worth ten minutes before you put work data into any of them. And which jobs shouldn't any of them do alone?",
           "visual": "machine",
           "text": "SEE THE PRIVACY VIDEO",
           "interrupt": true,
@@ -661,7 +661,7 @@
           "shot": "output"
         },
         {
-          "say": "If you lead a team, write that rule down and share it. It takes two minutes, and it stops the most common and most embarrassing AI mistakes at work before they happen.",
+          "say": "If you lead a team, write that rule down and share it. It takes two minutes, and it stops the most common and most embarrassing AI mistakes at work before they happen. So how do you pick, without trusting my opinion or anyone else's?",
           "visual": "callout",
           "text": "SHARE THE RULE",
           "callout": {
@@ -737,7 +737,7 @@
           }
         },
         {
-          "say": "Your sixth prompt, the task you do most, counts double. That's the one you'll do a hundred times this year, so it matters far more than any clever demo you'll ever see online.",
+          "say": "Your sixth prompt, the task you do most, counts double. That's the one you'll do a hundred times this year, so it matters far more than any clever demo you'll ever see online. But should you pay for more than one?",
           "visual": "machine",
           "text": "YOUR TASK COUNTS DOUBLE",
           "shot": "input"
@@ -791,7 +791,7 @@
           }
         },
         {
-          "say": "The best assistant is the one you actually open every morning. Pick it, learn its shortcuts, and use it for a month before you judge it.",
+          "say": "The best assistant is the one you actually open every morning. Pick it, learn its shortcuts, and use it for a month before you judge it. Still deciding? Here are the questions people ask most.",
           "visual": "machine",
           "text": "THE ONE YOU OPEN",
           "shot": "follow"
@@ -905,5 +905,5 @@
     ],
     "item": "TASK"
   },
-  "words": 2055
+  "words": 2184
 }
