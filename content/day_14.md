@@ -1,6 +1,6 @@
 # Day 14: Wed 2027-01-06
 
-## YouTube long video (about 12.3 min, 2199 words, pillar B)
+## YouTube long video (about 12.2 min, 2189 words, pillar B)
 
 **Title options:**
 
@@ -249,7 +249,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[11:57]** [VOICEOVER] The decision sheet, with the scoring questions and the fair test plan, is free in the description and the pinned comment. Score your top two this week.  
   [VISUAL: CALLOUT: Free decision sheet: Six scoring questions and the fair test plan. In the description and the pinned comment.]  
   [ON-SCREEN TEXT] DECISION SHEET BELOW
-- **[12:07]** [VOICEOVER] Pick one, build one automation, and let it run. That first one changes how you see your whole week. Friday, I'll show a real business workflow you can copy.  
+- **[12:07]** [VOICEOVER] Pick one, build one automation, and let it run. That first one changes how you see your whole week.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] PICK ONE, BUILD ONE
 

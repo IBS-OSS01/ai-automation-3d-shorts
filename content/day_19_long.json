@@ -1017,7 +1017,7 @@
           }
         },
         {
-          "say": "Brief it once tonight, and tomorrow your AI will finally sound like your business, not everyone else's. And on Wednesday, I compare ChatGPT, Gemini and Claude for everyday office work.",
+          "say": "Brief it once tonight, and tomorrow your AI will finally sound like your business, not everyone else's.",
           "visual": "nexo",
           "text": "BRIEF IT TONIGHT"
         }
@@ -1035,5 +1035,5 @@
     ],
     "item": "REQUEST"
   },
-  "words": 2221
+  "words": 2208
 }

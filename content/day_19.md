@@ -1,6 +1,6 @@
 # Day 19: Mon 2027-01-11
 
-## YouTube long video (about 12.4 min, 2221 words, pillar A)
+## YouTube long video (about 12.3 min, 2208 words, pillar A)
 
 **Title options:**
 
@@ -261,7 +261,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[12:08]** [VOICEOVER] The full instructions template, the file checklist and the three starter prompts are free in the description and the pinned comment.  
   [VISUAL: CALLOUT: Free template: Instructions template, 5-file checklist and 3 starter prompts. In the description and pinned comment.]  
   [ON-SCREEN TEXT] TEMPLATE IN DESCRIPTION
-- **[12:15]** [VOICEOVER] Brief it once tonight, and tomorrow your AI will finally sound like your business, not everyone else's. And on Wednesday, I compare ChatGPT, Gemini and Claude for everyday office work.  
+- **[12:15]** [VOICEOVER] Brief it once tonight, and tomorrow your AI will finally sound like your business, not everyone else's.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] BRIEF IT TONIGHT
 

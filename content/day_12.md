@@ -1,6 +1,6 @@
 # Day 12: Mon 2027-01-04
 
-## YouTube long video (about 12.3 min, 2200 words, pillar A)
+## YouTube long video (about 12.2 min, 2181 words, pillar A)
 
 **Title options:**
 
@@ -246,7 +246,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[11:59]** [VOICEOVER] The full checklist and the AI prompt are free in the description and the pinned comment.  
   [VISUAL: CALLOUT: Free checklist: Every click from this video, plus the AI prompt. In the description and pinned comment.]  
   [ON-SCREEN TEXT] CHECKLIST IN DESCRIPTION
-- **[12:05]** [VOICEOVER] Build it this weekend. Once one workflow runs on its own, you'll start seeing automations everywhere. And on Wednesday, I compare n8n with Zapier and Make, so you know which one fits your business best.  
+- **[12:05]** [VOICEOVER] Build it this weekend. Once one workflow runs on its own, you'll start seeing automations everywhere.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] BUILD IT THIS WEEKEND
 

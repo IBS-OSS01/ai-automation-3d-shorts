@@ -1,6 +1,6 @@
 # Day 21: Wed 2027-01-13
 
-## YouTube long video (about 12.2 min, 2184 words, pillar B)
+## YouTube long video (about 12.1 min, 2169 words, pillar B)
 
 **Title options:**
 
@@ -245,7 +245,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[11:47]** [VOICEOVER] The same-prompt test sheet, with all five test prompts and the scorecard, is free in the description and the pinned comment. Run it this week, and tell me in the comments which one won for you.  
   [VISUAL: CALLOUT: Free test sheet: Five test prompts and the scorecard. In the description and the pinned comment.]  
   [ON-SCREEN TEXT] TEST SHEET BELOW
-- **[11:59]** [VOICEOVER] No best AI, just the best AI for your work. Ten minutes of testing will tell you which one that is, and on Friday, I'll show you how to answer customer emails faster with an automation.  
+- **[11:59]** [VOICEOVER] No best AI, just the best AI for your work. Ten minutes of testing will tell you which one that is.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] BEST FOR YOUR WORK
 

@@ -1,6 +1,6 @@
 # Day 23: Fri 2027-01-15
 
-## YouTube long video (about 12.4 min, 2222 words, pillar C)
+## YouTube long video (about 12.3 min, 2207 words, pillar C)
 
 **Title options:**
 
@@ -264,7 +264,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[12:04]** [VOICEOVER] Your plan for this week: today, write the FAQ and the Customers filter. Tomorrow, build and test the scenario with five fake emails. Then switch it on for working hours and review the drafts daily.  
   [VISUAL: TABLE: When | Do this / Today | FAQ + Customers filter; Tomorrow | Build + 5 test emails; Then | Go live, review daily]  
   [ON-SCREEN TEXT] YOUR WEEK
-- **[12:15]** [VOICEOVER] Faster replies, happier customers, and your evenings back. And you still press send on every one. Next week, I'll show you how to make your own documents answer questions with NotebookLM.  
+- **[12:15]** [VOICEOVER] Faster replies, happier customers, and your evenings back. And you still press send on every one.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] YOU STILL PRESS SEND
 

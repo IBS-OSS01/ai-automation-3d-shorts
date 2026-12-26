@@ -982,7 +982,7 @@
           }
         },
         {
-          "say": "Pick one, build one automation, and let it run. That first one changes how you see your whole week. Friday, I'll show a real business workflow you can copy.",
+          "say": "Pick one, build one automation, and let it run. That first one changes how you see your whole week.",
           "visual": "nexo",
           "text": "PICK ONE, BUILD ONE"
         }
@@ -1000,5 +1000,5 @@
     ],
     "item": "TASK"
   },
-  "words": 2199
+  "words": 2189
 }
