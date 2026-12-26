@@ -68,7 +68,7 @@
           }
         },
         {
-          "say": "By the end of this video, you'll have the sheet, the master prompt and the review checklist. And if you want, an optional automation with Make that fills the sheet for you. The sheet and prompt are free in the description.",
+          "say": "By the end of this video, you'll have the sheet, the master prompt and the review checklist. And if you want, an optional automation with Make that fills the sheet for you. The sheet and prompt are free in the description. But why does one idea work across a whole week?",
           "visual": "callout",
           "text": "WHAT YOU'LL GET",
           "callout": {
@@ -102,7 +102,7 @@
           }
         },
         {
-          "say": "There's a catch, though. Each format must be genuinely adapted, not the same text pasted everywhere. Platforms and people both notice copy-paste content, and it performs badly. Our prompt is built to avoid that.",
+          "say": "There's a catch, though. Each format must be genuinely adapted, not the same text pasted everywhere. Platforms and people both notice copy-paste content, and it performs badly. Our prompt is built to avoid that. So where do the ideas come from?",
           "visual": "nexo",
           "text": "ADAPT, DON'T PASTE",
           "callout": {
@@ -173,7 +173,7 @@
           }
         },
         {
-          "say": "No example, no post. A real example is the difference between content people trust and content they scroll past.",
+          "say": "No example, no post. A real example is the difference between content people trust and content they scroll past. Ideas are in the bank. But where does the week get planned?",
           "visual": "machine",
           "text": "NO EXAMPLE, NO POST",
           "interrupt": true,
@@ -225,7 +225,7 @@
           "shot": "split"
         },
         {
-          "say": "The full sheet layout is in the description and the pinned comment. Make a copy, and you're set up in five minutes.",
+          "say": "The full sheet layout is in the description and the pinned comment. Make a copy, and you're set up in five minutes. The sheet is ready. So what does the master prompt actually say?",
           "visual": "callout",
           "text": "COPY THE SHEET",
           "callout": {
@@ -296,7 +296,7 @@
           }
         },
         {
-          "say": "That only my facts rule matters a lot. Made-up statistics in a business post can damage trust in seconds.",
+          "say": "That only my facts rule matters a lot. Made-up statistics in a business post can damage trust in seconds. So what comes out of that one prompt?",
           "visual": "machine",
           "text": "ONLY YOUR FACTS",
           "interrupt": true,
@@ -366,7 +366,7 @@
           }
         },
         {
-          "say": "Six formats, but one consistent message. That's what makes people remember it, and it's why the same idea can carry a whole week without feeling repetitive.",
+          "say": "Six formats, but one consistent message. That's what makes people remember it, and it's why the same idea can carry a whole week without feeling repetitive. But does it work on a real business? Let's run one.",
           "visual": "machine",
           "text": "ONE MESSAGE, SIX WAYS",
           "shot": "input"
@@ -438,7 +438,7 @@
           }
         },
         {
-          "say": "Notice the Thursday poll. It's not just content, it's research. The answers tell the bakery when to bake.",
+          "say": "Notice the Thursday poll. It's not just content, it's research. The answers tell the bakery when to bake. The week is drafted. But can it go out as it is?",
           "visual": "machine",
           "text": "CONTENT IS RESEARCH",
           "shot": "follow"
@@ -498,7 +498,7 @@
           "shot": "ai"
         },
         {
-          "say": "Once a row passes the checklist, set Approved to yes. That's your green light, and it's the only thing that lets a post move forward.",
+          "say": "Once a row passes the checklist, set Approved to yes. That's your green light, and it's the only thing that lets a post move forward. Posts approved. So when should each one go out?",
           "visual": "callout",
           "text": "SET APPROVED",
           "callout": {
@@ -569,7 +569,7 @@
           "shot": "split"
         },
         {
-          "say": "One more scheduling tip. Post at the times your own audience is active. Both Meta and LinkedIn show you basic audience activity in their insights. Use those, not generic best time to post lists.",
+          "say": "One more scheduling tip. Post at the times your own audience is active. Both Meta and LinkedIn show you basic audience activity in their insights. Use those, not generic best time to post lists. But what if you don't want to copy and paste at all?",
           "visual": "callout",
           "text": "YOUR BEST TIMES",
           "callout": {
@@ -637,7 +637,7 @@
           }
         },
         {
-          "say": "Notice what's not in the scenario: posting. The automation drafts. You decide what goes live. That's deliberate.",
+          "say": "Notice what's not in the scenario: posting. The automation drafts. You decide what goes live. That's deliberate. So how do you set Make up without surprises?",
           "visual": "machine",
           "text": "IT DRAFTS, YOU POST",
           "interrupt": true,
@@ -667,7 +667,7 @@
           }
         },
         {
-          "say": "Start manual for two weeks. Automate only once you know the system works for you, and you know exactly which prompt gives you the best drafts.",
+          "say": "Start manual for two weeks. Automate only once you know the system works for you, and you know exactly which prompt gives you the best drafts. But how much time does this really save?",
           "visual": "machine",
           "text": "MANUAL FIRST",
           "shot": "input"
@@ -735,7 +735,7 @@
           "shot": "follow"
         },
         {
-          "say": "Track it simply: write the minutes you spend in a column of the sheet for two weeks before and two weeks after. Then you'll know your real saving, not mine.",
+          "say": "Track it simply: write the minutes you spend in a column of the sheet for two weeks before and two weeks after. Then you'll know your real saving, not mine. And which mistakes make repurposed posts flop?",
           "visual": "callout",
           "text": "TRACK YOUR MINUTES",
           "callout": {
@@ -791,7 +791,7 @@
           }
         },
         {
-          "say": "If an AI could write the idea without you, it's not a good enough idea. Your experience is the ingredient.",
+          "say": "If an AI could write the idea without you, it's not a good enough idea. Your experience is the ingredient. So how do you know what's working, and do more of it?",
           "visual": "machine",
           "text": "YOU ARE THE INGREDIENT",
           "interrupt": true,
@@ -847,7 +847,7 @@
           "shot": "split"
         },
         {
-          "say": "And keep a simple swipe file in the sheet: your ten best-performing posts. When you run the master prompt, paste one in as an example of your voice. The drafts get closer to how you actually write, week after week.",
+          "say": "And keep a simple swipe file in the sheet: your ten best-performing posts. When you run the master prompt, paste one in as an example of your voice. The drafts get closer to how you actually write, week after week. Still got questions? Here are the ones people ask most.",
           "visual": "callout",
           "text": "YOUR SWIPE FILE",
           "callout": {
@@ -957,5 +957,5 @@
     ],
     "item": "IDEA"
   },
-  "words": 2051
+  "words": 2190
 }

@@ -188,7 +188,7 @@
       "shot": "follow"
      },
      {
-      "say": "We'll go step by step. Create a notebook. Add sources. Ask good questions. Check the citations. Then create useful things from your documents: briefings, audio overviews and quizzes for your team.",
+      "say": "We'll go step by step. Create a notebook. Add sources. Ask good questions. Check the citations. Then create useful things from your documents: briefings, audio overviews and quizzes for your team. But what is NotebookLM actually good for in a business?",
       "visual": "diagram",
       "text": "THE PLAN",
       "diagram": {
@@ -256,7 +256,7 @@
       "shot": "follow"
      },
      {
-      "say": "It's available free with a Google account, with higher limits on some paid Google plans. Limits like how many sources per notebook depend on your plan, so check Google's help page, linked in the description.",
+      "say": "It's available free with a Google account, with higher limits on some paid Google plans. Limits like how many sources per notebook depend on your plan, so check Google's help page, linked in the description. So should you upload everything? Not before this one rule.",
       "visual": "machine",
       "text": "FREE TO START",
       "callout": {
@@ -322,7 +322,7 @@
       "shot": "split"
      },
      {
-      "say": "Check Google's privacy information for NotebookLM too, so you know how your sources are handled. It's linked in the description, and it's worth a two-minute read before you rely on it for work.",
+      "say": "Check Google's privacy information for NotebookLM too, so you know how your sources are handled. It's linked in the description, and it's worth a two-minute read before you rely on it for work. Rule checked. So where do you start?",
       "visual": "callout",
       "text": "READ THE PRIVACY PAGE",
       "callout": {
@@ -382,7 +382,7 @@
       }
      },
      {
-      "say": "Ten seconds naming it now saves you hunting for it in three months.",
+      "say": "Ten seconds naming it now saves you hunting for it in three months. The notebook is empty. What goes in it?",
       "visual": "machine",
       "text": "NAME IT NOW",
       "shot": "split"
@@ -457,7 +457,7 @@
       }
      },
      {
-      "say": "Typed documents work best. Scans and photos can be hit and miss. If a scan matters, run it through a text scanner first, or ask the sender for the original file.",
+      "say": "Typed documents work best. Scans and photos can be hit and miss. If a scan matters, run it through a text scanner first, or ask the sender for the original file. Sources are in. But how do you ask questions that get useful answers?",
       "visual": "machine",
       "text": "TYPED DOCS WORK BEST",
       "shot": "output"
@@ -533,7 +533,7 @@
       }
      },
      {
-      "say": "Here's the trick most people miss: ask if the sources disagree. It finds contradictions humans skim past.",
+      "say": "Here's the trick most people miss: ask if the sources disagree. It finds contradictions humans skim past. You've got an answer. But how do you know it's really in your documents?",
       "visual": "machine",
       "text": "ASK WHAT DISAGREES",
       "interrupt": true,
@@ -591,7 +591,7 @@
       }
      },
      {
-      "say": "Sourced answers are only safe if you actually look at the sources. Make clicking a habit, especially for numbers, dates and anything you'll sign or send to a customer.",
+      "say": "Sourced answers are only safe if you actually look at the sources. Make clicking a habit, especially for numbers, dates and anything you'll sign or send to a customer. Answers check out. But can it make something your team will actually read?",
       "visual": "machine",
       "text": "MAKE CLICKING A HABIT",
       "shot": "follow"
@@ -639,7 +639,7 @@
       "shot": "follow"
      },
      {
-      "say": "A briefing nobody had time to write is now on the meeting table. That's the win.",
+      "say": "A briefing nobody had time to write is now on the meeting table. That's the win. And what if your team would rather listen than read?",
       "visual": "machine",
       "text": "THE BRIEFING NOBODY WROTE",
       "shot": "ai"
@@ -710,7 +710,7 @@
       }
      },
      {
-      "say": "The hosts are AI, and they can occasionally get a detail wrong. Enjoy the overview, check the details.",
+      "say": "The hosts are AI, and they can occasionally get a detail wrong. Enjoy the overview, check the details. But how do you know your staff actually understood the handbook?",
       "visual": "machine",
       "text": "ENJOY, THEN CHECK",
       "interrupt": true,
@@ -758,7 +758,7 @@
       }
      },
      {
-      "say": "Training that used to take an hour of your time now takes ten minutes of theirs, and you know exactly what they understood.",
+      "say": "Training that used to take an hour of your time now takes ten minutes of theirs, and you know exactly what they understood. So which notebooks should a small business build first?",
       "visual": "machine",
       "text": "TRAINING IN 10 MINUTES",
       "shot": "output"
@@ -813,7 +813,7 @@
       "shot": "input"
      },
      {
-      "say": "Start with the notebook that answers the question you get asked most. For most small businesses, that's the customer notebook. You'll feel the time saving on day one, and that makes it easy to build the other two.",
+      "say": "Start with the notebook that answers the question you get asked most. For most small businesses, that's the customer notebook. You'll feel the time saving on day one, and that makes it easy to build the other two. And how do you share them without the answers going out of date?",
       "visual": "callout",
       "text": "START WITH THE MOST ASKED",
       "callout": {
@@ -861,7 +861,7 @@
       }
      },
      {
-      "say": "Here's the mistake to avoid: leaving last year's version in. Always remove the old file when you add the new one.",
+      "say": "Here's the mistake to avoid: leaving last year's version in. Always remove the old file when you add the new one. But which mistakes quietly ruin a good notebook?",
       "visual": "machine",
       "text": "REMOVE OLD VERSIONS",
       "interrupt": true,
@@ -933,7 +933,7 @@
       }
      },
      {
-      "say": "An honest not in the sources is worth more than a confident guess. It tells you exactly what to ask your supplier.",
+      "say": "An honest not in the sources is worth more than a confident guess. It tells you exactly what to ask your supplier. So what does this look like on a real job, start to finish?",
       "visual": "machine",
       "text": "HONEST BEATS CONFIDENT",
       "shot": "ai"
@@ -989,7 +989,7 @@
       }
      },
      {
-      "say": "You still decide, and for big contracts you still ask a professional. But you walk in prepared, in one evening instead of a weekend.",
+      "say": "You still decide, and for big contracts you still ask a professional. But you walk in prepared, in one evening instead of a weekend. Still got questions? Here are the ones people ask most.",
       "visual": "machine",
       "text": "PREPARED IN ONE EVENING",
       "interrupt": true,
