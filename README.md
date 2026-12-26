@@ -123,3 +123,9 @@ a wall of AI example pictures. Shots are listed at the top of the file.
 `"scene": "robots"` (`agent/robots3d.py`) is a robot warehouse: a four-way pallet shuttle rack with a lift, an AGV, AMRs that carry
 shelves to people, a humanoid that moves totes, and a test floor with a box in the way. Shots are listed in `SHOTS`; `at` and `rate`
 work as in the hub scene.
+
+## The team (.claude/agents)
+`ceo.md` leads six department leads: technical, marketing, content, sales, finance and trust. For a review, open this repo
+in Claude Code and run `claude --agent ceo`, or ask any Claude session here to "run a revenue review as the CEO". The
+leads only report; they never post, publish or change files. This repo is public, so plans and revenue figures stay out
+of it.
