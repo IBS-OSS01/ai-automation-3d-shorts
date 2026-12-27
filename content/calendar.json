@@ -155,7 +155,7 @@
   "hook": "Picking the wrong automation tool costs you months.",
   "kw": "PICK",
   "offer": "Make / n8n (affiliate once approved) + chooser checklist",
-  "short_style": "robot 3D (warehouse thread)",
+  "short_style": "robot 3D (warehouse thread, final: samples/robot_palletiser.json); the AI Short is a spare",
   "robot_topic": "Robot palletiser stacking mixed cartons (proposal, figures checked first)",
   "fallback": "the AI Short written for this day"
  },
@@ -215,7 +215,7 @@
   "hook": "Most visitors decide in seconds whether to stay. Test yours with AI.",
   "kw": "HOMEPAGE",
   "offer": "Free: 5-second homepage test prompt",
-  "short_style": "flow 3D production line"
+  "short_style": "machine 3D (warehouse thread, final: samples/storage_crane.json); the AI Short is a spare"
  },
  {
   "day": 19,
@@ -237,7 +237,7 @@
   "hook": "AI answers sound sure even when they're wrong.",
   "kw": "CHECK",
   "offer": "Free: check-your-answer prompt",
-  "short_style": "robot 3D (warehouse thread)",
+  "short_style": "robot 3D (warehouse thread, final: samples/truck_unloader.json); the AI Short is a spare",
   "robot_topic": "Automatic truck unloading (proposal, figures checked first)",
   "fallback": "the AI Short written for this day"
  },
@@ -322,7 +322,7 @@
   "hook": "If it's only in your head, it isn't a process.",
   "kw": "SOP",
   "offer": "Free: SOP prompt",
-  "short_style": "robot 3D (warehouse thread)",
+  "short_style": "robot 3D (warehouse thread, final: samples/cube_storage.json); the AI Short is a spare",
   "robot_topic": "Cube storage robots on a grid (proposal, figures checked first)",
   "fallback": "the AI Short written for this day"
  },
