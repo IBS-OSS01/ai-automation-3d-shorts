@@ -203,7 +203,7 @@
   "hook": "Recruiters skim resumes in about seven seconds. What do they hunt for?",
   "kw": "RESUME",
   "offer": "Free: resume tailoring prompt",
-  "short_style": "flow 3D production line",
+  "short_style": "machine 3D (warehouse thread, final: samples/robot_welder.json): Car spot-welding robot; the AI Short is a spare",
   "note": "Sandeep asked 2026-12-24 (follows the job interview Short, 444 views)"
  },
  {
@@ -261,7 +261,7 @@
   "hook": "One defensive line can lose a customer. So what do you write?",
   "kw": "CALM",
   "offer": "Free: calm-reply prompt",
-  "short_style": "robot 3D (warehouse thread)",
+  "short_style": "machine 3D (warehouse thread, final: samples/bottle_filler.json): Fizzy drink bottling line; the AI Short is a spare",
   "robot_topic": "Tall crane storage (AS/RS) fetching a pallet (proposal, figures checked first)",
   "fallback": "the AI Short written for this day"
  },
