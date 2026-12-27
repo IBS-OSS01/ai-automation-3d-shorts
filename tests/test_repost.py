@@ -1,0 +1,50 @@
+"""python -m unittest discover tests"""
+import json
+import os
+import sys
+import tempfile
+import unittest
+from unittest import mock
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, ROOT)
+import repost_instagram as R  # noqa: E402
+
+
+def run(entry, reel=("f1", "published")):
+    """Run the release-time job on a one-video history. Returns (saved entry, Facebook uploads)."""
+    with tempfile.TemporaryDirectory() as d:
+        entry = {"youtube_id": "y", "publish_at": "2026-12-26T14:00:00Z", "instagram_id": "i", **entry}
+        json.dump({"videos": [entry]}, open(os.path.join(d, "history.json"), "w"))
+        json.dump({"title": "Script title"}, open(os.path.join(d, "s.json"), "w"))
+        post = mock.Mock(return_value=reel)
+        with mock.patch.object(R, "ROOT", d), mock.patch.object(R, "telegram"), \
+                mock.patch.object(R.facebook, "enabled", lambda: True), \
+                mock.patch.object(R.facebook, "post_reel", post), \
+                mock.patch.object(R.growth, "metadata", lambda *_: ("Script title", "Script text", [])), \
+                mock.patch.object(R.growth, "watch_link", lambda *_: (None, None)), \
+                mock.patch.object(sys, "argv", ["x", "v.mp4", os.path.join(d, "s.json"), "y"]):
+            try:
+                R.main()
+            except SystemExit:
+                pass
+        return json.load(open(os.path.join(d, "history.json")))["videos"][0], post.call_args_list
+
+
+class Repost(unittest.TestCase):
+    def test_held_reel_goes_out_with_the_checked_text(self):
+        v, calls = run({"facebook_pending": {"title": "Checked", "caption": "Checked text"}})
+        self.assertEqual([c.args for c in calls], [("v.mp4", "Checked", "Checked text")])
+        self.assertEqual((v["facebook_id"], v["facebook_pending"]), ("f1", None))
+
+    def test_never_posted_twice(self):
+        self.assertEqual(run({"facebook_id": "f0"})[1], [])
+
+    def test_failed_upload_stays_pending(self):
+        v, _ = run({"facebook_pending": {"title": "T", "caption": "C"}}, reel=(None, "failed"))
+        self.assertNotIn("facebook_id", v)
+        self.assertTrue(v["facebook_pending"])
+
+
+if __name__ == "__main__":
+    unittest.main()

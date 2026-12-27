@@ -18,13 +18,11 @@ LIVE_FB = ({"status": {"publishing_phase": {"publish_status": "published"}}}, No
 LIVE_IG = ({"permalink": "https://ig/i"}, None)
 
 
-def report(videos, day=SAT, now="2026-12-26T16:00:00Z", yt="public", fb=LIVE_FB, ig=LIVE_IG, busy=False, plan=None,
-           posts=({"data": []}, None)):
-    replies = {"f": fb, "i": ig, "p/published_posts": posts}
+def report(videos, day=SAT, now="2026-12-26T16:00:00Z", yt="public", fb=LIVE_FB, ig=LIVE_IG, busy=False, plan=None):
+    replies = {"f": fb, "i": ig}
     with mock.patch.object(D, "statuses", lambda ids: {i: yt for i in ids}), \
             mock.patch.object(D, "busy", lambda w: busy), \
             mock.patch.object(D, "graph", lambda obj, *_: replies[obj]), \
-            mock.patch.dict(os.environ, {"FB_PAGE_ID": "p"}), \
             mock.patch.object(D.facebook, "enabled", lambda: True), \
             mock.patch.object(D.instagram, "enabled", lambda: True), \
             mock.patch.object(D.facebook, "page_token", lambda: "t"), \
@@ -50,12 +48,6 @@ class DailyStatus(unittest.TestCase):
         m = report([SHORT], fb=({"status": {"publishing_phase": {"publish_status": "scheduled"}}}, None))
         self.assertIn("still scheduled", m)
         self.assertIn("ACTION NEEDED", m)
-
-    def test_public_reel_whose_status_still_says_scheduled(self):
-        fb = ({"post_id": "9", "status": {"publishing_phase": {"publish_status": "scheduled"}}}, None)
-        self.assertIn("ALL 3 POSTED", report([SHORT], fb=fb, posts=({"data": [{"id": "p_9"}]}, None)))
-        self.assertIn("ACTION NEEDED", report([SHORT], fb=fb, posts=({"data": [{"id": "p_8"}]}, None)))
-        self.assertIn("PLEASE CHECK", report([SHORT], fb=fb, posts=(None, "500: down")))
 
     def test_private_youtube_and_deleted_reel(self):
         self.assertIn("ACTION NEEDED: 2 problems, 1 posted", report([SHORT], yt="private", ig=(None, "gone")))

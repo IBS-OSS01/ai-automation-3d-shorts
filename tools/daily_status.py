@@ -69,7 +69,7 @@ def facebook_reel(v, released):
     if not facebook.enabled():
         return UNSURE, f"could not check, please look: {link}", None
     token = facebook.page_token()
-    data, err = graph(fid, "status,post_id", token)
+    data, err = graph(fid, "status", token)
     if err == "gone":
         return BAD, "the Reel is no longer on Facebook", f"Facebook: {REPOST}"
     if err:
@@ -79,19 +79,12 @@ def facebook_reel(v, released):
     phase = status.get("publishing_phase") or {}
     if phase.get("publish_status") == "published":
         return OK, link, None
-    # The Reel's own status can keep saying "scheduled" after it went public (seen on 26 Dec 2026),
-    # so the Page's list of public posts decides.
-    posts, err = graph(f"{os.environ['FB_PAGE_ID'].strip()}/published_posts", "id", token)
-    if err:
-        return UNSURE, f"could not check ({err}), please look: {link}", None
-    if data.get("post_id") and any(x["id"].split("_")[-1] == str(data["post_id"]) for x in posts.get("data", [])):
-        return OK, link, None
+    # Only publish_status counts. A stuck Reel is still listed in published_posts with "published": true, but nobody
+    # except the Page's admins can open it (26 and 27 Dec 2026).
     if status.get("video_status") == "error" or phase.get("status") == "error":
         return BAD, "Facebook could not publish the Reel", f"Facebook: {REPOST}"
     if phase.get("publish_status") in ("scheduled", "draft"):
-        return (BAD, f"still {phase['publish_status']}, not public",
-                "Facebook: publish it in Meta Business Suite > Content > " +
-                ("Scheduled" if phase["publish_status"] == "scheduled" else "Drafts"))
+        return BAD, f"still {phase['publish_status']}, not public", f"Facebook: {REPOST}"
     return UNSURE, f"could not confirm it is public, please look: {link}", None
 
 
