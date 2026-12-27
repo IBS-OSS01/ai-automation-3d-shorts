@@ -617,6 +617,47 @@
       "facebook_state": "scheduled for 2026-12-26T14:00:00Z UTC",
       "instagram_id": "18133969984967873",
       "instagram_url": "https://www.instagram.com/reel/DhaB7oCPuuS/"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": 1,
+      "title": "Make AI predict why your 2027 goal fails",
+      "topic": null,
+      "format": null,
+      "look": {
+        "seed": 47347089,
+        "env": "studio",
+        "theme": "matrix",
+        "set": "arches",
+        "bits": "sphere",
+        "outfit": "cap",
+        "body": [
+          1.0,
+          0.8,
+          0.88
+        ],
+        "floor": "rings",
+        "camera": "orbit_left",
+        "chords": 0,
+        "beat": 0.49,
+        "robot_x": 0.6
+      },
+      "hook": "Your 2027 goal already has a weak spot. Can you name it?",
+      "asset": {
+        "kind": "prompt",
+        "title": "Goal pre-mortem prompt",
+        "text": "My goal for 2027: (goal). It's 31 December 2027 and I FAILED. Write the 5 most likely reasons why, from most to least likely, based on what I told you: (your hours per week, budget, past attempts).\nFor each reason: 1) the early warning sign I'd notice in the first month, 2) one small change I can make now to prevent it.\nThen rewrite my goal so it survives all 5."
+      },
+      "featured_tool": "",
+      "comment_keyword": "GOALS",
+      "youtube_id": "xuY4s3RNc-o",
+      "privacy": "public at 2026-12-27T14:00:00Z UTC",
+      "comment_question": "What's the goal you'd run through this first?",
+      "series": "Quick AI Tips",
+      "publish_at": "2026-12-27T14:00:00Z",
+      "facebook_id": "1205466599316456",
+      "facebook_state": "scheduled for 2026-12-27T14:00:00Z UTC",
+      "instagram_pending": true
     }
   ]
 }
