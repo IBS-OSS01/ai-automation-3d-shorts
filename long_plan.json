@@ -45,9 +45,9 @@
         "note": "30-day sprint day 21"
     },
     "2027-01-15": {
-        "script": "content/day_23_long.json",
+        "script": "samples/long_parcel_warehouse.json",
         "approved": true,
-        "note": "30-day sprint day 23"
+        "note": "Parcel sorting warehouse video. The email-replies tutorial (content/day_23_long.json) and its Short (day_23_short.json) are spares until they get a new date"
     },
     "2027-01-18": {
         "script": "content/day_26_long.json",
