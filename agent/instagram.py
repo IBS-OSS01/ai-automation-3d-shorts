@@ -24,7 +24,19 @@ def _token():
     return os.environ["FB_PAGE_TOKEN"].strip()
 
 
-def ig_user_id():
+def ig_user_id(tries=3, wait=10):
+    """(account id, username) or (None, why). Meta sometimes leaves a linked account out of its answer for a moment
+    (seen on 27 Dec 2026), which would skip that day's Reel, so a failed lookup is tried again."""
+    for n in range(tries):
+        uid, info = _lookup()
+        if uid:
+            break
+        if n + 1 < tries:
+            time.sleep(wait)
+    return uid, info
+
+
+def _lookup():
     if os.environ.get("IG_USER_ID"):
         return os.environ["IG_USER_ID"].strip(), None
     page = os.environ["FB_PAGE_ID"].strip()
