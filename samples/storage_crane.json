@@ -1,0 +1,89 @@
+{
+  "title": "ASRS crane: 46 metres high, and no driver",
+  "topic": "how an automated storage crane (AS/RS) works in a high-bay warehouse",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "crane",
+  "lead_in": 0.3,
+  "comment_keyword": "CRANE",
+  "beats": [
+    {
+      "say": "This crane stores pallets forty-six metres high. So who drives it?",
+      "visual": "closeup",
+      "shot": "hero",
+      "text": "46 metres high",
+      "sfx": "bass"
+    },
+    {
+      "say": "Nobody. It runs on a rail, in an aisle barely wider than a pallet.",
+      "visual": "closeup",
+      "shot": "aisle",
+      "text": "Nobody drives it",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "It drives and lifts at the same time. But how does it reach in?",
+      "visual": "closeup",
+      "shot": "drive",
+      "text": "Drives and lifts together",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Its forks slide out, set the pallet down, and pull back.",
+      "visual": "closeup",
+      "shot": "fork",
+      "text": "Forks slide out",
+      "sfx": "pop"
+    },
+    {
+      "say": "And on the way down? The motor brakes, and can send power back.",
+      "visual": "closeup",
+      "shot": "down",
+      "text": "Going down makes power",
+      "sfx": "ding"
+    },
+    {
+      "say": "One maker lists about sixty double trips an hour. What's a double trip?",
+      "visual": "overlay",
+      "shot": "wide",
+      "text": "60 double trips an hour",
+      "sfx": "bass"
+    },
+    {
+      "say": "It puts one pallet away, and brings another one back.",
+      "visual": "closeup",
+      "shot": "double",
+      "text": "One in, one out",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "So the rule for any machine, or any truck: never drive back empty.",
+      "visual": "closeup",
+      "shot": "rule",
+      "text": "Never drive back empty",
+      "sfx": "ding"
+    },
+    {
+      "say": "No driver, no empty trips. Free crane calculator below. Comment CRANE.",
+      "visual": "closeup",
+      "shot": "nexo",
+      "text": "Comment CRANE",
+      "sfx": "ding",
+      "end": true
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Storage crane calculator prompt",
+    "text": "Act as a warehouse automation engineer. Tell me if an automated storage crane (AS/RS) fits my pallets, and how many I need.\nMy site: (number) pallets to store, pallets in and out in the busiest hour, heaviest pallet (kg), pallet size and height (cm), free building height (metres), floor length (metres).\n1) Levels = free height / (pallet height + 30 cm). Pallets per aisle = levels x cells along the aisle x 2 sides.\n2) Aisles = pallets to store / pallets per aisle, with 10 percent kept empty.\n3) One double trip = one pallet in and one pallet out. Use 30 double trips an hour for one crane as a careful figure, unless I give the supplier's.\n4) Cranes for the busiest hour = the larger of pallets in and pallets out / double trips an hour. Compare it with one crane per aisle.\n5) Show what changes if half of the trips are single trips, with nothing to bring back.\n6) Say what happens to an aisle when its crane stops, and how I still get urgent pallets.\n7) List 6 questions for the supplier, including floor flatness, fire protection and power sent back while braking.\nShow every calculation and mark every number you assumed."
+  },
+  "comment_question": "Would you ride up there with it?",
+  "description": "How an automated storage crane works, in 3D. One maker lists unit-load cranes up to 46 metres high, up to 4 metres a second, and about 60 double cycles an hour depending on height, load and aisle length. Another maker describes how energy from lowering is captured and used again. The animation is an original, simplified model and not any maker's product.",
+  "tags": [
+    "ASRS",
+    "automated storage and retrieval system",
+    "stacker crane",
+    "high bay warehouse",
+    "warehouse automation",
+    "how machines work"
+  ]
+}

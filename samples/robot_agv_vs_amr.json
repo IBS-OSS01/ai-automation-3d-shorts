@@ -7,14 +7,14 @@
   "comment_keyword": "ROUTE",
   "beats": [
     {
-      "say": "One box on the floor stops this robot. The other doesn't care.",
+      "say": "One box on the floor stops this robot. Why doesn't it go around?",
       "visual": "closeup",
       "shot": "both",
       "text": "One box, two robots",
       "sfx": "bass"
     },
     {
-      "say": "This is an AGV. It follows a route that somebody planned.",
+      "say": "Because it's an AGV. It follows a route that somebody planned.",
       "visual": "closeup",
       "shot": "agv",
       "text": "AGV: planned route",
@@ -29,7 +29,7 @@
       "at": 3.2
     },
     {
-      "say": "And it keeps waiting, until a person moves the box.",
+      "say": "A person has to move the box. So what does the other robot do?",
       "visual": "closeup",
       "shot": "clear",
       "text": "A person has to come",
@@ -38,7 +38,7 @@
       "rate": 1.3
     },
     {
-      "say": "This is an AMR. It checks its map, and drives around.",
+      "say": "That one is an AMR. It checks its map, and drives around.",
       "visual": "closeup",
       "shot": "around",
       "text": "AMR: finds a way",
@@ -46,21 +46,21 @@
       "at": 4.5
     },
     {
-      "say": "So is the AGV worse? No. It's predictable.",
+      "say": "So why does anyone still buy the AGV?",
       "visual": "closeup",
       "shot": "agvdrop",
       "text": "So why use an AGV?",
       "sfx": "ding"
     },
     {
-      "say": "Same heavy pallet, same trip, all day long. That's its job.",
+      "say": "Because it's predictable. Same heavy pallet, same trip, all day long.",
       "visual": "closeup",
       "shot": "agvpick",
       "text": "Same trip, all day",
       "sfx": "pop"
     },
     {
-      "say": "Trips never change? AGV. Trips change every hour? AMR.",
+      "say": "Here's the rule. Trips never change? AGV. Trips change every hour? AMR.",
       "visual": "compare",
       "shot": "nexo_rack",
       "text": "Which one fits?",
@@ -73,14 +73,14 @@
       }
     },
     {
-      "say": "And always ask the seller what it does when something's in the way.",
+      "say": "And ask the seller what happens when something's in the way.",
       "visual": "closeup",
       "shot": "go",
       "text": "Ask this first",
       "sfx": "bass"
     },
     {
-      "say": "Free AGV or AMR checklist below. Comment ROUTE.",
+      "say": "Don't let one box stop you. Free checklist below. Comment ROUTE.",
       "visual": "closeup",
       "shot": "nexo_field",
       "text": "Comment ROUTE",

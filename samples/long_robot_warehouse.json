@@ -39,7 +39,7 @@
           "text": "Four robots, four jobs"
         },
         {
-          "say": "You'll learn three things. How a pallet moves through the building without a driver, where each robot gets stuck, and how to work out how many robots you need. At the end there's a free planner prompt, so you don't have to start from an empty page.",
+          "say": "You'll learn three things. How a pallet moves through the building without a driver, where each robot gets stuck, and how to work out how many robots you need. At the end there's a free planner prompt. But first, where does all the work happen?",
           "visual": "diagram",
           "text": "What you'll learn",
           "diagram": {
@@ -83,7 +83,7 @@
           }
         },
         {
-          "say": "One honest note. This is a model I built for this video. The figures come from makers' published pages, and I'll tell you when a number is a company's own claim.",
+          "say": "One honest note. I built this model for the video. The figures come from makers' pages, and I'll say when one is a company's own claim. Now, who gets a pallet out of a rack nobody can enter?",
           "visual": "callout",
           "text": "This is a model",
           "callout": {
@@ -173,7 +173,7 @@
           }
         },
         {
-          "say": "Now, here's the mistake that costs people money. In a lane with one open side, the last pallet in is the first one out. If you store food with a date on it, the oldest pallet gets stuck at the back.",
+          "say": "But here's the mistake that costs money. In a lane with one open side, the last pallet in is the first one out. If you store food with a date on it, the oldest pallet gets stuck. So the shuttle fits. But is one of them fast enough?",
           "visual": "callout",
           "text": "Last in, first out",
           "callout": {
@@ -212,7 +212,7 @@
           }
         },
         {
-          "say": "And look at the lift. Every level shares it. You can add more shuttles, but if they all wait for the same lift, you've only built a more expensive queue.",
+          "say": "And look at the lift. Every level shares it. You can add more shuttles, but if they all wait for the same lift, you've only built a more expensive queue. And at the bottom there's a new problem. The shuttle can't leave its rails. So who takes the pallet from here?",
           "visual": "machine",
           "shot": "aisle",
           "text": "The lift is the queue",
@@ -291,7 +291,7 @@
           "text": "And it drives on"
         },
         {
-          "say": "So here's the difference in one table. The AGV follows a planned route and waits. The AMR chooses its own way. But careful, makers don't always use these names the same way. Ask what it does when something blocks it.",
+          "say": "So here's the difference in one table. The AGV follows a planned route and waits. The AMR chooses its own way. Makers don't always use these names the same way, so ask what it does when something blocks it. Pallets are moving now. But who saves the people from walking?",
           "visual": "table",
           "text": "AGV or AMR?",
           "table": {
@@ -397,7 +397,7 @@
           }
         },
         {
-          "say": "And did you see the small codes on the floor? Many of these shelf robots read them to know where they are. So they're sold as AMRs, but they work on a fixed grid, in an area where people don't walk.",
+          "say": "And did you see the small codes on the floor? Many of these shelf robots read them to know where they are. So they're sold as AMRs, but they work on a fixed grid, where people don't walk. And what happens when three hundred of them want the same crossing?",
           "visual": "machine",
           "shot": "field",
           "text": "Not completely free"
@@ -447,7 +447,7 @@
           }
         },
         {
-          "say": "When one is full, it leaves, and the next one takes its place. Forget this in your plan, and your twenty robots are really only eighteen.",
+          "say": "When one is full, it leaves, and the next one takes its place. Forget this in your plan, and your twenty robots are really only eighteen. So pallets move, and shelves move. But who carries a box between two machines that don't fit together?",
           "visual": "machine",
           "shot": "charge2",
           "text": "One leaves, one arrives"
@@ -458,7 +458,7 @@
       "title": "Robot 4: the humanoid",
       "beats": [
         {
-          "say": "And now the one everybody films. This humanoid stands between two machines that were never made for each other. A mobile robot brings the totes. A conveyor takes them away. Somebody has to do the bit in between.",
+          "say": "This is the one everybody films. The humanoid stands between two machines that were never made for each other. A mobile robot brings the totes. A conveyor takes them away. Somebody has to do the bit in between.",
           "visual": "machine",
           "shot": "totes",
           "text": "Now the famous one"
@@ -484,7 +484,7 @@
           "text": "Down on the belt"
         },
         {
-          "say": "And yes, this is real. The maker of a humanoid called Digit says that it moved more than a hundred thousand totes in one working warehouse in Georgia. That job was this one. Totes off a mobile robot, onto a conveyor.",
+          "say": "And yes, this is real. The maker of a humanoid called Digit says that it moved more than a hundred thousand totes in one working warehouse in Georgia. It was exactly this job. That sounds like the end of warehouse work. Is it?",
           "visual": "callout",
           "text": "100,000 totes",
           "callout": {
@@ -498,7 +498,7 @@
       "title": "What the humanoid can't do yet",
       "beats": [
         {
-          "say": "Now here's the part most videos leave out. How much work is a hundred thousand totes, really?",
+          "say": "Here's the part most videos leave out. How much is a hundred thousand totes, really?",
           "visual": "nexo",
           "shot": "nexo_hum",
           "text": "Now the part they leave out"
@@ -525,7 +525,7 @@
           "at": 9.0
         },
         {
-          "say": "So why use legs at all? Because the building can stay as it is. If the job never changes, a conveyor or a fixed arm is usually faster. If the job may move next year, a robot that can walk there starts to make sense.",
+          "say": "So why use legs at all? Because the building can stay as it is. If the job never changes, a conveyor or a fixed arm is usually faster. If it may move next year, a robot that can walk starts to make sense. So all four robots work. Then why do these buildings still stop?",
           "visual": "table",
           "text": "Humanoid or fixed machine?",
           "table": {
@@ -564,7 +564,7 @@
       "title": "Where the handovers break",
       "beats": [
         {
-          "say": "Remember the four handovers from the start? Each robot can be perfect, and the building can still stand still. So let's look at the places where one passes the job to the next.",
+          "say": "Because of the handovers. Each robot can be perfect, and the building still stands still when one can't pass the job to the next.",
           "visual": "nexo",
           "shot": "nexo_team",
           "text": "Remember the handovers?"
@@ -586,7 +586,7 @@
           "rate": 0.42
         },
         {
-          "say": "Every handover needs a small plan. Check pallets before the rack. Use guides that push them straight. Keep one or two shelves waiting at each person. And keep the drop zone clear. None of that looks good in a video, but it keeps the building moving.",
+          "say": "Every handover needs a small plan. Check pallets before the rack. Use guides that push them straight. Keep one or two shelves waiting at each person. And keep the drop zone clear. That keeps the building moving. So after all this, which robot actually wins?",
           "visual": "table",
           "text": "Plan for each handover",
           "table": {
@@ -620,7 +620,7 @@
       "title": "So who does the work?",
       "beats": [
         {
-          "say": "Let's put them side by side. Here's the question from the start. Which robot wins? Take a guess before you see the table.",
+          "say": "Let's put them side by side. Take a guess before you see the table.",
           "visual": "machine",
           "shot": "team2",
           "text": "One job each"
@@ -681,7 +681,7 @@
           "rate": 0.7
         },
         {
-          "say": "So here's a rule you can use. Automate the trip first, not the hand. A long, heavy, boring trip is easy for a robot. Picking one sock out of a full box is not.",
+          "say": "So here's a rule you can use. Automate the trip first, not the hand. A long, heavy, boring trip is easy for a robot. Picking one sock out of a full box is not. So how many robots would your own trips need?",
           "visual": "callout",
           "text": "Automate the trip first",
           "callout": {
@@ -695,7 +695,7 @@
       "title": "How many robots do you need?",
       "beats": [
         {
-          "say": "Now let's use this for your own warehouse. Most people ask what a robot costs. First ask how many trips you need in your busiest hour.",
+          "say": "Most people ask what a robot costs. First ask how many trips you need in your busiest hour.",
           "visual": "nexo",
           "shot": "nexo_field",
           "text": "Now your own building"
@@ -763,7 +763,7 @@
           }
         },
         {
-          "say": "One rule though. Make it show every calculation, and check it yourself. Then ask the supplier for a test in your building, with your floor and your goods. A demo hall is always clean.",
+          "say": "One rule though. Make it show every calculation, and check it yourself. Then ask the supplier for a test in your building, with your floor and your goods. A demo hall is always clean. So, can robots do all the work now?",
           "visual": "callout",
           "text": "Always check the answer",
           "callout": {
@@ -777,24 +777,25 @@
       "title": "What to watch next",
       "beats": [
         {
-          "say": "So robots don't do all the work yet. Each one does one job really well, and people hold it together. That's what a robot warehouse looks like today.",
+          "say": "Not yet. Each robot does one job really well, and people hold it together. That's what a robot warehouse looks like today.",
           "visual": "machine",
           "shot": "hall",
           "text": "One job each",
           "at": 20.0
         },
         {
-          "say": "Next, see a machine that handles up to ten thousand parcels an hour without any robot at all. My short video about it is linked in the description. It pulls a whole pile of parcels apart, using only small belts.",
-          "visual": "machine",
-          "shot": "team",
-          "text": "Next: the parcel machine",
-          "at": 5.0
-        },
-        {
-          "say": "And tell me in the comments. Which of these four should I take apart next?",
+          "say": "Tell me in the comments. Which of these four should I take apart next?",
           "visual": "nexo",
           "shot": "nexo_team",
           "text": "Which robot next?"
+        },
+        {
+          "say": "Now see a machine that handles up to ten thousand parcels an hour without any robot at all. My short video about it is linked in the description. It pulls a whole pile of parcels apart, using only small belts.",
+          "visual": "machine",
+          "shot": "team",
+          "text": "Next: the parcel machine",
+          "at": 5.0,
+          "handoff": true
         }
       ]
     }

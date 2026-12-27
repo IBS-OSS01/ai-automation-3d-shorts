@@ -7,21 +7,55 @@
   "comment_keyword": "WRAP",
   "beats": [
     {
-      "say": "One metre of this film wraps three and a half metres.",
+      "say": "One metre of film wraps three and a half metres. How?",
       "visual": "closeup",
       "shot": "spin",
       "text": "1 m → 3.5 m",
       "sfx": "bass"
     },
     {
-      "say": "This is a semi-automatic packaging machine. It wraps pallets.",
+      "say": "Look at the rollers. The second one runs three and a half times faster.",
       "visual": "closeup",
-      "shot": "wide",
-      "text": "Semi-automatic pallet wrapper",
+      "shot": "rollers",
+      "text": "2nd roller: 3.5x faster",
+      "sfx": "pop"
+    },
+    {
+      "say": "So the film stretches before it reaches the boxes. But why stretch it?",
+      "visual": "closeup",
+      "shot": "film",
+      "text": "Stretched before it wraps",
       "sfx": "whoosh"
     },
     {
-      "say": "Semi-automatic means a person ties the film on, and presses start.",
+      "say": "Because stretched film pulls back, and that squeeze holds the load.",
+      "visual": "closeup",
+      "shot": "squeeze",
+      "text": "The squeeze holds it",
+      "sfx": "bass"
+    },
+    {
+      "say": "By hand, you only get ten to twenty percent. Here, it's two hundred and fifty.",
+      "visual": "compare",
+      "shot": "panel",
+      "text": "Film stretch",
+      "sfx": "ding",
+      "compare": {
+        "left_label": "By hand",
+        "left": "10 to 20% stretch",
+        "right_label": "This machine",
+        "right": "250% stretch"
+      }
+    },
+    {
+      "say": "This is a semi-automatic packaging machine. So what's the person for?",
+      "visual": "closeup",
+      "shot": "wide",
+      "text": "Semi-automatic packaging machine",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "To tie the film on, and press start.",
       "visual": "closeup",
       "shot": "attach",
       "text": "You tie, then press start",
@@ -35,48 +69,14 @@
       "sfx": "whoosh"
     },
     {
-      "say": "Here's the trick. The second roller runs three and a half times faster than the first.",
-      "visual": "closeup",
-      "shot": "rollers",
-      "text": "2nd roller: 3.5x faster",
-      "sfx": "pop"
-    },
-    {
-      "say": "So the film is stretched before it even reaches the boxes.",
-      "visual": "closeup",
-      "shot": "film",
-      "text": "Stretched before it wraps",
-      "sfx": "whoosh"
-    },
-    {
-      "say": "Stretched film pulls back, and that squeeze holds the load.",
-      "visual": "closeup",
-      "shot": "squeeze",
-      "text": "The squeeze holds it",
-      "sfx": "bass"
-    },
-    {
-      "say": "By hand, film stretches ten to twenty percent. Here, two hundred and fifty.",
-      "visual": "compare",
-      "shot": "panel",
-      "text": "Film stretch",
-      "sfx": "ding",
-      "compare": {
-        "left_label": "By hand",
-        "left": "10 to 20% stretch",
-        "right_label": "This machine",
-        "right": "250% stretch"
-      }
-    },
-    {
-      "say": "Ten turns, at ten turns a minute. One minute of wrapping.",
+      "say": "Now time yours. Ten turns, at ten turns a minute, is one minute.",
       "visual": "overlay",
       "shot": "over",
       "text": "10 turns = 1 minute",
       "sfx": "bass"
     },
     {
-      "say": "Free film cost calculator below. Comment WRAP.",
+      "say": "Wrap more with less film. Free calculator below. Comment WRAP.",
       "visual": "closeup",
       "shot": "nexo",
       "text": "Comment WRAP",

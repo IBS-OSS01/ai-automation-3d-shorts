@@ -7,21 +7,21 @@
   "comment_keyword": "SHELF",
   "beats": [
     {
-      "say": "Pickers at one warehouse walked forty thousand steps a day.",
+      "say": "Pickers here walked forty thousand steps a day. How do you stop that?",
       "visual": "closeup",
       "shot": "walker",
       "text": "40,000 steps a day",
       "sfx": "bass"
     },
     {
-      "say": "So they made the shelves move instead.",
+      "say": "You make the shelf move instead.",
       "visual": "closeup",
       "shot": "podlift",
-      "text": "Now the shelf moves",
+      "text": "The shelf moves",
       "sfx": "whoosh"
     },
     {
-      "say": "A flat robot drives under, and lifts the shelf about five centimetres.",
+      "say": "A flat robot drives under, and lifts it about five centimetres.",
       "visual": "closeup",
       "shot": "podlift",
       "text": "Lift: about 5 cm",
@@ -30,38 +30,38 @@
       "rate": 0.5
     },
     {
-      "say": "It carries up to a thousand kilos, and reads codes on the floor to find its way.",
+      "say": "It carries up to a thousand kilos. But how does it find its way?",
       "visual": "closeup",
       "shot": "carry",
       "text": "Up to 1,000 kg",
       "sfx": "whoosh"
     },
     {
-      "say": "The person stands still, turns, and picks one item.",
+      "say": "It reads small codes on the floor, and one program plans every route.",
       "visual": "closeup",
-      "shot": "station",
-      "text": "People still pick",
+      "shot": "traffic",
+      "text": "Codes on the floor",
       "sfx": "ding"
     },
     {
-      "say": "One program plans every route, so they don't crash.",
+      "say": "So what's left for the person? Stand still, turn, and pick one item.",
       "visual": "closeup",
-      "shot": "traffic",
-      "text": "No crashes",
-      "sfx": "whoosh"
+      "shot": "station",
+      "text": "People still pick",
+      "sfx": "pop"
     },
     {
-      "say": "That warehouse says steps fell to seven thousand, and output per person doubled.",
+      "say": "One warehouse says steps fell to seven thousand. So how many robots is that?",
       "visual": "overlay",
       "shot": "field",
       "text": "40,000 → 7,000 steps",
       "sfx": "bass"
     },
     {
-      "say": "Want to plan it? One trip in two minutes is thirty trips an hour.",
+      "say": "Count trips first. Two minutes a trip is thirty trips an hour.",
       "visual": "compare",
       "shot": "nexo_field",
-      "text": "Count your robots",
+      "text": "Count your trips",
       "sfx": "ding",
       "compare": {
         "left_label": "One trip",
@@ -71,7 +71,7 @@
       }
     },
     {
-      "say": "Free robot calculator below. Comment SHELF.",
+      "say": "Want to stop the walking? Free robot calculator below. Comment SHELF.",
       "visual": "closeup",
       "shot": "nexo_field",
       "text": "Comment SHELF",

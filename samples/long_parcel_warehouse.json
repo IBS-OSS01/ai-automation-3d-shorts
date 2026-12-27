@@ -878,16 +878,17 @@
           "at": 12.0
         },
         {
-          "say": "Now that you know how the machines connect, watch the sorter up close. My short video on this exact belt is linked in the description, and it shows how it reaches ten thousand eight hundred an hour.",
-          "visual": "machine",
-          "shot": "track",
-          "text": "The sorter, up close"
-        },
-        {
-          "say": "And tell me in the comments. Which machine in this building should I take apart next?",
+          "say": "Tell me in the comments. Which machine in this building should I take apart next?",
           "visual": "nexo",
           "shot": "nexo_sing",
           "text": "Which machine next?"
+        },
+        {
+          "say": "Now that you know how the machines connect, watch the sorter up close. My short video on this exact belt is linked in the description, and it shows how it reaches ten thousand eight hundred an hour.",
+          "visual": "machine",
+          "shot": "track",
+          "text": "The sorter, up close",
+          "handoff": true
         }
       ]
     }
