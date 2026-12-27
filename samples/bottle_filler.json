@@ -1,0 +1,102 @@
+{
+  "title": "Why soda never foams over at 22 bottles a second",
+  "topic": "how a bottling machine fills fizzy drinks without foam",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "filler",
+  "lead_in": 0.3,
+  "comment_keyword": "BOTTLE",
+  "beats": [
+    {
+      "say": "This machine fills twenty-two bottles a second. Why doesn't the soda foam over?",
+      "visual": "closeup",
+      "shot": "line",
+      "text": "22 bottles a second",
+      "sfx": "bass"
+    },
+    {
+      "say": "Because each bottle is sealed first, then pumped up with gas.",
+      "visual": "closeup",
+      "shot": "seal",
+      "text": "Slow motion: sealed, then gas",
+      "sfx": "pop"
+    },
+    {
+      "say": "Now the gas pushes back, so the bubbles stay in the drink.",
+      "visual": "closeup",
+      "shot": "two",
+      "text": "Open vs sealed",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Then the drink runs in. But how does it know when to stop?",
+      "visual": "closeup",
+      "shot": "fill",
+      "text": "When does it stop?",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "A meter measures the flow. At the exact amount, the valve shuts.",
+      "visual": "closeup",
+      "shot": "meter",
+      "text": "Green: valve shut",
+      "sfx": "ding"
+    },
+    {
+      "say": "Last, the gas is let out slowly. No foam.",
+      "visual": "closeup",
+      "shot": "vent",
+      "text": "Gas out, slowly",
+      "sfx": "pop"
+    },
+    {
+      "say": "So how is it this fast? The bottles never stop moving.",
+      "visual": "closeup",
+      "shot": "top",
+      "text": "It never stops",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "One valve needs eight seconds a bottle. Eighty valves fill ten a second.",
+      "visual": "compare",
+      "shot": "panel",
+      "text": "Example: 8-second fill",
+      "sfx": "bass",
+      "compare": {
+        "left_label": "1 valve",
+        "left": "1 bottle every 8 seconds",
+        "right_label": "80 valves",
+        "right": "10 bottles every second"
+      }
+    },
+    {
+      "say": "The rule: bottles a second, times fill seconds, equals valves you need.",
+      "visual": "closeup",
+      "shot": "valves",
+      "text": "Bottles/s × seconds = valves",
+      "sfx": "ding"
+    },
+    {
+      "say": "No foam, no stopping. Free line planner below. Comment BOTTLE.",
+      "visual": "closeup",
+      "shot": "nexo",
+      "text": "Comment BOTTLE",
+      "sfx": "ding",
+      "end": true
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Bottling line planner prompt",
+    "text": "Act as a filling line engineer. Work out what my bottling line needs, and tell me where it will slow down.\nMy product: name, fizzy or still, thick or thin, filling temperature.\nMy bottle: size (ml), plastic or glass, cap type.\nMy target: bottles an hour, hours a day, number of different bottles.\nMy fill time: seconds from the start to the end of one fill, from a supplier or my own stopwatch test. If I don't have it, ask me first.\n1) Bottles a second = bottles an hour / 3,600.\n2) Valves in use = bottles a second x fill seconds. Then add the time to seal, settle and let the gas out, and show the new number.\n3) Tell me if my product needs filling under pressure, and why.\n4) List every machine on the line in order, from empty bottle to pallet. Mark the slowest one.\n5) Say where a buffer table helps, and how many bottles it holds for a 2-minute stop.\n6) Compare one big wheel with a simple straight filler for my target. Say when the simple one is enough.\n7) List 6 questions for a filler supplier, including a test with my own drink and bottle.\nShow every calculation and mark every number you assumed."
+  },
+  "comment_question": "Which machine should we open up next?",
+  "description": "How a bottling machine fills fizzy drinks without foam, in 3D. The bottle is sealed and pressurised, filling starts when the tank and the bottle are at the same pressure, a flow meter closes the valve at the exact volume, and the pressure is let out after a short settling time. Twenty-two bottles a second comes from the 81,000 containers an hour that a leading maker publishes for its largest soft drink fillers. The eight-second fill is an example for the sum, not a measured value. The animation is slowed down, and it is an original, simplified model and not any maker's product.",
+  "tags": [
+    "bottling machine",
+    "bottle filling machine",
+    "how soda is made",
+    "filling line",
+    "factory automation",
+    "how machines work"
+  ]
+}

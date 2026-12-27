@@ -1,0 +1,102 @@
+{
+  "title": "5,000 joints hold a car body, and no screws",
+  "topic": "how a spot welding robot joins a car body, and why it trims its own tips",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "welder",
+  "lead_in": 0.3,
+  "comment_keyword": "WELD",
+  "beats": [
+    {
+      "say": "A car body has five thousand joints without one screw. How?",
+      "visual": "closeup",
+      "shot": "car",
+      "text": "5,000 joints, no screws",
+      "sfx": "bass"
+    },
+    {
+      "say": "Each one is a spot weld. A robot squeezes two steel sheets.",
+      "visual": "closeup",
+      "shot": "squeeze",
+      "text": "Squeeze",
+      "sfx": "pop"
+    },
+    {
+      "say": "Then it sends a huge current through, for a fraction of a second.",
+      "visual": "closeup",
+      "shot": "current",
+      "text": "Cut open: the current",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "But copper tips carry that current too. Why don't they melt?",
+      "visual": "closeup",
+      "shot": "why",
+      "text": "Why doesn't copper melt?",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Copper barely resists the current, and water cools it. The steel melts inside.",
+      "visual": "closeup",
+      "shot": "why",
+      "text": "Blue: cooling water",
+      "sfx": "pop"
+    },
+    {
+      "say": "It keeps squeezing until the spot turns solid.",
+      "visual": "closeup",
+      "shot": "hold",
+      "text": "Hold until solid",
+      "sfx": "ding"
+    },
+    {
+      "say": "So what goes wrong? The copper tips wear out, and the welds get weak.",
+      "visual": "closeup",
+      "shot": "worn",
+      "text": "Clean tip vs worn tip",
+      "sfx": "bass"
+    },
+    {
+      "say": "So the robot stops and trims its own tips.",
+      "visual": "closeup",
+      "shot": "trim",
+      "text": "Trimmed clean again",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "The rule: count the welds, not the days. For example, trim every two hundred.",
+      "visual": "compare",
+      "shot": "count",
+      "text": "Count, not days",
+      "sfx": "ding",
+      "compare": {
+        "left_label": "By days",
+        "left": "Trim every Monday: too early or too late",
+        "right_label": "By count",
+        "right": "Trim every 200 welds"
+      }
+    },
+    {
+      "say": "Clean tips, strong car. Free maintenance planner below. Comment WELD.",
+      "visual": "closeup",
+      "shot": "nexo",
+      "text": "Comment WELD",
+      "sfx": "ding",
+      "end": true
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Count-based maintenance planner prompt",
+    "text": "Act as a maintenance engineer. Change my machine from calendar maintenance to maintenance by count.\nMy machine: what it does, and which part wears out (tip, blade, belt, nozzle, filter).\nMy numbers: pieces or cycles an hour, hours a day, days a week.\nWhat I know: when quality starts to drop, how long one service takes (minutes), what a bad piece costs, what the service costs.\n1) If I don't know when quality drops, plan a simple test: check every 50 cycles and write down the result.\n2) Service count = the count where quality drops x 0.7, so there is room for error.\n3) Services a day = cycles a day / service count. Show the minutes lost.\n4) Compare with my calendar plan: how many services come too early, and how many bad pieces come before a late one.\n5) Say when to swap the part instead of servicing it.\n6) Write the counter rule for my controller or spreadsheet in one line, with a warning at 90 percent.\n7) Make a one-page check sheet for the operator.\nShow every calculation and mark every number you assumed."
+  },
+  "comment_question": "Which part on your machine wears out first?",
+  "description": "How a spot welding robot joins a car body, in 3D, cut open so you can see the weld form. A typical car body has up to 5,000 spot welds. Two copper tips squeeze the steel sheets, a strong current runs through for a fraction of a second, and the steel melts and joins in the middle. Copper conducts heat and current well and is cooled with water. The tips still wear, so they are trimmed: a European research project reports every 20 to 300 welds, depending on the job, and the 200 here is an example. Cars also use bolts and glue in other places. The animation is an original, simplified model and not any maker's product.",
+  "tags": [
+    "spot welding robot",
+    "car factory robots",
+    "robotic welding",
+    "how cars are made",
+    "factory automation",
+    "how machines work"
+  ]
+}
