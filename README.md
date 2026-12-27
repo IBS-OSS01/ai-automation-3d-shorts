@@ -122,6 +122,10 @@ Scripts: `samples/robot_palletiser.json`, `storage_crane.json`, `truck_unloader.
 `"scene": "welder"` (`agent/welder3d.py`, spot welding robots and a cut-open weld) and `"scene": "filler"` (`agent/filler3d.py`,
 bottle filler for fizzy drinks) use the same base. Scripts: `samples/robot_welder.json`, `bottle_filler.json`.
 
+`"scene": "safestop"` (`agent/safestop3d.py`) is a living room with a humanoid robot that gets lifted, loses power or kneels to
+switch off, and a robot arm that brakes. Script: `samples/robot_safe_stop.json`, our own take on a clip that went viral in
+December 2026 (original animation, no footage from it).
+
 `"scene": "vision"` (`agent/vision3d.py`) is a tablet inspection machine: hopper, camera ring, laser, upper vacuum belt, air jet and
 a wall of AI example pictures. Shots are listed at the top of the file.
 
