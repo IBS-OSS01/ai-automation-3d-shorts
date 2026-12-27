@@ -287,7 +287,7 @@ class SafeStopWorld(MachineWorld):
         if shot == "balance":
             return (2.6 - 1.6 * k, -9.4 + 0.8 * k, 4.4), (0, 0, 2.0), 32
         if shot == "lifted":
-            return (1.6 - 0.8 * k, -9.4 + 0.4 * k, 2.0), (0.25, 0, 3.05), 31
+            return (1.6 - 0.8 * k, -9.4 + 0.4 * k, 2.0), (0.25, 0, 2.7), 31
         if shot == "swing":
             return (4.0 - 1.4 * k, -9.6 + 0.6 * k, 2.4), (0.4, 0, 3.15), 31
         if shot == "kneel":
