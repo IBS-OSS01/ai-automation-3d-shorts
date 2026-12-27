@@ -13,6 +13,7 @@ Limits from Meta: 3-90 s, 9:16, min 540x960, 24-60 fps, 30 API posts per Page pe
 import calendar
 import os
 import subprocess
+import sys
 import tempfile
 import time
 
@@ -73,7 +74,9 @@ def page_token():
     except Exception:
         derived = None
     if derived and derived != tok and os.environ.get("GITHUB_ACTIONS"):
-        print(f"::add-mask::{derived}")  # GitHub only hides the secret itself, and this repo's logs are public
+        # GitHub only hides the secret itself, and this repo's logs are public. Goes to stderr, because a step that
+        # pipes stdout (e.g. into sed) changes the line, and then GitHub prints the token instead of hiding it.
+        print(f"::add-mask::{derived}", file=sys.stderr, flush=True)
     _PAGE_TOKEN["t"] = derived or tok
     return _PAGE_TOKEN["t"]
 
