@@ -199,7 +199,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          YID=$(python3 -c "import json,time; now=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()); v=[x for x in json.load(open('history.json'))['videos'] if x.get('instagram_pending') and not x.get('instagram_id') and (x.get('publish_at') or '') > now]; print(v[-1]['youtube_id'] if v else '')")
+          YID=$(python3 -c "import json,time; now=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()); v=[x for x in json.load(open('history.json'))['videos'] if ((x.get('instagram_pending') and not x.get('instagram_id')) or (x.get('fb_comment_pending') and not x.get('fb_comment_id'))) and (x.get('publish_at') or '') > now]; print(v[-1]['youtube_id'] if v else '')")
           if [ -n "$YID" ]; then
             gh api -X POST "repos/${{ github.repository }}/actions/workflows/repost_instagram.yml/dispatches" -f ref=main \
               -f "inputs[run_id]=${{ github.run_id }}" -f "inputs[youtube_id]=$YID" && echo "Instagram Reel for $YID is waiting for its release time"

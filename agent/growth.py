@@ -196,3 +196,31 @@ def _why(e):
     if "insufficient" in s.lower() or "403" in s:
         return "token needs the youtube.force-ssl scope: run get_youtube_token.py again and update YT_REFRESH_TOKEN"
     return s[:200]
+
+
+def watch_link(hist, publish_at, related=None):
+    """(youtube_id, label) of the long video a Facebook / Instagram Reel should send people to (Sandeep 2026-12-27:
+    "link to long videos, not Shorts", they count toward watch hours). A trailer's own long video if public,
+    else the newest long video that is public by publish_at and was uploaded once (no re-upload duplicates).
+    (None, "") when there is none."""
+    if related:
+        return related, "Full video on YouTube"
+    seen = {}
+    for v in hist.get("videos", []):
+        seen[v.get("title")] = seen.get(v.get("title"), 0) + 1
+    for v in reversed(hist.get("videos", [])):
+        pa = str(v.get("publish_at") or "")
+        if (v.get("long") and v.get("youtube_id") and str(v.get("privacy", "")).startswith("public")
+                and pa and (not publish_at or pa <= publish_at) and seen.get(v.get("title")) == 1):
+            return v["youtube_id"], "Watch next on YouTube"
+    return None, ""
+
+
+def ig_bio_line(has_long, g=None):
+    """Caption line for Instagram, only once Sandeep has put the YouTube link in the bio (growth.json
+    ig_bio_has_youtube): Instagram caption links can't be tapped."""
+    g = g or load()
+    if not g.get("ig_bio_has_youtube"):
+        return ""
+    return "Full video on YouTube: link in bio." if has_long else "More on YouTube: link in bio."
+
