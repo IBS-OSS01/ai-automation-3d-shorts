@@ -657,7 +657,9 @@
       "publish_at": "2026-12-27T14:00:00Z",
       "facebook_id": "1205466599316456",
       "facebook_state": "scheduled for 2026-12-27T14:00:00Z UTC",
-      "instagram_pending": true
+      "instagram_pending": false,
+      "instagram_id": "18122275955046305",
+      "instagram_url": "https://www.instagram.com/reel/DhdF4OnhnEq/"
     }
   ]
 }
