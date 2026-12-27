@@ -1,0 +1,102 @@
+{
+  "title": "Truck unloading robot: 800 boxes an hour",
+  "topic": "how a truck unloading robot works",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "unloader",
+  "lead_in": 0.3,
+  "comment_keyword": "DOCK",
+  "beats": [
+    {
+      "say": "This robot pulls up to eight hundred boxes an hour. How?",
+      "visual": "closeup",
+      "shot": "hero",
+      "text": "800 boxes an hour",
+      "sfx": "bass"
+    },
+    {
+      "say": "It drives into the trailer, and cameras find the edges of every box.",
+      "visual": "closeup",
+      "shot": "face",
+      "text": "Cameras find each box",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "A suction pad pulls out one box, up to twenty-three kilos.",
+      "visual": "closeup",
+      "shot": "grip",
+      "text": "Suction, up to 23 kg",
+      "sfx": "pop"
+    },
+    {
+      "say": "It swings round, and lays it on the belt. But what if one falls?",
+      "visual": "closeup",
+      "shot": "belt",
+      "text": "Swing, and down",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "It picks that one up too, and carries on.",
+      "visual": "closeup",
+      "shot": "fall",
+      "text": "It picks that up too",
+      "sfx": "bass"
+    },
+    {
+      "say": "One wall gone? It drives deeper. So is it faster than a person?",
+      "visual": "closeup",
+      "shot": "follow",
+      "text": "The belt follows",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Not really. A good worker keeps up, but not for sixteen hours.",
+      "visual": "compare",
+      "shot": "panel",
+      "text": "Robot or person?",
+      "sfx": "ding",
+      "compare": {
+        "left_label": "Person",
+        "left": "Similar speed, but gets tired",
+        "right_label": "Robot",
+        "right": "600 to 800 an hour, up to 16 hours"
+      }
+    },
+    {
+      "say": "And bags, barrels or tyres? Still a job for people.",
+      "visual": "closeup",
+      "shot": "odd",
+      "text": "Boxes only",
+      "sfx": "pop"
+    },
+    {
+      "say": "So plan with six hundred an hour, not the best number.",
+      "visual": "overlay",
+      "shot": "over",
+      "text": "Plan with 600, not 800",
+      "sfx": "bass"
+    },
+    {
+      "say": "How fast is your truck? Free calculator below. Comment DOCK.",
+      "visual": "closeup",
+      "shot": "nexo",
+      "text": "Comment DOCK",
+      "sfx": "ding",
+      "end": true
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Truck unloading calculator prompt",
+    "text": "Act as a warehouse automation engineer. Tell me if a truck unloading robot fits my dock.\nMy dock: trucks or containers a day, boxes per truck, lightest and heaviest box (kg), smallest and largest box side (cm), share of loads with bags, barrels, tyres or pallets, people per truck and minutes per truck today, hours a day.\n1) Sort my loads into two groups: loose rectangular cartons between 15 and 91 cm and under 23 kg, and everything else. Only the first group fits this kind of robot.\n2) Minutes per truck = boxes / 600 x 60, plus 15 minutes to start and finish. Use 600 an hour, not the best rate of 800.\n3) Trucks a day for one robot = working hours x 60 / minutes per truck.\n4) Compare hours of heavy lifting per day, today and with the robot. Say who still has to be there.\n5) Show what happens if 2 boxes in 100 fall or are damaged.\n6) List 6 questions for the supplier, including mixed box sizes, wet or torn boxes, summer heat and safety around people.\nShow every calculation and mark every number you assumed."
+  },
+  "comment_question": "What's the worst thing you ever unloaded?",
+  "description": "How a truck unloading robot works, in 3D: cameras find the boxes, a suction pad pulls them out, and a belt follows the robot into the trailer. One maker lists 600 to 800 cases an hour, boxes up to 23 kg (50 lb), and up to 16 hours on one battery charge. An experienced worker can move boxes at a similar rate, but not all day (IEEE Spectrum). The animation is an original, simplified model and not any maker's product.",
+  "tags": [
+    "truck unloading robot",
+    "container unloading",
+    "warehouse robots",
+    "loading dock automation",
+    "warehouse automation",
+    "how machines work"
+  ]
+}

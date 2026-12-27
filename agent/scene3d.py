@@ -812,6 +812,14 @@ if __name__ == "__main__":
         from harvest3d import HarvestWorld as World3D  # noqa: F811
     elif tl.get("scene") == "conveyor":  # line that merges, diverts and buffers boxes
         from conveyor3d import ConveyorWorld as World3D  # noqa: F811
+    elif tl.get("scene") == "palletiser":  # robot palletiser, and two test stacks
+        from palletiser3d import PalletiserWorld as World3D  # noqa: F811
+    elif tl.get("scene") == "crane":  # storage crane between two high racks
+        from crane3d import CraneWorld as World3D  # noqa: F811
+    elif tl.get("scene") == "unloader":  # robot that empties a truck
+        from unloader3d import UnloaderWorld as World3D  # noqa: F811
+    elif tl.get("scene") == "cube":  # bins in a grid without aisles, robots on top
+        from cube3d import CubeWorld as World3D  # noqa: F811
     elif tl.get("scene") == "robots":  # AMR, AGV, pallet shuttle and humanoid
         from robots3d import RobotWorld as World3D  # noqa: F811
     elif tl.get("scene") == "flow":  # AI automations shown as a running line of machines

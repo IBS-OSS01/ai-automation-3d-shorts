@@ -1,0 +1,96 @@
+{
+  "title": "Cube storage: a warehouse with no aisles",
+  "topic": "how cube storage robots find a bin in a warehouse without aisles",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "cube",
+  "lead_in": 0.3,
+  "comment_keyword": "CUBE",
+  "beats": [
+    {
+      "say": "This warehouse has no aisles. So how do you reach anything?",
+      "visual": "closeup",
+      "shot": "top",
+      "text": "No aisles at all",
+      "sfx": "bass"
+    },
+    {
+      "say": "The bins stand in stacks, up to sixteen high. Robots drive on top.",
+      "visual": "closeup",
+      "shot": "grid",
+      "text": "16 bins high",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "A robot lets down four bands, grabs the top bin, and pulls it up.",
+      "visual": "closeup",
+      "shot": "lift",
+      "text": "Four bands, one bin",
+      "sfx": "pop"
+    },
+    {
+      "say": "But what if you need the one at the very bottom?",
+      "visual": "closeup",
+      "shot": "deep",
+      "text": "And the bottom one?",
+      "sfx": "bass"
+    },
+    {
+      "say": "Then robots dig. They move every bin above it.",
+      "visual": "closeup",
+      "shot": "dig",
+      "text": "Then robots dig",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "That takes at least three and a half minutes. Isn't that slow?",
+      "visual": "overlay",
+      "shot": "slow",
+      "text": "3 min 36 s to dig",
+      "sfx": "bass"
+    },
+    {
+      "say": "It would be. So they dig early, in the background.",
+      "visual": "closeup",
+      "shot": "early",
+      "text": "They dig early",
+      "sfx": "pop"
+    },
+    {
+      "say": "And popular bins end up near the top by themselves.",
+      "visual": "closeup",
+      "shot": "sort",
+      "text": "Popular goes on top",
+      "sfx": "ding"
+    },
+    {
+      "say": "Steal that rule. What you use most goes on top.",
+      "visual": "closeup",
+      "shot": "port",
+      "text": "Steal this rule",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "No aisles, no walking. Free storage planner below. Comment CUBE.",
+      "visual": "closeup",
+      "shot": "nexo",
+      "text": "Comment CUBE",
+      "sfx": "ding",
+      "end": true
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Storage planner prompt: what goes on top",
+    "text": "Act as a warehouse planner. Sort my products so that people walk and dig less.\nMy list: (product, orders in the last 90 days, size in cm, weight in kg, where it is stored now). I can paste it as a table.\n1) Sort the products by number of orders. Mark group A (the top products that make 80 percent of all orders), B (the next 15 percent) and C (the rest).\n2) Give group A the best places: on top, at waist height, closest to packing. Put C at the bottom or at the back.\n3) Find products that are often ordered together, if my list shows it, and put them next to each other.\n4) Estimate the walking or digging I save: orders a day x metres or seconds saved per order.\n5) Tell me if cube storage with robots could fit: items under 30 kg that fit in a bin of about 60 x 40 cm, many small orders, little floor space. If it doesn't fit, say so.\n6) Make a move list for one quiet day: product, from, to, in the best order.\n7) Tell me when to repeat this, and which number to watch.\nShow every calculation and mark every number you assumed."
+  },
+  "comment_question": "What's at the bottom of your pile right now?",
+  "description": "How cube storage works, in 3D: bins in stacks without aisles, with robots on top. One maker gives a 16-bin installation as an example, where digging out a bin from the 16th level takes at least 3 minutes 36 seconds, which robots usually do in advance. The digging here is shown as a time-lapse. The animation is an original, simplified model and not any maker's product.",
+  "tags": [
+    "cube storage",
+    "automated storage",
+    "warehouse robots",
+    "goods to person",
+    "warehouse automation",
+    "how machines work"
+  ]
+}
