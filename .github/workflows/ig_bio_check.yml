@@ -1,0 +1,50 @@
+name: Instagram bio check
+
+# Answers one question without printing any profile text, token or API reply (the logs are public):
+# is a YouTube link in the Instagram bio or website field? The step that runs ("Result: ...") is the answer.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -q requests
+      - name: Look up the bio
+        id: bio
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          python - <<'PY' >/dev/null 2>&1 || echo "result=error" >> "$GITHUB_OUTPUT"
+          import os, sys, requests
+          sys.path.insert(0, ".")
+          from agent import instagram
+          from agent.facebook import GRAPH
+          uid, _ = instagram.ig_user_id()
+          r = requests.get(f"{GRAPH}/{uid}", params={"fields": "biography,website",
+                           "access_token": instagram._token()}, timeout=30)
+          r.raise_for_status()
+          d = r.json()
+          text = ((d.get("biography") or "") + " " + (d.get("website") or "")).lower()
+          found = "youtube.com" in text or "youtu.be" in text or "ainautomate" in (d.get("website") or "").lower()
+          open(os.environ["GITHUB_OUTPUT"], "a").write(f"result={'yes' if found else 'no'}\n")
+          PY
+      - name: "Result: YouTube link found"
+        if: steps.bio.outputs.result == 'yes'
+        run: echo yes
+      - name: "Result: no YouTube link"
+        if: steps.bio.outputs.result == 'no'
+        run: echo no
+      - name: "Result: lookup failed"
+        if: steps.bio.outputs.result == 'error'
+        run: echo error
