@@ -81,6 +81,21 @@ def page_token():
     return _PAGE_TOKEN["t"]
 
 
+def comment(object_id, message):
+    """Comment on the Page's own Reel as the Page (needs pages_manage_engagement on the token).
+    Returns (comment_id, None) or (None, reason). Never raises. Only works once the Reel is live."""
+    if not enabled():
+        return None, "not set up"
+    try:
+        r = requests.post(f"{GRAPH}/{object_id}/comments", data={"message": message, "access_token": page_token()},
+                          timeout=60)
+        if not r.ok:
+            return None, _err(r)
+        return r.json().get("id"), None
+    except Exception as e:
+        return None, str(e)[:200]
+
+
 def post_reel(video_path, title, description, publish_at=None, draft=False):
     """Upload a Reel. publish_at: UTC 'YYYY-MM-DDTHH:MM:SSZ' to schedule, else publish now.
     draft=True uploads it as an unpublished draft (for tests; find it in Meta Business Suite).

@@ -145,13 +145,24 @@ def main():
             pub = entry.get("publish_at")
             later = bool(pub) and dt.datetime.strptime(pub, "%Y-%m-%dT%H:%M:%SZ").replace(
                 tzinfo=dt.timezone.utc) > dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=5)
+            # Sandeep 2026-12-27: send Reel viewers to a long video (counts toward watch hours)
+            link_id, link_label = growth.watch_link(hist, entry.get("publish_at"), sc.get("related_video"))
+            ig_line = growth.ig_bio_line(bool(link_id), g)
+            ig_text = facebook.caption(title, desc, []) + (f"\n\n{ig_line}" if ig_line else "")
+            if fb_id and link_id and g.get("fb_first_comment_link", True):
+                entry.update(fb_link=link_id, fb_link_label=link_label)
+                if later:  # the Reel isn't live yet: repost_instagram.yml comments at the release time
+                    entry["fb_comment_pending"] = True
+                else:
+                    cid, why = facebook.comment(fb_id, f"{link_label}: https://youtu.be/{link_id}")
+                    entry.update(fb_comment_id=cid) if cid else print(f"  Facebook link comment failed: {why}")
             if later and instagram.enabled():
                 # Instagram's API can't schedule: repost_instagram.yml (started by daily.yml after this
                 # step) waits and posts the Reel at the same time YouTube and Facebook go public.
                 entry["instagram_pending"] = True
                 ig_info = f"goes live at {pub} UTC"
             else:
-                ig_id, ig_info = instagram.post_reel(video, instagram.caption(facebook.caption(title, desc, [])))
+                ig_id, ig_info = instagram.post_reel(video, instagram.caption(ig_text))
             if ig_id:
                 entry.update(instagram_id=ig_id, instagram_url=ig_info)
             growth.after_upload(vid, sc, g)

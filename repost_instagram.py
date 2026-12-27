@@ -30,7 +30,8 @@ def main():
     entry = next((v for v in hist["videos"] if v.get("youtube_id") == a.youtube_id), None)
     if entry is None:
         sys.exit(f"{a.youtube_id} is not in history.json")
-    if entry.get("instagram_id") and (entry.get("facebook_id") or not facebook.enabled()):
+    if entry.get("instagram_id") and (entry.get("facebook_id") or not facebook.enabled()) and \
+            not (entry.get("fb_comment_pending") and not entry.get("fb_comment_id")):
         print("already on Instagram:", entry.get("instagram_url"))
         return
     nb = a.not_before or entry.get("publish_at") or ""
@@ -51,8 +52,25 @@ def main():
         else:
             msgs.append(f"Facebook Reel failed: {fb_state}")
         print(" ", msgs[-1])
+    fb_id = upd.get("facebook_id") or entry.get("facebook_id")
+    link_id, label = entry.get("fb_link"), entry.get("fb_link_label") or "Full video on YouTube"
+    if not link_id:
+        link_id, label = growth.watch_link(hist, entry.get("publish_at"))
+    if fb_id and link_id and entry.get("fb_comment_pending") and not entry.get("fb_comment_id"):
+        for attempt in range(3):  # a scheduled Reel can take a minute or two to go live
+            cid, why = facebook.comment(fb_id, f"{label}: https://youtu.be/{link_id}")
+            if cid:
+                upd.update(fb_comment_id=cid, fb_comment_pending=False)
+                msgs.append(f"Facebook first comment: {label}")
+                break
+            time.sleep(90)
+        else:
+            msgs.append(f"Facebook link comment failed: {why}")
+        print(" ", msgs[-1])
     if not entry.get("instagram_id"):
-        ig_id, info = instagram.post_reel(a.video, instagram.caption(facebook.caption(title, desc, [])))
+        ig_line = growth.ig_bio_line(bool(link_id))
+        ig_text = facebook.caption(title, desc, []) + (f"\n\n{ig_line}" if ig_line else "")
+        ig_id, info = instagram.post_reel(a.video, instagram.caption(ig_text))
         if ig_id:
             upd.update(instagram_id=ig_id, instagram_url=info, instagram_pending=False)
             msgs.append(f"Instagram Reel: {info}")
