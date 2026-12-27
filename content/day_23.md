@@ -1,4 +1,4 @@
-# Day 23: Fri 2027-01-15
+# Day 23: Wed 2027-01-20
 
 ## YouTube long video (about 12.3 min, 2207 words, pillar C)
 

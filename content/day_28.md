@@ -1,4 +1,4 @@
-# Day 28: Wed 2027-01-20
+# Day 28: Mon 2027-01-25
 
 ## YouTube long video (about 12.1 min, 2171 words, pillar B)
 
