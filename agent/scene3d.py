@@ -816,6 +816,8 @@ if __name__ == "__main__":
         from filler3d import FillerWorld as World3D  # noqa: F811
     elif tl.get("scene") == "welder":  # spot welding robots on a car body
         from welder3d import WelderWorld as World3D  # noqa: F811
+    elif tl.get("scene") == "safestop":  # why a walking robot can't just be switched off
+        from safestop3d import SafeStopWorld as World3D  # noqa: F811
     elif tl.get("scene") == "palletiser":  # robot palletiser, and two test stacks
         from palletiser3d import PalletiserWorld as World3D  # noqa: F811
     elif tl.get("scene") == "crane":  # storage crane between two high racks
