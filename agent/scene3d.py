@@ -812,6 +812,10 @@ if __name__ == "__main__":
         from harvest3d import HarvestWorld as World3D  # noqa: F811
     elif tl.get("scene") == "conveyor":  # line that merges, diverts and buffers boxes
         from conveyor3d import ConveyorWorld as World3D  # noqa: F811
+    elif tl.get("scene") == "filler":  # bottle filler for fizzy drinks
+        from filler3d import FillerWorld as World3D  # noqa: F811
+    elif tl.get("scene") == "welder":  # spot welding robots on a car body
+        from welder3d import WelderWorld as World3D  # noqa: F811
     elif tl.get("scene") == "palletiser":  # robot palletiser, and two test stacks
         from palletiser3d import PalletiserWorld as World3D  # noqa: F811
     elif tl.get("scene") == "crane":  # storage crane between two high racks

@@ -119,6 +119,8 @@ harvester at night) `"scene": "conveyor"` (`agent/conveyor3d.py`, merge, divert 
 `"scene": "palletiser"`, `"crane"`, `"unloader"` and `"cube"` (robot palletiser, storage crane, truck unloading robot, cube
 storage) share `agent/machine3d.py`: soft lamps that follow the camera, merged meshes, a two-link arm, and "at"/"rate" per beat.
 Scripts: `samples/robot_palletiser.json`, `storage_crane.json`, `truck_unloader.json`, `cube_storage.json`.
+`"scene": "welder"` (`agent/welder3d.py`, spot welding robots and a cut-open weld) and `"scene": "filler"` (`agent/filler3d.py`,
+bottle filler for fizzy drinks) use the same base. Scripts: `samples/robot_welder.json`, `bottle_filler.json`.
 
 `"scene": "vision"` (`agent/vision3d.py`) is a tablet inspection machine: hopper, camera ring, laser, upper vacuum belt, air jet and
 a wall of AI example pictures. Shots are listed at the top of the file.
