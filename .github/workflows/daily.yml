@@ -193,13 +193,14 @@ jobs:
           git config user.name "nexo-bot"
           git config user.email "nexo-bot@users.noreply.github.com"
           python3 tools/commit_state.py "Add Short for $(date -u +%F)" history.json insights.json failed_qa
-      - name: Hold the Instagram Reel until the release time
-        # Instagram's API can't schedule, so daily.py marks the Short instagram_pending and this starts
+      - name: Hold the Instagram and Facebook Reels until the release time
+        # Instagram's API can't schedule and Facebook's scheduler is unreliable, so daily.py marks the Short
+        # instagram_pending / facebook_pending and this starts
         # repost_instagram.yml, which waits for publish_at and then posts it (it skips anything already posted).
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          YID=$(python3 -c "import json,time; now=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()); v=[x for x in json.load(open('history.json'))['videos'] if ((x.get('instagram_pending') and not x.get('instagram_id')) or (x.get('fb_comment_pending') and not x.get('fb_comment_id'))) and (x.get('publish_at') or '') > now]; print(v[-1]['youtube_id'] if v else '')")
+          YID=$(python3 -c "import json,time; now=time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()); v=[x for x in json.load(open('history.json'))['videos'] if ((x.get('instagram_pending') and not x.get('instagram_id')) or (x.get('facebook_pending') and not x.get('facebook_id')) or (x.get('fb_comment_pending') and not x.get('fb_comment_id'))) and (x.get('publish_at') or '') > now]; print(v[-1]['youtube_id'] if v else '')")
           if [ -n "$YID" ]; then
             gh api -X POST "repos/${{ github.repository }}/actions/workflows/repost_instagram.yml/dispatches" -f ref=main \
               -f "inputs[run_id]=${{ github.run_id }}" -f "inputs[youtube_id]=$YID" && echo "Instagram Reel for $YID is waiting for its release time"

@@ -1,4 +1,4 @@
-"""Post an already-made Short to Instagram (when the daily run's Instagram upload failed).
+"""Post an already-made Short to Instagram and Facebook at its release time, or later if an upload failed.
 
     python repost_instagram.py VIDEO.mp4 SCRIPT.json YOUTUBE_ID [--not-before 2026-12-22T21:00:00Z]
 
@@ -44,10 +44,11 @@ def main():
     title, desc, _ = growth.metadata(sc, growth.load())
     upd, msgs = {}, []
     if not entry.get("facebook_id") and facebook.enabled():  # Facebook Reel too, if it was missed
-        g = growth.load()
-        fb_id, fb_state = facebook.post_reel(a.video, title, facebook.caption(title, desc, g.get("fb_hashtags")))
+        g, held = growth.load(), entry.get("facebook_pending") or {}
+        fb_id, fb_state = facebook.post_reel(a.video, held.get("title") or title, held.get("caption") or
+                                             facebook.caption(title, desc, g.get("fb_hashtags")))
         if fb_id:
-            upd.update(facebook_id=fb_id, facebook_state=fb_state)
+            upd.update(facebook_id=fb_id, facebook_state=fb_state, facebook_pending=None)
             msgs.append(f"Facebook Reel ({fb_state}): {facebook.reel_url(fb_id)}")
         else:
             msgs.append(f"Facebook Reel failed: {fb_state}")
@@ -57,7 +58,7 @@ def main():
     if not link_id:
         link_id, label = growth.watch_link(hist, entry.get("publish_at"))
     if fb_id and link_id and entry.get("fb_comment_pending") and not entry.get("fb_comment_id"):
-        for attempt in range(3):  # a scheduled Reel can take a minute or two to go live
+        for attempt in range(3):  # a new Reel can take a minute or two to go live
             cid, why = facebook.comment(fb_id, f"{label}: https://youtu.be/{link_id}")
             if cid:
                 upd.update(fb_comment_id=cid, fb_comment_pending=False)

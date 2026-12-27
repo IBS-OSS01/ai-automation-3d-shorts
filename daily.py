@@ -136,20 +136,27 @@ def main():
             from agent import facebook
             tok_level, tok_info = facebook.token_status()
             print(" ", tok_info)
-            fb_id, fb_state = facebook.post_reel(video, title, facebook.caption(title, desc, g.get("fb_hashtags")),
-                                                 entry.get("publish_at"))
+            pub = entry.get("publish_at")
+            later = bool(pub) and dt.datetime.strptime(pub, "%Y-%m-%dT%H:%M:%SZ").replace(
+                tzinfo=dt.timezone.utc) > dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=5)
+            fb_text = facebook.caption(title, desc, g.get("fb_hashtags"))
+            fb_id = None
+            if later and facebook.enabled():
+                # Facebook's own scheduler left the 26 and 27 Dec 2026 Reels "scheduled" for good, so
+                # repost_instagram.yml uploads the Reel at the release time, with the text the QA gate passed.
+                entry["facebook_pending"] = {"title": title, "caption": fb_text}
+                fb_state = f"goes live at {pub} UTC"
+            else:
+                fb_id, fb_state = facebook.post_reel(video, title, fb_text)
             if fb_id:
                 entry.update(facebook_id=fb_id, facebook_state=fb_state)
             from agent import instagram
             ig_id, ig_info = None, ""
-            pub = entry.get("publish_at")
-            later = bool(pub) and dt.datetime.strptime(pub, "%Y-%m-%dT%H:%M:%SZ").replace(
-                tzinfo=dt.timezone.utc) > dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=5)
             # Sandeep 2026-12-27: send Reel viewers to a long video (counts toward watch hours)
             link_id, link_label = growth.watch_link(hist, entry.get("publish_at"), sc.get("related_video"))
             ig_line = growth.ig_bio_line(bool(link_id), g)
             ig_text = facebook.caption(title, desc, []) + (f"\n\n{ig_line}" if ig_line else "")
-            if fb_id and link_id and g.get("fb_first_comment_link", True):
+            if (fb_id or entry.get("facebook_pending")) and link_id and g.get("fb_first_comment_link", True):
                 entry.update(fb_link=link_id, fb_link_label=link_label)
                 if later:  # the Reel isn't live yet: repost_instagram.yml comments at the release time
                     entry["fb_comment_pending"] = True

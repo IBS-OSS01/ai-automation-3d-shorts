@@ -10,7 +10,6 @@ Flow: start session -> upload bytes to rupload.facebook.com -> finish (published
 for the same moment the YouTube Short goes public).
 Limits from Meta: 3-90 s, 9:16, min 540x960, 24-60 fps, 30 API posts per Page per 24 h.
 """
-import calendar
 import os
 import subprocess
 import sys
@@ -96,8 +95,8 @@ def comment(object_id, message):
         return None, str(e)[:200]
 
 
-def post_reel(video_path, title, description, publish_at=None, draft=False):
-    """Upload a Reel. publish_at: UTC 'YYYY-MM-DDTHH:MM:SSZ' to schedule, else publish now.
+def post_reel(video_path, title, description, draft=False):
+    """Upload a Reel and publish it now (Facebook's scheduler left Reels unpublished in Dec 2026).
     draft=True uploads it as an unpublished draft (for tests; find it in Meta Business Suite).
     Returns (video_id, state_text) or (None, reason) on failure. Never raises."""
     if not enabled():
@@ -122,21 +121,11 @@ def post_reel(video_path, title, description, publish_at=None, draft=False):
         data = {"upload_phase": "finish", "video_id": vid, "access_token": token,
                 "title": title[:255], "description": description, "is_ai_generated": "true"}
         state = "published"
-        if publish_at:
-            ts = calendar.timegm(time.strptime(publish_at, "%Y-%m-%dT%H:%M:%SZ"))
-            if ts > time.time() + 15 * 60:  # Meta needs some lead time; otherwise just publish now
-                data.update(video_state="SCHEDULED", scheduled_publish_time=str(ts))
-                state = f"scheduled for {publish_at} UTC"
         if draft:
             data["video_state"], state = "DRAFT", "draft (not public)"
         if "video_state" not in data:
             data["video_state"] = "PUBLISHED"
         r = requests.post(f"{GRAPH}/{page}/video_reels", data=data, timeout=120)
-        if not r.ok and data["video_state"] == "SCHEDULED":
-            print(f"  scheduling refused ({_err(r)}), publishing now instead")
-            data.pop("scheduled_publish_time")
-            data["video_state"], state = "PUBLISHED", "published (scheduling refused)"
-            r = requests.post(f"{GRAPH}/{page}/video_reels", data=data, timeout=120)
         if not r.ok:
             raise RuntimeError("finish " + _err(r))
         print(f"  Facebook Reel {vid}: {state}")
