@@ -55,13 +55,18 @@
         "note": "30-day sprint day 26"
     },
     "2027-01-20": {
-        "script": "content/day_28_long.json",
+        "script": "content/day_23_long.json",
         "approved": true,
-        "note": "30-day sprint day 28"
+        "note": "30-day sprint day 23 (email replies, Make link), moved from 15 Jan when the parcel warehouse long took that slot"
     },
     "2027-01-22": {
         "script": "content/day_30_long.json",
         "approved": true,
         "note": "30-day sprint day 30"
+    },
+    "2027-01-25": {
+        "script": "content/day_28_long.json",
+        "approved": true,
+        "note": "30-day sprint day 28 (Notion AI vs Gemini), moved from 20 Jan"
     }
 }
