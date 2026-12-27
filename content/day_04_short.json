@@ -19,21 +19,21 @@
   },
   "beats": [
     {
-      "say": "Don't ask AI how to reach your goal. Ask why you'll fail.",
+      "say": "Your 2027 goal already has a weak spot. Can you name it?",
       "visual": "closeup",
-      "text": "ASK WHY YOU'LL FAIL",
+      "text": "NAME THE WEAK SPOT",
       "sfx": "bass",
       "shot": "overview"
     },
     {
-      "say": "Project teams call this a pre-mortem. Almost nobody uses it on their own goals.",
+      "say": "Most people can't, because they only plan for success. So how do you find it?",
       "visual": "wide",
-      "text": "THE PRE-MORTEM",
+      "text": "HOW DO YOU FIND IT?",
       "sfx": "whoosh",
       "shot": "input"
     },
     {
-      "say": "Tell it it's next December, and you failed. Ask for the five likeliest reasons.",
+      "say": "Tell AI it's next December and you failed. Ask for the five likeliest reasons.",
       "visual": "demo",
       "text": "IMAGINE YOU FAILED",
       "sfx": "click",
@@ -45,7 +45,7 @@
       "shot": "panel"
     },
     {
-      "say": "For each reason, you get the warning sign you'd notice in month one.",
+      "say": "Each reason comes with the warning sign you'd notice in month one.",
       "visual": "point",
       "text": "1: SPOT IT EARLY",
       "sfx": "pop",
@@ -54,7 +54,14 @@
       "shot": "ai"
     },
     {
-      "say": "And one small change that stops it before it starts.",
+      "say": "But spotting it isn't enough. What actually stops it happening?",
+      "visual": "closeup",
+      "text": "WHAT STOPS IT?",
+      "sfx": "whoosh",
+      "shot": "follow"
+    },
+    {
+      "say": "One small change per reason, made before the problem starts.",
       "visual": "point",
       "text": "2: FIX IT NOW",
       "sfx": "pop",
@@ -63,21 +70,21 @@
       "shot": "split"
     },
     {
-      "say": "A normal goal versus a goal that survived the pre-mortem.",
+      "say": "Here's a wish, next to a goal that survived the pre-mortem.",
       "visual": "compare",
-      "text": "BEFORE vs AFTER",
+      "text": "WISH vs PLAN",
       "sfx": "whoosh",
       "compare": {
-        "left_label": "WISH",
+        "left_label": "BEFORE",
         "left": "Run a 10K this year",
-        "right_label": "PLAN",
+        "right_label": "AFTER",
         "right": "Run 3 x 20 min a week, indoors if it rains"
       }
     },
     {
-      "say": "Two minutes now saves you quitting in February.",
+      "say": "Two minutes tonight, and you can name your weak spot, and fix it.",
       "visual": "wide",
-      "text": "DON'T QUIT IN FEBRUARY",
+      "text": "NAME IT. FIX IT.",
       "sfx": "whoosh",
       "shot": "output"
     }

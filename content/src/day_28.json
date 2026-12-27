@@ -12,16 +12,16 @@
   },
   "beats": [
    {
-    "say": "Same messy notes, two AI tools. Watch what each one does.",
+    "say": "Same messy notes, two AI tools, two very different results. Which wins?",
     "visual": "closeup",
     "text": "SAME NOTES, TWO TOOLS",
     "sfx": "bass",
     "shot": "overview"
    },
    {
-    "say": "Both now have AI built in. Which one should you use?",
+    "say": "Both now have AI built in. So what actually decides it?",
     "visual": "wide",
-    "text": "BOTH HAVE AI NOW",
+    "text": "WHAT DECIDES IT?",
     "sfx": "whoosh",
     "shot": "input"
    },
@@ -36,11 +36,9 @@
    },
    {
     "say": "Gemini fits teams already living in Docs, Drive and Meet.",
-    "visual": "point",
+    "visual": "overlay",
     "text": "GEMINI: GOOGLE TEAMS",
-    "sfx": "pop",
-    "tag": "2",
-    "headline": "Gemini in Docs",
+    "sfx": "whoosh",
     "shot": "split"
    },
    {
@@ -56,7 +54,21 @@
     "shot": "panel"
    },
    {
-    "say": "Pick the tool your team opens every day.",
+    "say": "Both pull out decisions and actions. The difference is where the notes live.",
+    "visual": "wide",
+    "text": "WHERE NOTES LIVE",
+    "sfx": "whoosh",
+    "shot": "output"
+   },
+   {
+    "say": "But here's what most comparisons miss. What does your team open daily?",
+    "visual": "closeup",
+    "text": "WHAT DO THEY OPEN?",
+    "sfx": "whoosh",
+    "shot": "follow"
+   },
+   {
+    "say": "That's the rule. Add AI where your team already works.",
     "visual": "compare",
     "text": "THE REAL RULE",
     "sfx": "whoosh",
@@ -69,7 +81,7 @@
     "shot": "panel"
    },
    {
-    "say": "Full side-by-side comparison is on our channel now.",
+    "say": "Two tools, one winner: the one your team opens. Full comparison on our channel.",
     "visual": "wide",
     "text": "FULL COMPARISON ON CHANNEL",
     "sfx": "ding",
@@ -159,7 +171,7 @@
       "shot": "follow"
      },
      {
-      "say": "A quick honesty note before we start. Everything here is based on what each company publishes about its features, and both change often. The screens you'll see are mock-ups to show the idea, not live recordings. Check each tool's current plan page before you pay.",
+      "say": "A quick honesty note before we start. Everything here is based on what each company publishes about its features, and both change often. The screens you'll see are mock-ups to show the idea, not live recordings. Check each tool's current plan page before you pay. So how do we test them fairly?",
       "visual": "callout",
       "text": "HOW WE COMPARE",
       "callout": {
@@ -222,7 +234,7 @@
       "shot": "ai"
      },
      {
-      "say": "And the winner isn't the smartest AI. It's the one that fits how your team already works. A brilliant tool nobody opens is worth nothing.",
+      "say": "And the winner isn't the smartest AI. It's the one that fits how your team already works. A brilliant tool nobody opens is worth nothing. But what exactly are we comparing?",
       "visual": "callout",
       "text": "THE REAL TEST",
       "callout": {
@@ -284,7 +296,7 @@
       }
      },
      {
-      "say": "Both are paid add-ons or bundled into paid plans in some form, and the details change. That's why I'll keep pointing you to the plan pages.",
+      "say": "Both are paid add-ons or bundled into paid plans in some form, and the details change. That's why I'll keep pointing you to the plan pages. Contenders ready. So who writes up a meeting better?",
       "visual": "machine",
       "text": "CHECK THE PLAN PAGES",
       "shot": "split"
@@ -345,7 +357,7 @@
       "shot": "output"
      },
      {
-      "say": "If you join meetings on Google Meet, Gemini's note-taking in Meet can be a big plus. If you use another call app, that advantage mostly disappears.",
+      "say": "If you join meetings on Google Meet, Gemini's note-taking in Meet can be a big plus. If you use another call app, that advantage mostly disappears. A summary is nice. But who pulls out the actions?",
       "visual": "machine",
       "text": "MEET USERS: NOTE THIS",
       "interrupt": true,
@@ -393,7 +405,7 @@
       }
      },
      {
-      "say": "If your team's main problem is forgotten tasks, that database structure is a strong reason to pick Notion. Every meeting feeds the same task list, and nothing hides inside old pages.",
+      "say": "If your team's main problem is forgotten tasks, that database structure is a strong reason to pick Notion. Every meeting feeds the same task list, and nothing hides inside old pages. And three months later, which one finds the note you need?",
       "visual": "machine",
       "text": "FORGOTTEN TASKS? NOTION",
       "shot": "input"
@@ -449,7 +461,7 @@
       }
      },
      {
-      "say": "The result depends on where your notes actually are. If they're all in Notion, Notion AI searches them in one place. If they're scattered across Docs, Drive and email, Gemini's reach across Google is the advantage. Either way, click the source before you act on it.",
+      "say": "The result depends on where your notes actually are. If they're all in Notion, Notion AI searches them in one place. If they're scattered across Docs, Drive and email, Gemini's reach across Google is the advantage. Either way, click the source before you act on it. But what about the people who missed the meeting?",
       "visual": "callout",
       "text": "JOB 3 RESULT: DEPENDS",
       "callout": {
@@ -497,7 +509,7 @@
       "shot": "follow"
      },
      {
-      "say": "A useful trick: ask for two versions. One five-line update for the whole team, and one line per person with just their own tasks. People read their own line, every time.",
+      "say": "A useful trick: ask for two versions. One five-line update for the whole team, and one line per person with just their own tasks. People read their own line, every time. And which one keeps everything organised as notes pile up?",
       "visual": "callout",
       "text": "TWO VERSIONS",
       "callout": {
@@ -560,7 +572,7 @@
       "shot": "ai"
      },
      {
-      "say": "A simple naming rule for Google Docs teams: date first, then type, then topic. For example, 2027-01-20 meeting pricing. Files sort by date automatically, and search finds them instantly.",
+      "say": "A simple naming rule for Google Docs teams: date first, then type, then topic. For example, 2027-01-20 meeting pricing. Files sort by date automatically, and search finds them instantly. Before you choose, though, where do your notes actually go?",
       "visual": "callout",
       "text": "A NAMING RULE",
       "callout": {
@@ -608,7 +620,7 @@
       }
      },
      {
-      "say": "And keep the basics: no passwords or card numbers in meeting notes, in either tool, ever. Notes get shared, copied and searched far more widely than you expect.",
+      "say": "And keep the basics: no passwords or card numbers in meeting notes, in either tool, ever. Notes get shared, copied and searched far more widely than you expect. And what does each one really cost?",
       "visual": "machine",
       "text": "NO PASSWORDS IN NOTES",
       "interrupt": true,
@@ -660,7 +672,7 @@
       "shot": "output"
      },
      {
-      "say": "And count the hidden cost too: time. If switching tools means moving two years of notes and retraining the team, that can cost far more than any subscription. Factor in the move before you compare prices.",
+      "say": "And count the hidden cost too: time. If switching tools means moving two years of notes and retraining the team, that can cost far more than any subscription. Factor in the move before you compare prices. So who wins across all five jobs?",
       "visual": "callout",
       "text": "THE HIDDEN COST",
       "callout": {
@@ -713,7 +725,7 @@
       "shot": "input"
      },
      {
-      "say": "If you're on Google Meet all day, give Gemini an extra point. If your team runs projects in Notion databases, give Notion an extra point. That usually settles it.",
+      "say": "If you're on Google Meet all day, give Gemini an extra point. If your team runs projects in Notion databases, give Notion an extra point. That usually settles it. But which team should pick which tool?",
       "visual": "callout",
       "text": "THE TIEBREAKER",
       "callout": {
@@ -761,7 +773,7 @@
       }
      },
      {
-      "say": "Don't move your whole team to a new app for one AI feature. Moving is the expensive part, and the AI in both tools keeps improving anyway.",
+      "say": "Don't move your whole team to a new app for one AI feature. Moving is the expensive part, and the AI in both tools keeps improving anyway. Whichever you pick, which mistakes should you avoid?",
       "visual": "machine",
       "text": "MOVING IS THE COST",
       "interrupt": true,
@@ -829,7 +841,7 @@
       }
      },
      {
-      "say": "Ten seconds of checking protects your team from acting on something nobody actually said.",
+      "say": "Ten seconds of checking protects your team from acting on something nobody actually said. So is there one template that works in both?",
       "visual": "machine",
       "text": "TEN SECONDS OF CHECKING",
       "shot": "ai"
@@ -865,7 +877,7 @@
       }
      },
      {
-      "say": "It works the same in a Notion page or a Google Doc, and it's free in the description and the pinned comment, with the four prompts we used today.",
+      "say": "It works the same in a Notion page or a Google Doc, and it's free in the description and the pinned comment, with the four prompts we used today. Still deciding? Here are the questions people ask most.",
       "visual": "machine",
       "text": "FREE TEMPLATE BELOW",
       "shot": "split"

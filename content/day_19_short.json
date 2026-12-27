@@ -8,14 +8,14 @@
   },
   "beats": [
     {
-      "say": "Same request, two answers. Only one knows your business.",
+      "say": "Same request, two answers. Only one knows your business. Why?",
       "visual": "closeup",
       "text": "ONLY ONE KNOWS YOU",
       "sfx": "bass",
       "shot": "overview"
     },
     {
-      "say": "A Claude Project remembers your files and your rules.",
+      "say": "One came from a Claude Project. It remembers your files and rules.",
       "visual": "wide",
       "text": "CLAUDE PROJECTS",
       "sfx": "whoosh",
@@ -38,7 +38,14 @@
       "shot": "panel"
     },
     {
-      "say": "Then every chat in the project already knows you.",
+      "say": "But how much does it really know when a customer asks something?",
+      "visual": "closeup",
+      "text": "DOES IT KNOW?",
+      "sfx": "whoosh",
+      "shot": "follow"
+    },
+    {
+      "say": "Ask it to reply to a customer, and it uses your real details.",
       "visual": "demo",
       "text": "3: IT KNOWS YOU",
       "sfx": "click",
@@ -63,14 +70,14 @@
       "shot": "panel"
     },
     {
-      "say": "You still check every answer before it goes out.",
+      "say": "But never let it send alone. You still check every answer.",
       "visual": "wide",
       "text": "YOU STILL CHECK IT",
       "sfx": "whoosh",
       "shot": "split"
     },
     {
-      "say": "The full setup, step by step, is on our channel.",
+      "say": "Set it up once, and every answer knows your business. Full setup on our channel.",
       "visual": "closeup",
       "text": "FULL SETUP ON CHANNEL",
       "sfx": "ding",

@@ -23,16 +23,16 @@
   },
   "beats": [
    {
-    "say": "Recruiters skim your resume for about six seconds. Make them count.",
+    "say": "Recruiters skim resumes in about seven seconds. What do they hunt for?",
     "visual": "closeup",
-    "text": "6 SECONDS TO IMPRESS",
+    "text": "7 SECONDS. WHAT COUNTS?",
     "sfx": "bass",
     "shot": "overview"
    },
    {
-    "say": "One generic resume for every job gets ignored. Tailor it in two minutes.",
+    "say": "Words from the job ad. So how do you match them without lying?",
     "visual": "wide",
-    "text": "ONE RESUME, EVERY JOB?",
+    "text": "MATCH THE JOB AD",
     "sfx": "whoosh",
     "shot": "input"
    },
@@ -58,16 +58,16 @@
     "shot": "panel"
    },
    {
-    "say": "Then rewrite your summary and bullets to match, using only real experience.",
+    "say": "Then rewrite your bullets to match, using only real experience.",
     "visual": "point",
-    "text": "3: ONLY REAL EXPERIENCE",
+    "text": "2: ONLY REAL EXPERIENCE",
     "sfx": "pop",
-    "tag": "3",
+    "tag": "2",
     "headline": "Match, don't invent",
     "shot": "split"
    },
    {
-    "say": "Generic bullet versus tailored bullet.",
+    "say": "Generic bullet versus tailored bullet. Same job, same person.",
     "visual": "compare",
     "text": "SAME JOB, BETTER WORDS",
     "sfx": "whoosh",
@@ -80,13 +80,27 @@
     "shot": "panel"
    },
    {
-    "say": "Last, ask what you're missing, so you can be honest in the interview.",
+    "say": "But what about the skills you don't have? Do you hide them?",
+    "visual": "closeup",
+    "text": "MISSING SKILLS?",
+    "sfx": "whoosh",
+    "shot": "follow"
+   },
+   {
+    "say": "No. Ask what's missing, so you're ready and honest in the interview.",
     "visual": "point",
-    "text": "4: KNOW YOUR GAPS",
+    "text": "3: KNOW YOUR GAPS",
     "sfx": "pop",
-    "tag": "4",
+    "tag": "3",
     "headline": "Check the gaps",
     "shot": "output"
+   },
+   {
+    "say": "Seven seconds, and now they find exactly what they're hunting for.",
+    "visual": "wide",
+    "text": "7 SECONDS, MATCHED",
+    "sfx": "ding",
+    "shot": "nexo"
    }
   ],
   "comment_keyword": "RESUME",

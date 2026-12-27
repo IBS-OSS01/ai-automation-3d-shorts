@@ -8,9 +8,9 @@
   },
   "beats": [
     {
-      "say": "These five habits leak your work data into AI.",
+      "say": "Five everyday habits leak your work data into AI. Which one's yours?",
       "visual": "closeup",
-      "text": "5 HABITS THAT LEAK DATA",
+      "text": "5 HABITS LEAK DATA",
       "sfx": "bass",
       "shot": "overview"
     },
@@ -31,7 +31,7 @@
       "shot": "ai"
     },
     {
-      "say": "Three: sharing chat links that anyone can open.",
+      "say": "Three: sharing chat links that anyone with the link can open.",
       "visual": "point",
       "text": "3: SHARED CHAT LINKS",
       "sfx": "pop",
@@ -40,14 +40,21 @@
       "shot": "split"
     },
     {
-      "say": "Four: connecting your inbox when you don't need to.",
+      "say": "But the next leak doesn't come from what you type. So where does it come from?",
+      "visual": "closeup",
+      "text": "NOT WHAT YOU TYPE?",
+      "sfx": "whoosh",
+      "shot": "follow"
+    },
+    {
+      "say": "Four: connecting your inbox and files when the task doesn't need them.",
       "visual": "overlay",
       "text": "4: TOO MUCH ACCESS",
       "sfx": "whoosh",
       "shot": "panel"
     },
     {
-      "say": "Five: ignoring your company's AI rules.",
+      "say": "Five: skipping your company's AI rules.",
       "visual": "point",
       "text": "5: SKIPPING THE RULES",
       "sfx": "pop",
@@ -56,20 +63,19 @@
       "shot": "output"
     },
     {
-      "say": "The fix for the first one takes ten seconds.",
+      "say": "Habit one takes ten seconds to fix. Swap real names for labels.",
       "visual": "compare",
       "text": "RAW vs SAFE",
       "sfx": "whoosh",
       "compare": {
-        "left_label": "RAW",
+        "left_label": "BEFORE",
         "left": "Refund for Maria Lopez, maria@mail.com",
-        "right_label": "SAFE",
+        "right_label": "AFTER",
         "right": "Refund for (CUSTOMER 1), (EMAIL 1)"
-      },
-      "shot": "panel"
+      }
     },
     {
-      "say": "All five fixes are in the full video on our channel.",
+      "say": "All five fixes, and which habit was yours, are in the full video on our channel.",
       "visual": "wide",
       "text": "ALL 5 FIXES: FULL VIDEO",
       "sfx": "ding",

@@ -91,7 +91,7 @@
           }
         },
         {
-          "say": "We'll do it in three levels. Level one is a single copy-paste prompt. Level two adds a check-up so nothing is invented. Level three automates the whole thing with Make, so the plan arrives in your inbox on its own.",
+          "say": "We'll do it in three levels. Level one is a single copy-paste prompt. Level two adds a check-up so nothing is invented. Level three automates the whole thing with Make, so the plan arrives in your inbox on its own. But first, why do meeting notes go wrong in the first place?",
           "visual": "diagram",
           "text": "3 LEVELS",
           "diagram": {
@@ -173,7 +173,7 @@
           }
         },
         {
-          "say": "A summary keeps the same problems, only shorter. What you want is a structured action plan, and the prompt has to ask for that structure, field by field.",
+          "say": "A summary keeps the same problems, only shorter. What you want is a structured action plan, and the prompt has to ask for that structure, field by field. So what do you need to build that structure? Less than you think.",
           "visual": "callout",
           "text": "ASK FOR STRUCTURE",
           "callout": {
@@ -235,7 +235,7 @@
           }
         },
         {
-          "say": "No transcript? No problem. Rough bullet points work fine. The prompt does the heavy lifting.",
+          "say": "No transcript? No problem. Rough bullet points work fine. The prompt does the heavy lifting. But what tiny change during the meeting makes the AI's job much easier?",
           "visual": "machine",
           "text": "ROUGH NOTES ARE FINE",
           "shot": "ai"
@@ -312,7 +312,7 @@
           }
         },
         {
-          "say": "Ten seconds of shorthand in the meeting saves you ten minutes of guessing afterwards. Best trade you'll make all week.",
+          "say": "Ten seconds of shorthand in the meeting saves you ten minutes of guessing afterwards. Best trade you'll make all week. So what does the prompt itself look like?",
           "visual": "machine",
           "text": "10 SECONDS, 10 MINUTES",
           "interrupt": true,
@@ -401,7 +401,7 @@
           }
         },
         {
-          "say": "The most important line is the last one: use only what is in the notes, never invent owners or dates. Without it, AI tends to fill gaps with confident guesses, and a guessed owner is worse than no owner.",
+          "say": "The most important line is the last one: use only what is in the notes, never invent owners or dates. Without it, AI tends to fill gaps with confident guesses, and a guessed owner is worse than no owner. And once the plan exists, who tells everyone? That's the next part.",
           "visual": "callout",
           "text": "THE KEY LINE",
           "callout": {
@@ -468,7 +468,7 @@
           }
         },
         {
-          "say": "Sending this within five minutes of the meeting ending is a superpower. Nobody forgets, and nobody can say they didn't know.",
+          "say": "Sending this within five minutes of the meeting ending is a superpower. Nobody forgets, and nobody can say they didn't know. But how do you know the AI didn't quietly miss a task?",
           "visual": "machine",
           "text": "SEND IT IN 5 MINUTES",
           "shot": "output"
@@ -508,7 +508,7 @@
           }
         },
         {
-          "say": "It won't catch everything, so you still read the result. But it often catches exactly the kind of small miss that causes problems a week later, like a task mentioned in passing at the end of the call.",
+          "say": "It won't catch everything, so you still read the result. But it often catches exactly the kind of small miss that causes problems a week later, like a task mentioned in passing at the end of the call. So the plan is right. But where does it live, so the tasks actually get done?",
           "visual": "callout",
           "text": "STILL READ IT",
           "callout": {
@@ -580,7 +580,7 @@
           "shot": "follow"
         },
         {
-          "say": "Then once a week, paste the open rows into the weekly prompt from the sheet. It lists overdue items by owner and drafts one friendly reminder each. Chasing becomes a two-minute job.",
+          "say": "Then once a week, paste the open rows into the weekly prompt from the sheet. It lists overdue items by owner and drafts one friendly reminder each. Chasing becomes a two-minute job. But all of this still needs you to paste the notes. Could it run on its own?",
           "visual": "callout",
           "text": "WEEKLY CHASE",
           "callout": {
@@ -641,7 +641,7 @@
           }
         },
         {
-          "say": "Make has modules for well-known AI providers, and the exact names change from time to time, so pick the one for the AI you use and paste the same prompt from the sheet. If you join Make through the link in the description, it's an affiliate link, so I may earn a small commission at no extra cost to you.",
+          "say": "Make has modules for well-known AI providers, and the exact names change from time to time, so pick the one for the AI you use and paste the same prompt from the sheet. If you join Make through the link in the description, it's an affiliate link, so I may earn a small commission at no extra cost to you. But before you trust it with a real meeting, how do you test it safely?",
           "visual": "callout",
           "text": "PICK YOUR AI MODULE",
           "callout": {
@@ -712,13 +712,13 @@
           "shot": "ai"
         },
         {
-          "say": "And keep the review step. The automation drafts, you approve. That's how you keep the trust of your team.",
+          "say": "And keep the review step. The automation drafts, you approve. That's how you keep the trust of your team. And does the same prompt work for a sales call or a one-to-one?",
           "visual": "callout",
           "text": "YOU APPROVE IT",
           "shot": "split",
           "callout": {
             "title": "YOU APPROVE IT",
-            "body": "And keep the review step. The automation drafts, you approve. That's how you keep the trust of your team."
+            "body": "And keep the review step. The automation drafts, you approve. That's how you keep the trust of your team. And does the same prompt work for a sales call or a on"
           }
         }
       ]
@@ -787,7 +787,7 @@
           }
         },
         {
-          "say": "Promises to clients are the actions that cost you most when they slip. Put them on top, every time.",
+          "say": "Promises to clients are the actions that cost you most when they slip. Put them on top, every time. So it works for you. But how do you make it the whole team's habit?",
           "visual": "machine",
           "text": "PROMISES ON TOP",
           "shot": "output"
@@ -837,7 +837,7 @@
           }
         },
         {
-          "say": "Measure it simply. Count how many actions were done on time before you start, and again after a month. That number tells you more than any feeling, and it's the number to show your boss or your business partner.",
+          "say": "Measure it simply. Count how many actions were done on time before you start, and again after a month. That number tells you more than any feeling, and it's the number to show your boss or your business partner. Before you start, though, which mistakes break this system?",
           "visual": "callout",
           "text": "MEASURE IT",
           "callout": {
@@ -897,7 +897,7 @@
           }
         },
         {
-          "say": "That last one is the habit that changes teams. Open every meeting by reading the open actions from the tracker. It takes two minutes, and it makes the whole system stick.",
+          "say": "That last one is the habit that changes teams. Open every meeting by reading the open actions from the tracker. It takes two minutes, and it makes the whole system stick. Still got questions? Here are the ones people ask most.",
           "visual": "machine",
           "text": "START WITH ACTIONS",
           "callout": {
@@ -1022,5 +1022,5 @@
     ],
     "item": "NOTE"
   },
-  "words": 2052
+  "words": 2217
 }

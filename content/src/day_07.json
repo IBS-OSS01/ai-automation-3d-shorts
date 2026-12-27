@@ -12,9 +12,9 @@
   },
   "beats": [
    {
-    "say": "These five habits leak your work data into AI.",
+    "say": "Five everyday habits leak your work data into AI. Which one's yours?",
     "visual": "closeup",
-    "text": "5 HABITS THAT LEAK DATA",
+    "text": "5 HABITS LEAK DATA",
     "sfx": "bass",
     "shot": "overview"
    },
@@ -35,7 +35,7 @@
     "shot": "ai"
    },
    {
-    "say": "Three: sharing chat links that anyone can open.",
+    "say": "Three: sharing chat links that anyone with the link can open.",
     "visual": "point",
     "text": "3: SHARED CHAT LINKS",
     "sfx": "pop",
@@ -44,14 +44,21 @@
     "shot": "split"
    },
    {
-    "say": "Four: connecting your inbox when you don't need to.",
+    "say": "But the next leak doesn't come from what you type. So where does it come from?",
+    "visual": "closeup",
+    "text": "NOT WHAT YOU TYPE?",
+    "sfx": "whoosh",
+    "shot": "follow"
+   },
+   {
+    "say": "Four: connecting your inbox and files when the task doesn't need them.",
     "visual": "overlay",
     "text": "4: TOO MUCH ACCESS",
     "sfx": "whoosh",
     "shot": "panel"
    },
    {
-    "say": "Five: ignoring your company's AI rules.",
+    "say": "Five: skipping your company's AI rules.",
     "visual": "point",
     "text": "5: SKIPPING THE RULES",
     "sfx": "pop",
@@ -60,20 +67,19 @@
     "shot": "output"
    },
    {
-    "say": "The fix for the first one takes ten seconds.",
+    "say": "Habit one takes ten seconds to fix. Swap real names for labels.",
     "visual": "compare",
     "text": "RAW vs SAFE",
     "sfx": "whoosh",
     "compare": {
-     "left_label": "RAW",
+     "left_label": "BEFORE",
      "left": "Refund for Maria Lopez, maria@mail.com",
-     "right_label": "SAFE",
+     "right_label": "AFTER",
      "right": "Refund for (CUSTOMER 1), (EMAIL 1)"
-    },
-    "shot": "panel"
+    }
    },
    {
-    "say": "All five fixes are in the full video on our channel.",
+    "say": "All five fixes, and which habit was yours, are in the full video on our channel.",
     "visual": "wide",
     "text": "ALL 5 FIXES: FULL VIDEO",
     "sfx": "ding",
@@ -191,7 +197,7 @@
       "shot": "split"
      },
      {
-      "say": "For each mistake, you'll get the why, the fix, and where to find the setting. And at the end, a one-page checklist you can share with your whole team. It's free in the description.",
+      "say": "For each mistake, you'll get the why, the fix, and where to find the setting. And at the end, a one-page checklist you can share with your whole team. It's free in the description. But to fix the leaks, you need to know one thing first: where does your message actually go?",
       "visual": "diagram",
       "text": "WHAT YOU'LL GET",
       "diagram": {
@@ -244,7 +250,7 @@
       }
      },
      {
-      "say": "So the rule of thumb is simple: treat any AI chat like an email to a stranger, until you've checked the settings.",
+      "say": "So the rule of thumb is simple: treat any AI chat like an email to a stranger, until you've checked the settings. So which habit puts the most data at risk? Let's start with the most common one.",
       "visual": "machine",
       "text": "TREAT IT LIKE EMAIL",
       "interrupt": true,
@@ -317,7 +323,7 @@
       }
      },
      {
-      "say": "The AI writes the same quality reply for customer one as it does for Maria Lopez. Promise.",
+      "say": "The AI writes the same quality reply for customer one as it does for Maria Lopez. Promise. But who has time to swap every name by hand?",
       "visual": "machine",
       "text": "SAME QUALITY REPLY",
       "shot": "ai"
@@ -384,7 +390,7 @@
       }
      },
      {
-      "say": "Then work with the clean version. Ask for your reply, your summary or your analysis using only the labels. When you're happy, swap the real details back in yourself before you send anything.",
+      "say": "Then work with the clean version. Ask for your reply, your summary or your analysis using only the labels. When you're happy, swap the real details back in yourself before you send anything. Clean prompts help. But what is the app doing with your chats behind the scenes?",
       "visual": "screen",
       "text": "WORK WITH LABELS",
       "screen": {
@@ -468,7 +474,7 @@
       }
      },
      {
-      "say": "In Gemini, the control is your Gemini Apps activity setting, which you can find from the Gemini menu or on your Google account's activity page. In Claude, look in Privacy settings for the model training option. Menus move, so check each help page linked below.",
+      "say": "In Gemini, the control is your Gemini Apps activity setting, which you can find from the Gemini menu or on your Google account's activity page. In Claude, look in Privacy settings for the model training option. Menus move, so check each help page linked below. And what about the one sensitive question you don't want saved at all?",
       "visual": "screen",
       "text": "GEMINI AND CLAUDE",
       "screen": {
@@ -529,7 +535,7 @@
       }
      },
      {
-      "say": "Note that temporary doesn't mean invisible. Some providers keep chats briefly for safety checks. It's a good habit, not a magic shield.",
+      "say": "Note that temporary doesn't mean invisible. Some providers keep chats briefly for safety checks. It's a good habit, not a magic shield. So your own chats are safer. But what happens when you share one?",
       "visual": "machine",
       "text": "GOOD HABIT, NOT A SHIELD",
       "interrupt": true,
@@ -602,7 +608,7 @@
       }
      },
      {
-      "say": "A safer habit: instead of sharing the chat, copy just the final answer into an email or doc. Your colleague needs the answer, not the whole conversation.",
+      "say": "A safer habit: instead of sharing the chat, copy just the final answer into an email or doc. Your colleague needs the answer, not the whole conversation. Next, a leak that has nothing to do with what you type. What have you connected?",
       "visual": "machine",
       "text": "SHARE THE ANSWER ONLY",
       "shot": "output"
@@ -658,7 +664,7 @@
       "shot": "input"
      },
      {
-      "say": "Each app lists its connections in its settings, usually under a name like apps, connectors or extensions. Open it, look at the list, and remove anything you don't recognise or no longer use. Here's an example.",
+      "say": "Each app lists its connections in its settings, usually under a name like apps, connectors or extensions. Open it, look at the list, and remove anything you don't recognise or no longer use. Here's an example. And what if your company already has rules you've never read?",
       "visual": "screen",
       "text": "REVIEW CONNECTIONS",
       "screen": {
@@ -738,7 +744,7 @@
       }
      },
      {
-      "say": "If you run the business, you are the company. That one page is your job, and it takes ten minutes.",
+      "say": "If you run the business, you are the company. That one page is your job, and it takes ten minutes. So how do you write that page without spending a whole day on it?",
       "visual": "machine",
       "text": "YOU WRITE THE PAGE",
       "interrupt": true,
@@ -810,7 +816,7 @@
       }
      },
      {
-      "say": "A one-page policy everyone actually reads beats a twenty-page policy nobody opens.",
+      "say": "A one-page policy everyone actually reads beats a twenty-page policy nobody opens. But typing isn't the only way data leaks. What about files and screenshots?",
       "visual": "machine",
       "text": "ONE PAGE WINS",
       "shot": "ai"
@@ -869,7 +875,7 @@
       }
      },
      {
-      "say": "Thirty seconds of checking before an upload is the cheapest insurance you'll ever buy.",
+      "say": "Thirty seconds of checking before an upload is the cheapest insurance you'll ever buy. But what if the damage is already done?",
       "visual": "machine",
       "text": "30-SECOND INSURANCE",
       "shot": "split"
@@ -925,7 +931,7 @@
       }
      },
      {
-      "say": "And remember, deleting a chat removes it from your view, but each provider has its own rules on how long data is kept. Their privacy pages explain it. That's exactly why the habits matter more than the clean-up.",
+      "say": "And remember, deleting a chat removes it from your view, but each provider has its own rules on how long data is kept. Their privacy pages explain it. That's exactly why the habits matter more than the clean-up. So how do you turn all of this into a routine that takes minutes?",
       "visual": "callout",
       "text": "PREVENTION WINS",
       "callout": {
@@ -982,7 +988,7 @@
       }
      },
      {
-      "say": "Put it in your calendar for the first Monday of every month. Five minutes, and you're done. If you manage a team, do it together in your next team meeting the first time.",
+      "say": "Put it in your calendar for the first Monday of every month. Five minutes, and you're done. If you manage a team, do it together in your next team meeting the first time. Still unsure about something? Here are the questions people ask most.",
       "visual": "machine",
       "text": "FIRST MONDAY, 5 MIN",
       "shot": "input"

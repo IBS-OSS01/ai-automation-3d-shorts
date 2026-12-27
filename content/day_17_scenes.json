@@ -3,35 +3,35 @@
   {
    "beat": 1,
    "start_sec": 0.0,
-   "end_sec": 3.8,
+   "end_sec": 4.1,
    "camera_zoom": [
     1.0,
     1.12
    ],
    "overlay_type": "nexo_closeup",
-   "on_screen_text": "6 SECONDS TO IMPRESS",
+   "on_screen_text": "7 SECONDS. WHAT COUNTS?",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/bass.wav"
   },
   {
    "beat": 2,
-   "start_sec": 3.8,
-   "end_sec": 8.3,
+   "start_sec": 4.1,
+   "end_sec": 8.6,
    "camera_zoom": [
     1.12,
     1.0
    ],
    "overlay_type": "nexo_wide",
-   "on_screen_text": "ONE RESUME, EVERY JOB?",
+   "on_screen_text": "MATCH THE JOB AD",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFFFFF",
    "sfx_file": "sfx/whoosh.wav"
   },
   {
    "beat": 3,
-   "start_sec": 8.3,
-   "end_sec": 12.8,
+   "start_sec": 8.6,
+   "end_sec": 13.1,
    "camera_zoom": [
     1.0,
     1.12
@@ -44,8 +44,8 @@
   },
   {
    "beat": 4,
-   "start_sec": 12.8,
-   "end_sec": 16.2,
+   "start_sec": 13.1,
+   "end_sec": 16.6,
    "camera_zoom": [
     1.12,
     1.0
@@ -58,22 +58,22 @@
   },
   {
    "beat": 5,
-   "start_sec": 16.2,
-   "end_sec": 20.4,
+   "start_sec": 16.6,
+   "end_sec": 20.1,
    "camera_zoom": [
     1.0,
     1.12
    ],
    "overlay_type": "numbered_point",
-   "on_screen_text": "3: ONLY REAL EXPERIENCE",
+   "on_screen_text": "2: ONLY REAL EXPERIENCE",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/pop.wav"
   },
   {
    "beat": 6,
-   "start_sec": 20.4,
-   "end_sec": 22.3,
+   "start_sec": 20.1,
+   "end_sec": 23.2,
    "camera_zoom": [
     1.12,
     1.0
@@ -86,22 +86,50 @@
   },
   {
    "beat": 7,
-   "start_sec": 22.3,
-   "end_sec": 26.7,
+   "start_sec": 23.2,
+   "end_sec": 27.4,
    "camera_zoom": [
     1.0,
     1.12
    ],
+   "overlay_type": "nexo_closeup",
+   "on_screen_text": "MISSING SKILLS?",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 8,
+   "start_sec": 27.4,
+   "end_sec": 31.5,
+   "camera_zoom": [
+    1.12,
+    1.0
+   ],
    "overlay_type": "numbered_point",
-   "on_screen_text": "4: KNOW YOUR GAPS",
+   "on_screen_text": "3: KNOW YOUR GAPS",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/pop.wav"
   },
   {
-   "beat": 8,
-   "start_sec": 26.7,
-   "end_sec": 29.6,
+   "beat": 9,
+   "start_sec": 31.5,
+   "end_sec": 35.3,
+   "camera_zoom": [
+    1.0,
+    1.12
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "7 SECONDS, MATCHED",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/ding.wav"
+  },
+  {
+   "beat": 10,
+   "start_sec": 35.3,
+   "end_sec": 38.2,
    "camera_zoom": [
     1.12,
     1.0

@@ -12,21 +12,21 @@
   },
   "beats": [
    {
-    "say": "This customer email got a draft reply before I opened it.",
+    "say": "This customer email had a draft reply before I opened it. How?",
     "visual": "closeup",
     "text": "DRAFTED BEFORE I LOOKED",
     "sfx": "bass",
     "shot": "overview"
    },
    {
-    "say": "Make reads new emails, AI drafts, you just check and send.",
+    "say": "Make reads new emails, and AI drafts. But can you trust what it writes?",
     "visual": "wide",
-    "text": "MAKE + AI + YOU",
+    "text": "CAN YOU TRUST IT?",
     "sfx": "whoosh",
     "shot": "input"
    },
    {
-    "say": "Each email gets a category and an urgency.",
+    "say": "First, each email gets sorted, with a category and an urgency.",
     "visual": "point",
     "text": "1: SORTED + RATED",
     "sfx": "pop",
@@ -35,7 +35,7 @@
     "shot": "ai"
    },
    {
-    "say": "Then a short draft reply, from your own FAQ only.",
+    "say": "Then a short draft reply, using only your own FAQ.",
     "visual": "demo",
     "text": "2: DRAFT FROM YOUR FAQ",
     "sfx": "click",
@@ -56,6 +56,20 @@
     "shot": "split"
    },
    {
+    "say": "But what about the angry customer? Should AI answer that?",
+    "visual": "closeup",
+    "text": "ANGRY CUSTOMER?",
+    "sfx": "whoosh",
+    "shot": "follow"
+   },
+   {
+    "say": "No. Complaints get flagged, so you handle those personally.",
+    "visual": "overlay",
+    "text": "COMPLAINTS: YOU",
+    "sfx": "whoosh",
+    "shot": "panel"
+   },
+   {
     "say": "You go from writing every reply to checking them.",
     "visual": "compare",
     "text": "WRITE vs CHECK",
@@ -69,14 +83,7 @@
     "shot": "panel"
    },
    {
-    "say": "Complaints get flagged, so you handle those personally.",
-    "visual": "overlay",
-    "text": "COMPLAINTS: YOU",
-    "sfx": "whoosh",
-    "shot": "panel"
-   },
-   {
-    "say": "Full build, with the AI prompt, on our channel.",
+    "say": "Drafted before you open it, checked by you. Full build on our channel.",
     "visual": "wide",
     "text": "FULL BUILD ON CHANNEL",
     "sfx": "ding",
@@ -181,7 +188,7 @@
       "shot": "input"
      },
      {
-      "say": "Five parts. Make watches your customer emails. An AI step sorts and drafts. A router splits urgent from normal. Gmail saves a draft and a label. And urgent ones send you an alert.",
+      "say": "Five parts. Make watches your customer emails. An AI step sorts and drafts. A router splits urgent from normal. Gmail saves a draft and a label. And urgent ones send you an alert. But why drafts? Why not let the AI just reply?",
       "visual": "diagram",
       "text": "5 PARTS",
       "diagram": {
@@ -246,7 +253,7 @@
       "shot": "follow"
      },
      {
-      "say": "Checking a good draft takes about thirty seconds. Writing from scratch often takes five minutes. That gap, multiplied by every email, is where your time comes back.",
+      "say": "Checking a good draft takes about thirty seconds. Writing from scratch often takes five minutes. That gap, multiplied by every email, is where your time comes back. So what do you need to build this?",
       "visual": "machine",
       "text": "30 SECONDS vs 5 MINUTES",
       "callout": {
@@ -309,7 +316,7 @@
       "shot": "ai"
      },
      {
-      "say": "No FAQ, no automation. The AI must never guess your prices or policies. Ten minutes writing it now saves every customer from a wrong answer later.",
+      "say": "No FAQ, no automation. The AI must never guess your prices or policies. Ten minutes writing it now saves every customer from a wrong answer later. Ready? First, how does the automation know which emails are from customers?",
       "visual": "machine",
       "text": "NO FAQ, NO GO",
       "shot": "ai"
@@ -380,7 +387,7 @@
       }
      },
      {
-      "say": "Draw the line first, then automate inside it. Never point an automation at your whole inbox.",
+      "say": "Draw the line first, then automate inside it. Never point an automation at your whole inbox. Customer emails are labelled. But how does Make see them?",
       "visual": "machine",
       "text": "DRAW THE LINE FIRST",
       "interrupt": true,
@@ -450,7 +457,7 @@
       }
      },
      {
-      "say": "Every next step uses that data. If this step looks right, the rest gets easy. If it's empty, check the label name is exactly right, capital letters included.",
+      "say": "Every next step uses that data. If this step looks right, the rest gets easy. If it's empty, check the label name is exactly right, capital letters included. Make can see the email. But how does the AI write a reply that's actually right?",
       "visual": "machine",
       "text": "GOOD DATA, EASY STEPS",
       "shot": "output"
@@ -517,7 +524,7 @@
       }
      },
      {
-      "say": "Run it on your test email. You should get a category of question, urgency normal, and a short, correct draft. If the draft invents anything, tighten the only-these-facts rule.",
+      "say": "Run it on your test email. You should get a category of question, urgency normal, and a short, correct draft. If the draft invents anything, tighten the only-these-facts rule. Now there's a draft. But is every email equally urgent?",
       "visual": "screen",
       "text": "TEST THE AI",
       "screen": {
@@ -599,7 +606,7 @@
       }
      },
      {
-      "say": "Define urgent in your own words. The AI will follow your definition far better than its own. A florist's urgent is very different from an accountant's.",
+      "say": "Define urgent in your own words. The AI will follow your definition far better than its own. A florist's urgent is very different from an accountant's. The emails are sorted. So where does the draft end up?",
       "visual": "machine",
       "text": "DEFINE URGENT",
       "interrupt": true,
@@ -669,7 +676,7 @@
       "shot": "output"
      },
      {
-      "say": "I'll say it one more time because it matters most: drafts only. Always. A draft that's slightly off costs you ten seconds. A sent email that's wrong can cost you a customer.",
+      "say": "I'll say it one more time because it matters most: drafts only. Always. A draft that's slightly off costs you ten seconds. A sent email that's wrong can cost you a customer. But what if a customer is really upset?",
       "visual": "machine",
       "text": "DRAFTS ONLY. ALWAYS.",
       "shot": "follow"
@@ -717,7 +724,7 @@
       }
      },
      {
-      "say": "For complaints and refunds, the draft is a starting point, not a reply. Read the original email carefully, call the customer if it's serious, and edit the draft so it sounds personally written, because it should be.",
+      "say": "For complaints and refunds, the draft is a starting point, not a reply. Read the original email carefully, call the customer if it's serious, and edit the draft so it sounds personally written, because it should be. Everything is in place. But would you trust it with a real customer yet?",
       "visual": "table",
       "text": "COMPLAINTS",
       "table": {
@@ -809,7 +816,7 @@
       }
      },
      {
-      "say": "If a draft is wrong, look at why. Missing fact: add it to the FAQ in the prompt. Wrong tone: add an example reply. Wrong category: make your category definitions clearer.",
+      "say": "If a draft is wrong, look at why. Missing fact: add it to the FAQ in the prompt. Wrong tone: add an example reply. Wrong category: make your category definitions clearer. Tests pass. So how does it run without you?",
       "visual": "machine",
       "text": "FIX WHAT'S WRONG",
       "callout": {
@@ -880,7 +887,7 @@
       }
      },
      {
-      "say": "From now on, your mornings start with checking drafts instead of writing from scratch. Watch the first few days closely, then relax as you learn to trust it.",
+      "say": "From now on, your mornings start with checking drafts instead of writing from scratch. Watch the first few days closely, then relax as you learn to trust it. It's live. So what does your morning look like now?",
       "visual": "machine",
       "text": "CHECK, DON'T WRITE",
       "shot": "output"
@@ -940,7 +947,7 @@
       "shot": "input"
      },
      {
-      "say": "Your numbers will be different, so measure your own for a week before and after. And remember, the time saved is only real if the drafts are good, so keep improving the FAQ.",
+      "say": "Your numbers will be different, so measure your own for a week before and after. And remember, the time saved is only real if the drafts are good, so keep improving the FAQ. But how do the drafts get better, not stay the same?",
       "visual": "callout",
       "text": "MEASURE YOURS",
       "callout": {
@@ -1010,7 +1017,7 @@
       }
      },
      {
-      "say": "Ten minutes a week of tuning, and after a month, many drafts need only tiny edits. That's when this automation really starts paying you back every single day.",
+      "say": "Ten minutes a week of tuning, and after a month, many drafts need only tiny edits. That's when this automation really starts paying you back every single day. Before you relax, though, which safety rules must never change?",
       "visual": "machine",
       "text": "TEN MINUTES A WEEK",
       "interrupt": true,
@@ -1060,7 +1067,7 @@
       }
      },
      {
-      "say": "Good automation is invisible to customers. They just notice you reply faster and kinder, and they tell their friends about the business that always answers.",
+      "say": "Good automation is invisible to customers. They just notice you reply faster and kinder, and they tell their friends about the business that always answers. Still got questions? Here are the ones people ask most.",
       "visual": "machine",
       "text": "FASTER AND KINDER",
       "shot": "ai"
@@ -1160,7 +1167,7 @@
       }
      },
      {
-      "say": "Faster replies, happier customers, and your evenings back. And you still press send on every one. Next week, I'll show you how to make your own documents answer questions with NotebookLM.",
+      "say": "Faster replies, happier customers, and your evenings back. And you still press send on every one.",
       "visual": "nexo",
       "text": "YOU STILL PRESS SEND"
      }

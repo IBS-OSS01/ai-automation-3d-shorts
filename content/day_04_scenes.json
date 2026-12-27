@@ -9,7 +9,7 @@
     1.12
    ],
    "overlay_type": "nexo_closeup",
-   "on_screen_text": "ASK WHY YOU'LL FAIL",
+   "on_screen_text": "NAME THE WEAK SPOT",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFD60A",
    "sfx_file": "sfx/bass.wav"
@@ -17,21 +17,21 @@
   {
    "beat": 2,
    "start_sec": 4.1,
-   "end_sec": 8.9,
+   "end_sec": 9.3,
    "camera_zoom": [
     1.12,
     1.0
    ],
    "overlay_type": "nexo_wide",
-   "on_screen_text": "THE PRE-MORTEM",
+   "on_screen_text": "HOW DO YOU FIND IT?",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFFFFF",
    "sfx_file": "sfx/whoosh.wav"
   },
   {
    "beat": 3,
-   "start_sec": 8.9,
-   "end_sec": 13.7,
+   "start_sec": 9.3,
+   "end_sec": 14.0,
    "camera_zoom": [
     1.0,
     1.12
@@ -44,7 +44,7 @@
   },
   {
    "beat": 4,
-   "start_sec": 13.7,
+   "start_sec": 14.0,
    "end_sec": 18.2,
    "camera_zoom": [
     1.12,
@@ -65,10 +65,10 @@
     1.12
    ],
    "overlay_type": "nexo_closeup",
-   "on_screen_text": "2: FIX IT NOW",
+   "on_screen_text": "WHAT STOPS IT?",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFFFFF",
-   "sfx_file": "sfx/pop.wav"
+   "sfx_file": "sfx/whoosh.wav"
   },
   {
    "beat": 6,
@@ -78,33 +78,47 @@
     1.12,
     1.0
    ],
-   "overlay_type": "side_by_side",
-   "on_screen_text": "BEFORE vs AFTER",
+   "overlay_type": "numbered_point",
+   "on_screen_text": "2: FIX IT NOW",
    "bg_hex": "#0B0F19",
-   "text_hex": "#FFFFFF",
-   "sfx_file": "sfx/whoosh.wav"
+   "text_hex": "#FFD60A",
+   "sfx_file": "sfx/pop.wav"
   },
   {
    "beat": 7,
    "start_sec": 25.2,
-   "end_sec": 28.0,
+   "end_sec": 29.0,
    "camera_zoom": [
     1.0,
     1.12
    ],
-   "overlay_type": "nexo_wide",
-   "on_screen_text": "DON'T QUIT IN FEBRUARY",
+   "overlay_type": "side_by_side",
+   "on_screen_text": "WISH vs PLAN",
    "bg_hex": "#0B0F19",
    "text_hex": "#FFFFFF",
    "sfx_file": "sfx/whoosh.wav"
   },
   {
    "beat": 8,
-   "start_sec": 28.0,
-   "end_sec": 30.9,
+   "start_sec": 29.0,
+   "end_sec": 33.5,
    "camera_zoom": [
     1.12,
     1.0
+   ],
+   "overlay_type": "nexo_wide",
+   "on_screen_text": "NAME IT. FIX IT.",
+   "bg_hex": "#0B0F19",
+   "text_hex": "#FFFFFF",
+   "sfx_file": "sfx/whoosh.wav"
+  },
+  {
+   "beat": 9,
+   "start_sec": 33.5,
+   "end_sec": 36.3,
+   "camera_zoom": [
+    1.0,
+    1.12
    ],
    "overlay_type": "comment_keyword_card",
    "on_screen_text": "COMMENT \"GOALS\"",

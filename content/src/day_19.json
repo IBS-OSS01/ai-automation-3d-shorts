@@ -12,14 +12,14 @@
   },
   "beats": [
    {
-    "say": "Same request, two answers. Only one knows your business.",
+    "say": "Same request, two answers. Only one knows your business. Why?",
     "visual": "closeup",
     "text": "ONLY ONE KNOWS YOU",
     "sfx": "bass",
     "shot": "overview"
    },
    {
-    "say": "A Claude Project remembers your files and your rules.",
+    "say": "One came from a Claude Project. It remembers your files and rules.",
     "visual": "wide",
     "text": "CLAUDE PROJECTS",
     "sfx": "whoosh",
@@ -42,7 +42,14 @@
     "shot": "panel"
    },
    {
-    "say": "Then every chat in the project already knows you.",
+    "say": "But how much does it really know when a customer asks something?",
+    "visual": "closeup",
+    "text": "DOES IT KNOW?",
+    "sfx": "whoosh",
+    "shot": "follow"
+   },
+   {
+    "say": "Ask it to reply to a customer, and it uses your real details.",
     "visual": "demo",
     "text": "3: IT KNOWS YOU",
     "sfx": "click",
@@ -67,14 +74,14 @@
     "shot": "panel"
    },
    {
-    "say": "You still check every answer before it goes out.",
+    "say": "But never let it send alone. You still check every answer.",
     "visual": "wide",
     "text": "YOU STILL CHECK IT",
     "sfx": "whoosh",
     "shot": "split"
    },
    {
-    "say": "The full setup, step by step, is on our channel.",
+    "say": "Set it up once, and every answer knows your business. Full setup on our channel.",
     "visual": "closeup",
     "text": "FULL SETUP ON CHANNEL",
     "sfx": "ding",
@@ -176,7 +183,7 @@
       }
      },
      {
-      "say": "We'll build it in four parts. Create the project. Write the instructions. Add your files. Then test it and use it every day. The full instructions template and the file checklist are free in the description.",
+      "say": "We'll build it in four parts. Create the project. Write the instructions. Add your files. Then test it and use it every day. The full instructions template and the file checklist are free in the description. But what is a Claude Project, and why does it remember what a normal chat forgets?",
       "visual": "diagram",
       "text": "4 PARTS",
       "diagram": {
@@ -243,7 +250,7 @@
       "shot": "input"
      },
      {
-      "say": "Think of it as hiring an assistant and giving them a proper onboarding pack on day one. Nobody does great work without a good brief, and AI is no different.",
+      "say": "Think of it as hiring an assistant and giving them a proper onboarding pack on day one. Nobody does great work without a good brief, and AI is no different. So what goes into that onboarding pack?",
       "visual": "machine",
       "text": "AN ONBOARDING PACK",
       "shot": "follow"
@@ -303,7 +310,7 @@
       "shot": "ai"
      },
      {
-      "say": "Keep private things out of these files: customer names, staff details, bank details, passwords. Only put in what you'd be happy to show a new employee on their first day.",
+      "say": "Keep private things out of these files: customer names, staff details, bank details, passwords. Only put in what you'd be happy to show a new employee on their first day. Files ready. So where do you create the project?",
       "visual": "machine",
       "text": "NO PRIVATE DATA",
       "callout": {
@@ -359,7 +366,7 @@
       }
      },
      {
-      "say": "Once it's created, you'll see two key areas: the project's instructions, and the project's knowledge, where files go. We'll fill in the instructions first.",
+      "say": "Once it's created, you'll see two key areas: the project's instructions, and the project's knowledge, where files go. We'll fill in the instructions first. The project exists. But what do you tell it first?",
       "visual": "screen",
       "text": "THE TWO AREAS",
       "screen": {
@@ -465,7 +472,7 @@
       }
      },
      {
-      "say": "Instructions are like a job description. Clear and short beats long and vague.",
+      "say": "Instructions are like a job description. Clear and short beats long and vague. Instructions are in. But how does it learn your prices and policies?",
       "visual": "machine",
       "text": "CLEAR BEATS LONG",
       "shot": "output"
@@ -536,7 +543,7 @@
       }
      },
      {
-      "say": "Ten minutes of tidy files saves hours of correcting answers later. If a new employee would understand the file, so will Claude.",
+      "say": "Ten minutes of tidy files saves hours of correcting answers later. If a new employee would understand the file, so will Claude. It has the brief and the files. But does it actually sound like you?",
       "visual": "machine",
       "text": "TIDY FILES, FEWER FIXES",
       "interrupt": true,
@@ -602,7 +609,7 @@
       }
      },
      {
-      "say": "Keep score of your tests. Facts right, voice right, length right. Anything that fails tells you what to fix: a file, an instruction, or an example.",
+      "say": "Keep score of your tests. Facts right, voice right, length right. Anything that fails tells you what to fix: a file, an instruction, or an example. So what do you do when an answer is off?",
       "visual": "table",
       "text": "TEST SCORECARD",
       "table": {
@@ -697,7 +704,7 @@
       }
      },
      {
-      "say": "After two or three rounds of fixes, most projects sound remarkably like their owners.",
+      "say": "After two or three rounds of fixes, most projects sound remarkably like their owners. It sounds right now. But how do you fit it into a normal working day?",
       "visual": "machine",
       "text": "IT STARTS TO SOUND LIKE YOU",
       "shot": "follow"
@@ -772,7 +779,7 @@
       }
      },
      {
-      "say": "Start new chats for new tasks inside the project, rather than one endless chat. Each new chat still knows your instructions and files, and shorter chats tend to stay more focused.",
+      "say": "Start new chats for new tasks inside the project, rather than one endless chat. Each new chat still knows your instructions and files, and shorter chats tend to stay more focused. And what about the prompts that work brilliantly? Do you retype them every time?",
       "visual": "callout",
       "text": "NEW CHAT, NEW TASK",
       "callout": {
@@ -839,7 +846,7 @@
       }
      },
      {
-      "say": "The rewrite prompt is the secret weapon. Write it badly, fast, and let the project make it sound like you.",
+      "say": "The rewrite prompt is the secret weapon. Write it badly, fast, and let the project make it sound like you. But for bigger jobs, what if it asked you the questions first?",
       "visual": "machine",
       "text": "WRITE BADLY, FAST",
       "interrupt": true,
@@ -907,7 +914,7 @@
       }
      },
      {
-      "say": "Good assistants ask before they write. Make yours a good one, and answer its questions in a few words each. Short answers are perfectly fine.",
+      "say": "Good assistants ask before they write. Make yours a good one, and answer its questions in a few words each. Short answers are perfectly fine. So how do you stop the project going stale after a month?",
       "visual": "machine",
       "text": "GOOD ASSISTANTS ASK",
       "interrupt": true,
@@ -957,7 +964,7 @@
       }
      },
      {
-      "say": "Six minutes a month keeps your assistant sharp all year. Put it in your calendar now, on the first working day of every month, right next to your invoice check.",
+      "say": "Six minutes a month keeps your assistant sharp all year. Put it in your calendar now, on the first working day of every month, right next to your invoice check. And what if your whole team needs the same brief?",
       "visual": "machine",
       "text": "6 MINUTES A MONTH",
       "shot": "output"
@@ -1002,7 +1009,7 @@
       }
      },
      {
-      "say": "And if sharing isn't on your plan, share the instructions template and files instead. Everyone can make their own copy in minutes, and you keep one master version of each file.",
+      "say": "And if sharing isn't on your plan, share the instructions template and files instead. Everyone can make their own copy in minutes, and you keep one master version of each file. Before you go live, though, how do you keep it safe and accurate?",
       "visual": "machine",
       "text": "SHARE THE TEMPLATE",
       "shot": "input"
@@ -1031,7 +1038,7 @@
       }
      },
      {
-      "say": "Fast is great. Fast and accurate is a business. Check before you send, every time, and your customers will never know how much time you saved.",
+      "say": "Fast is great. Fast and accurate is a business. Check before you send, every time, and your customers will never know how much time you saved. Still got questions? Here are the ones people ask most.",
       "visual": "machine",
       "text": "CHECK BEFORE YOU SEND",
       "shot": "follow"
@@ -1106,7 +1113,7 @@
       }
      },
      {
-      "say": "Brief it once tonight, and tomorrow your AI will finally sound like your business, not everyone else's. And on Wednesday, I compare ChatGPT, Gemini and Claude for everyday office work.",
+      "say": "Brief it once tonight, and tomorrow your AI will finally sound like your business, not everyone else's.",
       "visual": "nexo",
       "text": "BRIEF IT TONIGHT"
      }

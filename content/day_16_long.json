@@ -76,7 +76,7 @@
           }
         },
         {
-          "say": "Three parts. A Google Sheet that lists your invoices. A Make scenario that runs every morning. And Gmail, which sends the right reminder. Plus three ready-made email templates, free in the description.",
+          "say": "Three parts. A Google Sheet that lists your invoices. A Make scenario that runs every morning. And Gmail, which sends the right reminder. Plus three ready-made email templates, free in the description. But before you build anything, when should each reminder go out?",
           "visual": "diagram",
           "text": "3 PARTS",
           "diagram": {
@@ -140,7 +140,7 @@
           "shot": "follow"
         },
         {
-          "say": "You can change the days to suit your business. Some use day one, seven and fourteen. The important part is having a plan, writing it down, and letting the system follow it every single time.",
+          "say": "You can change the days to suit your business. Some use day one, seven and fourteen. The important part is having a plan, writing it down, and letting the system follow it every single time. So the plan is clear. Where does the automation read it from?",
           "visual": "callout",
           "text": "YOUR OWN DAYS",
           "callout": {
@@ -211,7 +211,7 @@
           }
         },
         {
-          "say": "Your one daily job from now on: when someone pays, change no to yes. That's it. Some invoicing tools can even update that for you, but a quick manual tick works perfectly well.",
+          "say": "Your one daily job from now on: when someone pays, change no to yes. That's it. Some invoicing tools can even update that for you, but a quick manual tick works perfectly well. The sheet is ready. But how does Make know who's late?",
           "visual": "machine",
           "text": "YOUR ONLY JOB: YES",
           "shot": "ai"
@@ -280,7 +280,7 @@
           }
         },
         {
-          "say": "The exact formula name can differ slightly, and Make's help pages show the date functions. If it's fiddly, there's an easier trick: add a days-overdue column in the sheet with a simple formula, and let Make just read it.",
+          "say": "The exact formula name can differ slightly, and Make's help pages show the date functions. If it's fiddly, there's an easier trick: add a days-overdue column in the sheet with a simple formula, and let Make just read it. Make can see who's late. But how does it pick the right email?",
           "visual": "callout",
           "text": "EASIER TRICK",
           "callout": {
@@ -341,7 +341,7 @@
           }
         },
         {
-          "say": "The last reminder check is the clever bit. It means each stage is sent exactly once. Even if the scenario runs every day for a month, Ana gets one friendly email, one firmer one, and one final one. Never ten.",
+          "say": "The last reminder check is the clever bit. It means each stage is sent exactly once. Even if the scenario runs every day for a month, Ana gets one friendly email, one firmer one, and one final one. Never ten. Routes are set. So what do the emails actually say?",
           "visual": "machine",
           "text": "EXACTLY ONCE",
           "callout": {
@@ -429,7 +429,7 @@
           }
         },
         {
-          "say": "That last line, tell me if there's an issue, is magic. It turns silence into a conversation. Often the client was waiting on a purchase order or a missing detail, and one reply sorts it out.",
+          "say": "That last line, tell me if there's an issue, is magic. It turns silence into a conversation. Often the client was waiting on a purchase order or a missing detail, and one reply sorts it out. Emails go out. But how do you stop the same client getting two?",
           "visual": "machine",
           "text": "TURN SILENCE INTO TALK",
           "shot": "split"
@@ -475,7 +475,7 @@
           }
         },
         {
-          "say": "The sheet is now your simple accounts dashboard. Unpaid, how late, and what was sent. All in one place.",
+          "say": "The sheet is now your simple accounts dashboard. Unpaid, how late, and what was sent. All in one place. It looks right. But would you trust it with a real client yet?",
           "visual": "machine",
           "text": "YOUR MINI DASHBOARD",
           "shot": "output"
@@ -544,7 +544,7 @@
           }
         },
         {
-          "say": "If the second run sends anything, a filter is wrong. Open the scenario's history, find which route fired, and fix that filter. It's always quicker to find it now than after a client gets two reminders.",
+          "say": "If the second run sends anything, a filter is wrong. Open the scenario's history, find which route fired, and fix that filter. It's always quicker to find it now than after a client gets two reminders. Test passed. So how does it run every day without you?",
           "visual": "machine",
           "text": "IF IT REPEATS",
           "callout": {
@@ -590,7 +590,7 @@
           }
         },
         {
-          "say": "And that's it. From tomorrow, your invoices chase themselves. You'll still see every email in your Gmail sent folder, so you always know exactly what each client received and when.",
+          "say": "And that's it. From tomorrow, your invoices chase themselves. You'll still see every email in your Gmail sent folder, so you always know exactly what each client received and when. The reminders run. But what makes people actually pay faster?",
           "visual": "machine",
           "text": "THEY CHASE THEMSELVES",
           "shot": "follow"
@@ -662,7 +662,7 @@
           }
         },
         {
-          "say": "Every extra step between reading and paying costs you days. Remove them all.",
+          "say": "Every extra step between reading and paying costs you days. Remove them all. And what if something breaks one morning?",
           "visual": "machine",
           "text": "REMOVE EVERY STEP",
           "interrupt": true,
@@ -712,7 +712,7 @@
           }
         },
         {
-          "say": "You can also add an error alert: if any module fails, Make can notify you by email. That way, you hear about a problem the same day, instead of discovering a month later that no reminders went out.",
+          "say": "You can also add an error alert: if any module fails, Make can notify you by email. That way, you hear about a problem the same day, instead of discovering a month later that no reminders went out. So reminders are handled. But do you know where your money is each week?",
           "visual": "nexo",
           "text": "ADD AN ERROR ALERT",
           "callout": {
@@ -782,7 +782,7 @@
           }
         },
         {
-          "say": "Five minutes on Monday morning, and you always know exactly where your money is, and who to call before the week gets busy.",
+          "say": "Five minutes on Monday morning, and you always know exactly where your money is, and who to call before the week gets busy. But should the system handle every late payment?",
           "visual": "machine",
           "text": "KNOW WHERE YOUR MONEY IS",
           "shot": "split"
@@ -827,7 +827,7 @@
           }
         },
         {
-          "say": "Automate the routine, keep the relationships. That's the whole philosophy. The system sends the reminders, and you make the phone calls that actually matter.",
+          "say": "Automate the routine, keep the relationships. That's the whole philosophy. The system sends the reminders, and you make the phone calls that actually matter. So is all this worth an afternoon of your time?",
           "visual": "machine",
           "text": "ROUTINE vs RELATIONSHIPS",
           "shot": "output"
@@ -876,7 +876,7 @@
           }
         },
         {
-          "say": "Even one invoice paid two weeks sooner can matter more than the time saved. For a small business, cash in the bank this month is what keeps everything else running.",
+          "say": "Even one invoice paid two weeks sooner can matter more than the time saved. For a small business, cash in the bank this month is what keeps everything else running. Still got questions? Here are the ones people ask most.",
           "visual": "machine",
           "text": "PAID SOONER",
           "shot": "input"
@@ -997,5 +997,5 @@
     ],
     "item": "INVOICE"
   },
-  "words": 2059
+  "words": 2212
 }
