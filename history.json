@@ -660,6 +660,30 @@
       "instagram_pending": false,
       "instagram_id": "18122275955046305",
       "instagram_url": "https://www.instagram.com/reel/DhdF4OnhnEq/"
+    },
+    {
+      "date": "2026-12-28",
+      "long": true,
+      "longform": true,
+      "tutorial": true,
+      "title": "Turn Messy Meeting Notes Into an Action Plan With AI",
+      "titles": [
+        "Turn Messy Meeting Notes Into an Action Plan With AI",
+        "Never Lose a Meeting Action Again (AI Workflow)",
+        "AI Meeting Notes to Tasks in 5 Minutes"
+      ],
+      "topic": "Turn messy meeting notes into an action plan with AI: a copy-paste workflow that pulls out decisions, owners, deadlines and open questions, then drafts the follow-up email for you to review. Follows on from 'Gemini Routines: Automate Your Monday' and 'Summarise long documents in 3 steps'",
+      "pillar": "C",
+      "youtube_id": "PgrAEx5TN4Y",
+      "privacy": "public at 2026-12-28T13:00:00Z UTC",
+      "asset": {
+        "kind": "prompt_sheet",
+        "title": "Meeting-to-action prompt sheet",
+        "text": "MEETING-TO-ACTION PROMPT\nHere are my notes or transcript from a meeting: (paste).\nGive me:\n1) DECISIONS: what was decided, one line each.\n2) ACTIONS: a table with Task (starts with a verb) | Owner | Due date. If no owner or date was said, write \"?\".\n3) OPEN QUESTIONS: anything unclear or not agreed.\n4) RISKS: anything that could block the actions.\n5) FOLLOW-UP EMAIL: a short email to (attendees) with the decisions and actions, under 150 words, friendly, for me to check before sending.\nUse only what is in the notes. Never invent owners or dates.\n\nCHECK-UP PROMPT (run after): Compare your action list with the notes. List anything you added that isn't in the notes, and anything in the notes you missed.\n\nWEEKLY PROMPT: Here are this week's action tables: (paste). List overdue items by owner and draft one friendly reminder per owner."
+      },
+      "comment_question": "How many meetings a week do you sit through? I'll do a video on the busiest answer's setup.",
+      "featured_tool": "Make",
+      "publish_at": "2026-12-28T13:00:00Z"
     }
   ]
 }
