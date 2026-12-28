@@ -11,10 +11,10 @@ sys.path.insert(0, ROOT)
 import repost_instagram as R  # noqa: E402
 
 
-def run(entry, reel=("f1", "published")):
+def run(entry, reel=("f1", "published"), yid="y"):
     """Run the release-time job on a one-video history. Returns (saved entry, Facebook uploads)."""
     with tempfile.TemporaryDirectory() as d:
-        entry = {"youtube_id": "y", "publish_at": "2026-12-26T14:00:00Z", "instagram_id": "i", **entry}
+        entry = {"youtube_id": yid, "publish_at": "2026-12-26T14:00:00Z", "instagram_id": "i", **entry}
         json.dump({"videos": [entry]}, open(os.path.join(d, "history.json"), "w"))
         json.dump({"title": "Script title"}, open(os.path.join(d, "s.json"), "w"))
         post = mock.Mock(return_value=reel)
@@ -23,7 +23,7 @@ def run(entry, reel=("f1", "published")):
                 mock.patch.object(R.facebook, "post_reel", post), \
                 mock.patch.object(R.growth, "metadata", lambda *_: ("Script title", "Script text", [])), \
                 mock.patch.object(R.growth, "watch_link", lambda *_: (None, None)), \
-                mock.patch.object(sys, "argv", ["x", "v.mp4", os.path.join(d, "s.json"), "y"]):
+                mock.patch.object(sys, "argv", ["x", "--not-before", "", "--", "v.mp4", os.path.join(d, "s.json"), yid]):
             try:
                 R.main()
             except SystemExit:
@@ -39,6 +39,9 @@ class Repost(unittest.TestCase):
 
     def test_never_posted_twice(self):
         self.assertEqual(run({"facebook_id": "f0"})[1], [])
+
+    def test_youtube_id_starting_with_a_dash(self):
+        self.assertEqual(run({"facebook_pending": {"title": "T", "caption": "C"}}, yid="-_c-jRvbyVs")[0]["facebook_id"], "f1")
 
     def test_failed_upload_stays_pending(self):
         v, _ = run({"facebook_pending": {"title": "T", "caption": "C"}}, reel=(None, "failed"))
