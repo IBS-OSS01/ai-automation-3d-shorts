@@ -219,7 +219,7 @@ class FleetWorld(MachineWorld):
         if shot == "hall":
             return (h.x - 8 + 7 * k, -13.0 + 3 * k, 5.4 + 5.0 * k), (h.x - 1, 14 + 4 * k, 2.2), 28
         if shot == "drop":
-            return (h.x - 1.9 + 0.6 * k, -10.6 + 0.5 * k, 3.9), (h.x, -0.9, 1.75), 32
+            return (h.x - 1.9 + 0.6 * k, -10.6 + 0.5 * k, 3.9), (h.x, -0.9, 1.3), 31
         if shot == "upload":
             return (h.x - 5 + 4 * k, -20 + 2 * k, 10.5), (1.5, 13, 7.6), 32
         if shot == "update":
