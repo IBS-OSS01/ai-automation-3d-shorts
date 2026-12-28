@@ -721,14 +721,16 @@
       "comment_question": "Would you let a walking robot clean your home?",
       "series": "Quick AI Tips",
       "publish_at": "2026-12-28T14:00:00Z",
-      "facebook_pending": {
-        "title": "Why you can't just switch off a walking robot",
-        "caption": "Why you can't just switch off a walking robot\n\nA clip of a home robot that kept kicking went around the world in December 2026. News reports say the cause has not been published, so this video doesn't claim to know it. It explains the general problem: a robot arm has brakes and a bolted base, but a walking robot needs power to stay upright, so cutting the power can make it fall. Engineers describe a safer way: slow down, get low, then switch off. The kicking explanation is one unconfirmed theory. The room, the robot and the scene are our own simplified 3D animation, not the real footage and not any maker's product.\n\nCopy-paste prompt: Robot safe-stop question prompt\nAct as a robot safety engineer. Help me check a walking robot before it works near people.\nThe robot: (name, height, weight, what it will do)\nThe place: (home, shop, warehouse), who is nearby, floor type, stairs, pets or children.\n1) Write 10 questions for the seller about stopping: what happens when I press stop, when the battery dies, when the connection drops, when it falls, and when somebody lifts it.\n2) For each question, say what a good answer sounds like and what a warning sign sounds like.\n3) Tell me how much free space to keep around it if it falls, using its height. Show the sum.\n4) Write a first-day test: who holds the stop button, where people stand, and what makes us end the test.\n5) List which safety documents to ask for, and say which rules for walking robots are still being written.\nDon't guess this robot's features. Say what is unknown.\n\nWould you let a walking robot clean your home?\n\nMade with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.\n\n#AI #automation #reels"
-      },
+      "facebook_pending": null,
       "fb_link": "PgrAEx5TN4Y",
       "fb_link_label": "Watch next on YouTube",
-      "fb_comment_pending": true,
-      "instagram_pending": true
+      "fb_comment_pending": false,
+      "instagram_pending": false,
+      "facebook_id": "1726680898853831",
+      "facebook_state": "published",
+      "fb_comment_id": "1726680898853831_1935770287784383",
+      "instagram_id": "17921930091589873",
+      "instagram_url": "https://www.instagram.com/reel/Dhf1XqQs0vr/"
     }
   ]
 }
