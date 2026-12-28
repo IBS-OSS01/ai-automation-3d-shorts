@@ -51,7 +51,8 @@ jobs:
           FB_APP_SECRET: ${{ secrets.FB_APP_SECRET }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python repost_instagram.py "$(find sent -name '*.mp4' | head -1)" "$(find sent -name script.json | head -1)" "${{ inputs.youtube_id }}" --not-before "${{ inputs.not_before }}"
+        # the -- keeps a YouTube id that starts with a dash (28 Dec 2026) from being read as an option
+        run: python repost_instagram.py --not-before "${{ inputs.not_before }}" -- "$(find sent -name '*.mp4' | head -1)" "$(find sent -name script.json | head -1)" "${{ inputs.youtube_id }}"
       - name: Save the Instagram link (avoids duplicates)
         run: |
           git config user.name "nexo-bot"
