@@ -122,6 +122,9 @@ Scripts: `samples/robot_palletiser.json`, `storage_crane.json`, `truck_unloader.
 `"scene": "welder"` (`agent/welder3d.py`, spot welding robots and a cut-open weld) and `"scene": "filler"` (`agent/filler3d.py`,
 bottle filler for fizzy drinks) use the same base. Scripts: `samples/robot_welder.json`, `bottle_filler.json`.
 
+`"scene": "fleet"` (`agent/fleet3d.py`) is a hall with 400 stations where robots practise one job and share every try with one
+computer. Script: `samples/robot_fleet_learning.json`.
+
 `"scene": "safestop"` (`agent/safestop3d.py`) is a living room with a humanoid robot that gets lifted, loses power or kneels to
 switch off, and a robot arm that brakes. Script: `samples/robot_safe_stop.json`, our own take on a clip that went viral in
 December 2026 (original animation, no footage from it).
