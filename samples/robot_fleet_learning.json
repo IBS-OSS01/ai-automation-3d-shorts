@@ -1,0 +1,28 @@
+{
+  "title": "Why 400 robots wash the same dishes all day",
+  "topic": "how a fleet of robots learns one job together by sharing every success and failure",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "fleet",
+  "lead_in": 0.3,
+  "comment_keyword": "DISHES",
+  "beats": [
+    {"say": "Four hundred robots wash dishes all day, and nobody's eating. Why?", "visual": "closeup", "shot": "hall", "text": "400 robots, no dinner", "sfx": "bass"},
+    {"say": "It's practice. And when one drops a plate, that's useful.", "visual": "closeup", "shot": "drop", "text": "A useful mistake", "sfx": "whoosh"},
+    {"say": "How? Every five minutes, they all send in what worked and what failed.", "visual": "closeup", "shot": "upload", "text": "Green worked, red failed", "sfx": "pop"},
+    {"say": "One shared brain learns from it, then updates every robot.", "visual": "closeup", "shot": "update", "text": "One brain, 400 bodies", "sfx": "whoosh"},
+    {"say": "So one robot's mistake can teach the whole room. How fast is that?", "visual": "closeup", "shot": "row", "text": "One fails, all learn", "sfx": "ding"},
+    {"say": "Four hundred robots, one day. That's four hundred days of practice for one.", "visual": "closeup", "shot": "over", "text": "1 day = 400 days", "sfx": "bass"},
+    {"say": "So could one do your kitchen? The maker hasn't published a success rate.", "visual": "closeup", "shot": "ask", "text": "Success rate: not published", "sfx": "pop"},
+    {"say": "The rule: don't count the robots. Count how often they fail.", "visual": "compare", "shot": "panel", "text": "Count the fails", "sfx": "ding",
+     "compare": {"left_label": "Sounds big", "left": "400 robots, day and night", "right_label": "Tells you more", "right": "Example: 5 fails in 100 plates"}},
+    {"say": "Free robot demo checklist below. Comment DISHES.", "visual": "closeup", "shot": "nexo", "text": "Comment DISHES", "sfx": "ding", "end": true}
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Robot demo checker prompt",
+    "text": "Act as an automation buyer who has seen many robot demos. Help me judge one.\nThe demo: (paste the link text, or describe what the robot did)\nMy job for it: (what, how many times an hour, what a mistake costs)\n1) List what the demo really shows, and what it only suggests.\n2) List what is missing: success rate, number of tries, speed, human help, resets between tries, cuts in the video.\n3) Write 8 short questions for the maker, most important first.\n4) Work out my cost of failure: tries a day x failure rate x cost of one mistake. Show it for 1, 5 and 10 failures in 100.\n5) Plan a test: how many tries I need before I trust the number, and what counts as a fail.\n6) End with one line: buy, test, or wait, and why.\nMark every number you assumed. Don't guess the maker's results."
+  },
+  "comment_question": "Which chore should a robot practise next?",
+  "description": "In December 2026 a robot maker showed a hall where 400 humanoid robots practise washing dishes around the clock. According to the company, all of them send in their successes and failures every five minutes, one shared model learns from them, and the update goes back to every robot. This video explains the idea in 3D. The 400 days figure is our own sum: 400 robots x 1 day, if they all run the whole day. It counts practice time, not skill. News reports say no success rate has been published. The share of red dots and the 5 in 100 are examples. The hall, the robots and the kitchens are our own simplified animation, not the real footage and not any maker's product.",
+  "tags": ["humanoid robot", "robot learning", "robots washing dishes", "how robots learn", "reinforcement learning", "robotics"]
+}
