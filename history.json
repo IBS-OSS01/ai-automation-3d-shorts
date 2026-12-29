@@ -769,14 +769,16 @@
       "comment_question": "Which chore should a robot practise next?",
       "series": "Quick AI Tips",
       "publish_at": "2026-12-29T14:00:00Z",
-      "facebook_pending": {
-        "title": "Why 400 robots wash the same dishes all day",
-        "caption": "Why 400 robots wash the same dishes all day\n\nIn December 2026 a robot maker showed a hall where 400 humanoid robots practise washing dishes around the clock. According to the company, all of them send in their successes and failures every five minutes, one shared model learns from them, and the update goes back to every robot. This video explains the idea in 3D. The 400 days figure is our own sum: 400 robots x 1 day, if they all run the whole day. It counts practice time, not skill. News reports say no success rate has been published. The share of red dots and the 5 in 100 are examples. The hall, the robots and the kitchens are our own simplified animation, not the real footage and not any maker's product.\n\nCopy-paste prompt: Robot demo checker prompt\nAct as an automation buyer who has seen many robot demos. Help me judge one.\nThe demo: (paste the link text, or describe what the robot did)\nMy job for it: (what, how many times an hour, what a mistake costs)\n1) List what the demo really shows, and what it only suggests.\n2) List what is missing: success rate, number of tries, speed, human help, resets between tries, cuts in the video.\n3) Write 8 short questions for the maker, most important first.\n4) Work out my cost of failure: tries a day x failure rate x cost of one mistake. Show it for 1, 5 and 10 failures in 100.\n5) Plan a test: how many tries I need before I trust the number, and what counts as a fail.\n6) End with one line: buy, test, or wait, and why.\nMark every number you assumed. Don't guess the maker's results.\n\nWhich chore should a robot practise next?\n\nMade with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.\n\n#AI #automation #reels"
-      },
+      "facebook_pending": null,
       "fb_link": "PgrAEx5TN4Y",
       "fb_link_label": "Watch next on YouTube",
-      "fb_comment_pending": true,
-      "instagram_pending": true
+      "fb_comment_pending": false,
+      "instagram_pending": false,
+      "facebook_id": "29618037754511901",
+      "facebook_state": "published",
+      "fb_comment_id": "29618037754511901_1604468492741110",
+      "instagram_id": "18478845943191637",
+      "instagram_url": "https://www.instagram.com/reel/DhiPox0t3HP/"
     }
   ]
 }
