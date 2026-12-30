@@ -841,14 +841,16 @@
       "comment_question": "Which of these five have you done before?",
       "series": "Quick AI Tips",
       "publish_at": "2026-12-30T14:00:00Z",
-      "facebook_pending": {
-        "title": "5 AI habits that leak your work data",
-        "caption": "5 AI habits that leak your work data\n\nFive everyday AI habits that put work data at risk, and the quick fix for each. Free checklist below; the full video walks through every setting.\n\nSteps: AI privacy checklist\nAI PRIVACY CHECKLIST (work data)\n1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use (CUSTOMER), (AMOUNT) instead.\n2) Settings: check your model-training and chat-history settings in each AI app (ChatGPT: Data controls; Gemini: Gemini Apps activity; Claude: Privacy). Use temporary or incognito chats for one-off sensitive tasks.\n3) Shared links: anyone with the link may see the chat. Review and delete old shared links.\n4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use.\n\nWhich of these five have you done before?\n\nMade with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.\n\n#AI #automation #reels"
-      },
+      "facebook_pending": null,
       "fb_link": "rGfvHcIcVHI",
       "fb_link_label": "Watch next on YouTube",
-      "fb_comment_pending": true,
-      "instagram_pending": true
+      "fb_comment_pending": false,
+      "instagram_pending": false,
+      "facebook_id": "1192294489854439",
+      "facebook_state": "published",
+      "fb_comment_id": "1192294489854439_1160530386794046",
+      "instagram_id": "18127734905071955",
+      "instagram_url": "https://www.instagram.com/reel/Dhk0bU3iP1_/"
     }
   ]
 }
