@@ -779,6 +779,30 @@
       "fb_comment_id": "29618037754511901_1604468492741110",
       "instagram_id": "18478845943191637",
       "instagram_url": "https://www.instagram.com/reel/DhiPox0t3HP/"
+    },
+    {
+      "date": "2026-12-30",
+      "long": true,
+      "longform": true,
+      "tutorial": true,
+      "title": "5 AI Privacy Mistakes That Put Your Work Data at Risk",
+      "titles": [
+        "5 AI Privacy Mistakes That Put Your Work Data at Risk",
+        "Stop Leaking Work Data Into ChatGPT (5 Fixes)",
+        "Using AI at Work? Fix These 5 Privacy Mistakes"
+      ],
+      "topic": "5 AI privacy mistakes that put your work data at risk, and the fix for each: pasting customer data, ignoring the tool's chat-history and training settings, sharing chat links, connecting apps with too much access, skipping your company's AI policy. Show the real settings pages from each tool's own help docs. General good practice only: never legal or compliance advice, never fear-mongering",
+      "pillar": "A",
+      "youtube_id": "rGfvHcIcVHI",
+      "privacy": "public at 2026-12-30T13:00:00Z UTC",
+      "asset": {
+        "kind": "checklist",
+        "title": "AI privacy checklist + anonymise prompt",
+        "text": "AI PRIVACY CHECKLIST (work data)\n1) Before you paste: remove names, emails, phone numbers, account numbers, addresses, health details. Use (CUSTOMER), (AMOUNT) instead.\n2) Settings: check your model-training and chat-history settings in each AI app (ChatGPT: Data controls; Gemini: Gemini Apps activity; Claude: Privacy). Use temporary or incognito chats for one-off sensitive tasks.\n3) Shared links: anyone with the link may see the chat. Review and delete old shared links.\n4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use.\n5) Company policy: use the AI tools your company approves, on your work account, and ask before using customer data.\n\nANONYMISE PROMPT: Rewrite the text below, replacing every name, email, phone number, address, account or order number with a label like (CUSTOMER 1) or (ORDER 1). Keep everything else the same. Then list the labels you used.\n(paste text)"
+      },
+      "comment_question": "Which of the five mistakes surprised you most?",
+      "featured_tool": "ChatGPT",
+      "publish_at": "2026-12-30T13:00:00Z"
     }
   ]
 }
