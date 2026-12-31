@@ -889,14 +889,14 @@
       "comment_question": "What would you store in a rack nobody can walk into?",
       "series": "Quick AI Tips",
       "publish_at": "2026-12-31T14:00:00Z",
-      "facebook_pending": {
-        "title": "This flat robot carries 1,500 kg pallets",
-        "caption": "This flat robot carries 1,500 kg pallets\n\nHow a four-way pallet shuttle works, in 3D: it drives under stored pallets, lifts one, changes direction and brings it to the lift. Speeds and the 1,500 kg load are makers' published figures; 44 seconds is our own calculation for a 20 metre lane. The animation is an original, simplified model and not any maker's product.\n\nCopy-paste prompt: Pallet shuttle calculator prompt\nAct as a pallet storage engineer. Work out how many pallets an hour my shuttle system can move, and what limits it.\nMy site: lane depth (metres), number of levels, number of shuttles, number of lifts, pallets in and out in the busiest hour, heaviest pallet (kg), number of different products, expiry dates (yes or no).\n1) One shuttle trip = depth / empty speed + depth / loaded speed + 4 s to lift and set down. Use 1.5 m/s empty and 0.75 m/s loaded unless I give the supplier's figures.\n2) Pallets per hour per shuttle = 3600 / seconds per trip, then take 75 percent for lane changes and charging.\n3) Work out the lift's pallets per hour from its own cycle time. Compare it with all shuttles together.\n4) Name what limits the system: shuttles or lift.\n5) Tell me if last in, first out is a problem for my products.\n6) List 6 questions for the supplier, including what happens when a shuttle stops deep in a lane.\nShow every calculation and mark every number you assumed.\n\nWhat would you store in a rack nobody can walk into?\n\nMade with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.\n\n#AI #automation #reels"
-      },
+      "facebook_pending": null,
       "fb_link": "rGfvHcIcVHI",
       "fb_link_label": "Watch next on YouTube",
-      "fb_comment_pending": true,
-      "instagram_pending": true
+      "fb_comment_pending": false,
+      "instagram_pending": true,
+      "facebook_id": "2476982816442423",
+      "facebook_state": "published",
+      "fb_comment_id": "2476982816442423_1073804855742582"
     }
   ]
 }
