@@ -897,6 +897,30 @@
       "facebook_id": "2476982816442423",
       "facebook_state": "published",
       "fb_comment_id": "2476982816442423_1073804855742582"
+    },
+    {
+      "date": "2027-01-01",
+      "long": true,
+      "longform": true,
+      "tutorial": true,
+      "title": "4 Warehouse Robots in 3D: Who Really Does the Work?",
+      "titles": [
+        "4 Warehouse Robots in 3D: Who Really Does the Work?",
+        "AGV vs AMR vs Shuttle vs Humanoid, Explained in 3D",
+        "Inside a Robot Warehouse: What People Still Do"
+      ],
+      "topic": "Which warehouse robot does which job: pallet shuttle, AGV, AMR and humanoid, and what people still do",
+      "pillar": "C",
+      "youtube_id": "40VhTOHD3lA",
+      "privacy": "public at 2027-01-01T13:00:00Z UTC",
+      "asset": {
+        "kind": "prompt_sheet",
+        "title": "Warehouse robot planner prompt",
+        "text": "Act as a warehouse automation engineer. Tell me which robot fits which job in my building, and how many I need.\n\nMy numbers\n- Building: (size in m2), (number) aisles, narrowest aisle (m)\n- What I move: (pallets, shelves, totes or single items), heaviest load (kg)\n- Trips in my busiest hour: (number) for each kind of load\n- Distance of a normal trip: (metres), one way\n- Waiting time at each end: (seconds)\n- Products: (number), with expiry dates (yes or no)\n- What people do today: (list each job and the hours a day)\n- What often blocks the floor: (boxes, pallets, people)\n\nDo this\n1) Put every job into one group: pallet storage, pallet transport, bringing items to people, tote handling, picking single items.\n2) For each group, compare pallet shuttle, AGV, AMR, humanoid, fixed conveyor and a person. Say which fits and why.\n3) Work out one full trip in seconds: driving + lifting + waiting. Use a careful average speed, not the top speed.\n4) Trips an hour for one robot = 3600 / seconds for one trip. Take off 10 percent for charging.\n5) Robots needed = my trips in the busiest hour / trips for one robot. Round up and add 1 spare.\n6) Show what happens if one robot, one lift or one charger stops.\n7) List the jobs that should stay with people, and why.\n8) List 8 questions I must ask a supplier, including a test on my own floor with my own goods, and the safety rules for people nearby.\n\nShow every calculation, and mark every number you assumed."
+      },
+      "comment_question": "Which of these four robots should I take apart next?",
+      "featured_tool": null,
+      "publish_at": "2027-01-01T13:00:00Z"
     }
   ]
 }
