@@ -128,12 +128,12 @@
           }
         },
         {
-          "say": "Which plans include Projects, and how many files you can add, depends on your Claude plan. Anthropic's help page lists the details, it's linked in the description. If you use ChatGPT, custom GPTs and projects work in a similar way.",
+          "say": "Which plans include Projects, and how many files you can add, depends on your Claude plan. Anthropic's help pages list the details. If you use ChatGPT, custom GPTs and projects work in a similar way.",
           "visual": "machine",
           "text": "CHECK YOUR PLAN",
           "callout": {
             "title": "Plans differ",
-            "body": "What's included depends on your Claude plan. Check Anthropic's help page, linked below."
+            "body": "What's included depends on your Claude plan. Check Anthropic's help pages."
           },
           "shot": "input"
         },
@@ -1008,12 +1008,12 @@
           }
         },
         {
-          "say": "The full instructions template, the file checklist and the three starter prompts are free in the description and the pinned comment.",
+          "say": "The full instructions template, the file checklist and the three starter prompts are free in the description.",
           "visual": "callout",
           "text": "TEMPLATE IN DESCRIPTION",
           "callout": {
             "title": "Free template",
-            "body": "Instructions template, 5-file checklist and 3 starter prompts. In the description and pinned comment."
+            "body": "Instructions template, 5-file checklist and 3 starter prompts. In the description."
           }
         },
         {
@@ -1035,5 +1035,5 @@
     ],
     "item": "REQUEST"
   },
-  "words": 2208
+  "words": 2199
 }

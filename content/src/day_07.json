@@ -1071,12 +1071,12 @@
       }
      },
      {
-      "say": "The full checklist and the anonymise prompt are free in the description and the pinned comment. Share it with your team, it's the fastest way to get everyone on the same page.",
+      "say": "The full checklist and the anonymise prompt are free in the description. Share it with your team, it's the fastest way to get everyone on the same page.",
       "visual": "callout",
       "text": "CHECKLIST IN DESCRIPTION",
       "callout": {
        "title": "Free checklist",
-       "body": "All five fixes plus the anonymise prompt. In the description and the pinned comment."
+       "body": "All five fixes plus the anonymise prompt. In the description."
       }
      },
      {

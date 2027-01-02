@@ -1,6 +1,6 @@
 # Day 2: Fri 2026-12-25
 
-## YouTube long video (about 12.9 min, 2311 words, pillar A)
+## YouTube long video (about 12.9 min, 2307 words, pillar A)
 
 **Title options:**
 
@@ -267,10 +267,10 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[12:20]** [VOICEOVER] And here's your plan for this week, so it actually happens. Tonight, write the FAQ. Tomorrow, build and test the Gem. For the rest of the week, use it on every real message and note what it gets wrong. On Sunday, fix the file.  
   [VISUAL: TABLE: Day | Do this / Tonight | Write the FAQ file; Tomorrow | Build and test the Gem; Rest of week | Use it, note mistakes; Sunday | Fix the FAQ file]  
   [ON-SCREEN TEXT] YOUR WEEK 1 PLAN
-- **[12:34]** [VOICEOVER] The full instructions template and the FAQ sheet are free in the description and the pinned comment. Replace the brackets and you're done tonight.  
+- **[12:34]** [VOICEOVER] The full instructions template and the FAQ sheet are free in the description. Replace the brackets and you're done tonight.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] TEMPLATE IN DESCRIPTION
-- **[12:42]** [VOICEOVER] Your first agent is the hardest one. The second takes five minutes, because you already have the template, the FAQ habit and the test list. Build it tonight, and tell me in the comments which job you gave it.  
+- **[12:41]** [VOICEOVER] Your first agent is the hardest one. The second takes five minutes, because you already have the template, the FAQ habit and the test list. Build it tonight, and tell me in the comments which job you gave it.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] BUILD IT TONIGHT
 

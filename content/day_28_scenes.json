@@ -411,71 +411,71 @@
   {
    "chapter": "The template that works in both",
    "start_sec": 618.8,
-   "end_sec": 631.5,
+   "end_sec": 630.2,
    "visual_type": "machine",
    "on_screen_text": "FREE TEMPLATE BELOW",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 631.5,
-   "end_sec": 644.2,
+   "start_sec": 630.2,
+   "end_sec": 642.9,
    "visual_type": "callout",
    "on_screen_text": "USE BOTH?",
    "sfx_cue": "whoosh"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 644.2,
-   "end_sec": 656.3,
+   "start_sec": 642.9,
+   "end_sec": 655.0,
    "visual_type": "machine",
    "on_screen_text": "TELL PEOPLE FIRST",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 656.3,
-   "end_sec": 667.4,
+   "start_sec": 655.0,
+   "end_sec": 666.1,
    "visual_type": "callout",
    "on_screen_text": "OLD NOTES?",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 667.4,
-   "end_sec": 677.2,
+   "start_sec": 666.1,
+   "end_sec": 675.9,
    "visual_type": "machine",
    "on_screen_text": "ROTATE THE NOTE-TAKER",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 677.2,
-   "end_sec": 697.1,
+   "start_sec": 675.9,
+   "end_sec": 695.8,
    "visual_type": "callout",
    "on_screen_text": "READ ACTIONS ALOUD",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 697.1,
-   "end_sec": 709.8,
+   "start_sec": 695.8,
+   "end_sec": 708.5,
    "visual_type": "diagram",
    "on_screen_text": "THE RECAP",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 709.8,
-   "end_sec": 719.3,
+   "start_sec": 708.5,
+   "end_sec": 718.0,
    "visual_type": "callout",
    "on_screen_text": "NEXT: MEETING NOTES",
    "sfx_cue": "none"
   },
   {
    "chapter": "Your questions, then the recap",
-   "start_sec": 719.3,
-   "end_sec": 728.1,
+   "start_sec": 718.0,
+   "end_sec": 726.8,
    "visual_type": "nexo",
    "on_screen_text": "DECISIONS STOP DISAPPEARING",
    "sfx_cue": "none"

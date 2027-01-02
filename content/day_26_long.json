@@ -143,7 +143,7 @@
           "shot": "follow"
         },
         {
-          "say": "It's available free with a Google account, with higher limits on some paid Google plans. Limits like how many sources per notebook depend on your plan, so check Google's help page, linked in the description. So should you upload everything? Not before this one rule.",
+          "say": "It's available free with a Google account, with higher limits on some paid Google plans. Limits like how many sources per notebook depend on your plan, so check Google's NotebookLM help pages. So should you upload everything? Not before this one rule.",
           "visual": "callout",
           "text": "FREE TO START",
           "callout": {
@@ -209,7 +209,7 @@
           "shot": "split"
         },
         {
-          "say": "Check Google's privacy information for NotebookLM too, so you know how your sources are handled. It's linked in the description, and it's worth a two-minute read before you rely on it for work. Rule checked. So where do you start?",
+          "say": "Check Google's privacy information for NotebookLM too, so you know how your sources are handled. Search NotebookLM privacy on Google's help site. It's worth a two-minute read before you rely on it for work. Rule checked. So where do you start?",
           "visual": "nexo",
           "text": "READ THE PRIVACY PAGE",
           "callout": {
@@ -955,12 +955,12 @@
           }
         },
         {
-          "say": "The full question pack, with prompts to understand, find, decide, create and check, is free in the description and the pinned comment. Paste them into your first notebook today.",
+          "say": "The full question pack, with prompts to understand, find, decide, create and check, is free in the description. Paste them into your first notebook today.",
           "visual": "callout",
           "text": "QUESTION PACK BELOW",
           "callout": {
             "title": "Free question pack",
-            "body": "Prompts to understand, find, decide, create and check. In the description and pinned comment."
+            "body": "Prompts to understand, find, decide, create and check. In the description."
           }
         },
         {
@@ -981,5 +981,5 @@
     ],
     "item": "QUESTION"
   },
-  "words": 2205
+  "words": 2199
 }

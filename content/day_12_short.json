@@ -8,14 +8,14 @@
   },
   "beats": [
     {
-      "say": "New lead in. Ten seconds later, you know if it's worth calling. How?",
+      "say": "New lead in. A minute later, you know if it's worth calling. How?",
       "visual": "closeup",
       "text": "WORTH A CALL?",
       "sfx": "bass",
       "shot": "overview"
     },
     {
-      "say": "Three free steps in n8n, and you don't write a line of code.",
+      "say": "Three steps in n8n, and you don't write a line of code.",
       "visual": "wide",
       "text": "3 STEPS, NO CODE",
       "sfx": "whoosh",
@@ -79,7 +79,7 @@
       "shot": "panel"
     },
     {
-      "say": "Every lead, rated in ten seconds. Full build on our channel.",
+      "say": "Every lead, rated within a minute. Full build on our channel.",
       "visual": "wide",
       "text": "FULL BUILD ON CHANNEL",
       "sfx": "ding",

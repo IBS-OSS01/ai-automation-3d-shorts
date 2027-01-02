@@ -1,6 +1,6 @@
 # Day 7: Wed 2026-12-30
 
-## YouTube long video (about 12.4 min, 2231 words, pillar A)
+## YouTube long video (about 12.4 min, 2227 words, pillar A)
 
 **Title options:**
 
@@ -239,10 +239,10 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[11:53]** [VOICEOVER] Here's the recap. Anonymise before you paste. Check your training and history settings. Manage your shared links. Limit connected apps. And follow your company's rules, or write them if you're the boss.  
   [VISUAL: TABLE: Mistake | Fix / Real customer details | Anonymise first; Unchecked settings | Check training + history; Shared links | Review and delete; Too much access | Connect only what's needed; No rules | One-page policy]  
   [ON-SCREEN TEXT] THE RECAP
-- **[12:04]** [VOICEOVER] The full checklist and the anonymise prompt are free in the description and the pinned comment. Share it with your team, it's the fastest way to get everyone on the same page.  
-  [VISUAL: CALLOUT: Free checklist: All five fixes plus the anonymise prompt. In the description and the pinned comment.]  
+- **[12:04]** [VOICEOVER] The full checklist and the anonymise prompt are free in the description. Share it with your team, it's the fastest way to get everyone on the same page.  
+  [VISUAL: CALLOUT: Free checklist: All five fixes plus the anonymise prompt. In the description.]  
   [ON-SCREEN TEXT] CHECKLIST IN DESCRIPTION
-- **[12:15]** [VOICEOVER] Use AI boldly, just use it wisely. Five small habits, one monthly check, and a one-page policy, and you're ahead of most people at work. Tell me in the comments which fix you're doing first.  
+- **[12:13]** [VOICEOVER] Use AI boldly, just use it wisely. Five small habits, one monthly check, and a one-page policy, and you're ahead of most people at work. Tell me in the comments which fix you're doing first.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] BOLD AND WISE
 

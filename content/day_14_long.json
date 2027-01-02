@@ -2,11 +2,12 @@
   "pillar": "B",
   "topic": "Zapier vs Make vs n8n for a small business: compared on documented features (setup, apps, logic, self-hosting, how usage is counted), no invented tests",
   "titles": [
+    "Zapier vs Make vs n8n for Small Business: How to Choose",
     "Zapier vs Make vs n8n: Which One Should You Use?",
-    "Zapier vs Make vs n8n for Small Business (2027)",
-    "Don't Pick an Automation Tool Until You See This"
+    "Zapier vs Make vs n8n for Small Business (2027)"
   ],
   "thumbnail": {
+    "shot": "split",
     "words": "WHICH ONE?",
     "accent": "yellow",
     "layout": "Three tall cards side by side labelled ZAPIER, MAKE, n8n on #0B0F19, Nexo in front with a question mark. Big yellow WHICH ONE? at top."
@@ -56,7 +57,7 @@
           "shot": "ai"
         },
         {
-          "say": "How I compared them: only using each company's own documentation and pricing pages, as of this video. No made-up speed tests or scores. Features and prices change often, so check the official pages, linked in the description, before you decide.",
+          "say": "How I compared them: only using each company's own documentation and pricing pages, as of this video. No made-up speed tests or scores. Features and prices change often, so check each tool's own pricing page before you decide.",
           "visual": "nexo",
           "text": "HOW I COMPARED",
           "callout": {
@@ -973,12 +974,12 @@
           }
         },
         {
-          "say": "The decision sheet, with the scoring questions and the fair test plan, is free in the description and the pinned comment. Score your top two this week.",
+          "say": "The decision sheet, with the scoring questions and the fair test plan, is free in the description. Score your top two this week.",
           "visual": "callout",
           "text": "DECISION SHEET BELOW",
           "callout": {
             "title": "Free decision sheet",
-            "body": "Six scoring questions and the fair test plan. In the description and the pinned comment."
+            "body": "Six scoring questions and the fair test plan. In the description."
           }
         },
         {
@@ -1000,5 +1001,5 @@
     ],
     "item": "TASK"
   },
-  "words": 2189
+  "words": 2183
 }

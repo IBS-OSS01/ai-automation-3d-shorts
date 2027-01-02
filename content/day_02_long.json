@@ -1262,12 +1262,12 @@
           }
         },
         {
-          "say": "The full instructions template and the FAQ sheet are free in the description and the pinned comment. Replace the brackets and you're done tonight.",
+          "say": "The full instructions template and the FAQ sheet are free in the description. Replace the brackets and you're done tonight.",
           "visual": "machine",
           "text": "TEMPLATE IN DESCRIPTION",
           "callout": {
             "title": "Free template",
-            "body": "Instructions template + FAQ sheet + 4 test questions. In the description and pinned comment."
+            "body": "Instructions template + FAQ sheet + 4 test questions. In the description."
           },
           "shot": "ai"
         },
@@ -1289,5 +1289,5 @@
     ],
     "item": "QUESTION"
   },
-  "words": 2311
+  "words": 2307
 }

@@ -1063,12 +1063,12 @@
       }
      },
      {
-      "say": "The full prompt sheet, with the meeting prompt, the check-up prompt and the weekly reminder prompt, is free in the description and the pinned comment.",
+      "say": "The full prompt sheet, with the meeting prompt, the check-up prompt and the weekly reminder prompt, is free in the description.",
       "visual": "callout",
       "text": "PROMPTS IN DESCRIPTION",
       "callout": {
        "title": "Free prompt sheet",
-       "body": "Meeting-to-action, check-up and weekly reminder prompts. In the description and pinned comment."
+       "body": "Meeting-to-action, check-up and weekly reminder prompts. In the description."
       }
      },
      {
