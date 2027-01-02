@@ -13,6 +13,10 @@ on:
         description: "Optional UTC time to wait for, e.g. 2026-12-22T21:00:00Z (blank = its YouTube release time)"
         required: false
         default: ""
+      story_test:
+        description: "Only test the Story upload: nothing is published"
+        type: boolean
+        default: false
 
 permissions:
   actions: read
@@ -52,8 +56,9 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         # the -- keeps a YouTube id that starts with a dash (28 Dec 2026) from being read as an option
-        run: python repost_instagram.py --not-before "${{ inputs.not_before }}" -- "$(find sent -name '*.mp4' | head -1)" "$(find sent -name script.json | head -1)" "${{ inputs.youtube_id }}"
+        run: python repost_instagram.py ${{ inputs.story_test && '--story-test' || '' }} --not-before "${{ inputs.not_before }}" -- "$(find sent -name '*.mp4' | head -1)" "$(find sent -name script.json | head -1)" "${{ inputs.youtube_id }}"
       - name: Save the Instagram link (avoids duplicates)
+        if: ${{ !inputs.story_test }}
         run: |
           git config user.name "nexo-bot"
           git config user.email "nexo-bot@users.noreply.github.com"

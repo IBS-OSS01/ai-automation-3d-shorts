@@ -9,6 +9,7 @@ video, which goes to YouTube only.
 """
 import argparse
 import datetime as dt
+import functools
 import json
 import os
 import sys
@@ -105,6 +106,29 @@ def instagram_reel(v, released):
     return OK, data.get("permalink") or link, None
 
 
+def story(name, key, v, released):
+    """The same video as a Story on Facebook or Instagram (they disappear after 24 h)."""
+    sid, todo = v.get(key), f"{name} Story: open today's Reel in the {name} app and share it to your Story"
+    if not sid:
+        if not released or busy("repost_instagram.yml"):
+            return WAIT, "being shared", None
+        return BAD, "not shared", todo
+    fb = name == "Facebook"
+    data, err = graph(sid, "status" if fb else "permalink", facebook.page_token() if fb else instagram._token())
+    if err == "gone":
+        return BAD, "no longer there", todo
+    if err:
+        return UNSURE, f"could not check ({err})", None
+    if not fb:
+        return OK, "shared", None
+    phase = (data.get("status") or {}).get("publishing_phase") or {}
+    if phase.get("publish_status") == "published":
+        return OK, "shared", None
+    if phase.get("status") == "error" or (data.get("status") or {}).get("video_status") == "error":
+        return BAD, "Facebook could not publish it", todo
+    return UNSURE, "could not confirm it is public, please look", None
+
+
 def when(v):
     try:
         return parse(v["publish_at"])
@@ -129,6 +153,9 @@ def video_block(v, now):
     checks = [("YouTube", youtube)]
     if not v.get("long"):  # long videos are only posted on YouTube
         checks += [("Facebook", facebook_reel), ("Instagram", instagram_reel)]
+        if v.get("stories") and facebook.enabled():  # only videos made since Stories were added
+            checks += [(f"{n} Story", functools.partial(story, n, k))
+                       for n, k in (("Facebook", "fb_story_id"), ("Instagram", "ig_story_id"))]
     rows = []
     for name, check in checks:
         mark, text, action = check(v, released)
