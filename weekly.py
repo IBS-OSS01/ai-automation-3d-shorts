@@ -14,6 +14,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
 from agent.notify import telegram, telegram_video  # noqa: E402
 from agent.writer import to_points, write_long_script  # noqa: E402
+from agent.opener import shift  # noqa: E402
 from make_short import finish, prep  # noqa: E402
 
 JOB = os.path.join(ROOT, "output", "long")
@@ -29,7 +30,7 @@ def chapters_text(tl):
     for s in tl["segs"]:
         p = s.get("point") or {}
         if p.get("chapter"):
-            m, sec = divmod(int(s["t0"]), 60)
+            m, sec = divmod(int(s["t0"] + shift(tl)), 60)
             out.append(f"{m}:{sec:02d} {p['chapter_title']}")
     return "\n".join(out)
 

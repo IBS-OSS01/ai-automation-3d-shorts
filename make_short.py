@@ -20,6 +20,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
 from agent import engine as E  # noqa: E402
 from agent import overlays as OV  # noqa: E402
+from agent.opener import Opener  # noqa: E402
 from make_sample import GAP, SR, music, read, tts, whoosh  # noqa: E402
 
 FPS = 24
@@ -113,7 +114,7 @@ def voice_and_timeline(script, work, mode, look=None):
         i0 = int(s["t0"] * 30)
         e = s["env"][: len(env) - i0]
         env[i0:i0 + len(e)] = np.maximum(env[i0:i0 + len(e)], e)
-    tl = {"look": look, "scene": script.get("scene"), "aspect": script.get("aspect", "portrait"), "fps": FPS, "total": total, "title": script["title"], "cta": script.get("cta_card", ["FOLLOW FOR", "DAILY AI TIPS"]), "keyword": script.get("comment_keyword"), "flow": script.get("flow"),
+    tl = {"look": look, "scene": script.get("scene"), "aspect": script.get("aspect", "portrait"), "fps": FPS, "total": total, "title": script["title"], "cta": script.get("cta_card", ["FOLLOW FOR", "DAILY AI TIPS"]), "keyword": script.get("comment_keyword"), "opener_topic": script.get("opener_topic"), "flow": script.get("flow"),
           "segs": [{k: v for k, v in s.items() if k in ("kind", "t0", "t1", "t_next", "point")} for s in segs],
           "env": [round(float(x), 3) for x in env]}
     with open(os.path.join(work, "timeline.json"), "w", encoding="utf-8") as f:
@@ -221,13 +222,20 @@ def composite(frames_dir, tl, words, audio, out_path):
     cap_y = int(E.H * 0.78) if portrait else E.H - 90  # below Nexo (camera frames him higher), above the Shorts UI
     cap_w, cap_x = (E.W - 330, E.W / 2 - 60) if portrait else (E.W - 200, E.W / 2)
     n = int(tl["total"] * FPS)
+    op = Opener(tl, frames_dir)  # title page with the channel name, the topic and the jingle
+    audio = op.audio(audio)
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, E.W, E.H)
     c = cairo.Context(surf)
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{E.W}x{E.H}", "-r",
            str(FPS), "-i", "-", "-i", audio, "-c:v", "libx264", "-preset", "medium", "-crf", "19",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out_path]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    for f in range(n):
+    for f in range(-op.solo, n):  # below 0 only the title page shows
+        if op.alone(f):
+            op.draw(c, f + op.solo)
+            surf.flush()
+            p.stdin.write(bytes(surf.get_data()))
+            continue
         t = f / FPS
         img = cairo.ImageSurface.create_from_png(os.path.join(frames_dir, f"f{f:05d}.png"))
         c.save()
@@ -270,6 +278,8 @@ def composite(frames_dir, tl, words, audio, out_path):
         c.set_source(g)
         E.rrect(c, 60, 60, max(12, (E.W - 120) * t / tl["total"]), 12, 6)
         c.fill()
+        if f + op.solo < op.frames:  # the title page opens up onto the story
+            op.draw(c, f + op.solo)
         surf.flush()
         p.stdin.write(bytes(surf.get_data()))
     p.stdin.close()
