@@ -105,7 +105,7 @@ def recent(hist, now, days=8, min_age_h=24, long=False):
     return out
 
 
-def measure(hist, g, now):
+def measure(hist, now):
     """Everything the report needs; None where it could not be read."""
     today = now.astimezone(TZ).date()
     views = quiet("YouTube views", feed)
@@ -131,8 +131,7 @@ def measure(hist, g, now):
     blocked = [v for v in hist.get("videos", []) if v.get("qa_failed")
                and str(v.get("date", "")) >= str(today - dt.timedelta(days=7))]
     return {"subs": subs, "hours": hours, "fb": fb, "ig": ig, "reel": reel, "shorts": seen(False), "longs": seen(True),
-            "feed": views is not None, "posted": (len(complete), len(shorts)), "blocked": len(blocked),
-            "products": len(g.get("products") or [])}
+            "feed": views is not None, "posted": (len(complete), len(shorts)), "blocked": len(blocked)}
 
 
 def rows(m, today):
@@ -161,7 +160,7 @@ def rows(m, today):
             lambda n: f"{n:g} views on a typical long video this week (target 50)", "no long video old enough"),
         row("Content writer", med(m["shorts"]), lambda n: n >= 150,
             lambda n: f"{n:g} views on a typical Short this week (target 150)"),
-        row("Sales", m["products"], lambda n: n >= 1, lambda n: f"{n} products on sale (target 1)"),
+        row("Sales", None, None, None, "sales and Make sign-ups show only in your Agensi and Make accounts"),
         row("Finance", m["hours"], lambda n: n >= 100,
             lambda n: f"{n:g} long-video watch hours in a year (first target 100; ads need 8,000 from 1 Feb)", token),
         row("Trust", m["blocked"], lambda n: n == 0, lambda n: f"{n} videos stopped by the quality check this week (target 0)"),
@@ -206,7 +205,7 @@ def main():
     a = ap.parse_args()
     now = dt.datetime.now(UTC)
     today = now.astimezone(TZ).date()
-    m = measure(load(os.path.join(ROOT, "history.json"), {"videos": []}), growth.load(), now)
+    m = measure(load(os.path.join(ROOT, "history.json"), {"videos": []}), now)
     rs = rows(m, today)
     state = load(STATE, {})
     msg = message(rs, m, state, today)
