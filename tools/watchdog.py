@@ -17,6 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from due_slot import GAP, parse, slots  # noqa: E402
+from post_times import long_time  # noqa: E402
 from agent.notify import telegram  # noqa: E402
 
 UTC = dt.timezone.utc
@@ -119,7 +120,7 @@ def main():
     if et.isoweekday() in (1, 3, 5):
         today = et.date().isoformat()
         lv = [v for v in hist.get("videos", []) if v.get("long") and v.get("date") == today and v.get("youtube_id")]
-        hh, mm = (int(x) for x in cfg.get("tutorial", {}).get("publish_time", "11:00").split(":"))
+        hh, mm = (int(x) for x in long_time(cfg, et.date()).split(":"))
         pub = et.replace(hour=hh, minute=mm, second=0, microsecond=0)
         if lv:
             st = statuses([lv[-1]["youtube_id"]]).get(lv[-1]["youtube_id"]) or lv[-1].get("privacy", "")

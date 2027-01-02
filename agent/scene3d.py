@@ -818,6 +818,8 @@ if __name__ == "__main__":
         from welder3d import WelderWorld as World3D  # noqa: F811
     elif tl.get("scene") == "safestop":  # why a walking robot can't just be switched off
         from safestop3d import SafeStopWorld as World3D  # noqa: F811
+    elif tl.get("scene") == "soccer":  # why kicking a ball is hard for a two-legged robot
+        from soccer3d import SoccerWorld as World3D  # noqa: F811
     elif tl.get("scene") == "fleet":  # 400 robots that practise one job and share what they learn
         from fleet3d import FleetWorld as World3D  # noqa: F811
     elif tl.get("scene") == "palletiser":  # robot palletiser, and two test stacks
