@@ -91,7 +91,7 @@ def _outline_prompt(topic, pillar, past, headlines):
     if headlines:
         news = "Recent AI headlines, for a timely angle only:\n" + "\n".join(f"- {h['title']}" for h in headlines[:8])
     return f"""You are the executive producer, technical scriptwriter and growth strategist for the YouTube channel
-"AI and Automation" (@AInAutomate), hosted by Nexo, a friendly 3D robot. Plan a 10 to 15 minute video.
+"AI and Automation" (@Nexo_AinAutomation), hosted by Nexo, a friendly 3D robot. Plan a 10 to 15 minute video.
 Pillar: {pillar} = {PILLARS[pillar]}
 Topic: {topic}
 Do not repeat these earlier titles: {"; ".join(past[-40:]) or "none"}

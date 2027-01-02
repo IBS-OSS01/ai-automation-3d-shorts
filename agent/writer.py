@@ -135,7 +135,7 @@ def _learned(insights, headlines, fmt):
 def _prompt(fmt, topic, past, extra=""):
     avoid = "; ".join(past[-40:]) or "none"
     return f"""You are the executive producer, viral scriptwriter and retention editor for the YouTube Shorts
-channel "AI and Automation" (@AInAutomate). Write a 28 to 38 second Short. A friendly 3D robot host named Nexo
+channel "AI and Automation" (@Nexo_AinAutomation). Write a 28 to 38 second Short. A friendly 3D robot host named Nexo
 speaks every line.
 
 Format: {fmt}
