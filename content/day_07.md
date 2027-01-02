@@ -278,7 +278,7 @@ Chapters:
 10:14 Your safe AI routine
 10:52 Your questions, then the recap
 
-New AI and automation videos every week: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation videos every week: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip. On-screen app screens are illustrated examples, not recordings.
 
@@ -347,7 +347,7 @@ AI PRIVACY CHECKLIST (work data)
 
 Which of these five have you done before?
 
-New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation tips every day: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.
@@ -404,7 +404,7 @@ AI PRIVACY CHECKLIST (work data)
 3) Shared links: anyone with the link may see the chat. Review and delete old shared links.
 4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use.
 
-Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 
 **Facebook Reel caption:**
@@ -430,6 +430,6 @@ AI PRIVACY CHECKLIST (work data)
 3) Shared links: anyone with the link may see the chat. Review and delete old shared links.
 4) Connected apps: only connect email, drive or calendar if you need it. Remove connections you no longer use.
 
-More like this: https://www.youtube.com/@AInAutomate
+More like this: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 

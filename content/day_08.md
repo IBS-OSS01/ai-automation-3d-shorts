@@ -35,7 +35,7 @@ Here is my list of what happened this year: (paste calendar highlights, finished
 
 What was your biggest win this year?
 
-New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation tips every day: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.
@@ -80,7 +80,7 @@ Here's the year-in-review prompt from the video:
 
 Here is my list of what happened this year: (paste calendar highlights, finished projects, wins, problems). Give me: 1) my 3 biggest wins, 2) the month I got the most done and why, 3) 2 things that drained time for little result, 4) one habit to keep and one to drop in 2027. Use only what I gave you.
 
-Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 
 **Facebook Reel caption:**
@@ -102,6 +102,6 @@ Year-in-review prompt:
 
 Here is my list of what happened this year: (paste calendar highlights, finished projects, wins, problems). Give me: 1) my 3 biggest wins, 2) the month I got the most done and why, 3) 2 things that drained time for little result, 4) one habit to keep and one to drop in 2027. Use only what I gave you.
 
-More like this: https://www.youtube.com/@AInAutomate
+More like this: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 

@@ -39,7 +39,7 @@ Mix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business
 
 Which day of the week do you find hardest to post?
 
-New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation tips every day: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.
@@ -90,7 +90,7 @@ My business: (what you do, for whom). This week's theme: (theme or offer).
 Plan 7 days of posts. For each day: the platform, the post type (tip, story, behind the scenes, question, offer), a hook line, the full post text under 80 words, and one image idea.
 Mix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: (3 words).
 
-Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 
 **Facebook Reel caption:**
@@ -114,6 +114,6 @@ My business: (what you do, for whom). This week's theme: (theme or offer).
 Plan 7 days of posts. For each day: the platform, the post type (tip, story, behind the scenes, question, offer), a hook line, the full post text under 80 words, and one image idea.
 Mix: 4 helpful, 2 personal, 1 offer. Use only facts I give you about my business. Keep my tone: (3 words).
 
-More like this: https://www.youtube.com/@AInAutomate
+More like this: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 

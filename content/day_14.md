@@ -289,7 +289,7 @@ Chapters:
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 
-New AI and automation videos every week: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation videos every week: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip. On-screen app screens are illustrated examples, not recordings.
 
@@ -367,7 +367,7 @@ Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may
 
 Which tool are you leaning towards?
 
-New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation tips every day: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.
@@ -432,7 +432,7 @@ Score 1-5 for your business:
 5) Price at my volume: tasks (Zapier), operations/credits (Make), executions (n8n Cloud). Check official pricing pages.
 Then test your top 2 on the same small automation.
 
-Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 ```
@@ -464,7 +464,7 @@ Score 1-5 for your business:
 5) Price at my volume: tasks (Zapier), operations/credits (Make), executions (n8n Cloud). Check official pricing pages.
 Then test your top 2 on the same small automation.
 
-More like this: https://www.youtube.com/@AInAutomate
+More like this: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 ```

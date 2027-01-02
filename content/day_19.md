@@ -300,7 +300,7 @@ Chapters:
 10:10 Stay safe and accurate
 10:47 Your questions, then the recap
 
-New AI and automation videos every week: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation videos every week: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip. On-screen app screens are illustrated examples, not recordings.
 
@@ -363,7 +363,7 @@ You are the writing assistant for (business), which helps (who) with (what). VOI
 
 What do you write most for your business?
 
-New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation tips every day: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.
@@ -408,7 +408,7 @@ Here's the project instructions template from the video:
 
 You are the writing assistant for (business), which helps (who) with (what). VOICE: (3 words). Short sentences, say "you", one next step at the end. NEVER: jargon, hype words, facts not in the project files. ALWAYS: use prices and policies exactly as written in the files; if missing, ask me. Before anything long, ask me up to 3 questions.
 
-Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 
 **Facebook Reel caption:**
@@ -430,6 +430,6 @@ Project instructions template:
 
 You are the writing assistant for (business), which helps (who) with (what). VOICE: (3 words). Short sentences, say "you", one next step at the end. NEVER: jargon, hype words, facts not in the project files. ALWAYS: use prices and policies exactly as written in the files; if missing, ask me. Before anything long, ask me up to 3 questions.
 
-More like this: https://www.youtube.com/@AInAutomate
+More like this: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 
