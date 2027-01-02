@@ -21,6 +21,14 @@ import cairo
 import numpy as np
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
+
+
+def _long_time(cfg):
+    """Today's long-video time: an uneven minute that changes daily (tools/post_times.py, Sandeep 2027-01-02)."""
+    from zoneinfo import ZoneInfo
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    from post_times import long_time
+    return long_time(cfg, dt.datetime.now(ZoneInfo(cfg["upload"].get("publish_tz", "Asia/Kolkata"))).date())
 sys.path.insert(0, ROOT)
 from agent import engine as E  # noqa: E402
 from agent import scenes2d as S  # noqa: E402
@@ -301,7 +309,7 @@ def main():
     if not a.no_upload:
         from agent.youtube import set_thumbnail, upload
         ucfg = json.loads(json.dumps(cfg))
-        ucfg["upload"]["publish_times"] = [cfg.get("tutorial", {}).get("publish_time", "11:00")]
+        ucfg["upload"]["publish_times"] = [_long_time(cfg)]
         try:  # one description builder shared with the growth work, so the two can't drift
             from agent import long_writer
             desc = long_writer.description(raw, chapters_text(tl))

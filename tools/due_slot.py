@@ -13,6 +13,8 @@ import json
 import os
 from zoneinfo import ZoneInfo
 
+from post_times import short_times
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EARLIEST = dt.timedelta(hours=5)    # start at most this long before a slot goes public
 LATEST = dt.timedelta(minutes=45)   # a run takes ~20 min, so don't start a slot later than this
@@ -29,9 +31,10 @@ def day_times(up, day):
     (Sandeep 2026-12-26: Instagram best times, Fri 6 PM and Sat 1 PM IST) from by_day_since on."""
     by_day = up.get("publish_times_by_day") or {}
     since = up.get("by_day_since", "")
+    fixed = up["publish_times"]
     if by_day and (not since or day.isoformat() >= since):
-        return by_day.get(day.strftime("%a"), up["publish_times"])
-    return up["publish_times"]
+        fixed = by_day.get(day.strftime("%a"), fixed)
+    return short_times(up, day, fixed)  # from random_since: an uneven minute in the day's window
 
 
 def slots(cfg, now):

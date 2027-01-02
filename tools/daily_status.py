@@ -20,6 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from due_slot import CATCH_UP, GAP, parse, slots  # noqa: E402
+from post_times import long_time  # noqa: E402
 from watchdog import busy, statuses  # noqa: E402
 from agent import facebook, instagram  # noqa: E402
 from agent.notify import telegram  # noqa: E402
@@ -161,7 +162,7 @@ def collect(cfg, hist, long_plan, day, now):
     blocks += [video_block(v, now) for v in longs]
     if not longs and day.isoweekday() in (1, 3, 5):  # long videos: Mon, Wed and Fri
         if long_plan.get(day.isoformat(), {}).get("approved", True):
-            hh, mm = (int(x) for x in cfg["tutorial"]["publish_time"].split(":"))
+            hh, mm = (int(x) for x in long_time(cfg, day).split(":"))
             blocks.append(missing("Long video", noon.replace(hour=hh, minute=mm), "longform.yml", now))
         else:
             blocks.append(("Long video: on hold", [(WAIT, "Held", "waiting for your approval", None)]))
