@@ -146,7 +146,8 @@ shelves to people, a humanoid that moves totes, and a test floor with a box in t
 work as in the hub scene.
 
 ## The team (.claude/agents)
-`ceo.md` leads six department leads: technical, marketing, content, sales, finance and trust. For a review, open this repo
+`ceo.md` leads the CTO, YouTube researcher, analyst, Instagram expert, and the marketing, content, sales, finance and
+trust leads. For a review, open this repo
 in Claude Code and run `claude --agent ceo`, or ask any Claude session here to "run a revenue review as the CEO". The
 leads only report; they never post, publish or change files. This repo is public, so plans and revenue figures stay out
 of it.
