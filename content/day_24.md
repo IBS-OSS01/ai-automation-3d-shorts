@@ -45,7 +45,7 @@ Tip: only upload documents you're allowed to share, and check key facts against 
 
 What document would you turn into a podcast first?
 
-New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation tips every day: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.
@@ -105,7 +105,7 @@ Here's the notebooklm audio overview steps from the video:
 5) Generate, then play or download it.
 Tip: only upload documents you're allowed to share, and check key facts against the original.
 
-Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 
 **Facebook Reel caption:**
@@ -132,6 +132,6 @@ NotebookLM Audio Overview steps:
 5) Generate, then play or download it.
 Tip: only upload documents you're allowed to share, and check key facts against the original.
 
-More like this: https://www.youtube.com/@AInAutomate
+More like this: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 

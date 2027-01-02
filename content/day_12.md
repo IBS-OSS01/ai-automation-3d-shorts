@@ -285,7 +285,7 @@ Chapters:
 10:04 What it costs and saves
 10:41 Your questions, then the recap
 
-New AI and automation videos every week: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation videos every week: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip. On-screen app screens are illustrated examples, not recordings.
 
@@ -358,7 +358,7 @@ Steps: n8n first workflow checklist
 
 What would you automate after leads?
 
-New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation tips every day: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.
@@ -418,7 +418,7 @@ Here's the n8n first workflow checklist from the video:
 5) Switch it on, share the form link
 6) Check Executions after day one
 
-Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 
 **Facebook Reel caption:**
@@ -445,6 +445,6 @@ n8n first workflow checklist:
 5) Switch it on, share the form link
 6) Check Executions after day one
 
-More like this: https://www.youtube.com/@AInAutomate
+More like this: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 

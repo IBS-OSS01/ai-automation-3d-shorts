@@ -43,7 +43,7 @@ Each under 80 words, polite, no threats, no blame. Same sign-off: (your name).
 
 How late do your clients usually pay?
 
-New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation tips every day: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.
@@ -100,7 +100,7 @@ Write 3 invoice reminder emails for (client name), invoice (number), (amount), d
 3) Final reminder, 21 days after, asking them to reply with a payment date.
 Each under 80 words, polite, no threats, no blame. Same sign-off: (your name).
 
-Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 
 **Facebook Reel caption:**
@@ -126,6 +126,6 @@ Write 3 invoice reminder emails for (client name), invoice (number), (amount), d
 3) Final reminder, 21 days after, asking them to reply with a payment date.
 Each under 80 words, polite, no threats, no blame. Same sign-off: (your name).
 
-More like this: https://www.youtube.com/@AInAutomate
+More like this: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 

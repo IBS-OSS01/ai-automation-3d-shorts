@@ -39,7 +39,7 @@ Plain, warm language. No jargon like "rockstar" or "fast-paced environment". Use
 
 What role are you hiring for next?
 
-New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation tips every day: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.
@@ -90,7 +90,7 @@ Write a job post for (role) at (business), a (type of business) in (town).
 Include: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range (range), hours (hours), and how to apply.
 Plain, warm language. No jargon like "rockstar" or "fast-paced environment". Use inclusive wording and no requirements that aren't needed for the job.
 
-Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 
 **Facebook Reel caption:**
@@ -114,6 +114,6 @@ Write a job post for (role) at (business), a (type of business) in (town).
 Include: what the person will actually do in a typical week (5 bullets), the 3 must-have skills, 2 nice-to-haves, pay range (range), hours (hours), and how to apply.
 Plain, warm language. No jargon like "rockstar" or "fast-paced environment". Use inclusive wording and no requirements that aren't needed for the job.
 
-More like this: https://www.youtube.com/@AInAutomate
+More like this: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 

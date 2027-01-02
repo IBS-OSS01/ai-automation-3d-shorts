@@ -298,7 +298,7 @@ Chapters:
 10:01 The template that works in both
 10:32 Your questions, then the recap
 
-New AI and automation videos every week: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation videos every week: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip. On-screen app screens are illustrated examples, not recordings.
 
@@ -369,7 +369,7 @@ Pick the one your team already works in.
 
 Where do your team's notes live right now?
 
-New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation tips every day: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.
@@ -420,7 +420,7 @@ TEAM NOTES: Decisions / Actions (owner, due) / Open questions.
 Prompt for Notion AI or Gemini in Docs: "Summarise these notes into Decisions, Actions (owner + due date) and Open questions. Don't add anything that isn't in the notes."
 Pick the one your team already works in.
 
-Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 
 **Facebook Reel caption:**
@@ -444,6 +444,6 @@ TEAM NOTES: Decisions / Actions (owner, due) / Open questions.
 Prompt for Notion AI or Gemini in Docs: "Summarise these notes into Decisions, Actions (owner + due date) and Open questions. Don't add anything that isn't in the notes."
 Pick the one your team already works in.
 
-More like this: https://www.youtube.com/@AInAutomate
+More like this: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 

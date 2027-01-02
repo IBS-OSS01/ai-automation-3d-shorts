@@ -317,7 +317,7 @@ Chapters:
 10:33 Stay safe with your agent
 11:06 Your questions, then the recap
 
-New AI and automation videos every week: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation videos every week: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip. On-screen app screens are illustrated examples, not recordings.
 
@@ -401,7 +401,7 @@ Keep each reply under (60) words, warm and simple. End with one helpful next ste
 
 Which customer question do you answer most often?
 
-New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation tips every day: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.
@@ -465,7 +465,7 @@ Never promise refunds, discounts, delivery dates or anything about health or saf
 Keep each reply under (60) words, warm and simple. End with one helpful next step.
 
 Replace the (brackets), attach your FAQ as the Gem's knowledge, and test it with 5 real customer questions.
-Full step-by-step build: https://www.youtube.com/@AInAutomate
+Full step-by-step build: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 
 **Facebook Reel caption:**
@@ -494,6 +494,6 @@ Use ONLY the attached FAQ file. If the answer is not in it, write: "Good questio
 Never promise refunds, discounts, delivery dates or anything about health or safety.
 Keep each reply under (60) words, warm and simple. End with one helpful next step (a link, a time, a question).
 
-More like this: https://www.youtube.com/@AInAutomate
+More like this: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 

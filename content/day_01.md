@@ -47,7 +47,7 @@ TONE: (warm, simple, no jargon).
 
 What job would you give your first AI agent?
 
-New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation tips every day: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.
@@ -109,7 +109,7 @@ Never promise refunds, discounts, delivery dates or anything about health or saf
 Keep each reply under (60) words, warm and simple. End with one helpful next step.
 
 Replace the (brackets), attach your FAQ as the Gem's knowledge, and test it with 5 real customer questions.
-Full step-by-step build: https://www.youtube.com/@AInAutomate
+Full step-by-step build: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 
 **Facebook Reel caption:**
@@ -137,6 +137,6 @@ RULES:
 3) Keep replies under (60) words.
 TONE: (warm, simple, no jargon).
 
-More like this: https://www.youtube.com/@AInAutomate
+More like this: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 

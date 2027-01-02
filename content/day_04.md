@@ -38,7 +38,7 @@ Then rewrite my goal so it survives all 5.
 
 What's the goal you'd run through this first?
 
-New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation tips every day: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.
@@ -89,7 +89,7 @@ My goal for 2027: (goal). It's 31 December 2027 and I FAILED. Write the 5 most l
 For each reason: 1) the early warning sign I'd notice in the first month, 2) one small change I can make now to prevent it.
 Then rewrite my goal so it survives all 5.
 
-Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 
 **Facebook Reel caption:**
@@ -113,6 +113,6 @@ My goal for 2027: (goal). It's 31 December 2027 and I FAILED. Write the 5 most l
 For each reason: 1) the early warning sign I'd notice in the first month, 2) one small change I can make now to prevent it.
 Then rewrite my goal so it survives all 5.
 
-More like this: https://www.youtube.com/@AInAutomate
+More like this: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 

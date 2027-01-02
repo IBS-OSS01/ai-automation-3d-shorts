@@ -44,7 +44,7 @@ Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may
 
 Which one are you using right now?
 
-New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation tips every day: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.
@@ -103,7 +103,7 @@ Answer 4 questions:
 3) Do you want to self-host or keep data on your own server? Look at n8n.
 4) Budget: each counts usage differently (tasks, operations or credits, executions). Price your real monthly volume on each official pricing page before choosing.
 
-Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 ```
@@ -133,7 +133,7 @@ Answer 4 questions:
 3) Do you want to self-host or keep data on your own server? Look at n8n.
 4) Budget: each counts usage differently (tasks, operations or credits, executions). Price your real monthly volume on each official pricing page before choosing.
 
-More like this: https://www.youtube.com/@AInAutomate
+More like this: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 
 Try Make: https://www.make.com/en/register?pc=ainautomate (affiliate link: I may earn a small commission at no extra cost to you)
 ```

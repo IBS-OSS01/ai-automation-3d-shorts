@@ -43,7 +43,7 @@ Check these in each app (names can change, so search the help page if a menu mov
 
 Did you know this setting was on?
 
-New AI and automation tips every day: https://www.youtube.com/@AInAutomate?sub_confirmation=1
+New AI and automation tips every day: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 Reels on Facebook: https://www.facebook.com/AInAutomate
 
 Made with AI: the script, the voice and Nexo the 3D robot host are AI-generated. Tool features change often, so check the tool's own site before you rely on a tip.
@@ -100,7 +100,7 @@ Check these in each app (names can change, so search the help page if a menu mov
 - Claude: Settings > Privacy > model-training setting.
 - Work account? Your company's admin settings may already control this. Ask them.
 
-Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/@AInAutomate
+Replace the (brackets) with your details. Full walkthroughs: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 
 **Facebook Reel caption:**
@@ -126,6 +126,6 @@ Check these in each app (names can change, so search the help page if a menu mov
 - Claude: Settings > Privacy > model-training setting.
 - Work account? Your company's admin settings may already control this. Ask them.
 
-More like this: https://www.youtube.com/@AInAutomate
+More like this: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw
 ```
 
