@@ -122,6 +122,9 @@ Scripts: `samples/robot_palletiser.json`, `storage_crane.json`, `truck_unloader.
 `"scene": "welder"` (`agent/welder3d.py`, spot welding robots and a cut-open weld) and `"scene": "filler"` (`agent/filler3d.py`,
 bottle filler for fizzy drinks) use the same base. Scripts: `samples/robot_welder.json`, `bottle_filler.json`.
 
+`"scene": "soccer"` (`agent/soccer3d.py`) is a small pitch where two robots show how a two-legged machine kicks without falling.
+Script: `samples/robot_soccer_kick.json`.
+
 `"scene": "fleet"` (`agent/fleet3d.py`) is a hall with 400 stations where robots practise one job and share every try with one
 computer. Script: `samples/robot_fleet_learning.json`.
 
