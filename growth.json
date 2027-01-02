@@ -8,6 +8,7 @@
   "post_first_comment": true,
   "ig_bio_has_youtube": false,
   "fb_first_comment_link": true,
+  "stories": true,
   "replies": {"enabled": true, "max_per_run": 5, "max_per_day": 15},
   "affiliate_links": {"Make": "https://www.make.com/en/register?pc=ainautomate", "Make.com": "https://www.make.com/en/register?pc=ainautomate"},
   "add_to_playlist": true,

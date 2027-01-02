@@ -172,6 +172,16 @@ def main():
                 ig_id, ig_info = instagram.post_reel(video, instagram.caption(ig_text))
             if ig_id:
                 entry.update(instagram_id=ig_id, instagram_url=ig_info)
+            story_msgs = []
+            if g.get("stories", True) and facebook.enabled():  # Sandeep 2027-01-03: share every video as a Story too
+                entry["stories"] = True  # tells the day-end report to check them
+                for name, key, reel, post in (("Facebook", "fb_story_id", fb_id, facebook.post_story),
+                                              ("Instagram", "ig_story_id", ig_id, instagram.post_story)):
+                    if reel:  # a Reel held for the release time gets its Story from repost_instagram.py
+                        sid, why = post(video)
+                        entry.update({key: sid} if sid else {})
+                        story_msgs.append(f"{name} Story: {why}")
+                        print(" ", story_msgs[-1])
             growth.after_upload(vid, sc, g)
             growth.post_pending_comments(hist["videos"], g)  # earlier Shorts that are public by now
             from agent import learn
@@ -185,6 +195,7 @@ def main():
                 msg += (f"\nFacebook Reel ({fb_state}): {facebook.reel_url(fb_id)}" if fb_id
                         else f"\nFacebook Reel {fb_state}")
                 msg += (f"\nInstagram Reel: {ig_info}" if ig_id else f"\nInstagram Reel {ig_info}")
+                msg += "".join("\n" + m for m in story_msgs)
                 if g.get("facebook_url"):
                     msg += f"\nFacebook Page: {g['facebook_url']}"
                 if tok_level == "fail" or (tok_level == "warn" and a.slot == 0):  # warnings once a day
