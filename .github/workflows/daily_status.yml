@@ -39,3 +39,32 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python tools/daily_status.py --date "$DAY"
+      # Second message: one measured number for each member of the .claude/agents team. A failure here must not make the
+      # keeper start the whole workflow again, or the posting status would be sent twice.
+      - name: Yesterday's numbers
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: output/kpi_state.json
+          key: kpi-${{ github.run_id }}
+          restore-keys: kpi-
+      - name: Send the team KPI report
+        id: kpi
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python tools/kpi_report.py
+      - name: Keep today's numbers for tomorrow
+        if: steps.kpi.outcome == 'success'
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: output/kpi_state.json
+          key: kpi-${{ github.run_id }}

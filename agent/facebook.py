@@ -57,7 +57,7 @@ def caption(title, description, hashtags=None):
     keep = [ln for ln in description.splitlines()
             if "sub_confirmation" not in ln and "#shorts" not in ln.lower() and "Reels on Facebook" not in ln]
     import re
-    tags = " ".join(hashtags or ["#AI", "#automation", "#reels"])
+    tags = " ".join(["#AI", "#automation", "#reels"] if hashtags is None else hashtags)  # [] = no tags (Instagram adds its own)
     keep = re.sub(r"\n{3,}", "\n\n", "\n".join(keep)).splitlines()
     return (f"{title}\n\n" + "\n".join(keep).strip() + f"\n\n{tags}").strip()[:2200]
 

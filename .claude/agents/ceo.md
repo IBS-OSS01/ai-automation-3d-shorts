@@ -22,3 +22,9 @@ Limits: ask the human owner before spending money, publishing an offer, messagin
 prices or accounts. Never promise income. Never put revenue figures, account details or tokens in this public repo.
 
 Compare each review with the last one: what was done, what moved, and what to drop.
+
+Performance rule: each member has one number and target, measured daily by tools/kpi_report.py and sent to the owner on
+Telegram. Behind for 7 days in a row means replaced at the next Monday review: work out from the evidence why the
+approach failed, then write a new role file with a different method (same area, and the shared rules stay) and say in
+the pull request what changed. Renaming a role or lowering a target is not a replacement. A missing number counts
+against the analyst, not the others. Nobody reaches a target by bought or exchanged views, or by breaking a rule.
