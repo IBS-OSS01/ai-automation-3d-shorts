@@ -35,12 +35,16 @@ def _err(r):
         return f"{r.status_code}: {r.text[:200]}"
 
 
-def _fb_ready(path):
+STORY_MAX_S = 59  # Facebook and Instagram video Stories: 60 s at most
+
+
+def _fb_ready(path, max_s=None):
     """Meta asks for 48 kHz stereo AAC; our mixes are 24 kHz mono-ish. Re-mux audio only (video is copied)."""
     out = os.path.join(tempfile.mkdtemp(), "reel.mp4")
     try:
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-c:v", "copy",
                         "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "160k",
+                        *(["-t", str(max_s)] if max_s else []),
                         "-movflags", "+faststart", out], check=True)
         return out
     except Exception as e:
@@ -133,6 +137,38 @@ def post_reel(video_path, title, description, draft=False):
     except Exception as e:
         print(f"  Facebook Reel failed: {e}")
         return None, f"failed: {e}"
+
+
+def post_story(video_path, publish=True):
+    """Share the video to the Page's Story (visible for 24 h). Returns (video_id, text) or (None, reason). Never raises.
+    publish=False only uploads the file and never finishes, so nothing becomes visible (used to test the token)."""
+    if not enabled():
+        return None, "not set up"
+    page, token = os.environ["FB_PAGE_ID"].strip(), page_token()
+    try:
+        r = requests.post(f"{GRAPH}/{page}/video_stories", data={"upload_phase": "start", "access_token": token}, timeout=60)
+        if not r.ok:
+            raise RuntimeError("start " + _err(r))
+        vid = r.json()["video_id"]
+        path = _fb_ready(video_path, STORY_MAX_S)
+        with open(path, "rb") as f:
+            r = requests.post(f"{RUPLOAD}/{vid}", data=f,
+                              headers={"Authorization": f"OAuth {token}", "offset": "0",
+                                       "file_size": str(os.path.getsize(path)),
+                                       "Content-Type": "application/octet-stream"}, timeout=600)
+        if not r.ok:
+            raise RuntimeError("upload " + _err(r))
+        if not publish:
+            return vid, "uploaded, not published"
+        r = requests.post(f"{GRAPH}/{page}/video_stories", timeout=120,
+                          data={"upload_phase": "finish", "video_id": vid, "access_token": token, "is_ai_generated": "true"})
+        if not r.ok:
+            raise RuntimeError("finish " + _err(r))
+        return vid, "shared"
+    except RuntimeError as e:
+        return None, f"failed: {e}"
+    except Exception as e:  # a network error's text can hold the URL with the token
+        return None, f"failed: {e.__class__.__name__}"
 
 
 def check():

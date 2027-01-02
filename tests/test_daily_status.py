@@ -19,7 +19,7 @@ LIVE_IG = ({"permalink": "https://ig/i"}, None)
 
 
 def report(videos, day=SAT, now="2026-12-26T16:00:00Z", yt="public", fb=LIVE_FB, ig=LIVE_IG, busy=False, plan=None):
-    replies = {"f": fb, "i": ig}
+    replies = {"f": fb, "i": ig, "fs": LIVE_FB, "is": LIVE_IG}
     with mock.patch.object(D, "statuses", lambda ids: {i: yt for i in ids}), \
             mock.patch.object(D, "busy", lambda w: busy), \
             mock.patch.object(D, "graph", lambda obj, *_: replies[obj]), \
@@ -35,6 +35,13 @@ class DailyStatus(unittest.TestCase):
         m = report([SHORT])
         self.assertIn("ALL 3 POSTED", m)
         self.assertNotIn("What to do", m)
+
+    def test_stories(self):
+        v = {**SHORT, "stories": True, "fb_story_id": "fs", "ig_story_id": "is"}
+        self.assertIn("ALL 5 POSTED", report([v]))
+        m = report([{**v, "ig_story_id": None}])
+        self.assertIn("ACTION NEEDED: 1 problem, 4 posted", m)
+        self.assertIn("1. Instagram Story:", m)
 
     def test_instagram_missing_needs_action(self):
         m = report([{**SHORT, "instagram_id": None}])

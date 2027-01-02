@@ -70,6 +70,7 @@ themes and sets used most recently. Topics used in the last 20 videos are skippe
 - `tutorial.yml` makes a step-by-step tutorial every Monday, Wednesday and Friday (public 11 AM ET): one subject, 6 steps, each prompt shown on screen as a "copy this prompt" panel with a pause, and every prompt in the description. Topics are in `agent/tutorial_writer.py`; `samples/tutorial_emails.json` is a ready-made one.
 - `longform.yml` (`longform.py`, `agent/scenes2d.py`) makes the 10-15 minute videos on Mondays, Wednesdays and Fridays once `writer.write_long_package` exists: screen demos (labelled "Example screen"), workflow diagrams, comparison tables and callouts drawn in 2D, Nexo only in short 3D cutaways (only those frames go through Blender), chapters, a custom thumbnail, and a trailer Short queued for the next Short slot.
 - `keeper.yml` starts each Short when it is due and renews itself every ~5.5 hours, because GitHub cron alone skipped most runs. To stop all automatic posting, cancel the running "Schedule keeper" run and disable both workflows.
+- Stories: each vertical video is also shared to the Facebook Page's and Instagram account's Story when its Reel goes out (`"stories"` in `growth.json`; `repost_instagram.py --story-test` uploads without publishing). Meta's API can't add a link sticker or a caption to them.
 - `daily_status.yml` (`tools/daily_status.py`) sends one Telegram message at about 9:30 PM IST: whether today's Short is live on YouTube, Facebook and Instagram (and the long video on YouTube), and what to do if not. The keeper starts it.
 - A daily "What's working" summary goes to Telegram with the 8 AM slot. Tune it in `config.json` under `learning`.
 
@@ -126,6 +127,9 @@ storage) share `agent/machine3d.py`: soft lamps that follow the camera, merged m
 Scripts: `samples/robot_palletiser.json`, `storage_crane.json`, `truck_unloader.json`, `cube_storage.json`.
 `"scene": "welder"` (`agent/welder3d.py`, spot welding robots and a cut-open weld) and `"scene": "filler"` (`agent/filler3d.py`,
 bottle filler for fizzy drinks) use the same base. Scripts: `samples/robot_welder.json`, `bottle_filler.json`.
+
+`"scene": "soccer"` (`agent/soccer3d.py`) is a small pitch where two robots show how a two-legged machine kicks without falling.
+Script: `samples/robot_soccer_kick.json`.
 
 `"scene": "fleet"` (`agent/fleet3d.py`) is a hall with 400 stations where robots practise one job and share every try with one
 computer. Script: `samples/robot_fleet_learning.json`.

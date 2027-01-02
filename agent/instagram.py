@@ -17,7 +17,7 @@ import time
 
 import requests
 
-from agent.facebook import GRAPH, _err, _fb_ready, enabled
+from agent.facebook import GRAPH, STORY_MAX_S, _err, _fb_ready, enabled
 
 
 def _token():
@@ -68,12 +68,13 @@ def caption(text, hashtags=None):
     return (text.strip() + "\n\n" + tags)[:2200]
 
 
-def _reencode(path):
+def _reencode(path, max_s=None):
     """Full re-encode to Instagram's safest format (H.264 high, yuv420p, 30 fps CFR, AAC 48 kHz stereo)."""
     out = os.path.join(tempfile.mkdtemp(), "ig.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-c:v", "libx264", "-profile:v", "high",
                     "-pix_fmt", "yuv420p", "-r", "30", "-g", "60", "-b:v", "6M", "-maxrate", "8M", "-bufsize", "16M",
-                    "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "128k", "-movflags", "+faststart", out], check=True)
+                    "-c:a", "aac", "-ar", "48000", "-ac", "2", "-b:a", "128k",
+                    *(["-t", str(max_s)] if max_s else []), "-movflags", "+faststart", out], check=True)
     return out
 
 
@@ -90,6 +91,62 @@ def post_reel(video_path, text, attempts=2):
             break  # not a file problem; a retry won't help (and publish errors could duplicate)
         print(f"  Instagram attempt {n + 1} failed, retrying with a re-encoded file")
     return None, why
+
+
+def post_story(video_path, publish=True, attempts=2):
+    """Share the video to the Instagram Story (visible for 24 h). Returns (media_id, text) or (None, reason).
+    Never raises. Stories take no caption or link sticker through the API, so the AI label is set with is_ai_generated.
+    publish=False stops before the publish call, so nothing becomes visible (used to test the token)."""
+    if not enabled():
+        return None, "not set up"
+    why = ""
+    for n in range(attempts):
+        try:
+            uid, name = ig_user_id()
+            if not uid:
+                return None, f"failed: {name}"
+            path = _reencode(video_path, STORY_MAX_S) if n else _fb_ready(video_path, STORY_MAX_S)
+            cid = _story_container(uid, path)
+        except RuntimeError as e:
+            why = f"failed: {e}"
+            continue
+        except Exception as e:  # a network error's text can hold the URL with the token
+            why = f"failed: {e.__class__.__name__}"
+            continue
+        if not publish:
+            return cid, "uploaded and processed, not published"
+        try:  # never repeated: a publish that timed out may still have worked
+            r = requests.post(f"{GRAPH}/{uid}/media_publish", data={"creation_id": cid, "access_token": _token()}, timeout=120)
+            return (r.json()["id"], "shared") if r.ok else (None, "failed: publish " + _err(r))
+        except Exception as e:
+            return None, f"failed: publish {e.__class__.__name__}"
+    return None, why
+
+
+def _story_container(uid, path):
+    """Upload a Story video and wait until Instagram has processed it. Returns the container id."""
+    token = _token()
+    r = requests.post(f"{GRAPH}/{uid}/media", data={"media_type": "STORIES", "upload_type": "resumable",
+                                                     "is_ai_generated": "true", "access_token": token}, timeout=60)
+    if not r.ok:
+        raise RuntimeError("container " + _err(r))
+    cid = r.json()["id"]
+    with open(path, "rb") as f:
+        r = requests.post(f"https://rupload.facebook.com/ig-api-upload/{cid}", data=f,
+                          headers={"Authorization": f"OAuth {token}", "offset": "0",
+                                   "file_size": str(os.path.getsize(path))}, timeout=600)
+    if not r.ok:
+        raise RuntimeError("upload " + _err(r))
+    status = ""
+    for _ in range(20):  # up to ~5 min of processing
+        time.sleep(15)
+        r = requests.get(f"{GRAPH}/{cid}", params={"fields": "status_code,status", "access_token": token}, timeout=60)
+        status = r.json().get("status_code", "") if r.ok else ""
+        if status == "FINISHED":
+            return cid
+        if status in ("ERROR", "EXPIRED"):
+            break
+    raise RuntimeError(f"processing ended as {status or 'unknown'}")
 
 
 def _post_once(ready_path, text, original):
