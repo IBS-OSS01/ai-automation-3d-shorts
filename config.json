@@ -3,6 +3,7 @@
   "host": "Nexo, a friendly hovering robot",
   "voice": {"name": "en-US-AndrewNeural", "rate": "+6%"},
   "gemini_models": ["gemini-flash-latest", "gemini-flash-lite-latest"],
+  "opener": {"enabled": true, "seconds": 2.4, "name": "Nexo", "tagline": "AI and Automation"},
   "render": {"res": 540, "samples": 10},
   "upload": {
     "privacy": "scheduled",

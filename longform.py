@@ -32,6 +32,7 @@ def _long_time(cfg):
 sys.path.insert(0, ROOT)
 from agent import engine as E  # noqa: E402
 from agent import scenes2d as S  # noqa: E402
+from agent.opener import Opener, shift  # noqa: E402
 from agent.notify import telegram, telegram_video  # noqa: E402
 from make_short import FPS, prep, sfx  # noqa: E402
 from make_sample import SR  # noqa: E402
@@ -53,7 +54,7 @@ def flatten(raw):
             b.setdefault("sfx", "whoosh" if b.get("visual") == "nexo" else None)
             beats.append(b)
     titles = raw.get("titles") or [raw.get("title", "AI tutorial")]
-    return {"title": titles[0], "beats": beats, "aspect": "landscape", "hook": beats[0]["say"],
+    return {"title": titles[0], "beats": beats, "aspect": "landscape", "hook": beats[0]["say"], "opener_topic": raw.get("opener_topic"),
             "cta_card": ["", ""], "scene": raw.get("scene"), "flow": raw.get("flow"), "lead_in": raw.get("lead_in", 1.0), "description": raw.get("description", ""), "tags": raw.get("tags", [])}
 
 
@@ -93,12 +94,12 @@ def screen_sfx(tl, mix_path):
 
 
 def chapters_text(tl):
-    out, seen = [], set()
+    out, seen, late = [], set(), shift(tl)  # the title page moves every chapter back a little
     for s in tl["segs"]:
         b = s.get("point") or {}
         if b.get("chapter_start") and b["chapter"] not in seen:
             seen.add(b["chapter"])
-            t = 0 if not out else int(s["t0"])
+            t = 0 if not out else int(s["t0"] + late)
             out.append(f"{t // 60}:{t % 60:02d} {b['chapter_title']}")
     return "\n".join(out)
 
@@ -118,10 +119,11 @@ def composite(work, out_path):
     E.W, E.H = 1920, 1080
     frames_dir = os.path.join(work, "frames")
     n = int(tl["total"] * FPS)
+    op = Opener(tl, frames_dir)  # title page with the channel name, the topic and the jingle
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, E.W, E.H)
     c = cairo.Context(surf)
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "bgra", "-s", "1920x1080", "-r",
-           str(FPS), "-i", "-", "-i", os.path.join(work, "mix.wav"), "-c:v", "libx264", "-preset", "veryfast",
+           str(FPS), "-i", "-", "-i", op.audio(os.path.join(work, "mix.wav")), "-c:v", "libx264", "-preset", "veryfast",
            "-crf", "21", "-pix_fmt", "yuv420p",
            "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-ar", "48000",  # YouTube turns loud videos down, not quiet ones up
            "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart",
@@ -130,7 +132,12 @@ def composite(work, out_path):
     segs = tl["segs"]
     si = 0
     last_img = (None, None)
-    for f in range(n):
+    for f in range(-op.solo, n):  # below 0 only the title page shows
+        if op.alone(f):
+            op.draw(c, f + op.solo)
+            surf.flush()
+            p.stdin.write(bytes(surf.get_data()))
+            continue
         t = f / FPS
         while si + 1 < len(segs) and t >= segs[si + 1]["t0"] - 0.3:
             si += 1
@@ -164,6 +171,8 @@ def composite(work, out_path):
         c.rectangle(0, E.H - 200, E.W, 200)
         c.fill()
         E.captions(c, words, t, E.H - 70, E.W - 400, E.W / 2)
+        if f + op.solo < op.frames:  # the title page opens up onto the story
+            op.draw(c, f + op.solo)
         surf.flush()
         p.stdin.write(bytes(surf.get_data()))
     p.stdin.close()

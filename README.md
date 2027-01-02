@@ -97,6 +97,11 @@ If Gemini fails, the writer tries once more after 4 minutes, then uses an unused
 (fresh hand-off added, a topic or title already published is never reused). `python tools/bank_long.py` tops the bank
 up to 2 spare packages while Gemini is up.
 
+## Title page (`agent/opener.py`)
+Every video opens with a 2.4 s page: channel name, the video's title and our own synthesised jingle, over moving 3D shots
+from later in the same video. It is added in the finish stage, so scripts and renders don't change. Name, tagline, length
+and on/off are in `config.json` `opener`; a script can set `"opener_topic"` for a shorter line than its title.
+
 ## Machine explainers (`agent/sorter3d.py`)
 A script with `"scene": "sorter"` renders in a 3D warehouse with a working linear belt sorter instead of the studio. Each
 beat picks a camera with `"shot"` (hero, cell, scan, track, divert, slide, back, nexo, panel); `visual` still picks the
