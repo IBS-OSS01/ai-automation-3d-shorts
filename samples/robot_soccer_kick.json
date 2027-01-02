@@ -1,0 +1,95 @@
+{
+  "title": "Why kicking a ball is so hard for a robot",
+  "topic": "how a humanoid robot kicks a ball without falling over, and what a slow reaction costs",
+  "format": "How machines work: one real automation machine, how it moves, and one number you can work out yourself",
+  "scene": "soccer",
+  "lead_in": 0.3,
+  "comment_keyword": "KICK",
+  "beats": [
+    {
+      "say": "Robots play soccer now. And the hard part isn't hitting the ball.",
+      "visual": "closeup",
+      "shot": "match",
+      "text": "Robots play soccer",
+      "sfx": "bass"
+    },
+    {
+      "say": "It's the other foot. For a moment, it carries the whole robot.",
+      "visual": "closeup",
+      "shot": "foot",
+      "text": "One foot carries it all",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "Why is that hard? Its weight has to stay over one small foot.",
+      "visual": "closeup",
+      "shot": "balance",
+      "text": "Yellow: its weight",
+      "sfx": "pop"
+    },
+    {
+      "say": "And the kicking leg pulls it off balance. So why doesn't it fall?",
+      "visual": "closeup",
+      "shot": "swing",
+      "text": "The leg pulls it over",
+      "sfx": "whoosh"
+    },
+    {
+      "say": "It leans away and swings the opposite arm. So do you.",
+      "visual": "closeup",
+      "shot": "lean",
+      "text": "Leg and arm cancel out",
+      "sfx": "ding"
+    },
+    {
+      "say": "But who's steering? Nobody, the maker says. Outsiders haven't checked that yet.",
+      "visual": "closeup",
+      "shot": "ask",
+      "text": "Not checked by outsiders",
+      "sfx": "pop"
+    },
+    {
+      "say": "Then it must see the ball in time. Half a second late, and it's a metre away.",
+      "visual": "closeup",
+      "shot": "late",
+      "text": "0.5 s late = 1 m off",
+      "sfx": "bass"
+    },
+    {
+      "say": "The rule for any machine: speed times delay is how far you miss.",
+      "visual": "compare",
+      "shot": "panel",
+      "text": "Speed x delay = miss",
+      "sfx": "ding",
+      "compare": {
+        "left_label": "Rolling ball",
+        "left": "2 m/s x 0.5 s = 1 m",
+        "right_label": "Conveyor belt",
+        "right": "1 m/s x 0.1 s = 10 cm"
+      }
+    },
+    {
+      "say": "Free delay calculator prompt below. Comment KICK.",
+      "visual": "closeup",
+      "shot": "nexo",
+      "text": "Comment KICK",
+      "sfx": "ding",
+      "end": true
+    }
+  ],
+  "asset": {
+    "kind": "prompt",
+    "title": "Machine delay calculator prompt",
+    "text": "Act as an automation engineer. Help me find out if my machine reacts fast enough.\nThe machine: (robot, camera, sensor or sorter, and what it must hit, pick or push)\nWhat moves: (item, speed in metres per second)\nWhat I know about the delay: (camera, computer, network, motor, in milliseconds, or 'unknown')\nAllowed miss: (centimetres)\n1) Add up the delay, step by step, in a table. Mark every number you assumed.\n2) Work out the miss: speed x delay. Show it in centimetres.\n3) Work out the longest delay I can accept: allowed miss / speed.\n4) Say which step costs the most time, and give 3 ways to cut it, cheapest first.\n5) Explain in simple words how the machine could aim ahead, and when that fails.\n6) Write a 10-minute test that measures the real delay with a phone camera in slow motion.\nEnd with one line: fast enough, too slow, or measure first."
+  },
+  "comment_question": "Which sport should robots try next?",
+  "description": "On 31 December 2026 a maker published a video of two humanoid robots playing one-on-one soccer. The company says the robots steered themselves with their own cameras. News reports say nobody outside the company has checked that, and that the number of tries isn't known. This video explains the general problem in 3D: to kick, a two-legged robot has to balance on one foot while the other leg swings. Researchers who train soccer robots also name balance on one foot as a core difficulty. Leaning and swinging the arm are common ways to balance, and we don't claim to know how any one robot does it. The sums are our own examples: a ball at 2 metres a second moves 1 metre in half a second. In the picture the ball is slowed down. The pitch and the robots are our own simplified animation, not the real footage and not any maker's product.",
+  "tags": [
+    "humanoid robot",
+    "robot soccer",
+    "robots playing football",
+    "how robots balance",
+    "robot reaction time",
+    "robotics"
+  ]
+}
