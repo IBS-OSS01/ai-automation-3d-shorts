@@ -658,7 +658,11 @@
       "publish_at": "2026-12-27T14:00:00Z",
       "instagram_pending": false,
       "instagram_id": "18122275955046305",
-      "instagram_url": "https://www.instagram.com/reel/DhdF4OnhnEq/"
+      "instagram_url": "https://www.instagram.com/reel/DhdF4OnhnEq/",
+      "facebook_id": "2376079269601897",
+      "facebook_state": "published",
+      "facebook_pending": null,
+      "fb_story_id": "1877674710023293"
     },
     {
       "date": "2026-12-28",
