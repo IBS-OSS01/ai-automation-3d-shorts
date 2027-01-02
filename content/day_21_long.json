@@ -55,7 +55,7 @@
           "shot": "output"
         },
         {
-          "say": "How I compared them: using each company's own feature and pricing pages as of this video, plus a test you can run yourself. No invented benchmark scores. These tools update constantly, so check the official pages linked in the description before you pay.",
+          "say": "How I compared them: using each company's own feature and pricing pages as of this video, plus a test you can run yourself. No invented benchmark scores. These tools update constantly, so check each company's own pages before you pay.",
           "visual": "nexo",
           "text": "HOW I COMPARED",
           "callout": {
@@ -878,12 +878,12 @@
           }
         },
         {
-          "say": "The same-prompt test sheet, with all five test prompts and the scorecard, is free in the description and the pinned comment. Run it this week, and tell me in the comments which one won for you.",
+          "say": "The same-prompt test sheet, with all five test prompts and the scorecard, is free in the description. Run it this week, and tell me in the comments which one won for you.",
           "visual": "callout",
           "text": "TEST SHEET BELOW",
           "callout": {
             "title": "Free test sheet",
-            "body": "Five test prompts and the scorecard. In the description and the pinned comment."
+            "body": "Five test prompts and the scorecard. In the description."
           }
         },
         {
@@ -905,5 +905,5 @@
     ],
     "item": "TASK"
   },
-  "words": 2169
+  "words": 2162
 }

@@ -1,6 +1,6 @@
 # Day 5: Mon 2026-12-28
 
-## YouTube long video (about 12.4 min, 2217 words, pillar C)
+## YouTube long video (about 12.4 min, 2213 words, pillar C)
 
 **Title options:**
 
@@ -242,13 +242,13 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[11:45]** [VOICEOVER] Let's recap. Paste notes with the meeting-to-action prompt. Run the check-up. Send the follow-up email yourself. Track the actions in one place. And when you're ready, automate it with Make.  
   [VISUAL: DIAGRAM: Prompt > Check-up > Email > Tracker > Automate]  
   [ON-SCREEN TEXT] THE RECAP
-- **[11:55]** [VOICEOVER] The full prompt sheet, with the meeting prompt, the check-up prompt and the weekly reminder prompt, is free in the description and the pinned comment.  
-  [VISUAL: CALLOUT: Free prompt sheet: Meeting-to-action, check-up and weekly reminder prompts. In the description and pinned comment.]  
+- **[11:55]** [VOICEOVER] The full prompt sheet, with the meeting prompt, the check-up prompt and the weekly reminder prompt, is free in the description.  
+  [VISUAL: CALLOUT: Free prompt sheet: Meeting-to-action, check-up and weekly reminder prompts. In the description.]  
   [ON-SCREEN TEXT] PROMPTS IN DESCRIPTION
-- **[12:04]** [VOICEOVER] Here's your plan for this week. Today, save the prompt sheet. At your next meeting, use the shorthand. Right after, run the prompt and the check-up, and send the email. By Friday, set up the tracker sheet.  
+- **[12:02]** [VOICEOVER] Here's your plan for this week. Today, save the prompt sheet. At your next meeting, use the shorthand. Right after, run the prompt and the check-up, and send the email. By Friday, set up the tracker sheet.  
   [VISUAL: TABLE: When | Do this / Today | Save the prompt sheet; Next meeting | Use the shorthand; Right after | Prompt, check-up, send; By Friday | Set up the tracker]  
   [ON-SCREEN TEXT] YOUR WEEK
-- **[12:16]** [VOICEOVER] Try it on your very next meeting. Five minutes after it ends, send the plan, and watch what happens.  
+- **[12:15]** [VOICEOVER] Try it on your very next meeting. Five minutes after it ends, send the plan, and watch what happens.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] TRY IT NEXT MEETING
 

@@ -1,12 +1,12 @@
 # Day 16: Fri 2027-01-08
 
-## YouTube long video (about 12.4 min, 2212 words, pillar C)
+## YouTube long video (about 12.3 min, 2208 words, pillar C)
 
 **Title options:**
 
-1. Automate Invoice Reminders and Get Paid Faster
-2. Stop Chasing Late Payments (Make Automation)
-3. Get Paid On Time Without the Awkward Emails
+1. Automatic Invoice Reminders: Make + Google Sheets + Gmail
+2. Automate Invoice Reminders and Get Paid Faster
+3. Stop Chasing Late Payments (Make Automation)
 
 **Thumbnail:** GET PAID FASTER (Left: an invoice with a red OVERDUE stamp turning into a green PAID stamp. Right: big yellow GET PAID FASTER on #0B0F19, Nexo holding a coin., accent yellow)
 
@@ -246,13 +246,13 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[11:38]** [VOICEOVER] Let's recap. A Google Sheet with invoices. A Make scenario that searches unpaid rows, works out days late, and routes to three stages. Gmail sends the email. The sheet is updated. Tested, scheduled for nine every morning.  
   [VISUAL: DIAGRAM: Sheet > Search unpaid > Router > Gmail > Update row > Daily 9 AM]  
   [ON-SCREEN TEXT] THE RECAP
-- **[11:50]** [VOICEOVER] The full kit is free in the description and the pinned comment: the sheet columns, every scenario step and all three email templates. Copy it, change the brackets, and build it this week.  
-  [VISUAL: CALLOUT: Free kit: Sheet layout, scenario steps and 3 templates. In the description and the pinned comment.]  
+- **[11:50]** [VOICEOVER] The full kit is free in the description: the sheet columns, every scenario step and all three email templates. Copy it, change the brackets, and build it this week.  
+  [VISUAL: CALLOUT: Free kit: Sheet layout, scenario steps and 3 templates. In the description.]  
   [ON-SCREEN TEXT] KIT IN DESCRIPTION
-- **[12:01]** [VOICEOVER] Here's your plan for this week. Today, set up the sheet and add your open invoices. Tomorrow, build the scenario and test it with your own email. Then schedule it, and next Monday, set up the weekly cash summary.  
+- **[12:00]** [VOICEOVER] Here's your plan for this week. Today, set up the sheet and add your open invoices. Tomorrow, build the scenario and test it with your own email. Then schedule it, and next Monday, set up the weekly cash summary.  
   [VISUAL: TABLE: When | Do this / Today | Sheet + open invoices; Tomorrow | Build and test the scenario; Then | Schedule for 9 AM; Next Monday | Add the cash summary]  
   [ON-SCREEN TEXT] YOUR WEEK
-- **[12:14]** [VOICEOVER] Build it once, and you'll never write an awkward chase email again. Your future self will say thank you.  
+- **[12:13]** [VOICEOVER] Build it once, and you'll never write an awkward chase email again. Your future self will say thank you.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] NEVER CHASE AGAIN
 

@@ -15,7 +15,7 @@ The format was agreed with the 3D video thread, which renders it. samples/long_p
 
 Honesty rules built in: screens are labelled as examples by the renderer, comparisons only use documented
 features (no invented test results), the voiceover only mentions an affiliate link when growth.json has a real one,
-and the promised prompt sheet is in the description and pinned comment the moment the video is public.
+and the promised prompt sheet is in the description the moment the video is public.
 """
 import json
 import os
@@ -57,7 +57,7 @@ LONG_RULES = """Long video rules (these replace the line-length rules above):
 - Mark the pattern-interrupt nexo beats with "interrupt": true. One every 2 to 3 minutes, a mini hook like
   "Now, here is the mistake most people make when..." (never made-up statistics like "90% of people").
 - The video gives away ONE free asset: a copy-paste prompt sheet or checklist (max 1,500 characters, (round brackets) for
-  the parts people fill in; never square brackets). Say it is in the description and the pinned comment.
+  the parts people fill in; never square brackets). Say it is in the description.
 - Never mention affiliate or partner links. Never promise anything the video does not deliver.
 """
 
@@ -236,8 +236,8 @@ def add_endings(pkg, growth_cfg=None):
         mid = pkg["chapters"][len(pkg["chapters"]) // 2]["beats"]
         tool = pkg.get("featured_tool")
         v = "callout" if mid[-1]["visual"] != "callout" else "nexo"
-        mid.append({"say": f"If you want to follow along, the link to {tool} is in the description and the pinned "
-                           f"comment. It's an affiliate link, so I may earn a small commission at no extra cost to you.",
+        mid.append({"say": f"If you want to follow along, the link to {tool} is in the description. "
+                           f"It's an affiliate link, so I may earn a small commission at no extra cost to you.",
                     "visual": v, "text": f"{tool.upper()} LINK BELOW", "affiliate": True,
                     "callout": {"title": tool, "body": "Link in the description (affiliate link)."}})
     return pkg

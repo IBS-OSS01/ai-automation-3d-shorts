@@ -1,6 +1,6 @@
 # Day 28: Mon 2027-01-25
 
-## YouTube long video (about 12.1 min, 2171 words, pillar B)
+## YouTube long video (about 12.1 min, 2167 words, pillar B)
 
 **Title options:**
 
@@ -27,7 +27,7 @@
 8:33 Which team should pick which
 9:11 Four mistakes with AI notes
 10:01 The template that works in both
-10:32 Your questions, then the recap
+10:30 Your questions, then the recap
 ```
 
 The hand-off beat to the next video is added automatically on the day, pointing only at a public video or playlist.
@@ -228,34 +228,34 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[10:10]** [VOICEOVER] Here's the structure I recommend. Title with topic and date. Attendees. Decisions. Actions with owner and due date. Open questions. And links to related documents.  
   [VISUAL: DIAGRAM: Title + date > Attendees > Decisions > Actions > Open questions > Links]  
   [ON-SCREEN TEXT] THE TEMPLATE
-- **[10:19]** [VOICEOVER] It works the same in a Notion page or a Google Doc, and it's free in the description and the pinned comment, with the four prompts we used today. Still deciding? Here are the questions people ask most.  
+- **[10:19]** [VOICEOVER] It works the same in a Notion page or a Google Doc, and it's free in the description, with the four prompts we used today. Still deciding? Here are the questions people ask most.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] FREE TEMPLATE BELOW
 
 #### Your questions, then the recap
 
-- **[10:32]** [VOICEOVER] Quick questions about AI notes. First: can I use both tools? You can, but notes split across two places get lost. Pick one home for team notes, and use the other only if your work really needs it.  
+- **[10:30]** [VOICEOVER] Quick questions about AI notes. First: can I use both tools? You can, but notes split across two places get lost. Pick one home for team notes, and use the other only if your work really needs it.  
   [VISUAL: CALLOUT: Pick one home: Notes split across two places get lost. Choose one home for team notes.]  
   [ON-SCREEN TEXT] USE BOTH?
-- **[10:44]** [VOICEOVER] Second: can the AI join my meetings for me? Some plans offer meeting note features, like Gemini in Google Meet or Notion's AI meeting notes. Always tell people when a meeting is being recorded or transcribed.  
+- **[10:43]** [VOICEOVER] Second: can the AI join my meetings for me? Some plans offer meeting note features, like Gemini in Google Meet or Notion's AI meeting notes. Always tell people when a meeting is being recorded or transcribed.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] TELL PEOPLE FIRST
-- **[10:56]** [VOICEOVER] Third: what about old notes? You don't have to move everything. Start the template from today, and only move old notes that people still look up. Most old notes are never opened again.  
+- **[10:55]** [VOICEOVER] Third: what about old notes? You don't have to move everything. Start the template from today, and only move old notes that people still look up. Most old notes are never opened again.  
   [VISUAL: CALLOUT: Start from today: Use the template from today. Only move old notes people still need.]  
   [ON-SCREEN TEXT] OLD NOTES?
-- **[11:07]** [VOICEOVER] Fourth: who should write the notes? Rotate it. One person each meeting writes rough notes, and the AI tidies them up. Nobody gets stuck being the team's permanent note-taker.  
+- **[11:06]** [VOICEOVER] Fourth: who should write the notes? Rotate it. One person each meeting writes rough notes, and the AI tidies them up. Nobody gets stuck being the team's permanent note-taker.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] ROTATE THE NOTE-TAKER
-- **[11:17]** [VOICEOVER] And a final tip: end every meeting by reading the actions out loud, with owners and dates. It takes one minute, and the AI summary then matches what everyone actually agreed. If anything sounds different from what was agreed, fix it there and then, while everyone is still in the room. That one minute saves a week of confused emails.  
+- **[11:16]** [VOICEOVER] And a final tip: end every meeting by reading the actions out loud, with owners and dates. It takes one minute, and the AI summary then matches what everyone actually agreed. If anything sounds different from what was agreed, fix it there and then, while everyone is still in the room. That one minute saves a week of confused emails.  
   [VISUAL: CALLOUT: One minute: Read actions, owners and dates aloud at the end. The summary then matches reality.]  
   [ON-SCREEN TEXT] READ ACTIONS ALOUD
-- **[11:37]** [VOICEOVER] Let's recap. Both tools summarise meetings well. Notion wins on structured tasks and databases. Gemini wins for teams living in Docs, Drive, Gmail and Meet. Check privacy and plan pages. And use one good template, whichever you choose.  
+- **[11:36]** [VOICEOVER] Let's recap. Both tools summarise meetings well. Notion wins on structured tasks and databases. Gemini wins for teams living in Docs, Drive, Gmail and Meet. Check privacy and plan pages. And use one good template, whichever you choose.  
   [VISUAL: DIAGRAM: Summaries: tie > Tasks: Notion > Google teams: Gemini > Check plans > One template]  
   [ON-SCREEN TEXT] THE RECAP
-- **[11:50]** [VOICEOVER] If you want a deeper look at turning messy meeting notes into clear actions, we made a full tutorial on that earlier this sprint. It's on our channel.  
+- **[11:48]** [VOICEOVER] If you want a deeper look at turning messy meeting notes into clear actions, we made a full tutorial on that earlier this sprint. It's on our channel.  
   [VISUAL: CALLOUT: Full tutorial: The full meeting notes tutorial is on our channel.]  
   [ON-SCREEN TEXT] NEXT: MEETING NOTES
-- **[11:59]** [VOICEOVER] Pick the tool your team already opens, add the template this week, and run the four prompts after your next meeting. Your decisions will stop disappearing.  
+- **[11:58]** [VOICEOVER] Pick the tool your team already opens, add the template this week, and run the four prompts after your next meeting. Your decisions will stop disappearing.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] DECISIONS STOP DISAPPEARING
 
@@ -296,7 +296,7 @@ Chapters:
 8:33 Which team should pick which
 9:11 Four mistakes with AI notes
 10:01 The template that works in both
-10:32 Your questions, then the recap
+10:30 Your questions, then the recap
 
 New AI and automation videos every week: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 

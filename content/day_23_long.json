@@ -1036,12 +1036,12 @@
           }
         },
         {
-          "say": "The full kit is free in the description and the pinned comment: every scenario step, the AI prompt with the safety rules, and the five test emails. Build it this weekend.",
+          "say": "The full kit is free in the description: every scenario step, the AI prompt with the safety rules, and the five test emails. Build it this weekend.",
           "visual": "callout",
           "text": "KIT IN DESCRIPTION",
           "callout": {
             "title": "Free kit",
-            "body": "Scenario steps, the AI prompt and the test plan. In the description and pinned comment."
+            "body": "Scenario steps, the AI prompt and the test plan. In the description."
           }
         },
         {
@@ -1087,5 +1087,5 @@
     ],
     "item": "EMAIL"
   },
-  "words": 2207
+  "words": 2203
 }

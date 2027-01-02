@@ -12,14 +12,14 @@
   },
   "beats": [
    {
-    "say": "New lead in. Ten seconds later, you know if it's worth calling. How?",
+    "say": "New lead in. A minute later, you know if it's worth calling. How?",
     "visual": "closeup",
     "text": "WORTH A CALL?",
     "sfx": "bass",
     "shot": "overview"
    },
    {
-    "say": "Three free steps in n8n, and you don't write a line of code.",
+    "say": "Three steps in n8n, and you don't write a line of code.",
     "visual": "wide",
     "text": "3 STEPS, NO CODE",
     "sfx": "whoosh",
@@ -83,7 +83,7 @@
     "shot": "panel"
    },
    {
-    "say": "Every lead, rated in ten seconds. Full build on our channel.",
+    "say": "Every lead, rated within a minute. Full build on our channel.",
     "visual": "wide",
     "text": "FULL BUILD ON CHANNEL",
     "sfx": "ding",
@@ -115,11 +115,13 @@
   "pillar": "A",
   "topic": "n8n for beginners: build your first AI workflow (form lead > AI summary > Gmail)",
   "titles": [
+   "n8n Lead Form to Gmail: AI Summary for Beginners",
    "AI Workflow Automation Tutorial: Your First n8n Workflow",
    "n8n for Beginners: Build Your First AI Workflow",
    "Your First n8n Automation in 20 Minutes (No Code)"
   ],
   "thumbnail": {
+   "shot": "split",
    "words": "n8n FIRST WORKFLOW",
    "accent": "yellow",
    "layout": "Left: three glowing nodes connected by cyan lines (Form > AI > Email). Right: big yellow n8n FIRST WORKFLOW on #0B0F19, Nexo pointing."
@@ -853,7 +855,7 @@
       }
      },
      {
-      "say": "Here's the mistake I see most: sharing the test link. It only works while you're testing. Always share the production one. It's working. So what's the first upgrade worth making?",
+      "say": "A common slip: sharing the test link. It only works while you're testing. Always share the production one. It's working. So what's the first upgrade worth making?",
       "visual": "machine",
       "text": "SHARE PRODUCTION LINK",
       "interrupt": true,
@@ -1090,12 +1092,12 @@
       }
      },
      {
-      "say": "The full checklist and the AI prompt are free in the description and the pinned comment.",
+      "say": "The full checklist and the AI prompt are free in the description.",
       "visual": "callout",
       "text": "CHECKLIST IN DESCRIPTION",
       "callout": {
        "title": "Free checklist",
-       "body": "Every click from this video, plus the AI prompt. In the description and pinned comment."
+       "body": "Every click from this video, plus the AI prompt. In the description."
       }
      },
      {
@@ -1116,7 +1118,7 @@
    },
    "beats": [
     {
-     "say": "New lead arrives. Ten seconds later, you know if it's worth calling.",
+     "say": "New lead arrives. A minute later, you know if it's worth calling.",
      "visual": "closeup",
      "text": "WORTH A CALL?",
      "sfx": "bass",

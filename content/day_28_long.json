@@ -778,7 +778,7 @@
           }
         },
         {
-          "say": "It works the same in a Notion page or a Google Doc, and it's free in the description and the pinned comment, with the four prompts we used today. Still deciding? Here are the questions people ask most.",
+          "say": "It works the same in a Notion page or a Google Doc, and it's free in the description, with the four prompts we used today. Still deciding? Here are the questions people ask most.",
           "visual": "machine",
           "text": "FREE TEMPLATE BELOW",
           "shot": "split"
@@ -869,5 +869,5 @@
     ],
     "item": "NOTE"
   },
-  "words": 2171
+  "words": 2167
 }

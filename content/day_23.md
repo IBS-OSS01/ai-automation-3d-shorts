@@ -1,6 +1,6 @@
 # Day 23: Wed 2027-01-20
 
-## YouTube long video (about 12.3 min, 2207 words, pillar C)
+## YouTube long video (about 12.3 min, 2203 words, pillar C)
 
 **Title options:**
 
@@ -258,13 +258,13 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[11:40]** [VOICEOVER] Let's recap. A Customers label in Gmail. Make watches it. AI sorts and drafts from your FAQ. A router splits urgent and normal. Gmail saves a draft and a label. Urgent ones alert you. You approve every reply.  
   [VISUAL: DIAGRAM: Label > Watch > AI drafts > Router > Draft + label > You send]  
   [ON-SCREEN TEXT] THE RECAP
-- **[11:53]** [VOICEOVER] The full kit is free in the description and the pinned comment: every scenario step, the AI prompt with the safety rules, and the five test emails. Build it this weekend.  
-  [VISUAL: CALLOUT: Free kit: Scenario steps, the AI prompt and the test plan. In the description and pinned comment.]  
+- **[11:53]** [VOICEOVER] The full kit is free in the description: every scenario step, the AI prompt with the safety rules, and the five test emails. Build it this weekend.  
+  [VISUAL: CALLOUT: Free kit: Scenario steps, the AI prompt and the test plan. In the description.]  
   [ON-SCREEN TEXT] KIT IN DESCRIPTION
-- **[12:04]** [VOICEOVER] Your plan for this week: today, write the FAQ and the Customers filter. Tomorrow, build and test the scenario with five fake emails. Then switch it on for working hours and review the drafts daily.  
+- **[12:02]** [VOICEOVER] Your plan for this week: today, write the FAQ and the Customers filter. Tomorrow, build and test the scenario with five fake emails. Then switch it on for working hours and review the drafts daily.  
   [VISUAL: TABLE: When | Do this / Today | FAQ + Customers filter; Tomorrow | Build + 5 test emails; Then | Go live, review daily]  
   [ON-SCREEN TEXT] YOUR WEEK
-- **[12:15]** [VOICEOVER] Faster replies, happier customers, and your evenings back. And you still press send on every one.  
+- **[12:14]** [VOICEOVER] Faster replies, happier customers, and your evenings back. And you still press send on every one.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] YOU STILL PRESS SEND
 

@@ -115,11 +115,13 @@
   "pillar": "C",
   "topic": "Automate invoice reminders and get paid faster: Make + Google Sheets + Gmail, three polite reminder stages, with an honest time-saved example",
   "titles": [
+   "Automatic Invoice Reminders: Make + Google Sheets + Gmail",
    "Automate Invoice Reminders and Get Paid Faster",
    "Stop Chasing Late Payments (Make Automation)",
    "Get Paid On Time Without the Awkward Emails"
   ],
   "thumbnail": {
+   "shot": "split",
    "words": "GET PAID FASTER",
    "accent": "yellow",
    "layout": "Left: an invoice with a red OVERDUE stamp turning into a green PAID stamp. Right: big yellow GET PAID FASTER on #0B0F19, Nexo holding a coin."
@@ -1047,12 +1049,12 @@
       }
      },
      {
-      "say": "The full kit is free in the description and the pinned comment: the sheet columns, every scenario step and all three email templates. Copy it, change the brackets, and build it this week.",
+      "say": "The full kit is free in the description: the sheet columns, every scenario step and all three email templates. Copy it, change the brackets, and build it this week.",
       "visual": "callout",
       "text": "KIT IN DESCRIPTION",
       "callout": {
        "title": "Free kit",
-       "body": "Sheet layout, scenario steps and 3 templates. In the description and the pinned comment."
+       "body": "Sheet layout, scenario steps and 3 templates. In the description."
       }
      },
      {

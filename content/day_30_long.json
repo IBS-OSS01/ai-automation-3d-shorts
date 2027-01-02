@@ -225,12 +225,12 @@
           "shot": "split"
         },
         {
-          "say": "The full sheet layout is in the description and the pinned comment. Make a copy, and you're set up in five minutes. The sheet is ready. So what does the master prompt actually say?",
+          "say": "The full sheet layout is in the description. Make a copy, and you're set up in five minutes. The sheet is ready. So what does the master prompt actually say?",
           "visual": "callout",
           "text": "COPY THE SHEET",
           "callout": {
             "title": "5-minute setup",
-            "body": "The full sheet layout is in the description and pinned comment."
+            "body": "The full sheet layout is in the description."
           },
           "shot": "output"
         }
@@ -916,12 +916,12 @@
           }
         },
         {
-          "say": "The full sheet layout, master prompt and review checklist are free in the description and the pinned comment. Copy them and run your first idea this Sunday.",
+          "say": "The full sheet layout, master prompt and review checklist are free in the description. Copy them and run your first idea this Sunday.",
           "visual": "callout",
           "text": "FREE SHEET BELOW",
           "callout": {
             "title": "Sheet + prompt + checklist",
-            "body": "Free in the description and pinned comment."
+            "body": "Free in the description."
           }
         },
         {
@@ -957,5 +957,5 @@
     ],
     "item": "IDEA"
   },
-  "words": 2190
+  "words": 2182
 }

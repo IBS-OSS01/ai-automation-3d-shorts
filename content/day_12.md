@@ -1,12 +1,12 @@
 # Day 12: Mon 2027-01-04
 
-## YouTube long video (about 12.2 min, 2181 words, pillar A)
+## YouTube long video (about 12.1 min, 2174 words, pillar A)
 
 **Title options:**
 
-1. AI Workflow Automation Tutorial: Your First n8n Workflow
-2. n8n for Beginners: Build Your First AI Workflow
-3. Your First n8n Automation in 20 Minutes (No Code)
+1. n8n Lead Form to Gmail: AI Summary for Beginners
+2. AI Workflow Automation Tutorial: Your First n8n Workflow
+3. n8n for Beginners: Build Your First AI Workflow
 
 **Thumbnail:** n8n FIRST WORKFLOW (Left: three glowing nodes connected by cyan lines (Form > AI > Email). Right: big yellow n8n FIRST WORKFLOW on #0B0F19, Nexo pointing., accent yellow)
 
@@ -24,10 +24,10 @@
 6:41 Test the whole workflow
 7:23 Switch it on
 8:00 Check it's working
-8:35 Make it better in week two
-9:17 Reuse the pattern everywhere
-10:04 What it costs and saves
-10:41 Your questions, then the recap
+8:34 Make it better in week two
+9:16 Reuse the pattern everywhere
+10:03 What it costs and saves
+10:40 Your questions, then the recap
 ```
 
 The hand-off beat to the next video is added automatically on the day, pointing only at a public video or playlist.
@@ -180,73 +180,73 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[8:13]** [VOICEOVER] Here are the most common failures and their fixes. AI step failed: check your API key or credit. Gmail failed: reconnect your Google sign-in. No runs at all: you shared the test link instead of the production link.  
   [VISUAL: TABLE: Problem | Fix / AI step failed | Check API key or credit; Gmail failed | Reconnect Google sign-in; No runs at all | Share the production link; Odd summaries | Tighten the prompt]  
   [ON-SCREEN TEXT] COMMON FAILURES
-- **[8:25]** [VOICEOVER] Here's the mistake I see most: sharing the test link. It only works while you're testing. Always share the production one. It's working. So what's the first upgrade worth making?  
+- **[8:25]** [VOICEOVER] A common slip: sharing the test link. It only works while you're testing. Always share the production one. It's working. So what's the first upgrade worth making?  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] SHARE PRODUCTION LINK
 
 #### Make it better in week two
 
-- **[8:35]** [VOICEOVER] Once the basics work, here are three easy upgrades. Add a Google Sheets step to log every lead in a spreadsheet. Add a condition so only high-urgency leads also send you a text. And add a reply email to the customer saying you got their request.  
+- **[8:34]** [VOICEOVER] Once the basics work, here are three easy upgrades. Add a Google Sheets step to log every lead in a spreadsheet. Add a condition so only high-urgency leads also send you a text. And add a reply email to the customer saying you got their request.  
   [VISUAL: TABLE: Upgrade | Node to add / Log every lead | Google Sheets: append row; Alert for urgent ones | If node + a message app; Thank the customer | Gmail: send to lead]  
   [ON-SCREEN TEXT] 3 EASY UPGRADES
-- **[8:51]** [VOICEOVER] Here's what the upgraded workflow looks like. The form still starts it, the AI still summarises, but now there's a branch: urgent leads get an extra alert, and every lead gets logged and thanked.  
+- **[8:50]** [VOICEOVER] Here's what the upgraded workflow looks like. The form still starts it, the AI still summarises, but now there's a branch: urgent leads get an extra alert, and every lead gets logged and thanked.  
   [VISUAL: DIAGRAM: Form > AI step > Is it urgent? > Alert + log > Thank-you email]  
   [ON-SCREEN TEXT] THE UPGRADED FLOW
-- **[9:02]** [VOICEOVER] Add one upgrade at a time, test it, and only then add the next. That way, when something breaks, you know exactly what changed. It's the same rule as step one: one block, one test. But is this pattern only good for leads? Not at all.  
+- **[9:01]** [VOICEOVER] Add one upgrade at a time, test it, and only then add the next. That way, when something breaks, you know exactly what changed. It's the same rule as step one: one block, one test. But is this pattern only good for leads? Not at all.  
   [VISUAL: CALLOUT: Same rule: Add one upgrade, test it, then the next. You always know what changed.]  
   [ON-SCREEN TEXT] ONE UPGRADE AT A TIME
 
 #### Reuse the pattern everywhere
 
-- **[9:17]** [VOICEOVER] Here's the real lesson of today. You didn't just build a lead workflow. You learned a pattern: something arrives, AI reads it and decides, and the result goes where you'll see it. That same pattern solves dozens of everyday admin jobs.  
+- **[9:16]** [VOICEOVER] Here's the real lesson of today. You didn't just build a lead workflow. You learned a pattern: something arrives, AI reads it and decides, and the result goes where you'll see it. That same pattern solves dozens of everyday admin jobs.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] THE PATTERN
-- **[9:31]** [VOICEOVER] Here are four workflows you can build with exactly the same three blocks, just a different trigger and prompt. Support emails sorted by topic. Reviews summarised every week. Invoices checked for missing details. Job applications given a short summary.  
+- **[9:30]** [VOICEOVER] Here are four workflows you can build with exactly the same three blocks, just a different trigger and prompt. Support emails sorted by topic. Reviews summarised every week. Invoices checked for missing details. Job applications given a short summary.  
   [VISUAL: TABLE: Trigger | AI does | Delivered to / New support email | Sorts by topic | Your inbox; New review | Weekly summary | Email; New invoice | Checks for gaps | Sheet; New application | Short summary | Email]  
   [ON-SCREEN TEXT] SAME BLOCKS, NEW JOBS
-- **[9:44]** [VOICEOVER] For job applications especially, keep a human in charge of every decision. Let the AI summarise, never let it reject anyone. Summaries save time, decisions stay with you.  
+- **[9:43]** [VOICEOVER] For job applications especially, keep a human in charge of every decision. Let the AI summarise, never let it reject anyone. Summaries save time, decisions stay with you.  
   [VISUAL: CALLOUT: Summaries, not decisions: AI can summarise applications. Decisions about people always stay with a human.]  
   [ON-SCREEN TEXT] HUMANS DECIDE
-- **[9:54]** [VOICEOVER] Pick one of these for next week. Same three blocks, twenty minutes, and another hour back every week. So what does all this cost, and what does it really save?  
+- **[9:53]** [VOICEOVER] Pick one of these for next week. Same three blocks, twenty minutes, and another hour back every week. So what does all this cost, and what does it really save?  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] PICK ONE FOR NEXT WEEK
 
 #### What it costs and saves
 
-- **[10:04]** [VOICEOVER] Let's talk honestly about cost and time, with an example. n8n has its own plans, and the AI provider charges per use, so check both pricing pages. On the time side, if reading and rating each lead takes five minutes, and you get ten a day, that's fifty minutes saved daily.  
+- **[10:03]** [VOICEOVER] Let's talk honestly about cost and time, with an example. n8n has its own plans, and the AI provider charges per use, so check both pricing pages. On the time side, if reading and rating each lead takes five minutes, and you get ten a day, that's fifty minutes saved daily.  
   [VISUAL: TABLE:  | Example / Leads a day | 10; By hand | 5 min each; With the workflow | Under 1 min each; Time back | About 40-50 min a day]  
   [ON-SCREEN TEXT] COST vs TIME
-- **[10:21]** [VOICEOVER] Your numbers will differ, so measure your own. Time yourself handling five leads by hand this week, then five with the workflow. That's the real number to compare with the cost.  
+- **[10:20]** [VOICEOVER] Your numbers will differ, so measure your own. Time yourself handling five leads by hand this week, then five with the workflow. That's the real number to compare with the cost.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] MEASURE YOURS
-- **[10:31]** [VOICEOVER] And the hidden win: urgent leads get answered first. That alone can win you jobs you'd have missed. Still got questions? Here are the ones people ask most.  
+- **[10:30]** [VOICEOVER] And the hidden win: urgent leads get answered first. That alone can win you jobs you'd have missed. Still got questions? Here are the ones people ask most.  
   [VISUAL: CALLOUT: FASTER = MORE JOBS: And the hidden win: urgent leads get answered first. That alone can win you jobs you'd have missed. Still got questions? Here are the ones people ask most.]  
   [ON-SCREEN TEXT] FASTER = MORE JOBS
 
 #### Your questions, then the recap
 
-- **[10:41]** [VOICEOVER] Quick questions about n8n. First: do I need to be a programmer? No. Everything in this video uses the visual editor. You drag nodes, connect them, and fill in fields. Code is optional, for later.  
+- **[10:40]** [VOICEOVER] Quick questions about n8n. First: do I need to be a programmer? No. Everything in this video uses the visual editor. You drag nodes, connect them, and fill in fields. Code is optional, for later.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] DO I NEED TO CODE?
-- **[10:52]** [VOICEOVER] Second: cloud or self-hosted? Beginners should start with n8n's cloud version. Self-hosting is powerful and can save money later, but you have to look after updates and security yourself.  
+- **[10:51]** [VOICEOVER] Second: cloud or self-hosted? Beginners should start with n8n's cloud version. Self-hosting is powerful and can save money later, but you have to look after updates and security yourself.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] START WITH CLOUD
-- **[11:02]** [VOICEOVER] Third: what if a workflow fails? n8n keeps a list of executions, so you can open a failed run and see exactly which node broke and why. Usually it's a changed field name or an expired login.  
+- **[11:01]** [VOICEOVER] Third: what if a workflow fails? n8n keeps a list of executions, so you can open a failed run and see exactly which node broke and why. Usually it's a changed field name or an expired login.  
   [VISUAL: CALLOUT: Check the executions: Open the failed run, find the node that broke, and fix the field or the login.]  
   [ON-SCREEN TEXT] WHEN IT FAILS
-- **[11:15]** [VOICEOVER] Fourth: what should I build next? Pick one boring task you do every week, like copying form answers into a sheet, and automate just that. Small wins teach you faster than big projects.  
+- **[11:14]** [VOICEOVER] Fourth: what should I build next? Pick one boring task you do every week, like copying form answers into a sheet, and automate just that. Small wins teach you faster than big projects.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] NEXT: ONE BORING TASK
-- **[11:26]** [VOICEOVER] And a final tip: name every node clearly, like Get new form answers or Summarise with AI. In three months, you'll open this workflow again, and clear names make it obvious what each step does. Clear names also help a colleague take over the workflow if you're away, without needing you to explain anything, and they make error messages much easier to understand.  
+- **[11:25]** [VOICEOVER] And a final tip: name every node clearly, like Get new form answers or Summarise with AI. In three months, you'll open this workflow again, and clear names make it obvious what each step does. Clear names also help a colleague take over the workflow if you're away, without needing you to explain anything, and they make error messages much easier to understand.  
   [VISUAL: CALLOUT: Future you says thanks: Clear node names make old workflows easy to understand and fix.]  
   [ON-SCREEN TEXT] NAME YOUR NODES
-- **[11:47]** [VOICEOVER] Let's recap. Create a workflow. Add the form trigger. Connect your AI with credentials. Paste the prompt and drag in the fields. Add Gmail. Test with three fake leads. Switch it on, and share the production link.  
+- **[11:46]** [VOICEOVER] Let's recap. Create a workflow. Add the form trigger. Connect your AI with credentials. Paste the prompt and drag in the fields. Add Gmail. Test with three fake leads. Switch it on, and share the production link.  
   [VISUAL: DIAGRAM: Form > AI > Prompt > Gmail > Test > Go live]  
   [ON-SCREEN TEXT] THE RECAP
-- **[11:59]** [VOICEOVER] The full checklist and the AI prompt are free in the description and the pinned comment.  
-  [VISUAL: CALLOUT: Free checklist: Every click from this video, plus the AI prompt. In the description and pinned comment.]  
+- **[11:58]** [VOICEOVER] The full checklist and the AI prompt are free in the description.  
+  [VISUAL: CALLOUT: Free checklist: Every click from this video, plus the AI prompt. In the description.]  
   [ON-SCREEN TEXT] CHECKLIST IN DESCRIPTION
-- **[12:05]** [VOICEOVER] Build it this weekend. Once one workflow runs on its own, you'll start seeing automations everywhere.  
+- **[12:02]** [VOICEOVER] Build it this weekend. Once one workflow runs on its own, you'll start seeing automations everywhere.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] BUILD IT THIS WEEKEND
 
@@ -280,10 +280,10 @@ Chapters:
 6:41 Test the whole workflow
 7:23 Switch it on
 8:00 Check it's working
-8:35 Make it better in week two
-9:17 Reuse the pattern everywhere
-10:04 What it costs and saves
-10:41 Your questions, then the recap
+8:34 Make it better in week two
+9:16 Reuse the pattern everywhere
+10:03 What it costs and saves
+10:40 Your questions, then the recap
 
 New AI and automation videos every week: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
 
@@ -311,7 +311,7 @@ AI PROMPT: Summarise this new lead in 3 lines: who they are, what they need, bud
 What's the next thing you'd automate after leads? Best idea gets its own video.
 ```
 
-## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 39 s, 113 words)
+## Trailer: 9:16 vertical video (Short + Reel + FB Reel) (about 39 s, 112 words)
 
 **Title:** Every new lead, summarised and emailed to you  
 **Comment keyword:** FLOW  
@@ -321,15 +321,15 @@ What's the next thing you'd automate after leads? Best idea gets its own video.
 
 | Time | [VOICEOVER] | [VISUAL/CAMERA] | [ON-SCREEN TEXT] | [SFX] |
 |---|---|---|---|---|
-| 0-4s | New lead in. Ten seconds later, you know if it's worth calling. How? | nexo_closeup, zoom 1.0x to 1.12x | WORTH A CALL? | bass |
-| 4-9s | Three free steps in n8n, and you don't write a line of code. | nexo_wide, zoom 1.12x to 1.0x | 3 STEPS, NO CODE | whoosh |
+| 0-4s | New lead in. A minute later, you know if it's worth calling. How? | nexo_closeup, zoom 1.0x to 1.12x | WORTH A CALL? | bass |
+| 4-9s | Three steps in n8n, and you don't write a line of code. | nexo_wide, zoom 1.12x to 1.0x | 3 STEPS, NO CODE | whoosh |
 | 9-12s | Step one: a form trigger catches each new lead instantly. | numbered_point, zoom 1.0x to 1.12x | 1: FORM CATCHES LEAD | pop |
-| 12-17s | But how does an automation tell a hot lead from a time-waster? | nexo_closeup, zoom 1.12x to 1.0x | HOT OR NOT? | whoosh |
-| 17-21s | Step two: an AI step rates urgency, using only what the form says. | screen_mockup: types "Summarise this lead in 3 lines, rate urgency, draft a 2-sentence reply. Use only the form data.", reply "Maria, bakery owner. Wants 200 cupcakes, $400, by Friday. Urgency: High (3 days).", zoom 1.0x to 1.12x | 2: AI SUMMARY | click |
-| 21-25s | Step three: Gmail sends you three lines and a draft reply. | numbered_point, zoom 1.12x to 1.0x | 3: EMAIL TO YOU | pop |
-| 25-28s | You stop digging through forms. The summary comes to you. | side_by_side: BEFORE "Check form, read, rate, reply" vs AFTER "Read 3 lines, send the draft", zoom 1.0x to 1.12x | BEFORE vs AFTER | whoosh |
+| 12-16s | But how does an automation tell a hot lead from a time-waster? | nexo_closeup, zoom 1.12x to 1.0x | HOT OR NOT? | whoosh |
+| 16-21s | Step two: an AI step rates urgency, using only what the form says. | screen_mockup: types "Summarise this lead in 3 lines, rate urgency, draft a 2-sentence reply. Use only the form data.", reply "Maria, bakery owner. Wants 200 cupcakes, $400, by Friday. Urgency: High (3 days).", zoom 1.0x to 1.12x | 2: AI SUMMARY | click |
+| 21-24s | Step three: Gmail sends you three lines and a draft reply. | numbered_point, zoom 1.12x to 1.0x | 3: EMAIL TO YOU | pop |
+| 24-28s | You stop digging through forms. The summary comes to you. | side_by_side: BEFORE "Check form, read, rate, reply" vs AFTER "Read 3 lines, send the draft", zoom 1.0x to 1.12x | BEFORE vs AFTER | whoosh |
 | 28-32s | Test it with a fake lead first, then switch it on. | text_overlay, zoom 1.12x to 1.0x | TEST, THEN SWITCH ON | whoosh |
-| 32-36s | Every lead, rated in ten seconds. Full build on our channel. | nexo_wide, zoom 1.0x to 1.12x | FULL BUILD ON CHANNEL | ding |
+| 32-36s | Every lead, rated within a minute. Full build on our channel. | nexo_wide, zoom 1.0x to 1.12x | FULL BUILD ON CHANNEL | ding |
 | 36-39s | Steps are in the description. Comment FLOW for more. | comment_keyword_card, zoom 1.12x to 1.0x | COMMENT "FLOW" | ding |
 
 **Copy-paste asset (n8n first workflow checklist):**
@@ -383,7 +383,7 @@ What would you automate after leads?
 **Instagram caption** (keep the first line only once the ManyChat automation for this keyword is live):
 
 ```
-New lead in. Ten seconds later, you know if it's worth calling. How?
+New lead in. A minute later, you know if it's worth calling. How?
 
 Comment FLOW and I'll DM you the n8n first workflow checklist. Or copy it right here:
 

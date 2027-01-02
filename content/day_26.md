@@ -1,6 +1,6 @@
 # Day 26: Mon 2027-01-18
 
-## YouTube long video (about 12.3 min, 2205 words, pillar A)
+## YouTube long video (about 12.3 min, 2199 words, pillar A)
 
 **Title options:**
 
@@ -15,18 +15,18 @@
 ```
 0:00 Your documents, answering back
 0:47 What NotebookLM is good for
-1:39 Before you add anything
+1:38 Before you add anything
 2:39 Step 1: create a notebook
-3:15 Step 2: add your sources
-4:04 Step 3: ask good questions
-4:49 Step 4: check the citations
-5:35 Step 5: create a team briefing
+3:14 Step 2: add your sources
+4:03 Step 3: ask good questions
+4:48 Step 4: check the citations
+5:34 Step 5: create a team briefing
 6:18 Step 6: listen with an Audio Overview
-7:04 Step 7: quizzes for your team
-7:50 Three business notebooks to build
+7:03 Step 7: quizzes for your team
+7:49 Three business notebooks to build
 8:37 Sharing and keeping it current
 9:10 Five mistakes to avoid
-10:02 A real example, start to finish
+10:01 A real example, start to finish
 10:45 Your questions, then the recap
 ```
 
@@ -60,25 +60,25 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[1:13]** [VOICEOVER] Think of it as a very fast research assistant who has read every page, and always tells you which page. You still make the decision. It just saves you the reading.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] A FAST RESEARCH ASSISTANT
-- **[1:24]** [VOICEOVER] It's available free with a Google account, with higher limits on some paid Google plans. Limits like how many sources per notebook depend on your plan, so check Google's help page, linked in the description. So should you upload everything? Not before this one rule.  
+- **[1:24]** [VOICEOVER] It's available free with a Google account, with higher limits on some paid Google plans. Limits like how many sources per notebook depend on your plan, so check Google's NotebookLM help pages. So should you upload everything? Not before this one rule.  
   [VISUAL: CALLOUT: Plans and limits: Free with a Google account; higher limits on some paid plans. Check Google's help page.]  
   [ON-SCREEN TEXT] FREE TO START
 
 #### Before you add anything
 
-- **[1:39]** [VOICEOVER] Before we upload a single file, one important rule. Only add documents you're allowed to share with a Google service. If it's a work document, check your company's rules. If it's full of customer personal data, think twice, or remove that data first.  
+- **[1:38]** [VOICEOVER] Before we upload a single file, one important rule. Only add documents you're allowed to share with a Google service. If it's a work document, check your company's rules. If it's full of customer personal data, think twice, or remove that data first.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] THE ONE RULE
-- **[1:53]** [VOICEOVER] A quick traffic light for documents. Green: public pages, your own guides, product manuals, published policies. Amber: internal reports, check the rules first. Red: anything with customer personal data, staff records or passwords.  
+- **[1:52]** [VOICEOVER] A quick traffic light for documents. Green: public pages, your own guides, product manuals, published policies. Amber: internal reports, check the rules first. Red: anything with customer personal data, staff records or passwords.  
   [VISUAL: TABLE: Light | Examples / Green | Manuals, public policies, your guides; Amber | Internal reports: check rules; Red | Customer data, staff records, passwords]  
   [ON-SCREEN TEXT] TRAFFIC LIGHT
-- **[2:04]** [VOICEOVER] If you're on a Google Workspace work account, your admin may already have rules for NotebookLM. Ask first, it takes a minute.  
+- **[2:03]** [VOICEOVER] If you're on a Google Workspace work account, your admin may already have rules for NotebookLM. Ask first, it takes a minute.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] WORK ACCOUNT? ASK FIRST
-- **[2:12]** [VOICEOVER] And if you're not sure about a document, there's an easy middle path. Copy only the sections you need into a new document, remove names, emails and account numbers, and add that instead. You still get great answers, with far less risk.  
+- **[2:11]** [VOICEOVER] And if you're not sure about a document, there's an easy middle path. Copy only the sections you need into a new document, remove names, emails and account numbers, and add that instead. You still get great answers, with far less risk.  
   [VISUAL: CALLOUT: Trim it first: Copy only the sections you need, remove names, emails and account numbers, then add that.]  
   [ON-SCREEN TEXT] THE SAFE MIDDLE PATH
-- **[2:26]** [VOICEOVER] Check Google's privacy information for NotebookLM too, so you know how your sources are handled. It's linked in the description, and it's worth a two-minute read before you rely on it for work. Rule checked. So where do you start?  
+- **[2:25]** [VOICEOVER] Check Google's privacy information for NotebookLM too, so you know how your sources are handled. Search NotebookLM privacy on Google's help site. It's worth a two-minute read before you rely on it for work. Rule checked. So where do you start?  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] READ THE PRIVACY PAGE
 
@@ -90,19 +90,19 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[2:50]** [VOICEOVER] One notebook per topic works best. For example, one for supplier contracts, one for your staff handbook, one for a project. Mixing unrelated documents makes answers less focused.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] ONE TOPIC EACH
-- **[3:00]** [VOICEOVER] Give it a clear name at the top, like Supplier contracts 2027, so you can find it later when you have ten notebooks.  
+- **[2:59]** [VOICEOVER] Give it a clear name at the top, like Supplier contracts 2027, so you can find it later when you have ten notebooks.  
   [VISUAL: SCREEN DEMO (NotebookLM): type Supplier contracts 2027; output Notebook renamed]  
   [ON-SCREEN TEXT] NAME IT
-- **[3:08]** [VOICEOVER] Ten seconds naming it now saves you hunting for it in three months. The notebook is empty. What goes in it?  
+- **[3:07]** [VOICEOVER] Ten seconds naming it now saves you hunting for it in three months. The notebook is empty. What goes in it?  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] NAME IT NOW
 
 #### Step 2: add your sources
 
-- **[3:15]** [VOICEOVER] Now add your sources. You can upload PDFs, pick Google Docs and Slides from your Drive, add website links, or paste text directly. Let's add three supplier contracts as PDFs.  
+- **[3:14]** [VOICEOVER] Now add your sources. You can upload PDFs, pick Google Docs and Slides from your Drive, add website links, or paste text directly. Let's add three supplier contracts as PDFs.  
   [VISUAL: SCREEN DEMO (NotebookLM): click; click; output 3 sources added]  
   [ON-SCREEN TEXT] 2: ADD SOURCES
-- **[3:25]** [VOICEOVER] Here are the source types you can add, according to Google's help pages. Uploaded files like PDFs, Google Docs and Slides, website links, YouTube video links with transcripts, and pasted text. The exact list grows over time.  
+- **[3:24]** [VOICEOVER] Here are the source types you can add, according to Google's help pages. Uploaded files like PDFs, Google Docs and Slides, website links, YouTube video links with transcripts, and pasted text. The exact list grows over time.  
   [VISUAL: TABLE: Source | Good for / PDF upload | Contracts, reports; Google Docs / Slides | Your own documents; Website link | Public guides; YouTube link | Talks and tutorials; Pasted text | Notes, emails]  
   [ON-SCREEN TEXT] SOURCE TYPES
 - **[3:37]** [VOICEOVER] Once your sources are in, NotebookLM shows a short summary of them. Read it. If the summary looks wrong, a file may not have uploaded properly, for example a scanned image with no readable text.  
@@ -114,7 +114,7 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 
 #### Step 3: ask good questions
 
-- **[4:04]** [VOICEOVER] Now ask a question in the chat, in plain words, like you'd ask a colleague. Let's ask which supplier allows the longest payment terms. Notice the answer compares all three contracts.  
+- **[4:03]** [VOICEOVER] Now ask a question in the chat, in plain words, like you'd ask a colleague. Let's ask which supplier allows the longest payment terms. Notice the answer compares all three contracts.  
   [VISUAL: SCREEN DEMO (NotebookLM): type Which supplier gives us the longest payment terms?; output Supplier B offers 60 days (1); A and C offer 30 days (2)(3).]  
   [ON-SCREEN TEXT] 3: ASK
 - **[4:14]** [VOICEOVER] Here are four kinds of questions that work brilliantly. Understand: summarise it for me. Find: where does it mention this. Decide: what are the risks for us. And create: draft something using only these sources. The question pack has examples of each.  
@@ -123,37 +123,37 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[4:28]** [VOICEOVER] Try the find question with a quote request. Ask it to quote the exact lines. That gives you the precise wording, which matters a lot for contracts and policies.  
   [VISUAL: SCREEN DEMO (NotebookLM): type Where do the contracts mention price increases? Quote the exact lines.; output Supplier A: "Prices may be reviewed annually with 30 days' notice" (1)]  
   [ON-SCREEN TEXT] ASK FOR QUOTES
-- **[4:38]** [VOICEOVER] Here's the trick most people miss: ask if the sources disagree. It finds contradictions humans skim past. You've got an answer. But how do you know it's really in your documents?  
+- **[4:37]** [VOICEOVER] Here's the trick most people miss: ask if the sources disagree. It finds contradictions humans skim past. You've got an answer. But how do you know it's really in your documents?  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] ASK WHAT DISAGREES
 
 #### Step 4: check the citations
 
-- **[4:49]** [VOICEOVER] This is the step that makes NotebookLM worth using: check the citations. Every numbered reference links to the passage it came from. For anything important, click it and read the original lines yourself.  
+- **[4:48]** [VOICEOVER] This is the step that makes NotebookLM worth using: check the citations. Every numbered reference links to the passage it came from. For anything important, click it and read the original lines yourself.  
   [VISUAL: CALLOUT: Click the numbers: Every number links to the exact passage. For anything important, read the original.]  
   [ON-SCREEN TEXT] 4: CHECK
-- **[5:00]** [VOICEOVER] Here's what clicking a citation looks like. The source opens on the side with the passage highlighted. Now you can see whether the answer says exactly what the document says.  
+- **[4:59]** [VOICEOVER] Here's what clicking a citation looks like. The source opens on the side with the passage highlighted. Now you can see whether the answer says exactly what the document says.  
   [VISUAL: SCREEN DEMO (NotebookLM): click; output supplier_B.pdf: "Payment is due within sixty (60) days of invoice date."]  
   [ON-SCREEN TEXT] CITATION IN ACTION
-- **[5:10]** [VOICEOVER] You can also ask it to check itself. Ask which parts of the last answer are directly in the sources, and which are interpretation. It's a great habit for anything you'll act on.  
+- **[5:09]** [VOICEOVER] You can also ask it to check itself. Ask which parts of the last answer are directly in the sources, and which are interpretation. It's a great habit for anything you'll act on.  
   [VISUAL: CALLOUT: ASK IT TO CHECK: You can also ask it to check itself. Ask which parts of the last answer are directly in the sources, and which are interpretation. It's a great habit for anythi]  
   [ON-SCREEN TEXT] ASK IT TO CHECK
-- **[5:21]** [VOICEOVER] Sourced answers are only safe if you actually look at the sources. Make clicking a habit, especially for numbers, dates and anything you'll sign or send to a customer. Answers check out. But can it make something your team will actually read?  
+- **[5:20]** [VOICEOVER] Sourced answers are only safe if you actually look at the sources. Make clicking a habit, especially for numbers, dates and anything you'll sign or send to a customer. Answers check out. But can it make something your team will actually read?  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] MAKE CLICKING A HABIT
 
 #### Step 5: create a team briefing
 
-- **[5:35]** [VOICEOVER] Now let's make things from your documents. First, a briefing. In the Studio area, NotebookLM can create reports such as a briefing document, and you can also simply ask the chat to draft one using only your sources.  
+- **[5:34]** [VOICEOVER] Now let's make things from your documents. First, a briefing. In the Studio area, NotebookLM can create reports such as a briefing document, and you can also simply ask the chat to draft one using only your sources.  
   [VISUAL: CALLOUT: Studio or chat: Create a briefing from the Studio area, or ask the chat to draft one from your sources.]  
   [ON-SCREEN TEXT] 5: A BRIEFING
-- **[5:48]** [VOICEOVER] Here's a chat version. Ask for a one-page briefing for your team about the three supplier contracts, with the key differences in a table. In a few seconds, you have something you can share at your next meeting.  
+- **[5:47]** [VOICEOVER] Here's a chat version. Ask for a one-page briefing for your team about the three supplier contracts, with the key differences in a table. In a few seconds, you have something you can share at your next meeting.  
   [VISUAL: SCREEN DEMO (NotebookLM): type Draft a one-page briefing for my team comparing the three supplier contracts, with a table of key differences.; output BRIEFING: Supplier contracts. Payment terms: A 30d, B 60d, C 30d. Notice periods...]  
   [ON-SCREEN TEXT] BRIEFING IN ACTION
 - **[6:00]** [VOICEOVER] Before you share it, read it against the sources, just like a colleague's draft. It's a first draft that saves you an hour, not a final document.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] READ BEFORE SHARING
-- **[6:10]** [VOICEOVER] A briefing nobody had time to write is now on the meeting table. That's the win. And what if your team would rather listen than read?  
+- **[6:09]** [VOICEOVER] A briefing nobody had time to write is now on the meeting table. That's the win. And what if your team would rather listen than read?  
   [VISUAL: CALLOUT: THE BRIEFING NOBODY WROTE: A briefing nobody had time to write is now on the meeting table. That's the win. And what if your team would rather listen than read?]  
   [ON-SCREEN TEXT] THE BRIEFING NOBODY WROTE
 
@@ -165,40 +165,40 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[6:29]** [VOICEOVER] In the Studio panel, choose Audio Overview. Before you generate it, you can customise it, telling it what to focus on, like the three key decisions for a small business owner.  
   [VISUAL: SCREEN DEMO (NotebookLM): click; click; type Focus on the 3 key decisions for a small business owner.; click]  
   [ON-SCREEN TEXT] CUSTOMISE IT
-- **[6:40]** [VOICEOVER] Here's when audio works best. Getting the big picture of a long report. Preparing for a meeting while you travel. Helping a new team member get a feel for a topic. For exact details, go back to the text and the citations.  
+- **[6:39]** [VOICEOVER] Here's when audio works best. Getting the big picture of a long report. Preparing for a meeting while you travel. Helping a new team member get a feel for a topic. For exact details, go back to the text and the citations.  
   [VISUAL: TABLE: Use audio for | Use text for / Big picture | Exact details; Commute prep | Quotes and numbers; Onboarding feel | Decisions]  
   [ON-SCREEN TEXT] WHEN AUDIO HELPS
-- **[6:54]** [VOICEOVER] The hosts are AI, and they can occasionally get a detail wrong. Enjoy the overview, check the details. But how do you know your staff actually understood the handbook?  
+- **[6:53]** [VOICEOVER] The hosts are AI, and they can occasionally get a detail wrong. Enjoy the overview, check the details. But how do you know your staff actually understood the handbook?  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] ENJOY, THEN CHECK
 
 #### Step 7: quizzes for your team
 
-- **[7:04]** [VOICEOVER] Here's a brilliant use for staff training. Add your staff handbook or a process document, and ask NotebookLM to make a short quiz. New team members answer it, and you know they've really understood the important parts.  
+- **[7:03]** [VOICEOVER] Here's a brilliant use for staff training. Add your staff handbook or a process document, and ask NotebookLM to make a short quiz. New team members answer it, and you know they've really understood the important parts.  
   [VISUAL: CALLOUT: Training made easy: Turn a handbook or process into a quiz that checks new staff understood it.]  
   [ON-SCREEN TEXT] 7: STAFF QUIZZES
 - **[7:16]** [VOICEOVER] Here's an example. Ask for a ten-question multiple-choice quiz about your returns policy, with the answers and the source for each. Some versions of NotebookLM also have built-in flashcards and quizzes in the Studio panel.  
   [VISUAL: SCREEN DEMO (NotebookLM): type Make a 10-question multiple-choice quiz about our returns policy, with answers and sources.; output Q1: How many days do customers have to return an unopened item? a) 7 b) 14 c) 30. Answer: b (1)]  
   [ON-SCREEN TEXT] QUIZ IN ACTION
-- **[7:28]** [VOICEOVER] Review the quiz before you use it. Make sure every answer matches the policy, and remove any trick questions. A good quiz checks the things that matter, like refunds, safety and customer data.  
+- **[7:27]** [VOICEOVER] Review the quiz before you use it. Make sure every answer matches the policy, and remove any trick questions. A good quiz checks the things that matter, like refunds, safety and customer data.  
   [VISUAL: CALLOUT: Check the answers: Make sure every answer matches the policy. Focus on what matters most.]  
   [ON-SCREEN TEXT] REVIEW THE QUIZ
-- **[7:39]** [VOICEOVER] Training that used to take an hour of your time now takes ten minutes of theirs, and you know exactly what they understood. So which notebooks should a small business build first?  
+- **[7:38]** [VOICEOVER] Training that used to take an hour of your time now takes ten minutes of theirs, and you know exactly what they understood. So which notebooks should a small business build first?  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] TRAINING IN 10 MINUTES
 
 #### Three business notebooks to build
 
-- **[7:50]** [VOICEOVER] Here are three notebooks every small business could set up this week. A contracts notebook with every supplier and client agreement. A handbook notebook with your policies and processes. And a customer notebook with your FAQ and product information.  
+- **[7:49]** [VOICEOVER] Here are three notebooks every small business could set up this week. A contracts notebook with every supplier and client agreement. A handbook notebook with your policies and processes. And a customer notebook with your FAQ and product information.  
   [VISUAL: TABLE: Notebook | Sources | Ask / Contracts | All agreements | Obligations, dates, risks; Handbook | Policies, processes | How do we...?; Customer info | FAQ, products | Draft answers]  
   [ON-SCREEN TEXT] 3 NOTEBOOKS TO BUILD
-- **[8:03]** [VOICEOVER] The customer notebook is especially handy. When a tricky question comes in, ask the notebook, and you get an answer with the exact policy line to quote. Just remember to write the reply yourself, in your own words.  
+- **[8:02]** [VOICEOVER] The customer notebook is especially handy. When a tricky question comes in, ask the notebook, and you get an answer with the exact policy line to quote. Just remember to write the reply yourself, in your own words.  
   [VISUAL: CALLOUT: Policy lines on demand: Ask the notebook, get the exact policy line, then write the reply yourself.]  
   [ON-SCREEN TEXT] THE CUSTOMER NOTEBOOK
-- **[8:16]** [VOICEOVER] Three notebooks, one afternoon, and your business knowledge stops living only in your head.  
+- **[8:15]** [VOICEOVER] Three notebooks, one afternoon, and your business knowledge stops living only in your head.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] OUT OF YOUR HEAD
-- **[8:21]** [VOICEOVER] Start with the notebook that answers the question you get asked most. For most small businesses, that's the customer notebook. You'll feel the time saving on day one, and that makes it easy to build the other two. And how do you share them without the answers going out of date?  
+- **[8:20]** [VOICEOVER] Start with the notebook that answers the question you get asked most. For most small businesses, that's the customer notebook. You'll feel the time saving on day one, and that makes it easy to build the other two. And how do you share them without the answers going out of date?  
   [VISUAL: CALLOUT: Quick win first: Build the notebook that answers your most common question first, usually the customer one.]  
   [ON-SCREEN TEXT] START WITH THE MOST ASKED
 
@@ -207,10 +207,10 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[8:37]** [VOICEOVER] You can share a notebook with colleagues, so they can ask the same documents their own questions. Sharing options and permissions are explained on Google's help pages, and on work accounts, your admin may control them.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] SHARING
-- **[8:50]** [VOICEOVER] Keep notebooks current. When a policy or contract changes, remove the old source and add the new one, the same day. Out-of-date sources give confident, out-of-date answers, and that's worse than no answer.  
+- **[8:49]** [VOICEOVER] Keep notebooks current. When a policy or contract changes, remove the old source and add the new one, the same day. Out-of-date sources give confident, out-of-date answers, and that's worse than no answer.  
   [VISUAL: TABLE: When | Do this / Policy changes | Replace the source; New contract | Add it, remove old; Every quarter | Review all sources]  
   [ON-SCREEN TEXT] KEEP IT CURRENT
-- **[9:01]** [VOICEOVER] Here's the mistake to avoid: leaving last year's version in. Always remove the old file when you add the new one. But which mistakes quietly ruin a good notebook?  
+- **[9:00]** [VOICEOVER] Here's the mistake to avoid: leaving last year's version in. Always remove the old file when you add the new one. But which mistakes quietly ruin a good notebook?  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] REMOVE OLD VERSIONS
 
@@ -225,22 +225,22 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[9:37]** [VOICEOVER] Here's the follow-up prompt that fixes it. Tell it to answer only from the sources and to reply not in the sources if it can't find the answer. Now an honest not found is a useful answer too.  
   [VISUAL: SCREEN DEMO (NotebookLM): type Answer only from the sources. If the answer isn't there, reply: Not in the sources.; output Not in the sources. None of the three contracts mention weekend deliveries.]  
   [ON-SCREEN TEXT] THE FIX PROMPT
-- **[9:50]** [VOICEOVER] An honest not in the sources is worth more than a confident guess. It tells you exactly what to ask your supplier. So what does this look like on a real job, start to finish?  
+- **[9:49]** [VOICEOVER] An honest not in the sources is worth more than a confident guess. It tells you exactly what to ask your supplier. So what does this look like on a real job, start to finish?  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] HONEST BEATS CONFIDENT
 
 #### A real example, start to finish
 
-- **[10:02]** [VOICEOVER] Let's put it all together with a realistic example. You run a small online shop, and a new supplier sends you a twenty-page agreement. You have one evening to decide whether to sign it.  
+- **[10:01]** [VOICEOVER] Let's put it all together with a realistic example. You run a small online shop, and a new supplier sends you a twenty-page agreement. You have one evening to decide whether to sign it.  
   [VISUAL: CALLOUT: 20 pages, one evening: A new supplier agreement, twenty pages, and one evening to decide.]  
   [ON-SCREEN TEXT] THE SITUATION
-- **[10:13]** [VOICEOVER] You create a notebook called New supplier, add the agreement and your current supplier's terms, then ask for the five biggest differences in a table, with citations.  
+- **[10:12]** [VOICEOVER] You create a notebook called New supplier, add the agreement and your current supplier's terms, then ask for the five biggest differences in a table, with citations.  
   [VISUAL: SCREEN DEMO (NotebookLM): type Compare the new agreement with our current supplier's terms. Show the 5 biggest differences in a table, with citations.; output Payment: 30 vs 45 days (1)(4). Minimum order: 500 vs 200 units (2)(5). Notice to cancel: 90 vs 30 days (3)(6)...]  
   [ON-SCREEN TEXT] COMPARE IN ONE ASK
 - **[10:22]** [VOICEOVER] Then you ask the decide question: what risks does this create for a small shop, and what should I ask before signing. In two minutes, you have a short list of questions for the supplier.  
   [VISUAL: CALLOUT: QUESTIONS TO ASK: Then you ask the decide question: what risks does this create for a small shop, and what should I ask before signing. In two minutes, you have a short list of q]  
   [ON-SCREEN TEXT] QUESTIONS TO ASK
-- **[10:34]** [VOICEOVER] You still decide, and for big contracts you still ask a professional. But you walk in prepared, in one evening instead of a weekend. Still got questions? Here are the ones people ask most.  
+- **[10:33]** [VOICEOVER] You still decide, and for big contracts you still ask a professional. But you walk in prepared, in one evening instead of a weekend. Still got questions? Here are the ones people ask most.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] PREPARED IN ONE EVENING
 
@@ -252,22 +252,22 @@ The hand-off beat to the next video is added automatically on the day, pointing 
 - **[10:57]** [VOICEOVER] Second: can it get things wrong? Yes, like any AI. That's why the citations matter so much. For anything important, click the number and read the original passage yourself.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] YES: CLICK THE CITATIONS
-- **[11:07]** [VOICEOVER] Third: how many documents can I add? There's a limit per notebook, and it depends on your plan. For most business notebooks, a focused set of documents on one topic works better than dumping everything in.  
+- **[11:06]** [VOICEOVER] Third: how many documents can I add? There's a limit per notebook, and it depends on your plan. For most business notebooks, a focused set of documents on one topic works better than dumping everything in.  
   [VISUAL: CALLOUT: Focused beats huge: There's a per-notebook limit by plan. A focused set works better anyway.]  
   [ON-SCREEN TEXT] HOW MANY SOURCES?
-- **[11:19]** [VOICEOVER] Fourth: does it work in other languages? NotebookLM supports many languages for sources and answers. Check the help page for the current list if your documents aren't in English.  
+- **[11:18]** [VOICEOVER] Fourth: does it work in other languages? NotebookLM supports many languages for sources and answers. Check the help page for the current list if your documents aren't in English.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] OTHER LANGUAGES
-- **[11:29]** [VOICEOVER] And a final tip: save your best questions as notes inside the notebook. Next time a colleague asks, you'll have the answer and the source ready in seconds. Over a few months, that notebook becomes your team's go-to answer book, with every answer linked to the document it came from, so nobody has to dig through folders again. Share the notebook link in your team chat so everyone knows where to ask first.  
+- **[11:28]** [VOICEOVER] And a final tip: save your best questions as notes inside the notebook. Next time a colleague asks, you'll have the answer and the source ready in seconds. Over a few months, that notebook becomes your team's go-to answer book, with every answer linked to the document it came from, so nobody has to dig through folders again. Share the notebook link in your team chat so everyone knows where to ask first.  
   [VISUAL: CALLOUT: Ready for next time: Save great answers as notes, with their sources, for the next time someone asks.]  
   [ON-SCREEN TEXT] SAVE YOUR BEST ANSWERS
-- **[11:53]** [VOICEOVER] Let's recap. Create one notebook per topic. Add only documents you're allowed to share. Ask plain questions. Click the citations. Then create briefings, audio overviews and quizzes, and keep the sources current.  
+- **[11:52]** [VOICEOVER] Let's recap. Create one notebook per topic. Add only documents you're allowed to share. Ask plain questions. Click the citations. Then create briefings, audio overviews and quizzes, and keep the sources current.  
   [VISUAL: DIAGRAM: Notebook > Sources > Ask > Check > Create > Update]  
   [ON-SCREEN TEXT] THE RECAP
-- **[12:04]** [VOICEOVER] The full question pack, with prompts to understand, find, decide, create and check, is free in the description and the pinned comment. Paste them into your first notebook today.  
-  [VISUAL: CALLOUT: Free question pack: Prompts to understand, find, decide, create and check. In the description and pinned comment.]  
+- **[12:03]** [VOICEOVER] The full question pack, with prompts to understand, find, decide, create and check, is free in the description. Paste them into your first notebook today.  
+  [VISUAL: CALLOUT: Free question pack: Prompts to understand, find, decide, create and check. In the description.]  
   [ON-SCREEN TEXT] QUESTION PACK BELOW
-- **[12:14]** [VOICEOVER] Pick the document you've been avoiding, add it tonight, and ask it three questions. You'll never read the same way again.  
+- **[12:12]** [VOICEOVER] Pick the document you've been avoiding, add it tonight, and ask it three questions. You'll never read the same way again.  
   [VISUAL: NEXO (presenter cutaway)]  
   [ON-SCREEN TEXT] START TONIGHT
 
@@ -289,18 +289,18 @@ SETUP: notebooklm.google.com > New notebook > add sources (PDFs, Google Docs, we
 Chapters:
 0:00 Your documents, answering back
 0:47 What NotebookLM is good for
-1:39 Before you add anything
+1:38 Before you add anything
 2:39 Step 1: create a notebook
-3:15 Step 2: add your sources
-4:04 Step 3: ask good questions
-4:49 Step 4: check the citations
-5:35 Step 5: create a team briefing
+3:14 Step 2: add your sources
+4:03 Step 3: ask good questions
+4:48 Step 4: check the citations
+5:34 Step 5: create a team briefing
 6:18 Step 6: listen with an Audio Overview
-7:04 Step 7: quizzes for your team
-7:50 Three business notebooks to build
+7:03 Step 7: quizzes for your team
+7:49 Three business notebooks to build
 8:37 Sharing and keeping it current
 9:10 Five mistakes to avoid
-10:02 A real example, start to finish
+10:01 A real example, start to finish
 10:45 Your questions, then the recap
 
 New AI and automation videos every week: https://www.youtube.com/channel/UCzTD0vWuO8pitnFHdBJNwEw?sub_confirmation=1
